@@ -44,7 +44,8 @@ or scene seconds.
 `phone` (lit screen). **Props**: any catalog id (`library/catalog.json`).
 
 **Story shapes:** `refinery`, `pump`, `postcard`, `scales`, `frame`, `garland`, `cake`, `cake_half`,
-`binoculars`, `sign`, `spinner`, `tower`, `rickshaw`, `plaque`, and `india` (the official map outline,
+`binoculars`, `sign`, `spinner`, `tower`, `rickshaw`, `plaque`, and `india` (the Government of India's
+outline with the islands, from `library/maps/india.json`; never draw India's border by hand;
 lying flat, north toward -z; `size` = its north-south length; pins go at the same projection:
 `x = (lon - 82.5) * size / 29`, `z = -(lat - 22.5) * size / 29`), `crown`, `moneybag`, `vitrine`
 (museum case with a velvet rope), `laptop` (lit screen toward +z), `tank` (oxygen cylinder), `receipt`,

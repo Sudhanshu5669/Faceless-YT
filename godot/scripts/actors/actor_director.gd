@@ -275,9 +275,7 @@ static func plan_all(actors, L: Dictionary) -> Dictionary:
 			var tries := 0
 			var shape_poly := PackedVector2Array()
 			if String(c.get("shape", "")) == "india":
-				for q in Reveals.INDIA:
-					var v := Reveals.india_point(q[0], q[1], radius * 2.0)
-					shape_poly.append(Vector2(v.x, v.z))
+				shape_poly = Reveals.india_polygon(Reveals.india_rings()[0], radius * 2.0)
 			while offsets.size() < int(c["count"]) and tries < 20000:
 				tries += 1
 				var o: Vector2

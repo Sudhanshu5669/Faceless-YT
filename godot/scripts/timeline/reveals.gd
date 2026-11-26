@@ -16,6 +16,7 @@
 ## numbers). State at t is a pure function of t, like actors.
 extends RefCounted
 
+const Paths = preload("res://scripts/core/paths.gd")
 const KitDB = preload("res://scripts/world/kit_db.gd")
 const Shot = preload("res://scripts/camera/shot.gd")
 const Toon = preload("res://scripts/actors/toon.gd")
@@ -465,13 +466,10 @@ static func _story_parts(kind: String, size: float, col: Color, mat: Material) -
 				P.append(_part(_cyl(size * 0.12, size * 0.12, size * 0.08), w * size, black, Vector3(0, 0, PI / 2)))
 			P.append(_part(Toon.sphere(size * 0.05), Vector3(0, size * 0.42, size * 0.63), _glow_mat(Color("fff2c0"))))
 		"india":
-			# The map of India (official outline), lying flat: north toward -z, size = its height.
+			# The map of India (official outline, islands included), lying flat: north toward -z, size = its height.
 			# india_point() gives the spot of a (lon, lat) on it, for pins.
-			var poly := PackedVector2Array()
-			for q in INDIA:
-				var v := india_point(q[0], q[1], size)
-				poly.append(Vector2(v.x, v.z))
-			P.append(_part(_slab(poly, size * 0.03), Vector3.ZERO, mat))
+			for ring: Array in india_rings():
+				P.append(_part(_slab(india_polygon(ring, size), size * 0.03), Vector3.ZERO, mat))
 		"crown":
 			P.append(_part(_cyl(size * 0.42, size * 0.4, size * 0.3), Vector3(0, size * 0.15, 0), mat))
 			for k in 5:
@@ -647,17 +645,31 @@ static func _story_parts(kind: String, size: float, col: Color, mat: Material) -
 
 ## The official outline of India (with all of Jammu & Kashmir and Ladakh), coarse:
 ## [longitude, latitude] going round clockwise from the northern tip.
-const INDIA := [[74.6, 37.0], [77.0, 35.5], [78.2, 35.6], [80.2, 35.4], [79.4, 32.5], [78.8, 31.2], [80.2, 30.2],
-	[81.1, 28.6], [83.3, 27.4], [85.0, 26.9], [87.9, 26.4], [88.2, 27.9], [88.9, 27.3], [89.8, 26.8], [92.0, 26.9],
-	[92.1, 27.8], [94.4, 29.2], [96.2, 29.4], [97.4, 28.2], [96.9, 27.2], [95.3, 26.6], [94.7, 25.2], [94.2, 23.9],
-	[93.4, 23.1], [92.7, 21.9], [92.3, 23.6], [91.9, 24.3], [90.2, 25.2], [89.8, 25.9], [88.5, 25.2], [88.8, 24.2],
-	[88.9, 22.0], [87.0, 21.5], [86.5, 20.2], [85.0, 19.3], [84.0, 18.3], [82.3, 16.6], [80.3, 15.7], [80.2, 13.4],
-	[79.8, 11.5], [79.8, 10.3], [78.4, 9.0], [77.5, 8.1], [76.4, 9.5], [75.7, 11.5], [74.8, 13.0], [74.1, 14.8],
-	[73.4, 16.3], [72.8, 19.0], [72.6, 21.0], [72.2, 21.7], [70.9, 20.7], [69.0, 22.3], [70.2, 22.9], [68.5, 23.6],
-	[70.0, 24.3], [71.0, 24.6], [70.5, 25.7], [69.6, 26.6], [70.6, 27.9], [72.4, 28.9], [73.4, 29.9], [74.6, 31.0],
-	[74.7, 32.5], [74.0, 33.4], [73.8, 34.7]]
 const INDIA_CENTER := [82.5, 22.5]
 const INDIA_SPAN := 29.0
+
+
+static var _india: Array = []
+
+
+## India's outline as the Government of India draws it (library/maps/SOURCES.md): rings of [lon, lat], mainland first.
+static func india_rings() -> Array:
+	if _india.is_empty():
+		var r := Paths.load_json(Paths.repo_path("library/maps/india.json"))
+		if r["ok"]:
+			_india = r["data"]["rings"]
+		else:
+			push_error("library/maps/india.json: cannot load the map of India")
+	return _india
+
+
+## An india_rings() ring in the local XZ plane of an "india" shape of this size.
+static func india_polygon(ring: Array, size: float) -> PackedVector2Array:
+	var poly := PackedVector2Array()
+	for q in ring:
+		var v := india_point(q[0], q[1], size)
+		poly.append(Vector2(v.x, v.z))
+	return poly
 
 
 ## Where a (lon, lat) sits on an "india" shape of this size, in its local space (north = -z).
@@ -692,6 +704,7 @@ static func _wedge(r: float, h: float, angle: float) -> ArrayMesh:
 static func _slab(poly: PackedVector2Array, h: float) -> ArrayMesh:
 	var st := SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	st.set_smooth_group(-1)      # flat faces: smoothed normals streak a long thin triangle fan
 	var tris := Geometry2D.triangulate_polygon(poly)
 	if tris.is_empty():
 		tris = Geometry2D.triangulate_polygon(PackedVector2Array(Array(poly).duplicate()))

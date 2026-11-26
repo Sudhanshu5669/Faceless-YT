@@ -42,7 +42,7 @@ func build(_gag: Dictionary) -> Node3D:
 	Kit.add_mesh(globe, Kit.sphere(RADIUS, RADIUS * 2, Kit.mat("183864", 0.50), 64), Vector3.ZERO)
 	for outline in CONTINENTS:
 		_surface(globe, outline, RADIUS + 0.009, Kit.mat("487773", 0.72))
-	var india := _surface(globe, Reveals.INDIA, RADIUS + 0.017, Kit.glow_mat("ffb14e", 0.65).duplicate())
+	var india := _surface(globe, Reveals.india_rings()[0], RADIUS + 0.017, Kit.glow_mat("ffb14e", 0.65).duplicate())
 	india.name = "india"
 	var halo := OmniLight3D.new()
 	halo.name = "light"

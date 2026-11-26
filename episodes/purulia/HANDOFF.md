@@ -13,9 +13,12 @@ captions in, `tf framing` clean, tests pass. Next: **the user's verdicts**
 (`python pipeline/tf.py shot purulia --serve`), fixes, then the final render (`tf render purulia`; it refuses until
 every shot is approved; do not `--force`; check `BatteryStatus` 2 first).
 
-2026-11-26 evening: rendering paused for a power cut, then resumed ("light is back"). The AK-47 model is now in
-(`gags/common.gd` `rifle()`; pass `sling = false` for packed or racked rifles); the 17 rifle shots were re-rendered,
-the preview rebuilt, framing clean, `tf test` passed (43 Godot, 20 Python).
+2026-11-26 evening: the AK-47 model went in (`gags/common.gd` `rifle()`; pass `sling = false` for packed or racked
+rifles). The user's first verdicts: 51 approved, 7 changes. **All 7 fixed, re-rendered and awaiting a new verdict:**
+train (newspaper now sits in his hands), postman_ride (on the saddle, pedalling a toon-sized red roadster), interview,
+secretariat and shadows (sit on the chair, not in it), dk_steps (standing on the treads; camera moved a little),
+map_plane (correct official map of India, `library/maps/india.json`). `interview_push` was approved before but shares
+the chair, so it was re-rendered too: ask the user to glance at it.
 
 ## The user's decisions
 
@@ -28,6 +31,7 @@ the preview rebuilt, framing clean, `tf test` passed (43 Godot, 20 Python).
 
 ## Before publishing
 
+- The user (2026-11-26): viewers complained last time about a wrong India map. Only `library/maps/india.json`.
 - **The Danish High Court ruling** on Holck's extradition (hearing ended 26 Nov 2026) can change lines l3a/l3b,
   l24b-l25b. Check, and check again on upload day.
 - Open the 1997 judgment before relying on the Ananda Marga line (read only through Wikipedia).
@@ -62,6 +66,8 @@ rebuilds `audio/lib/` (git-ignored). Each gag's params are in its header comment
 
 ## Lessons and traps
 
+- Seated toons: actor `perch()` + `place_hips()` + `aim_foot()` (docs/GAGS_SPEC.md); a held sheet is placed from
+  the hand bones. Check legs, seats and steps close up: the user spots clipping.
 - Values from the runtime-loaded helper (`C.…`) have no static type: write `var x = C.tex(...)` or an explicit type.
 - Toon actors cannot stand inside a solid box: the hero hut uses `open_door` (a real doorway).
 - Kimodo: `purulia_shove`, `purulia_argue`, `purulia_look_up` read well. The shovelling motion did **not** (the bent

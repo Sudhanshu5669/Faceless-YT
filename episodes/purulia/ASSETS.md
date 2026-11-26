@@ -21,6 +21,8 @@ The plane, fighter, parachutes and bicycle are our own builds (`gags/common.gd`,
 
 - Poly Haven textures (CC0): `incoming/bombay_gold/polyhaven/`, `incoming/polyhaven_doom/`. The police jeep is our own
   Blender build (`incoming/pokhran_blender/jeep.glb`).
+- Map of India: `library/maps/india.json`, from DataMeet's `india-composite.geojson` (CC0; the user approved the
+  download 2026-11-26; `library/maps/SOURCES.md`). Source file in `incoming/purulia/map/`.
 - Sound: Sonniss GDC 2026 bundle (no attribution needed; `make_audio.py`). Music: Scott Buckley, CC BY 4.0.
 
 ## Description credit lines

@@ -22,7 +22,8 @@ A quick index. The authoritative lists are in the docs named in each row; `tf li
 - **Story shapes:** `refinery pump postcard scales frame garland cake cake_half binoculars sign
   spinner tower rickshaw plaque india crown moneybag vitrine laptop tank receipt podium cake_slice
   bowling_ball globe orbit tape knife` (+ `label` on card/sign/cake/pump/postcard/moneybag/tank/receipt;
-  `india` is the map, pins by lon/lat).
+  `india` is the map, pins by lon/lat; it is the official outline from `library/maps/india.json`: viewers notice a
+  wrong border, so never draw India by hand or use another source).
 - **Entrances:** `pop drop rise slide_left slide_right beam grow`, `enter: "move"` with `from`.
   Then `spin`, `bob`, `glow`, `roll`, `moves` [{t, by, dur | until, turn, tip}] (moves add up: two make an arc).
 - `at` can be an actor anchor (`"boss.hand"`, `"boss.head"`): things sit in hands and float over heads.

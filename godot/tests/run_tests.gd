@@ -88,6 +88,7 @@ func _run_all() -> void:
 	_run("downtown: deterministic, anchors, lots in blocks, tiles clear of crossings, walkways", _t_downtown)
 	_run("toons: faces valid, short legs, retargeted, expressions follow cues", _t_toons)
 	_run("reveals: validation, enter/exit timing, counters land on time", _t_reveals)
+	_run("india map: official outline, every ring fills", _t_india)
 	_run("motion: easings hit their ends, squash keeps volume, shake is pure and decays", _t_motion)
 	print("[TownForge] tests: %d passed, %d failed" % [_passed, _failed])
 	quit(1 if _failed > 0 else 0)
@@ -1161,6 +1162,31 @@ func _t_reveals() -> Array:
 	if Reveals.format_number(3.5, 1, true, "", " BILLION") != "3.5 BILLION" or Reveals.format_number(6880, 0, true, "", "") != "6,880":
 		e.append("format_number: %s / %s" % [Reveals.format_number(3.5, 1, true, "", " BILLION"), Reveals.format_number(6880, 0, true, "", "")])
 	node.free()
+	return e
+
+
+func _t_india() -> Array:
+	var e := []
+	var rings: Array = Reveals.india_rings()
+	if rings.is_empty():
+		return ["no rings in library/maps/india.json"]
+	var polys := []
+	for i in rings.size():
+		var poly := Reveals.india_polygon(rings[i], 29.0)      # one unit per degree
+		polys.append(poly)
+		if Geometry2D.triangulate_polygon(poly).is_empty():
+			e.append("ring %d (%d points) cannot be filled: it crosses itself" % [i, poly.size()])
+	var inside := func(lon: float, lat: float) -> bool:
+		var v := Reveals.india_point(lon, lat, 29.0)
+		return polys.any(func(p): return Geometry2D.is_point_in_polygon(Vector2(v.x, v.z), p))
+	# the boundary as the Government of India draws it
+	for c in [["Gilgit", 74.31, 35.92], ["Muzaffarabad", 73.47, 34.37], ["Aksai Chin", 79.4, 35.2], ["Itanagar", 93.6, 27.1],
+			["Great Nicobar", 93.85, 7.0], ["Purulia", 86.36, 23.33]]:
+		if not inside.call(c[1], c[2]):
+			e.append("%s is missing from the map of India" % c[0])
+	for c in [["Lahore", 74.35, 31.55], ["Dhaka", 90.4, 23.8], ["Kathmandu", 85.32, 27.7], ["Lhasa", 91.1, 29.65]]:
+		if inside.call(c[1], c[2]):
+			e.append("%s is inside the map of India" % c[0])
 	return e
 
 
