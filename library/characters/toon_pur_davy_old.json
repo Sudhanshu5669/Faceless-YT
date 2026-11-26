@@ -1,0 +1,25 @@
+{
+ "id": "toon_pur_davy_old",
+ "description": "Niels Holck today: grey side parting, dark suit. Generic styling.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#c2beb6"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#2c3342"
+  },
+  "shoes": "#231a14",
+  "face": "determined",
+  "girth": 1.05
+ }
+}

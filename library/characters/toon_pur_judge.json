@@ -1,0 +1,28 @@
+{
+ "id": "toon_pur_judge",
+ "description": "Judge: black robe-like suit, white horseshoe hair.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "horseshoe",
+   "color": "#d8d4cc"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#141418"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.1,
+  "accessories": [
+   "round_glasses"
+  ]
+ }
+}

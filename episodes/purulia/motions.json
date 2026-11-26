@@ -1,0 +1,28 @@
+{
+  "motions": [
+    {
+      "name": "purulia_dig",
+      "prompt": "A person digs the ground with a shovel, bending forward, pushing the shovel down and tossing the dirt to the side, again and again",
+      "duration": 5,
+      "seed": 42
+    },
+    {
+      "name": "purulia_shove",
+      "prompt": "A person bends forward and pushes a very heavy crate straight ahead with both hands, taking strong steps forward, then stands up",
+      "duration": 4,
+      "seed": 42
+    },
+    {
+      "name": "purulia_argue",
+      "prompt": "A person stands and argues angrily, waving the right arm out to the side and pointing forward",
+      "duration": 5,
+      "seed": 42
+    },
+    {
+      "name": "purulia_look_up",
+      "prompt": "A person steps forward, stops, looks up at the sky and raises both hands high above their head in shock",
+      "duration": 4,
+      "seed": 42
+    }
+  ]
+}

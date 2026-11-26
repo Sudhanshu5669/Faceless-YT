@@ -1,0 +1,26 @@
+{
+ "id": "toon_pur_bleach",
+ "description": "Peter Bleach: British arms dealer, brown side parting, moustache, grey suit. Generic styling.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.6,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#6a5440"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#68655c"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.08,
+  "mustache": "#5a4634"
+ }
+}

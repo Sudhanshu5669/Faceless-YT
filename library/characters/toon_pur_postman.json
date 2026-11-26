@@ -1,0 +1,26 @@
+{
+ "id": "toon_pur_postman",
+ "description": "Rural postman at night: khaki, cap, moustache.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "patrol",
+   "color": "#7a6a3a"
+  },
+  "outfit": {
+   "style": "safari",
+   "color": "#b49c66"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 0.92,
+  "mustache": "#1a140e"
+ }
+}

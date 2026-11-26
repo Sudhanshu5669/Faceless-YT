@@ -1,0 +1,26 @@
+{
+ "id": "toon_pur_manager",
+ "description": "Indian airport duty manager: white shirt, dark tie, moustache.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#14100e"
+  },
+  "outfit": {
+   "style": "shirt",
+   "color": "#e8e6de"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.12,
+  "mustache": "#14100e"
+ }
+}

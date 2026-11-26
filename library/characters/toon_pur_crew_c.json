@@ -1,0 +1,26 @@
+{
+ "id": "toon_pur_crew_c",
+ "description": "Latvian aircrew, dark slick hair, grey flight coverall, moustache.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#2e241c"
+  },
+  "outfit": {
+   "style": "coverall",
+   "color": "#565c66"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.0,
+  "mustache": "#2e241c"
+ }
+}

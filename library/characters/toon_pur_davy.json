@@ -1,0 +1,28 @@
+{
+ "id": "toon_pur_davy",
+ "description": "Kim Davy (Niels Holck) in 1995: fair side parting, sand shirt, sunglasses. Generic styling, likeness not checked against photos.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#c09a62"
+  },
+  "outfit": {
+   "style": "safari",
+   "color": "#b9a377"
+  },
+  "shoes": "#231a14",
+  "face": "smug",
+  "girth": 1.0,
+  "accessories": [
+   "sunglasses"
+  ]
+ }
+}

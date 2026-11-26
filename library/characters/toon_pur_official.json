@@ -1,0 +1,28 @@
+{
+ "id": "toon_pur_official",
+ "description": "British official: dark suit, bald crown.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "horseshoe",
+   "color": "#8a7a68"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#303642"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.0,
+  "accessories": [
+   "glasses"
+  ]
+ }
+}

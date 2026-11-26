@@ -6,6 +6,9 @@
       "loop": true,
       "description": "Standing, breathing."
     },
+    "shove_load": { "anim": "mocap_purulia_shove", "loop": false, "description": "Kimodo motion: steps forward, bends and pushes something heavy and low, then stands, about 4 s." },
+    "argue": { "anim": "mocap_purulia_argue", "loop": false, "description": "Kimodo motion: standing, one big angry arm gesture and point at about 1.5 s." },
+    "look_up_shock": { "anim": "mocap_purulia_look_up", "loop": false, "description": "Kimodo motion: looks up with both hands raised to the head, knees bent, holds about 3 s." },
     "walk_wave": {
       "anim": "mocap_walk_wave",
       "loop": false,

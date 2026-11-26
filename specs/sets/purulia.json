@@ -1,0 +1,199 @@
+{
+ "schema_version": "0.1",
+ "set": {
+  "id": "purulia",
+  "generator": "stage",
+  "seed": 1995,
+  "params": {
+   "bays": [
+    {
+     "id": "field",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "sky",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "apron",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "hold",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "cell",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "office",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "radar",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "court",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "studio",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "denmark",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "insert",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    }
+   ]
+  }
+ },
+ "look": {
+  "base": "night_fog",
+  "time": "22:00",
+  "weather": {
+   "fog": 0.05
+  },
+  "ambient": {
+   "color": "#7a849c",
+   "energy": 0.15
+  },
+  "sun": {
+   "energy": 0
+  },
+  "moon": {
+   "energy": 0.05,
+   "visible": false
+  },
+  "grade": {
+   "contrast": 1.05,
+   "vignette": 0.2
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "toon_pur_operator",
+ "description": "Radar operator: pale blue shirt, headset hair cap.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#14100e"
+  },
+  "outfit": {
+   "style": "shirt",
+   "color": "#8aa0b4"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "toon_pur_police",
+ "description": "Indian police constable, khaki, patrol cap.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "patrol",
+   "color": "#6a5a30"
+  },
+  "outfit": {
+   "style": "safari",
+   "color": "#a08c58"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.0,
+  "mustache": "#16120e"
+ }
+}

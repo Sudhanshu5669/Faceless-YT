@@ -1,0 +1,25 @@
+{
+ "id": "toon_pur_crew_a",
+ "description": "Latvian aircrew, navy flight coverall.",
+ "tags": [
+  "toon",
+  "human",
+  "purulia"
+ ],
+ "height": 1.6,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "cap",
+   "color": "#27364c"
+  },
+  "outfit": {
+   "style": "coverall",
+   "color": "#34506a"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 1.0
+ }
+}
