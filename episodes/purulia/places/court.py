@@ -35,7 +35,7 @@ for _n, _a in enumerate(a for a in ACTORS if a["id"].startswith("pk_dk")):
 GAGS = [{"id": "court_set", "script": "gags/court.gd", "t": 0, "at": P(0, 0, 0), "params": {
     "stamp": W("l19a", "ruled", 0.15), "denied": W("l22a", "false.", -0.05),
     "refuse": [W("l24b", "refused", 0.05), W("l24b", "send", 0.05)],
-    "close": W("l25b", "come.", 0.0),
+    "close": W("l25b", "come.", 0.0), "pending": W("l25b", offset=-0.1),
 }}]
 
 REVEALS = [
@@ -61,7 +61,7 @@ SHOTS = {
         "shake": [{"t": W("l24b", "refused", 0.07), "amount": 0.35}]},
     "dk_judges": {"look": LOOK_DK, "camera": move(
         cam(P(DX, 1.75, 2.9), P(DX, 1.6, -1.0), 30),
-        cam(P(DX, 1.65, 3.5), P(DX, 1.75, -1.0), 28), "in_out")},
+        cam(P(DX, 1.65, 3.3), P(DX, 1.55, -1.0), 30), "in_out")},
 }
 
 PLACE = {"gags": GAGS, "actors": ACTORS, "reveals": REVEALS, "shots": SHOTS}

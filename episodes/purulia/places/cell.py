@@ -41,7 +41,7 @@ GAGS = [{"id": "cell_set", "script": "gags/cell.gd", "t": 0, "at": P(0, 0, 0), "
 }}]
 
 REVEALS = [
-    {"id": "n_years", "t": W("l23b", offset=0.0), "until": {"shot": "dk_street"}, "at": P(-0.2, 2.45, 0.7), "size": 0.34,
+    {"id": "n_years", "t": W("l23b", offset=0.0), "until": {"shot": "dk_street"}, "at": P(-0.15, 2.3, 1.3), "size": 0.3,
      "counter": {"from": 1997, "to": 2004, "land": W("l23b", "2004.", 0.05), "commas": False}, "color": "#ffe9b0",
      "sound": "ding"},
 ]

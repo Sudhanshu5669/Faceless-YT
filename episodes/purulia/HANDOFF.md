@@ -7,7 +7,9 @@ December 1995 Purulia arms drop, told as a mystery. Target upload ~17 December.
 
 ## Where we stopped
 
-All 58 shots built, sound and captions in, `tf framing` clean. Next: **the user's verdicts**
+All 58 shots built and rendered as review clips (30 fps, `review/shot_loop/`); joined preview
+`preview/purulia_preview.mp4` (98.5 s, -13.9 LUFS; rebuild: ffmpeg concat of `build/preview_list.txt`). Sound and
+captions in, `tf framing` clean, tests pass. Next: **the user's verdicts**
 (`python pipeline/tf.py shot purulia --serve`), fixes, then the final render (`tf render purulia`; it refuses until
 every shot is approved; do not `--force`; check `BatteryStatus` 2 first).
 

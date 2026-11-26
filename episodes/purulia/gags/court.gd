@@ -5,7 +5,7 @@
 ## Local frame: JUDGMENT at x 0 (desk top y 0.9), PODIUM x +20, EVIDENCE x +40, DANISH bench x +60 (judges behind the
 ## bench at z -1.2 facing +z; bench top y 1.05).
 ##
-## params (times): stamp, denied, refuse [t, t], close; actors: spokesman, judge
+## params (times): stamp, denied, refuse [t, t], pending (the undecided sitting: file unstamped), close; actors: spokesman, judge
 ## anchors: judgment, podium, evidence, file, bench
 extends RefCounted
 
@@ -190,10 +190,12 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	var r0 := float(refuse[0])
 	var r1 := float(refuse[1])
 	var base := DK + Vector3(0.0, 0.97, 0.85)
-	_refused.visible = _press(_dkstamp, base + Vector3(0.02, 0.0, 0.12), t, r0)
-	_dkstamp.visible = t < r0 + 0.8
+	# This November's sitting has no verdict: from `pending` the file is clean again.
+	var pending := t >= float(_p.get("pending", 1e9))
+	_refused.visible = _press(_dkstamp, base + Vector3(0.02, 0.0, 0.12), t, r0) and not pending
+	_dkstamp.visible = t < r0 + 0.8 and not pending
 	# After the stamp the file is shoved back across the table.
-	var slide := Motion.out_back(clampf((t - r1) / 0.45, 0.0, 1.0), 1.2) if t > r1 else 0.0
+	var slide := Motion.out_back(clampf((t - r1) / 0.45, 0.0, 1.0), 1.2) if t > r1 and not pending else 0.0
 	_file.position = DK + Vector3(0.0, 0.92, 0.85) + Vector3(0, 0, 0.3 * slide)
 	_file.rotation = Vector3(0, 0.22 * slide, 0)
 	var cl := float(_p.get("close", 1e9))

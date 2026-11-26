@@ -195,7 +195,8 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	for b: Dictionary in _boxes:
 		var n: Node3D = b["n"]
 		n.visible = any
-		var u := clampf((t - start - 0.05 * b["k"]) / 0.45, 0.0, 1.0)
+		# a head start, so the boxes are already tumbling in on the first frame of the shot
+		var u := clampf((t - start + 0.32 - 0.04 * b["k"]) / 0.45, 0.0, 1.0)
 		var e := Motion.out_back(u, 1.4)
 		var from: Vector3 = b["at"] + Vector3((C.h(b["k"], 5) - 0.5) * 5.0, 3.5 + C.h(b["k"], 6) * 2.0, 1.0)
 		n.position = from.lerp(b["at"], e) + Vector3(0, 0.02 * sin(t * 2.0 + b["k"]), 0)
