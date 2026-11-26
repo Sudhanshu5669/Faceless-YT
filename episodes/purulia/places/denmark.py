@@ -46,9 +46,9 @@ ACTORS = [
     actor("pm_reader", "toon_pur_davy_old", (SX + 0.0, 0.0, 0.0), (SX + 0.4, 0.0, 4.0), "dk_street", "dk_gavel",
           cues=[{"t": 0.0, "expression": "neutral"}, {"t": W("l24a", "Denmark,", -0.05), "expression": "smug"}]),
     # On the court steps this November.
-    actor("pm_court", "toon_pur_davy_old", (CX, 0.66, -2.2), (CX + 0.1, 0.0, 4.0), "dk_steps", "dk_judges",
+    actor("pm_court", "toon_pur_davy_old", (CX, 1.1, -2.25), (CX + 0.1, 0.0, 4.0), "dk_steps", "dk_judges",
           cues=[{"t": 0.0, "expression": "determined"}, {"t": W("l25a", "court", 0.0), "expression": "deadpan"}]),
-    actor("pm_lawyer", "toon_pur_official", (CX + 1.05, 0.44, -1.7), (CX + 0.2, 0.0, 3.0), "dk_steps", "dk_judges",
+    actor("pm_lawyer", "toon_pur_official", (CX + 1.05, 0.88, -1.68), (CX + 0.2, 0.0, 3.0), "dk_steps", "dk_judges",
           cues=[{"t": 0.0, "expression": "neutral"}]),
 ]
 
@@ -68,7 +68,7 @@ SHOTS = {
         cam(P(SX - 0.05, 1.35, 2.6), P(SX + 0.1, 1.4, -2.0), 32), "in_out")},
     "dk_steps": {"look": NOVEMBER, "camera": move(
         cam(P(CX + 0.3, 1.3, 4.6), P(CX, 3.1, -4.0), 27),
-        cam(P(CX + 0.15, 1.5, 1.8), P(CX + 0.15, 2.05, -3.0), 31), "in_out")},
+        cam(P(CX + 0.3, 1.8, 1.9), P(CX + 0.38, 2.42, -3.0), 31), "in_out")},
 }
 
 PLACE = {"gags": GAGS, "actors": ACTORS, "reveals": REVEALS, "shots": SHOTS}

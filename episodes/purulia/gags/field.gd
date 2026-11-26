@@ -17,6 +17,10 @@ const Kit = preload("res://scripts/world/gag_kit.gd")
 const Motion = preload("res://scripts/timeline/motion.gd")
 const Paths = preload("res://scripts/core/paths.gd")
 
+const SADDLE := Vector3(0.18, 0.68, 0.0)   # top of the postman's saddle, bike frame
+const CRANK := Vector3(0.08, 0.40, 0.0)
+const PEDAL_R := 0.09
+const GRIP := Vector3(-0.14, 0.93, 0.22)
 const ROAD := Vector3(-90.0, 0.0, 0.0)
 const TRAIN := Vector3(-180.0, 0.0, 0.0)
 const WELL := Vector3(8.0, 0.0, 2.0)
@@ -48,6 +52,7 @@ var _rings: Array = []
 var _swap_gun: Node3D
 var _swap_cash: Node3D
 var _bike: Node3D
+var _cranks: Array = []    # [arm, pedal block, side (+1 = his left, +z), phase]
 var _wheels: Array = []
 var _road_props: Array = []
 var _envelope: Node3D
@@ -284,7 +289,7 @@ func _postman_road(root: Node3D) -> void:
 	_bike = C.node(root, ROAD)
 	var steel := Kit.mat("#15181a", 0.35, 0.8)
 	var rubber := Kit.mat("#0a0a0a", 0.9)
-	for wx: float in [-0.58, 0.58]:
+	for wx: float in [-0.58, 0.62]:
 		var w = C.node(_bike, Vector3(wx, 0.36, 0))
 		var tm := TorusMesh.new()
 		tm.inner_radius = 0.31
@@ -294,17 +299,33 @@ func _postman_road(root: Node3D) -> void:
 			var a := s * PI / 8.0
 			Kit.rod(w, Vector3(cos(a), sin(a), 0) * 0.31, Vector3(cos(a), sin(a), 0) * -0.31, 0.004, Kit.mat("#a8acb0", 0.3, 0.9), 4)
 		_wheels.append(w)
-	var bb := Vector3(0.0, 0.34, 0)
-	var seat := Vector3(0.22, 0.74, 0)
-	var head := Vector3(-0.38, 0.78, 0)
-	for e: Array in [[Vector3(0.58, 0.36, 0), bb], [bb, seat], [Vector3(0.58, 0.36, 0), seat], [bb, head], [seat, head],
-			[head, Vector3(-0.58, 0.36, 0)], [head, Vector3(-0.42, 1.0, 0)]]:
-		Kit.rod(_bike, e[0], e[1], 0.018, steel, 8)
-	Kit.rod(_bike, Vector3(-0.42, 1.0, -0.26), Vector3(-0.42, 1.0, 0.26), 0.018, steel, 8)
-	Kit.box(_bike, Vector3(0.24, 0.05, 0.11), seat + Vector3(0.03, 0.03, 0), Kit.mat("#3a2416", 0.7))
+	var enamel := Kit.mat("#a8301e", 0.3, 0.45)      # a red frame, so his black legs read against it
+	var seat := Vector3(0.22, 0.62, 0)
+	var head := Vector3(-0.36, 0.80, 0)
+	var rear := Vector3(0.62, 0.36, 0)
+	for e: Array in [[rear, CRANK], [CRANK, seat], [rear, seat], [CRANK, head], [seat, head],
+			[head, Vector3(-0.58, 0.36, 0)], [head, Vector3(-0.31, 0.95, 0)]]:
+		Kit.rod(_bike, e[0], e[1], 0.02, enamel, 8)
+	# swept-back handlebars, so his short arms reach the grips
+	Kit.rod(_bike, Vector3(-0.31, 0.95, -GRIP.z), Vector3(-0.31, 0.95, GRIP.z), 0.016, steel, 8)
+	for sz: float in [-1.0, 1.0]:
+		Kit.rod(_bike, Vector3(-0.31, 0.95, sz * GRIP.z), Vector3(GRIP.x - 0.02, GRIP.y, sz * GRIP.z), 0.016, steel, 8)
+		Kit.rod(_bike, Vector3(GRIP.x - 0.05, GRIP.y, sz * GRIP.z), Vector3(GRIP.x + 0.04, GRIP.y, sz * GRIP.z), 0.026, rubber, 8)
+	Kit.box(_bike, Vector3(0.26, 0.05, 0.13), SADDLE - Vector3(0, 0.025, 0), Kit.mat("#3a2416", 0.7))
+	var ring := TorusMesh.new()
+	ring.inner_radius = 0.055
+	ring.outer_radius = 0.075
+	C.mesh(_bike, ring, steel, CRANK).rotation.x = PI * 0.5
+	for k in 2:
+		var side := 1.0 if k == 0 else -1.0
+		var arm = C.node(_bike, CRANK + Vector3(0, 0, side * 0.045))
+		Kit.rod(arm, Vector3.ZERO, Vector3(PEDAL_R, 0, 0), 0.012, steel, 6)
+		var pedal = Kit.box(_bike, Vector3(0.09, 0.025, 0.08), CRANK, rubber)
+		_cranks.append([arm, pedal, side, PI * k])
 	Kit.box(_bike, Vector3(0.34, 0.28, 0.2), Vector3(0.6, 0.78, 0), Kit.mat("#8a2a1e", 0.8))
 	Kit.cyl(_bike, 0.06, 0.08, 0.1, Vector3(-0.62, 0.82, 0), Kit.lit("#ffe0a0", 6.0), 12, Vector3(0, 0, PI * 0.5))
 	Kit.spot(_bike, Vector3(-0.7, 0.85, 0), Vector3(-6.0, 0.0, 0.3), "#ffdc9c", 5.0, 14.0, 30.0, false, 2.0)
+	Kit.omni(_bike, Vector3(0.5, 0.75, 1.3), "#ffd0a0", 0.9, 2.4, false, 0.2)      # a soft fill on his legs and the cranks
 	# The district office: a porch, a shut green door, a bulb; parachutes lie in the field behind.
 	var o := ROAD + Vector3(-34.0, 0, 0)
 	var plaster = C.tex(C.BG, "peeling_painted_wall", 0.45, Color(0.9, 0.82, 0.6))
@@ -511,9 +532,22 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	for w: Node3D in _wheels:
 		w.rotation.z = travel * 2.8
 	var pm = ctx["actor"].call(String(_p.get("postman", ""))) if ctx.has("actor") else null
+	var turn := travel * 1.4
+	for c: Array in _cranks:
+		var side: float = c[2]
+		var a: float = turn + float(c[3])
+		(c[0] as Node3D).rotation.z = a
+		(c[1] as Node3D).position = CRANK + Vector3(cos(a) * PEDAL_R, sin(a) * PEDAL_R, side * 0.1)
 	if pm != null and pm.visible and riding:
-		pm.aim_hand("r", gt * (ROAD + Vector3(-0.4, 1.0, -0.2)), 1.0)
-		pm.aim_hand("l", gt * (ROAD + Vector3(-0.4, 1.0, 0.2)), 1.0)
+		var bike := _bike.position
+		pm.perch(gt * (bike + SADDLE + Vector3(0, 0.005, 0)), 0.3)
+		pm.place_hips(gt * (bike + SADDLE + Vector3(0.02, -0.01, 0)), 0.18)
+		for c: Array in _cranks:
+			var side: float = c[2]      # he faces -x, so his left is +z
+			var limb: String = "l" if side > 0 else "r"
+			var pedal: Vector3 = bike + (c[1] as Node3D).position
+			pm.aim_foot(limb, gt * (pedal + Vector3(0.015, 0.045, 0)), gt.basis * Vector3(-1.0, 0.6, side * 0.15))
+			pm.aim_hand(limb, gt * (bike + Vector3(GRIP.x, GRIP.y + 0.01, side * GRIP.z)), 1.0)
 	var knocker = ctx["actor"].call(String(_p.get("knocker", ""))) if ctx.has("actor") else null
 	_envelope.visible = false
 	if knocker != null and knocker.visible:
@@ -534,12 +568,25 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 		pole.position = TRAIN + Vector3(fposmod(t * 19.0 + i * 4.7, 28.0) - 14.0, 0, 1.6)
 	var lw := _t("lower")
 	var down := Motion.smooth(clampf((t - lw) / 0.5, 0.0, 1.0))
-	_paper.position = TRAIN + Vector3(0.0, 2.05 - 0.55 * down + 0.008 * sin(t * 23.0), -0.28)
-	_paper.rotation.x = -0.5 * down
 	var rider = ctx["actor"].call(String(_p.get("rider", ""))) if ctx.has("actor") else null
 	if rider != null and rider.visible:
-		rider.aim_hand("r", gt * (_paper.position + Vector3(0.36, -0.12, 0.0)), 1.0)
-		rider.aim_hand("l", gt * (_paper.position + Vector3(-0.36, -0.12, 0.0)), 1.0)
+		var local := gt.affine_inverse()
+		var base: Vector3 = local * rider.global_position
+		rider.tilt_head(-0.32 * (1.0 - down))      # chin up, so his glasses stay behind the page
+		var grips: Array = []
+		for sx: float in [1.0, -1.0]:      # he faces +z: his left is +x
+			var limb := "l" if sx > 0 else "r"
+			rider.aim_hand(limb, gt * (base + Vector3(sx * 0.31, lerpf(0.72, 0.47, down) + 0.006 * sin(t * 23.0), lerpf(0.3, 0.32, down))), 1.0)
+			var hand: Vector3 = local * rider.bone_world("hand_" + limb)
+			var elbow: Vector3 = local * rider.bone_world("lowerarm_" + limb)
+			grips.append(hand + (hand - elbow).normalized() * 0.028)      # the middle of the ball hand
+		var mid: Vector3 = (grips[0] + grips[1]) * 0.5
+		var size := (absf(grips[0].x - grips[1].x) + 0.03) / 0.78
+		var tilt := -0.75 * down
+		_paper.scale = Vector3(size, size, 1.0)
+		_paper.rotation.x = tilt
+		_paper.position = mid + Basis(Vector3.RIGHT, tilt) * Vector3(0, 0.56 * size * lerpf(0.43, 0.3, down), -0.012)
+	_paper.visible = rider != null and rider.visible
 	return {"door": gt * Vector3(-2.9, 1.4, -2.0), "box": gt * Vector3(0.55, 0.4, -0.1), "tree_chute": gt * Vector3(1.25, 3.2, -2.3),
 		"plane": gt * (plane_pos + Vector3(0, 3.0, 0)), "crowd_box": gt * (CROWD + Vector3(0, 0.9, 0)), "pit": gt * PIT,
 		"well": gt * (WELL + Vector3(0, 0.8, 0)), "swap_spot": gt * (SELL + Vector3(0, 1.0, 0.18)), "bike": gt * (ROAD + Vector3(0, 1.0, 0)),

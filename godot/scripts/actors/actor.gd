@@ -248,6 +248,35 @@ func aim_foot(side: String, target: Vector3, knee: Vector3) -> void:
 	_ik_limb(sk, _dst_bone("thigh_" + side), _dst_bone("calf_" + side), _dst_bone("foot_" + side), inv * target, inv.basis * knee)
 
 
+## Rest the underside of a toon's torso exactly on `at` (world), leaning forward by `lean` radians: chairs,
+## saddles, stools. Moves the body, not the actor; call after pose_at(), then place_hips() and aim_foot().
+func perch(at: Vector3, lean: float = 0.0) -> void:
+	var torso := body.find_child("toon_torso", true, false) as Node3D
+	if torso == null:
+		return
+	body.rotation.x = lean
+	var att := torso.get_parent() as BoneAttachment3D
+	var sk := att.get_parent() as Skeleton3D
+	var base: Vector3 = _world_of(sk) * (Cast.bone_global(sk, sk.find_bone(att.bone_name)) * torso.position)
+	body.position += global_transform.basis.inverse() * (at - base)
+
+
+## Move the hip joints to either side of `at` (world), `spread` apart, so a perched toon's thighs leave from under
+## its torso instead of from inside the seat.
+func place_hips(at: Vector3, spread: float) -> void:
+	var sk: Skeleton3D = retarget.dst if retarget != null else skeleton
+	var inv := _world_of(sk).affine_inverse()
+	var left := Vector3(cos(rotation.y), 0, -sin(rotation.y))
+	for side in ["l", "r"]:
+		var b := sk.find_bone(_dst_bone("thigh_" + side))
+		if b < 0:
+			continue
+		var parent := sk.get_bone_parent(b)
+		var pg := Cast.bone_global(sk, parent) if parent >= 0 else Transform3D.IDENTITY
+		var target := at + left * spread * (0.5 if side == "l" else -0.5)
+		sk.set_bone_pose_position(b, pg.affine_inverse() * (inv * target))
+
+
 ## Lower the chair-sit pose to a floor seat and fold the legs forward.
 func sit_on_floor(drop: float, floor_y: float, lean: float = 0.0) -> void:
 	body.position.y -= drop

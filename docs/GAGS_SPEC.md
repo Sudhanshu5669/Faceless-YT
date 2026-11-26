@@ -70,6 +70,12 @@ Rules (the same as the rest of the engine):
   `tilt_head(pitch, yaw)` (radians; pitch > 0 nods down) turns the head after the pose: a seated nod, a glance.
   For a toon playing the seated action, `sit_on_floor(drop, floor_y)` lowers the body and
   folds the legs at floor level before the hand targets are applied.
+  **A seated toon sinks into whatever it sits on** (its torso hangs below the clip's pelvis): on a chair,
+  saddle or stool, call `perch(seat_top, lean)` (rests the torso's underside there), then
+  `place_hips(point, spread)` (legs leave from under it), then `aim_foot` for the feet or pedals. Build the
+  prop to toon size: short seats, handlebars within 0.4 m of the shoulders.
+  A held sheet (newspaper, sign) floats unless it is placed **from the hands**: aim the hands first, then
+  put the prop between `bone_world("hand_l")` and `bone_world("hand_r")`.
 
 ## The library
 

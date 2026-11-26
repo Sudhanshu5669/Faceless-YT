@@ -13,6 +13,7 @@ const Motion = preload("res://scripts/timeline/motion.gd")
 const Paths = preload("res://scripts/core/paths.gd")
 
 const STREET := Vector3(20.0, 0.0, 0.0)
+const SEAT := 0.43       # the top of the chair seat
 
 var C
 var _p := {}
@@ -48,11 +49,11 @@ func build(g: Dictionary) -> Node3D:
 	Kit.box(root, Vector3(14.0, 8.0, 0.3), Vector3(0, 4.0, -6.2), C.tex(C.BG, "peeling_painted_wall", 0.35, Color(0.3, 0.32, 0.34)))
 	# The chair, the lamp, the camera on its tripod, the microphone.
 	var wood = C.tex(C.BG, "weathered_brown_planks", 1.4, Color(0.55, 0.36, 0.22))
-	Kit.box(root, Vector3(0.62, 0.07, 0.55), Vector3(0, 0.46, -0.05), wood)
+	Kit.box(root, Vector3(0.62, 0.07, 0.39), Vector3(0, SEAT - 0.035, -0.135), wood)
 	Kit.box(root, Vector3(0.62, 0.7, 0.07), Vector3(0, 0.84, -0.33), wood)
 	for sx: float in [-0.27, 0.27]:
-		for sz: float in [-0.3, 0.2]:
-			Kit.rod(root, Vector3(sx, 0, sz), Vector3(sx, 0.46, sz), 0.03, wood, 8)
+		for sz: float in [-0.3, 0.02]:
+			Kit.rod(root, Vector3(sx, 0, sz), Vector3(sx, SEAT - 0.035, sz), 0.03, wood, 8)
 	Kit.cyl(root, 0.1, 0.32, 0.25, Vector3(0.05, 3.15, 0.25), Kit.mat("#22302c", 0.4, 0.5), 24)
 	Kit.rod(root, Vector3(0.05, 3.28, 0.25), Vector3(0.05, 6.0, 0.25), 0.012, Kit.mat("#0c0c0c", 0.5), 5)
 	Kit.ball(root, 0.09, Vector3(0.05, 3.03, 0.25), Kit.lit("#ffe4b8", 8.0), 12)
@@ -68,8 +69,8 @@ func build(g: Dictionary) -> Node3D:
 	Kit.cyl(root, 0.08, 0.1, 0.16, tri + Vector3(-0.19, 1.08, -0.2), black, 18, Vector3(PI * 0.5, 0.75, 0))
 	Kit.ball(root, 0.022, tri + Vector3(0.02, 1.25, 0.0), Kit.lit("#ff2010", 7.0), 8)
 	Kit.rod(root, Vector3(-0.62, 0, 0.62), Vector3(-0.62, 0.8, 0.62), 0.012, black, 6)
-	Kit.rod(root, Vector3(-0.62, 0.8, 0.62), Vector3(-0.28, 0.94, 0.36), 0.01, black, 6)
-	Kit.ball(root, 0.055, Vector3(-0.26, 0.95, 0.34), Kit.mat("#26282c", 0.95), 14, Vector3(1, 1.3, 1))
+	Kit.rod(root, Vector3(-0.62, 0.8, 0.62), Vector3(-0.28, 1.06, 0.36), 0.01, black, 6)
+	Kit.ball(root, 0.055, Vector3(-0.26, 1.07, 0.34), Kit.mat("#26282c", 0.95), 14, Vector3(1, 1.3, 1))
 	# His account.
 	var card := Vector3(0.0, 0.2, 0.95)
 	Kit.box(root, Vector3(0.92, 0.19, 0.02), card, Kit.mat("#ece6d6", 0.9), Vector3(-0.4, 0, 0))
@@ -140,6 +141,13 @@ func _street(root: Node3D) -> void:
 func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	_p = g.get("params", {})
 	var gt := node.global_transform
+	for id: String in ["ps_davy", "ps_davy2"]:
+		var man = ctx["actor"].call(id) if ctx.has("actor") else null
+		if man != null and man.visible:
+			man.perch(gt * Vector3(0, SEAT + 0.004, -0.04))
+			man.place_hips(gt * Vector3(0, SEAT + 0.03, -0.06), 0.2)
+			for sx: float in [-1.0, 1.0]:
+				man.aim_foot("l" if sx > 0 else "r", gt * Vector3(sx * 0.13, 0.19, 0.17), gt.basis * Vector3(sx * 0.2, 0.5, 1.0))
 	var mil: Array = _p.get("militia", [1e9, 1e9])
 	var top: Array = _p.get("topple", [1e9, 1e9, 1e9])
 	var racked := t >= float(mil[0]) - 1.0 and t < float(mil[1])
