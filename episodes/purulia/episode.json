@@ -52,8 +52,816 @@
    ]
   }
  ],
- "music": [],
- "sfx": [],
+ "music": [
+  {
+   "file": "audio/lib/music/unraveling.wav",
+   "at": {
+    "line": "l1a"
+   },
+   "offset": 40.0,
+   "gain": -17,
+   "fade_in": 0.8,
+   "fade_out": 1.5,
+   "duck": 0.55
+  },
+  {
+   "file": "audio/lib/sfx/meadow.wav",
+   "at": {
+    "shot": "h_door"
+   },
+   "until": {
+    "shot": "h_sky"
+   },
+   "gain": -23.0,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/plane_cabin.wav",
+   "at": {
+    "shot": "h_sky"
+   },
+   "until": {
+    "shot": "h_calendar"
+   },
+   "gain": -17.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/plane_cabin.wav",
+   "at": {
+    "shot": "k_takeoff"
+   },
+   "until": {
+    "shot": "flyover"
+   },
+   "gain": -17.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/crickets.wav",
+   "at": {
+    "shot": "flyover"
+   },
+   "until": {
+    "shot": "ramp_push"
+   },
+   "gain": -21.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/plane_cabin.wav",
+   "at": {
+    "shot": "ramp_push"
+   },
+   "until": {
+    "shot": "white_house"
+   },
+   "gain": -17.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/meadow.wav",
+   "at": {
+    "shot": "white_house"
+   },
+   "until": {
+    "shot": "q2_card"
+   },
+   "gain": -22.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/plane_cabin.wav",
+   "at": {
+    "shot": "return_sky"
+   },
+   "until": {
+    "shot": "touchdown"
+   },
+   "gain": -17.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/walla.wav",
+   "at": {
+    "shot": "argue"
+   },
+   "until": {
+    "shot": "train"
+   },
+   "gain": -24.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/crickets.wav",
+   "at": {
+    "shot": "postman_ride"
+   },
+   "until": {
+    "shot": "switch"
+   },
+   "gain": -20.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/crickets.wav",
+   "at": {
+    "shot": "marga_house"
+   },
+   "until": {
+    "shot": "interview"
+   },
+   "gain": -22.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/walla.wav",
+   "at": {
+    "shot": "dk_street"
+   },
+   "until": {
+    "shot": "dk_gavel"
+   },
+   "gain": -26.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/meadow.wav",
+   "at": {
+    "shot": "loop_door"
+   },
+   "gain": -23,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "duck": 0.6
+  }
+ ],
+ "sfx": [
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l1a",
+    "offset": 0.25
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l1b",
+    "word": "AK-47s.",
+    "offset": -0.02
+   },
+   "gain": -6.0
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l2a"
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l2b",
+    "offset": 0.15
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l3a",
+    "offset": 0.1
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l3a",
+    "offset": 0.65
+   },
+   "gain": -11.0
+  },
+  {
+   "file": "audio/lib/sfx/boom_mid.wav",
+   "at": {
+    "line": "l3b",
+    "word": "open.",
+    "offset": -0.25
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l4a",
+    "offset": -0.12
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/clock_tick.wav",
+   "at": {
+    "line": "l4a"
+   },
+   "gain": -7.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l4b"
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l5a",
+    "word": "leaves",
+    "offset": 0.35
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/switch.wav",
+   "at": {
+    "line": "l5b"
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l5c",
+    "word": "grenades.",
+    "offset": -0.2
+   },
+   "gain": -4.0
+  },
+  {
+   "file": "audio/lib/sfx/switch.wav",
+   "at": {
+    "line": "l6a"
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/suitcase.wav",
+   "at": {
+    "line": "l6b",
+    "word": "arms",
+    "offset": -0.1
+   },
+   "gain": -6.0
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l6c",
+    "word": "Davy.",
+    "offset": -0.2
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/jet.wav",
+   "at": {
+    "line": "l7a",
+    "offset": 0.2
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/boom_far.wav",
+   "at": {
+    "line": "l7a",
+    "word": "low,"
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l7b",
+    "word": "shoves",
+    "offset": 0.05
+   },
+   "gain": -7.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l7b",
+    "word": "out.",
+    "offset": 0.05
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l8a",
+    "offset": 0.2
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l8b",
+    "word": "target.",
+    "offset": 0.1
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l9a",
+    "word": "get",
+    "offset": -0.1
+   },
+   "gain": -7.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l9b",
+    "word": "bury",
+    "offset": 0.1
+   },
+   "gain": -13.0
+  },
+  {
+   "file": "audio/lib/sfx/water.wav",
+   "at": {
+    "line": "l9c",
+    "word": "wells.",
+    "offset": 0.15
+   },
+   "gain": -3.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l9d",
+    "word": "sell",
+    "offset": 0.1
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l10a",
+    "offset": -0.12
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l10a",
+    "offset": 0.2
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l10a",
+    "offset": 0.48
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/jet.wav",
+   "at": {
+    "line": "l11a",
+    "offset": -0.1
+   },
+   "gain": -6.0
+  },
+  {
+   "file": "audio/lib/sfx/boom_mid.wav",
+   "at": {
+    "line": "l11a",
+    "word": "Force",
+    "offset": 0.1
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/skid.wav",
+   "at": {
+    "line": "l11b",
+    "offset": 0.12
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l11b",
+    "offset": 0.15
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l12a",
+    "word": "landing"
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l12b"
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l13",
+    "offset": -0.3
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/clock_tick.wav",
+   "at": {
+    "line": "l13"
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/skid.wav",
+   "at": {
+    "line": "l14a",
+    "offset": -0.35
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/metal_slam.wav",
+   "at": {
+    "line": "l14a",
+    "word": "arrested."
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/train.wav",
+   "at": {
+    "line": "l14b"
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/newspaper.wav",
+   "at": {
+    "line": "l14b",
+    "word": "slips"
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l14c",
+    "offset": -0.1
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/braam_creepy.wav",
+   "at": {
+    "line": "l15a"
+   },
+   "gain": -12.0
+  },
+  {
+   "file": "audio/lib/sfx/phone.wav",
+   "at": {
+    "line": "l15b",
+    "offset": -0.1
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l15b",
+    "word": "earlier.",
+    "offset": -0.08
+   },
+   "gain": -12.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l16a",
+    "word": "agencies",
+    "offset": -0.05
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l16a",
+    "word": "countries"
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l16a",
+    "word": "tipped"
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l16b",
+    "word": "disputed.",
+    "offset": -0.04
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l17b",
+    "word": "arrived"
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l17b",
+    "word": "arrived",
+    "offset": 0.28
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l17b",
+    "word": "arrived",
+    "offset": 0.56
+   },
+   "gain": -11.0
+  },
+  {
+   "file": "audio/lib/sfx/switch.wav",
+   "at": {
+    "line": "l18a",
+    "word": "off.",
+    "offset": -0.08
+   },
+   "gain": -2.0
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l18a",
+    "word": "off."
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l19a",
+    "word": "ruled",
+    "offset": 0.17
+   },
+   "gain": -4.0
+  },
+  {
+   "file": "audio/lib/sfx/boom_far.wav",
+   "at": {
+    "line": "l19b",
+    "word": "Ananda"
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/switch.wav",
+   "at": {
+    "line": "l20a",
+    "word": "aim",
+    "offset": -0.1
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l20b",
+    "word": "topple",
+    "offset": 0.7
+   },
+   "gain": -12.0
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l20c",
+    "word": "self-defence.",
+    "offset": 0.75
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/impact_sweep.wav",
+   "at": {
+    "line": "l21b",
+    "offset": 0.1
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/boom_mid.wav",
+   "at": {
+    "line": "l21b",
+    "word": "government"
+   },
+   "gain": -12.0
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l22a",
+    "word": "false.",
+    "offset": -0.04
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l22b",
+    "word": "proof"
+   },
+   "gain": -12.0
+  },
+  {
+   "file": "audio/lib/sfx/metal_slam.wav",
+   "at": {
+    "line": "l23a",
+    "word": "life,",
+    "offset": -0.04
+   },
+   "gain": -3.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l23b",
+    "word": "free",
+    "offset": -0.2
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/newspaper.wav",
+   "at": {
+    "line": "l24a",
+    "word": "Denmark,",
+    "offset": -0.2
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l24b",
+    "word": "refused",
+    "offset": 0.05
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l24b",
+    "word": "send",
+    "offset": 0.05
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l25a",
+    "offset": 0.15
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l25a",
+    "word": "was",
+    "offset": 0.1
+   },
+   "gain": -11.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l25a",
+    "word": "court",
+    "offset": 0.05
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l25a",
+    "word": "again.",
+    "offset": 0.15
+   },
+   "gain": -11.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l25b",
+    "word": "come."
+   },
+   "gain": -10.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l26a",
+    "offset": -0.1
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/jet.wav",
+   "at": {
+    "line": "l26b",
+    "offset": 0.15
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/boom_big.wav",
+   "at": {
+    "line": "l26b",
+    "word": "in?",
+    "offset": -0.1
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l26c",
+    "word": "is...",
+    "offset": 0.3
+   },
+   "gain": -9.0
+  }
+ ],
  "lines": [
   {
    "id": "l1a",
@@ -2183,6 +2991,1713 @@
      "expression": "grin"
     }
    ]
+  },
+  {
+   "id": "pc_bleach",
+   "character": "toon_pur_bleach",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     0.42,
+     0.04,
+     -1.55
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.15,
+     0.0,
+     2.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "cell_lean"
+     },
+     {
+      "shot": "phone"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sad",
+     "head": [
+      24,
+      0,
+      0
+     ]
+    },
+    {
+     "t": {
+      "line": "l15a",
+      "word": "Bleach,",
+      "offset": -0.25
+     },
+     "expression": "determined",
+     "head": [
+      -6,
+      0,
+      0
+     ],
+     "head_turn": 0.6
+    },
+    {
+     "t": {
+      "line": "l15a",
+      "word": "huge:",
+      "offset": -0.05
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "pc_in0",
+   "character": "toon_pur_bleach",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -0.0,
+     0.0,
+     0.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cell_slam"
+     },
+     {
+      "shot": "release"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l23a",
+      "word": "life,",
+      "offset": 0.05
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "pc_in1",
+   "character": "toon_pur_crew_a",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     0.82,
+     0.0,
+     -0.2
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     0.41,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cell_slam"
+     },
+     {
+      "shot": "release"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l23a",
+      "word": "life,",
+      "offset": 0.09
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "pc_in2",
+   "character": "toon_pur_crew_b",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -0.84,
+     0.0,
+     -0.25
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.42,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cell_slam"
+     },
+     {
+      "shot": "release"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l23a",
+      "word": "life,",
+      "offset": 0.13
+     },
+     "expression": "crying"
+    }
+   ]
+  },
+  {
+   "id": "pc_in3",
+   "character": "toon_pur_crew_c",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     0.45,
+     0.0,
+     -1.05
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     0.225,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cell_slam"
+     },
+     {
+      "shot": "release"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l23a",
+      "word": "life,",
+      "offset": 0.17
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "pc_in4",
+   "character": "toon_pur_crew_a",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -0.42,
+     0.0,
+     -1.1
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.21,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cell_slam"
+     },
+     {
+      "shot": "release"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l23a",
+      "word": "life,",
+      "offset": 0.21
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "pc_in5",
+   "character": "toon_pur_crew_b",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -1.25,
+     0.0,
+     -1.2
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.625,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cell_slam"
+     },
+     {
+      "shot": "release"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l23a",
+      "word": "life,",
+      "offset": 0.25
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "pc_out0",
+   "character": "toon_pur_bleach",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -0.0,
+     0.0,
+     0.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "release"
+     },
+     {
+      "shot": "dk_street"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l23b",
+      "word": "2004."
+     },
+     "expression": "happy"
+    }
+   ],
+   "route": {
+    "via": [
+     {
+      "anchor": "cell",
+      "offset": [
+       -0.0,
+       0.0,
+       2.55
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 0.95,
+    "start": {
+     "line": "l23b",
+     "word": "2004.",
+     "offset": -0.2
+    }
+   }
+  },
+  {
+   "id": "pc_out1",
+   "character": "toon_pur_crew_a",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     0.82,
+     0.0,
+     -0.2
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     0.492,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "release"
+     },
+     {
+      "shot": "dk_street"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l23b",
+      "word": "free",
+      "offset": 0.05
+     },
+     "expression": "cheer"
+    }
+   ],
+   "route": {
+    "via": [
+     {
+      "anchor": "cell",
+      "offset": [
+       0.656,
+       0.0,
+       2.2
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 0.95,
+    "start": {
+     "line": "l23b",
+     "word": "free",
+     "offset": 0.08
+    }
+   }
+  },
+  {
+   "id": "pc_out2",
+   "character": "toon_pur_crew_b",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -0.84,
+     0.0,
+     -0.25
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.504,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "release"
+     },
+     {
+      "shot": "dk_street"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l23b",
+      "word": "free",
+      "offset": 0.1
+     },
+     "expression": "happy"
+    }
+   ],
+   "route": {
+    "via": [
+     {
+      "anchor": "cell",
+      "offset": [
+       -0.672,
+       0.0,
+       2.15
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 0.95,
+    "start": {
+     "line": "l23b",
+     "word": "free",
+     "offset": 0.16
+    }
+   }
+  },
+  {
+   "id": "pc_out3",
+   "character": "toon_pur_crew_c",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     0.45,
+     0.0,
+     -1.05
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     0.27,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "release"
+     },
+     {
+      "shot": "dk_street"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l23b",
+      "word": "free",
+      "offset": 0.15
+     },
+     "expression": "cheer"
+    }
+   ],
+   "route": {
+    "via": [
+     {
+      "anchor": "cell",
+      "offset": [
+       0.36,
+       0.0,
+       1.35
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 0.95,
+    "start": {
+     "line": "l23b",
+     "word": "free",
+     "offset": 0.24
+    }
+   }
+  },
+  {
+   "id": "pc_out4",
+   "character": "toon_pur_crew_a",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -0.42,
+     0.0,
+     -1.1
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.252,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "release"
+     },
+     {
+      "shot": "dk_street"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l23b",
+      "word": "free",
+      "offset": 0.2
+     },
+     "expression": "happy"
+    }
+   ],
+   "route": {
+    "via": [
+     {
+      "anchor": "cell",
+      "offset": [
+       -0.336,
+       0.0,
+       1.3
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 0.95,
+    "start": {
+     "line": "l23b",
+     "word": "free",
+     "offset": 0.32
+    }
+   }
+  },
+  {
+   "id": "pc_out5",
+   "character": "toon_pur_crew_b",
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     -1.25,
+     0.0,
+     -1.2
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "cell",
+    "offset": [
+     -0.75,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "release"
+     },
+     {
+      "shot": "dk_street"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l23b",
+      "word": "free",
+      "offset": 0.25
+     },
+     "expression": "cheer"
+    }
+   ],
+   "route": {
+    "via": [
+     {
+      "anchor": "cell",
+      "offset": [
+       -1.0,
+       0.0,
+       1.2
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 0.95,
+    "start": {
+     "line": "l23b",
+     "word": "free",
+     "offset": 0.4
+    }
+   }
+  },
+  {
+   "id": "po_off",
+   "character": "toon_pur_official",
+   "at": {
+    "anchor": "office",
+    "offset": [
+     -0.0,
+     0.0,
+     -0.78
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "office",
+    "offset": [
+     -0.2,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "phone"
+     },
+     {
+      "shot": "desks"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "deadpan"
+    },
+    {
+     "t": {
+      "line": "l15b",
+      "word": "told"
+     },
+     "expression": "side_eye"
+    },
+    {
+     "t": {
+      "line": "l15b",
+      "word": "months",
+      "offset": 0.05
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "po_row0",
+   "character": "toon_pur_official",
+   "at": {
+    "anchor": "office",
+    "offset": [
+     -19.65,
+     0.0,
+     -0.75
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "office",
+    "offset": [
+     -19.86,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "desks"
+     },
+     {
+      "shot": "teacup"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sleepy",
+     "head": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "t": {
+      "line": "l16a",
+      "word": "agencies",
+      "offset": 0.12
+     },
+     "expression": "surprised",
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "head_turn": 0.2
+    }
+   ]
+  },
+  {
+   "id": "po_row1",
+   "character": "toon_pur_manager",
+   "at": {
+    "anchor": "office",
+    "offset": [
+     -20.55,
+     0.0,
+     -3.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "office",
+    "offset": [
+     -20.22,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "desks"
+     },
+     {
+      "shot": "teacup"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sleepy",
+     "head": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "t": {
+      "line": "l16a",
+      "word": "countries",
+      "offset": 0.12
+     },
+     "expression": "shocked",
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "head_turn": 0.2
+    }
+   ]
+  },
+  {
+   "id": "po_row2",
+   "character": "toon_pur_operator",
+   "at": {
+    "anchor": "office",
+    "offset": [
+     -19.5,
+     0.0,
+     -5.55
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "office",
+    "offset": [
+     -19.8,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "desks"
+     },
+     {
+      "shot": "teacup"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "sleepy",
+     "head": [
+      14,
+      0,
+      0
+     ]
+    },
+    {
+     "t": {
+      "line": "l16a",
+      "word": "tipped",
+      "offset": 0.12
+     },
+     "expression": "side_eye",
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "head_turn": 0.2
+    }
+   ]
+  },
+  {
+   "id": "pk_judge1",
+   "character": "toon_pur_judge",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -0.1,
+     0.0,
+     -0.8
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -0.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "court_stamp"
+     },
+     {
+      "shot": "marga_house"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "pk_cbi",
+   "character": "toon_pur_official",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -20.0,
+     0.0,
+     -0.55
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -20.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "shake_head",
+   "shown": [
+    [
+     {
+      "shot": "denied"
+     },
+     {
+      "shot": "empty_table"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "deadpan"
+    },
+    {
+     "t": {
+      "line": "l22a",
+      "word": "false."
+     },
+     "expression": "angry"
+    }
+   ]
+  },
+  {
+   "id": "pk_dk0",
+   "character": "toon_pur_judge",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -58.85,
+     0.15,
+     -1.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -59.5,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_gavel"
+     },
+     {
+      "shot": "dk_steps"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "deadpan",
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pk_dk1",
+   "character": "toon_pur_official",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -60.0,
+     0.15,
+     -1.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -60.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_gavel"
+     },
+     {
+      "shot": "dk_steps"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "side_eye",
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pk_dk2",
+   "character": "toon_pur_judge",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -61.15,
+     0.15,
+     -1.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -60.5,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_gavel"
+     },
+     {
+      "shot": "dk_steps"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral",
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pk_dk3",
+   "character": "toon_pur_judge",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -58.85,
+     0.15,
+     -1.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -59.5,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_judges"
+     },
+     {
+      "shot": "map_plane"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "deadpan",
+     "head": [
+      10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": {
+      "line": "l25b",
+      "word": "come.",
+      "offset": -0.1
+     },
+     "expression": "thinking",
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pk_dk4",
+   "character": "toon_pur_official",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -60.0,
+     0.15,
+     -1.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -60.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_judges"
+     },
+     {
+      "shot": "map_plane"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "side_eye",
+     "head": [
+      10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": {
+      "line": "l25b",
+      "word": "come."
+     },
+     "expression": "thinking",
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pk_dk5",
+   "character": "toon_pur_judge",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -61.15,
+     0.15,
+     -1.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "court",
+    "offset": [
+     -60.5,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_judges"
+     },
+     {
+      "shot": "map_plane"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral",
+     "head": [
+      10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": {
+      "line": "l25b",
+      "word": "come.",
+      "offset": 0.1
+     },
+     "expression": "thinking",
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ps_davy",
+   "character": "toon_pur_davy_old",
+   "at": {
+    "anchor": "studio",
+    "offset": [
+     -0.0,
+     0.04,
+     0.0
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "studio",
+    "offset": [
+     -0.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "sit_talk",
+   "shown": [
+    [
+     {
+      "shot": "interview"
+     },
+     {
+      "shot": "shutters"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l20a",
+      "word": "militia,"
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l20b",
+      "word": "topple"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "ps_woman",
+   "character": "toon_market_woman",
+   "at": {
+    "anchor": "studio",
+    "offset": [
+     -19.78,
+     0.4,
+     -1.75
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "studio",
+    "offset": [
+     -20.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "shutters"
+     },
+     {
+      "shot": "interview_push"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l20c",
+      "word": "self-defence.",
+      "offset": -0.1
+     },
+     "expression": "panic"
+    }
+   ]
+  },
+  {
+   "id": "ps_kid",
+   "character": "toon_market_kid",
+   "at": {
+    "anchor": "studio",
+    "offset": [
+     -20.35,
+     0.55,
+     -1.7
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "studio",
+    "offset": [
+     -20.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "shutters"
+     },
+     {
+      "shot": "interview_push"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "ps_davy2",
+   "character": "toon_pur_davy_old",
+   "at": {
+    "anchor": "studio",
+    "offset": [
+     -0.0,
+     0.04,
+     0.0
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "studio",
+    "offset": [
+     -0.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "interview_push"
+     },
+     {
+      "shot": "denied"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "deadpan"
+    },
+    {
+     "t": {
+      "line": "l21a",
+      "word": "further.",
+      "offset": -0.1
+     },
+     "expression": "scheming"
+    },
+    {
+     "t": {
+      "line": "l21b",
+      "word": "government"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "pm_walk",
+   "character": "toon_pur_davy",
+   "at": {
+    "anchor": "denmark",
+    "offset": [
+     -0.15,
+     0.0,
+     -2.2
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "denmark",
+    "offset": [
+     -0.0,
+     0.0,
+     -40.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mountain"
+     },
+     {
+      "shot": "cell_lean"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral"
+    }
+   ],
+   "route": {
+    "via": [
+     {
+      "anchor": "denmark",
+      "offset": [
+       -0.0,
+       0.0,
+       -9.0
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 1.5,
+    "start": {
+     "line": "l14c",
+     "offset": -1.0
+    }
+   }
+  },
+  {
+   "id": "pm_reader",
+   "character": "toon_pur_davy_old",
+   "at": {
+    "anchor": "denmark",
+    "offset": [
+     -60.0,
+     0.0,
+     0.0
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "denmark",
+    "offset": [
+     -60.4,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_street"
+     },
+     {
+      "shot": "dk_gavel"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24a",
+      "word": "Denmark,",
+      "offset": -0.05
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "pm_court",
+   "character": "toon_pur_davy_old",
+   "at": {
+    "anchor": "denmark",
+    "offset": [
+     -120.0,
+     0.66,
+     -2.2
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "denmark",
+    "offset": [
+     -120.1,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_steps"
+     },
+     {
+      "shot": "dk_judges"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l25a",
+      "word": "court"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "pm_lawyer",
+   "character": "toon_pur_official",
+   "at": {
+    "anchor": "denmark",
+    "offset": [
+     -121.05,
+     0.44,
+     -1.7
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "denmark",
+    "offset": [
+     -120.2,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "dk_steps"
+     },
+     {
+      "shot": "dk_judges"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral"
+    }
+   ]
   }
  ],
  "gags": [
@@ -2549,9 +5064,548 @@
      }
     ]
    ]
+  },
+  {
+   "id": "cell_set",
+   "script": "gags/cell.gd",
+   "t": 0,
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "question": [
+     {
+      "line": "l15a",
+      "offset": -0.05
+     },
+     {
+      "line": "l15b"
+     }
+    ],
+    "slam": {
+     "line": "l23a",
+     "word": "life,",
+     "offset": -0.05
+    },
+    "open": {
+     "line": "l23b",
+     "word": "free",
+     "offset": -0.2
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "cell_lean"
+     },
+     {
+      "shot": "phone"
+     }
+    ],
+    [
+     {
+      "shot": "cell_slam"
+     },
+     {
+      "shot": "dk_street"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "office_set",
+   "script": "gags/office.gd",
+   "t": 0,
+   "at": {
+    "anchor": "office",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "ring": [
+     {
+      "line": "l15b",
+      "offset": -0.1
+     },
+     {
+      "line": "l15b",
+      "offset": 3.0
+     }
+    ],
+    "answer": {
+     "line": "l15b",
+     "word": "told",
+     "offset": -0.05
+    },
+    "file": {
+     "line": "l15b",
+     "word": "earlier.",
+     "offset": -0.1
+    },
+    "official": "po_off",
+    "mail": [
+     {
+      "line": "l16a",
+      "word": "agencies"
+     },
+     {
+      "line": "l16a",
+      "word": "countries",
+      "offset": 0.05
+     },
+     {
+      "line": "l16a",
+      "word": "tipped",
+      "offset": 0.05
+     }
+    ],
+    "stamp": {
+     "line": "l16b",
+     "word": "disputed.",
+     "offset": -0.05
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "phone"
+     },
+     {
+      "shot": "postman_ride"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "radar_set",
+   "script": "gags/radar.gd",
+   "t": 0,
+   "at": {
+    "anchor": "radar",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "off": {
+     "line": "l18a",
+     "word": "off.",
+     "offset": -0.08
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "switch"
+     },
+     {
+      "shot": "court_stamp"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "court_set",
+   "script": "gags/court.gd",
+   "t": 0,
+   "at": {
+    "anchor": "court",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "stamp": {
+     "line": "l19a",
+     "word": "ruled",
+     "offset": 0.15
+    },
+    "denied": {
+     "line": "l22a",
+     "word": "false.",
+     "offset": -0.05
+    },
+    "refuse": [
+     {
+      "line": "l24b",
+      "word": "refused",
+      "offset": 0.05
+     },
+     {
+      "line": "l24b",
+      "word": "send",
+      "offset": 0.05
+     }
+    ],
+    "close": {
+     "line": "l25b",
+     "word": "come."
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "court_stamp"
+     },
+     {
+      "shot": "marga_house"
+     }
+    ],
+    [
+     {
+      "shot": "denied"
+     },
+     {
+      "shot": "cell_slam"
+     }
+    ],
+    [
+     {
+      "shot": "dk_gavel"
+     },
+     {
+      "shot": "dk_steps"
+     }
+    ],
+    [
+     {
+      "shot": "dk_judges"
+     },
+     {
+      "shot": "map_plane"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "studio_set",
+   "script": "gags/studio.gd",
+   "t": 0,
+   "at": {
+    "anchor": "studio",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "militia": [
+     {
+      "line": "l20a",
+      "word": "aim",
+      "offset": -0.1
+     },
+     {
+      "line": "l20b",
+      "offset": -0.05
+     }
+    ],
+    "topple": [
+     {
+      "line": "l20b",
+      "offset": -0.05
+     },
+     {
+      "line": "l20c"
+     },
+     {
+      "line": "l20b",
+      "word": "topple",
+      "offset": 0.1
+     }
+    ],
+    "shutter": {
+     "line": "l20c",
+     "word": "self-defence.",
+     "offset": 0.75
+    },
+    "shadows": [
+     {
+      "line": "l21b",
+      "offset": 0.15
+     },
+     {
+      "line": "l22a"
+     }
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "interview"
+     },
+     {
+      "shot": "denied"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "denmark_set",
+   "script": "gags/denmark.gd",
+   "t": 0,
+   "at": {
+    "anchor": "denmark",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "reader": "pm_reader",
+    "lower": {
+     "line": "l24a",
+     "word": "Denmark,",
+     "offset": -0.2
+    },
+    "flash": [
+     {
+      "line": "l25a",
+      "offset": 0.15
+     },
+     {
+      "line": "l25a",
+      "word": "was",
+      "offset": 0.1
+     },
+     {
+      "line": "l25a",
+      "word": "court",
+      "offset": 0.05
+     },
+     {
+      "line": "l25a",
+      "word": "again.",
+      "offset": 0.15
+     }
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "mountain"
+     },
+     {
+      "shot": "cell_lean"
+     }
+    ],
+    [
+     {
+      "shot": "dk_street"
+     },
+     {
+      "shot": "dk_gavel"
+     }
+    ],
+    [
+     {
+      "shot": "dk_steps"
+     },
+     {
+      "shot": "dk_judges"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "insert_set",
+   "script": "gags/insert.gd",
+   "t": 0,
+   "at": {
+    "anchor": "insert",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "years": [
+     {
+      "line": "l3a",
+      "offset": 0.05
+     },
+     {
+      "line": "l3a",
+      "word": "later,"
+     }
+    ],
+    "qmark": {
+     "line": "l3b"
+    },
+    "card1": [
+     {
+      "line": "l4a",
+      "offset": -0.05
+     },
+     {
+      "line": "l4b"
+     }
+    ],
+    "rewind": {
+     "line": "l4a"
+    },
+    "card2": [
+     {
+      "line": "l10a",
+      "offset": -0.05
+     },
+     {
+      "line": "l10b"
+     }
+    ],
+    "leaves": [
+     {
+      "line": "l10a",
+      "offset": 0.2
+     },
+     {
+      "line": "l10a",
+      "offset": 0.34
+     },
+     {
+      "line": "l10a",
+      "offset": 0.48
+     },
+     {
+      "line": "l10a",
+      "word": "later,",
+      "offset": 0.05
+     }
+    ],
+    "route": [
+     {
+      "line": "l26a",
+      "offset": -0.1
+     },
+     {
+      "line": "l26a",
+      "word": "through,",
+      "offset": 0.35
+     }
+    ],
+    "endq": {
+     "line": "l26b",
+     "offset": -0.05
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_calendar"
+     },
+     {
+      "shot": "k_apron"
+     }
+    ],
+    [
+     {
+      "shot": "q2_card"
+     },
+     {
+      "shot": "return_sky"
+     }
+    ],
+    [
+     {
+      "shot": "map_plane"
+     },
+     {
+      "shot": "loop_door"
+     }
+    ]
+   ]
   }
  ],
- "reveals": [],
+ "reveals": [
+  {
+   "id": "n_years",
+   "t": {
+    "line": "l23b"
+   },
+   "until": {
+    "shot": "dk_street"
+   },
+   "at": {
+    "anchor": "cell",
+    "offset": [
+     0.2,
+     2.45,
+     0.7
+    ]
+   },
+   "size": 0.34,
+   "counter": {
+    "from": 1997,
+    "to": 2004,
+    "land": {
+     "line": "l23b",
+     "word": "2004.",
+     "offset": 0.05
+    },
+    "commas": false
+   },
+   "color": "#ffe9b0",
+   "sound": "ding"
+  },
+  {
+   "id": "n_q4",
+   "t": {
+    "line": "l19a"
+   },
+   "until": {
+    "shot": "marga_house"
+   },
+   "text": "WHO WERE THEY FOR?",
+   "color": "#ffe9b0",
+   "at": {
+    "anchor": "court",
+    "offset": [
+     -0.0,
+     2.12,
+     -1.6
+    ]
+   },
+   "size": 0.14,
+   "enter": "pop"
+  },
+  {
+   "id": "n_india",
+   "t": {
+    "line": "l26a",
+    "offset": -0.1
+   },
+   "until": {
+    "shot": "end_qmark"
+   },
+   "shape": "india",
+   "at": {
+    "anchor": "insert",
+    "offset": [
+     -40.0,
+     0.02,
+     0.0
+    ]
+   },
+   "size": 4.4,
+   "color": "#c8a060",
+   "enter": "none"
+  }
+ ],
  "shots": [
   {
    "name": "h_door",
@@ -2986,82 +6040,326 @@
   {
    "name": "h_calendar",
    "camera": {
-    "at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -0.2,
+       1.7,
+       3.9
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -0.0,
+       1.8,
+       0.0
+      ]
+     },
+     "lens_mm": 36
     },
-    "look_at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -0.05,
+       1.75,
+       3.2
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -0.0,
+       1.75,
+       0.0
+      ]
+     },
+     "lens_mm": 36
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3440",
+     "energy": 0.25,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.03,
+     "color": "#c8b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.05,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "h_qmark",
    "camera": {
-    "at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       0.3,
+       0.9,
+       4.4
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -0.0,
+       1.75,
+       -0.4
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -0.1,
+       1.0,
+       3.8
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -0.05,
+       1.75,
+       -0.4
+      ]
+     },
+     "lens_mm": 32
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3440",
+     "energy": 0.25,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.03,
+     "color": "#c8b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.05,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l3b",
+      "word": "open.",
+      "offset": -0.25
+     },
+     "amount": 0.25
+    }
+   ]
   },
   {
    "name": "q1_card",
    "camera": {
-    "at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -20.15,
+       1.8,
+       4.3
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -20.0,
+       1.95,
+       -0.8
+      ]
+     },
+     "lens_mm": 34
     },
-    "look_at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -20.0,
+       1.75,
+       3.7
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -20.0,
+       1.9,
+       -0.8
+      ]
+     },
+     "lens_mm": 34
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3440",
+     "energy": 0.25,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.03,
+     "color": "#c8b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.05,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
@@ -4670,28 +7968,106 @@
   {
    "name": "q2_card",
    "camera": {
-    "at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -19.85,
+       1.8,
+       4.3
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -20.0,
+       1.95,
+       -0.8
+      ]
+     },
+     "lens_mm": 34
     },
-    "look_at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -20.0,
+       1.75,
+       3.7
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -20.0,
+       1.9,
+       -0.8
+      ]
+     },
+     "lens_mm": 34
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3440",
+     "energy": 0.25,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.03,
+     "color": "#c8b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.05,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
@@ -5533,137 +8909,540 @@
   {
    "name": "mountain",
    "camera": {
-    "at": {
-     "anchor": "denmark",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "denmark",
+      "offset": [
+       -0.6,
+       1.6,
+       3.2
+      ]
+     },
+     "look_at": {
+      "anchor": "denmark",
+      "offset": [
+       -0.0,
+       3.6,
+       -14.0
+      ]
+     },
+     "lens_mm": 26
     },
-    "look_at": {
-     "anchor": "denmark",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "denmark",
+      "offset": [
+       -0.5,
+       1.7,
+       2.4
+      ]
+     },
+     "look_at": {
+      "anchor": "denmark",
+      "offset": [
+       -0.0,
+       4.2,
+       -16.0
+      ]
+     },
+     "lens_mm": 26
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "06:40",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.2,
+     "wind": 0.4
+    },
+    "sun": {
+     "elevation": 16,
+     "azimuth": 70,
+     "color": "#ffc8a0",
+     "energy": 2.2,
+     "softness": 0.5,
+     "visible": false,
+     "size": 1.2,
+     "glow": 1.0,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#3a5a94",
+     "horizon": "#d8b0b0",
+     "clouds": 0.15
+    },
+    "ambient": {
+     "color": "#8090b8",
+     "energy": 0.5,
+     "sky": 0.5
+    },
+    "fog": {
+     "begin": 60,
+     "end": 420,
+     "curve": 1.3,
+     "volumetric": 0.01,
+     "color": "#a8b4d0",
+     "anisotropy": 0.5,
+     "length": 80
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.7,
+     "bloom": 0.05,
+     "threshold": 1.15
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.14,
+     "saturation": 1.02,
+     "vignette": 0.44,
+     "grain": 0.035
+    }
    }
   },
   {
    "name": "cell_lean",
    "camera": {
-    "at": {
-     "anchor": "cell",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "cell",
+      "offset": [
+       -0.15,
+       1.35,
+       0.8
+      ]
+     },
+     "look_at": {
+      "anchor": "cell",
+      "offset": [
+       0.45,
+       1.45,
+       -2.0
+      ]
+     },
+     "lens_mm": 28
     },
-    "look_at": {
-     "anchor": "cell",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "cell",
+      "offset": [
+       0.2,
+       1.25,
+       0.25
+      ]
+     },
+     "look_at": {
+      "anchor": "cell",
+      "offset": [
+       0.45,
+       1.42,
+       -2.0
+      ]
+     },
+     "lens_mm": 31
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3a4058",
+     "energy": 0.3,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#a8b4d0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.0,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "phone",
    "camera": {
-    "at": {
-     "anchor": "office",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "office",
+      "offset": [
+       -0.55,
+       1.75,
+       2.25
+      ]
+     },
+     "look_at": {
+      "anchor": "office",
+      "offset": [
+       0.1,
+       1.28,
+       -0.6
+      ]
+     },
+     "lens_mm": 30
     },
-    "look_at": {
-     "anchor": "office",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "office",
+      "offset": [
+       -0.4,
+       1.55,
+       1.75
+      ]
+     },
+     "look_at": {
+      "anchor": "office",
+      "offset": [
+       0.05,
+       1.25,
+       -0.6
+      ]
+     },
+     "lens_mm": 31
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3a3448",
+     "energy": 0.28,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.022,
+     "color": "#c0b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "desks",
    "camera": {
-    "at": {
-     "anchor": "office",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "office",
+      "offset": [
+       -20.2,
+       2.15,
+       2.3
+      ]
+     },
+     "look_at": {
+      "anchor": "office",
+      "offset": [
+       -20.0,
+       0.95,
+       -1.8
+      ]
+     },
+     "lens_mm": 29
     },
-    "look_at": {
-     "anchor": "office",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "office",
+      "offset": [
+       -20.1,
+       2.9,
+       3.4
+      ]
+     },
+     "look_at": {
+      "anchor": "office",
+      "offset": [
+       -20.0,
+       0.8,
+       -2.4
+      ]
+     },
+     "lens_mm": 29
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3a3448",
+     "energy": 0.28,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.022,
+     "color": "#c0b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "teacup",
    "camera": {
-    "at": {
-     "anchor": "office",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "office",
+      "offset": [
+       -40.15,
+       1.85,
+       1.1
+      ]
+     },
+     "look_at": {
+      "anchor": "office",
+      "offset": [
+       -40.08,
+       0.86,
+       0.02
+      ]
+     },
+     "lens_mm": 40,
+     "dof": {
+      "strength": 0.3
+     }
     },
-    "look_at": {
-     "anchor": "office",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "office",
+      "offset": [
+       -40.1,
+       1.65,
+       0.9
+      ]
+     },
+     "look_at": {
+      "anchor": "office",
+      "offset": [
+       -40.06,
+       0.86,
+       0.06
+      ]
+     },
+     "lens_mm": 42,
+     "dof": {
+      "strength": 0.35
+     }
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3a3448",
+     "energy": 0.28,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.022,
+     "color": "#c0b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l16b",
+      "word": "disputed.",
+      "offset": -0.03
+     },
+     "amount": 0.4
+    }
+   ]
   },
   {
    "name": "postman_ride",
@@ -5884,83 +9663,337 @@
   {
    "name": "switch",
    "camera": {
-    "at": {
-     "anchor": "radar",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "radar",
+      "offset": [
+       -0.0,
+       1.4,
+       2.6
+      ]
+     },
+     "look_at": {
+      "anchor": "radar",
+      "offset": [
+       -0.0,
+       4.3,
+       -9.0
+      ]
+     },
+     "lens_mm": 30
     },
-    "look_at": {
-     "anchor": "radar",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "radar",
+      "offset": [
+       -0.28,
+       1.65,
+       1.55
+      ]
+     },
+     "look_at": {
+      "anchor": "radar",
+      "offset": [
+       -0.18,
+       1.52,
+       -1.1
+      ]
+     },
+     "lens_mm": 31
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#070c20",
+     "horizon": "#233860",
+     "clouds": 0.0,
+     "stars": 0.8
+    },
+    "ambient": {
+     "color": "#34405a",
+     "energy": 0.3,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.012,
+     "color": "#a8c0d0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l18a",
+      "word": "off.",
+      "offset": -0.05
+     },
+     "amount": 0.35
+    }
+   ]
   },
   {
    "name": "radar_dark",
    "camera": {
-    "at": {
-     "anchor": "radar",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "radar",
+      "offset": [
+       -0.1,
+       1.75,
+       1.5
+      ]
+     },
+     "look_at": {
+      "anchor": "radar",
+      "offset": [
+       0.02,
+       1.55,
+       -1.0
+      ]
+     },
+     "lens_mm": 34
     },
-    "look_at": {
-     "anchor": "radar",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "radar",
+      "offset": [
+       -0.15,
+       1.52,
+       0.55
+      ]
+     },
+     "look_at": {
+      "anchor": "radar",
+      "offset": [
+       -0.12,
+       1.4,
+       -0.9
+      ]
+     },
+     "lens_mm": 38
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#070c20",
+     "horizon": "#233860",
+     "clouds": 0.0,
+     "stars": 0.8
+    },
+    "ambient": {
+     "color": "#34405a",
+     "energy": 0.3,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.012,
+     "color": "#a8c0d0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "court_stamp",
    "camera": {
-    "at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -0.25,
+       2.35,
+       2.2
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -0.0,
+       1.35,
+       -0.4
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -0.18,
+       2.1,
+       1.75
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -0.02,
+       1.25,
+       -0.3
+      ]
+     },
+     "lens_mm": 33
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3644",
+     "energy": 0.26,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.025,
+     "color": "#c8bca8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l19a",
+      "word": "ruled",
+      "offset": 0.17
+     },
+     "amount": 0.4
+    }
+   ]
   },
   {
    "name": "marga_house",
@@ -6073,407 +10106,1617 @@
   {
    "name": "interview",
    "camera": {
-    "at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       0.35,
+       1.45,
+       3.3
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       1.2,
+       -0.4
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       0.2,
+       1.4,
+       2.8
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       1.25,
+       -0.5
+      ]
+     },
+     "lens_mm": 32
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#34364a",
+     "energy": 0.22,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#b8b0b8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "secretariat",
    "camera": {
-    "at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -0.5,
+       1.3,
+       2.9
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       2.6,
+       -3.5
+      ]
+     },
+     "lens_mm": 27
     },
-    "look_at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -0.35,
+       1.15,
+       2.4
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       3.0,
+       -4.0
+      ]
+     },
+     "lens_mm": 28
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#34364a",
+     "energy": 0.22,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#b8b0b8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "shutters",
    "camera": {
-    "at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -20.3,
+       1.6,
+       2.7
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -20.0,
+       1.6,
+       -1.4
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -20.1,
+       1.55,
+       2.0
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -20.0,
+       1.58,
+       -1.4
+      ]
+     },
+     "lens_mm": 34
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#34364a",
+     "energy": 0.22,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#b8b0b8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "interview_push",
    "camera": {
-    "at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -0.2,
+       1.2,
+       2.0
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       1.08,
+       0.0
+      ]
+     },
+     "lens_mm": 40,
+     "dof": {
+      "strength": 0.3
+     }
     },
-    "look_at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -0.08,
+       1.15,
+       1.4
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       1.1,
+       0.0
+      ]
+     },
+     "lens_mm": 44,
+     "dof": {
+      "strength": 0.35
+     }
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#34364a",
+     "energy": 0.22,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#b8b0b8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "shadows",
    "camera": {
-    "at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -0.1,
+       0.85,
+       2.9
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       1.6,
+       -1.4
+      ]
+     },
+     "lens_mm": 29
     },
-    "look_at": {
-     "anchor": "studio",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "studio",
+      "offset": [
+       -0.05,
+       0.6,
+       2.5
+      ]
+     },
+     "look_at": {
+      "anchor": "studio",
+      "offset": [
+       -0.0,
+       2.15,
+       -2.2
+      ]
+     },
+     "lens_mm": 28
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#34364a",
+     "energy": 0.22,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#b8b0b8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "denied",
    "camera": {
-    "at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -20.35,
+       1.65,
+       3.0
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -20.0,
+       1.65,
+       -0.6
+      ]
+     },
+     "lens_mm": 33
     },
-    "look_at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -20.2,
+       1.6,
+       2.45
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -20.0,
+       1.68,
+       -0.6
+      ]
+     },
+     "lens_mm": 35
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3644",
+     "energy": 0.26,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.025,
+     "color": "#c8bca8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l22a",
+      "word": "false.",
+      "offset": -0.03
+     },
+     "amount": 0.4
+    }
+   ]
   },
   {
    "name": "empty_table",
    "camera": {
-    "at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -40.0,
+       2.35,
+       2.6
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -40.0,
+       1.35,
+       0.0
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -40.0,
+       1.75,
+       1.5
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -40.0,
+       1.05,
+       0.05
+      ]
+     },
+     "lens_mm": 34
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3644",
+     "energy": 0.26,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.025,
+     "color": "#c8bca8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "cell_slam",
    "camera": {
-    "at": {
-     "anchor": "cell",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "cell",
+      "offset": [
+       -0.1,
+       1.5,
+       4.9
+      ]
+     },
+     "look_at": {
+      "anchor": "cell",
+      "offset": [
+       -0.05,
+       1.25,
+       0.0
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "cell",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "cell",
+      "offset": [
+       -0.05,
+       1.4,
+       4.2
+      ]
+     },
+     "look_at": {
+      "anchor": "cell",
+      "offset": [
+       -0.05,
+       1.2,
+       0.0
+      ]
+     },
+     "lens_mm": 33
     },
-    "lens_mm": 35
+    "ease": "out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3a4058",
+     "energy": 0.3,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#a8b4d0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.0,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l23a",
+      "word": "life,",
+      "offset": -0.03
+     },
+     "amount": 0.55
+    }
+   ]
   },
   {
    "name": "release",
    "camera": {
-    "at": {
-     "anchor": "cell",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "cell",
+      "offset": [
+       0.2,
+       1.55,
+       4.6
+      ]
+     },
+     "look_at": {
+      "anchor": "cell",
+      "offset": [
+       -0.0,
+       1.45,
+       0.0
+      ]
+     },
+     "lens_mm": 28
     },
-    "look_at": {
-     "anchor": "cell",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "cell",
+      "offset": [
+       0.2,
+       1.55,
+       5.3
+      ]
+     },
+     "look_at": {
+      "anchor": "cell",
+      "offset": [
+       -0.0,
+       1.35,
+       0.4
+      ]
+     },
+     "lens_mm": 28
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3a4058",
+     "energy": 0.3,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.035,
+     "color": "#a8b4d0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.0,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "dk_street",
    "camera": {
-    "at": {
-     "anchor": "denmark",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "denmark",
+      "offset": [
+       -59.8,
+       1.6,
+       3.8
+      ]
+     },
+     "look_at": {
+      "anchor": "denmark",
+      "offset": [
+       -60.15,
+       1.9,
+       -3.0
+      ]
+     },
+     "lens_mm": 28
     },
-    "look_at": {
-     "anchor": "denmark",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "denmark",
+      "offset": [
+       -59.95,
+       1.35,
+       2.6
+      ]
+     },
+     "look_at": {
+      "anchor": "denmark",
+      "offset": [
+       -60.1,
+       1.4,
+       -2.0
+      ]
+     },
+     "lens_mm": 32
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "15:20",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.85,
+     "wind": 0.4
+    },
+    "sun": {
+     "elevation": 18,
+     "azimuth": 130,
+     "color": "#d8e0f0",
+     "energy": 0.9,
+     "softness": 1.0,
+     "visible": false,
+     "size": 1.0,
+     "glow": 0.4,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#5a6a80",
+     "horizon": "#a8b0bc",
+     "clouds": 0.8
+    },
+    "ambient": {
+     "color": "#a8b2c8",
+     "energy": 0.75,
+     "sky": 0.5
+    },
+    "fog": {
+     "begin": 40,
+     "end": 380,
+     "curve": 1.3,
+     "volumetric": 0.008,
+     "color": "#9aa4b4",
+     "anisotropy": 0.4,
+     "length": 60
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.16,
+     "saturation": 0.94,
+     "vignette": 0.46,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "dk_gavel",
    "camera": {
-    "at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -60.4,
+       2.5,
+       3.2
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -60.0,
+       1.25,
+       0.1
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -60.15,
+       2.15,
+       2.6
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -60.0,
+       1.15,
+       0.35
+      ]
+     },
+     "lens_mm": 33
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#a8b4c0",
+     "energy": 0.45,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.006,
+     "color": "#d8e0e8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 0.96,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l24b",
+      "word": "refused",
+      "offset": 0.07
+     },
+     "amount": 0.35
+    }
+   ]
   },
   {
    "name": "dk_steps",
    "camera": {
-    "at": {
-     "anchor": "denmark",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "denmark",
+      "offset": [
+       -120.3,
+       1.3,
+       4.6
+      ]
+     },
+     "look_at": {
+      "anchor": "denmark",
+      "offset": [
+       -120.0,
+       3.1,
+       -4.0
+      ]
+     },
+     "lens_mm": 27
     },
-    "look_at": {
-     "anchor": "denmark",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "denmark",
+      "offset": [
+       -120.15,
+       1.5,
+       1.8
+      ]
+     },
+     "look_at": {
+      "anchor": "denmark",
+      "offset": [
+       -120.15,
+       2.05,
+       -3.0
+      ]
+     },
+     "lens_mm": 31
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "15:20",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.85,
+     "wind": 0.4
+    },
+    "sun": {
+     "elevation": 18,
+     "azimuth": 130,
+     "color": "#d8e0f0",
+     "energy": 0.9,
+     "softness": 1.0,
+     "visible": false,
+     "size": 1.0,
+     "glow": 0.4,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#5a6a80",
+     "horizon": "#a8b0bc",
+     "clouds": 0.8
+    },
+    "ambient": {
+     "color": "#a8b2c8",
+     "energy": 0.75,
+     "sky": 0.5
+    },
+    "fog": {
+     "begin": 40,
+     "end": 380,
+     "curve": 1.3,
+     "volumetric": 0.008,
+     "color": "#9aa4b4",
+     "anisotropy": 0.4,
+     "length": 60
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.16,
+     "saturation": 0.94,
+     "vignette": 0.46,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "dk_judges",
    "camera": {
-    "at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -60.0,
+       1.75,
+       2.9
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -60.0,
+       1.6,
+       -1.0
+      ]
+     },
+     "lens_mm": 30
     },
-    "look_at": {
-     "anchor": "court",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "court",
+      "offset": [
+       -60.0,
+       1.65,
+       3.5
+      ]
+     },
+     "look_at": {
+      "anchor": "court",
+      "offset": [
+       -60.0,
+       1.75,
+       -1.0
+      ]
+     },
+     "lens_mm": 28
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#a8b4c0",
+     "energy": 0.45,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.006,
+     "color": "#d8e0e8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 0.96,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "map_plane",
    "camera": {
-    "at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -40.28,
+       12.2,
+       5.6
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -40.24,
+       0.0,
+       0.35
+      ]
+     },
+     "lens_mm": 34
     },
-    "look_at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -40.28,
+       11.4,
+       4.8
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -40.24,
+       0.0,
+       0.35
+      ]
+     },
+     "lens_mm": 34
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#6a7a98",
+     "energy": 0.5,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.0,
+     "color": "#c8c0b8",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.15,
+     "saturation": 1.02,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
    }
   },
   {
    "name": "end_qmark",
    "camera": {
-    "at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -0.3,
+       2.4,
+       4.6
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -0.05,
+       1.7,
+       -0.4
+      ]
+     },
+     "lens_mm": 32
     },
-    "look_at": {
-     "anchor": "insert",
-     "offset": [
-      0,
-      1.2,
-      0
-     ]
+    "to": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       0.1,
+       1.2,
+       3.9
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       -0.05,
+       1.85,
+       -0.4
+      ]
+     },
+     "lens_mm": 32
     },
-    "lens_mm": 35
+    "ease": "in_out"
    },
    "duration": {
     "fit": true,
     "min": 0.9,
     "tail": 0.1
-   }
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#05070c",
+     "horizon": "#0a0c14",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#3c3440",
+     "energy": 0.25,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 300,
+     "end": 900,
+     "curve": 1.6,
+     "volumetric": 0.03,
+     "color": "#c8b0a0",
+     "anisotropy": 0.6,
+     "length": 26
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.8,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.05,
+     "vignette": 0.48,
+     "grain": 0.04
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l26b",
+      "word": "in?",
+      "offset": -0.1
+     },
+     "amount": 0.3
+    }
+   ]
   },
   {
    "name": "loop_door",
