@@ -6,6 +6,7 @@ extends RefCounted
 
 const Kit = preload("res://scripts/world/gag_kit.gd")
 const Motion = preload("res://scripts/timeline/motion.gd")
+const Paths = preload("res://scripts/core/paths.gd")
 
 const BG := "incoming/bombay_gold/polyhaven/"
 const PK := "incoming/polyhaven_pokhran/"
@@ -245,11 +246,47 @@ static func fighter(parent: Node3D) -> Dictionary:
 
 # --- cargo -------------------------------------------------------------------------
 
-## An AK-pattern rifle, 0.87 m, lying along x (muzzle +x), grip down; origin at the receiver.
+## "AK47 - Low Poly" by DavidFalke (Sketchfab, CC BY 4.0; see ASSETS.md). It has one grey material, so the wooden
+## furniture is painted by region in the mesh's own coordinates (barrel toward -z, stock toward +z).
+const AK := "incoming/purulia/ak47/scene.gltf"
+const AK_PAINT := """
+shader_type spatial;
+varying vec3 lp;
+//NOISE
+void vertex() { lp = VERTEX; }
+void fragment() {
+	float stock = step(7.6, lp.z);
+	float guard = step(-9.0, lp.z) * step(lp.z, -3.6) * step(0.4, lp.y);
+	float grip = step(3.2, lp.z) * step(lp.z, 7.6) * step(lp.y, -1.4);
+	float wood = clamp(stock + guard + grip, 0.0, 1.0);
+	float grain = fbm(lp * vec3(1.5, 1.5, 0.22));
+	vec3 brown = mix(vec3(0.17, 0.055, 0.018), vec3(0.42, 0.17, 0.055), grain);
+	vec3 steel = vec3(0.075, 0.082, 0.092) * (0.85 + 0.3 * n3(lp * 1.3));
+	ALBEDO = mix(steel, brown, wood);
+	METALLIC = mix(0.8, 0.0, wood);
+	ROUGHNESS = mix(0.36, 0.42, wood);
+}
+"""
+
+
+## An AK-pattern rifle, 0.89 m, lying along x (muzzle +x), grip down; origin at the receiver. The downloaded model
+## when it is on disk, else our own build.
 static func rifle(parent: Node3D, pos: Vector3, rot: Vector3 = Vector3.ZERO, s: float = 1.0) -> Node3D:
 	var n := node(parent, pos)
 	n.rotation = rot
 	n.scale = Vector3.ONE * s
+	if FileAccess.file_exists(Paths.repo_path(AK)):
+		var k := 0.0262
+		var gun := Kit.model(AK)
+		gun.scale = Vector3.ONE * k
+		gun.rotation.y = -PI * 0.5
+		# barrel along +x, receiver on the origin
+		gun.position = Vector3(0.012, -2.3 * k, 0.0)
+		var paint := Kit.shader(AK_PAINT)
+		for mi in gun.find_children("*", "MeshInstance3D", true, false):
+			(mi as MeshInstance3D).material_override = paint
+		n.add_child(gun)
+		return n
 	var steel := Kit.mat("#3b3f44", 0.3, 0.85)
 	var wood := Kit.mat("#8a4a22", 0.45)
 	Kit.box(n, Vector3(0.25, 0.062, 0.036), Vector3(0.0, 0.0, 0), steel)

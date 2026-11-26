@@ -13,14 +13,19 @@ captions in, `tf framing` clean, tests pass. Next: **the user's verdicts**
 (`python pipeline/tf.py shot purulia --serve`), fixes, then the final render (`tf render purulia`; it refuses until
 every shot is approved; do not `--force`; check `BatteryStatus` 2 first).
 
+**2026-11-26 evening: the user said "dont render anything now" (the laptop was on battery). Render nothing until they
+say so.** Pending after that: check the new AK-47 model (`gags/common.gd` `rifle()`, untested), re-render the shots
+that show rifles (h_door h_rifles h_crane flyover crowd_box bury well sell loop_door hold_boxes hold_grenades
+hold_davy ramp_push h_qmark end_qmark h_calendar interview), rebuild the preview, run `tf test`.
+
 ## The user's decisions
 
 - 2026-11-26: "make it like a big mystery"; "include the topple motive too. and start making the video and dont stop
   till u are done". Built autonomously.
-- Model downloads were proposed (An-26 by 42manako, Indian MiG-21 Bison by 42manako, AK47 by DavidFalke, Parachute
-  Simple by TopNotch Assets, vintage bicycle by Viktor Van Hulle; Sketchfab CC BY); **not yet approved**. Do not
-  download without a yes. The stand-ins are our own builds in `gags/common.gd` (`cargo_plane`, `fighter`, `rifle`,
-  `parachute`) and `gags/field.gd` (bicycle); swap them there.
+- 2026-11-26: "yes download" for the five proposed models. Only the AK-47 is usable so far; see `ASSETS.md` (two
+  pages showed the uploader is not the maker, one is a game rip, the bicycle was not saved). The An-26 is on disk
+  but **unused until the user decides**.
+- Chrome asks "Save as" for every download: the user has to click Save (into `incoming/`).
 
 ## Before publishing
 

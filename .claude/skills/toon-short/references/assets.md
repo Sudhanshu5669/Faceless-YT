@@ -68,3 +68,10 @@ explicit yes per item; approval for one asset isn't approval for others.
 
 `incoming/` and `godot/assets/` are git-ignored; `pipeline/asset_packs.json`, `library/catalog.json`
 and the kits are tracked, so a fresh clone rebuilds everything from the same downloads.
+
+## Sketchfab: read the description before proposing a model (2026-11-26)
+
+A CC BY label is only as good as the uploader. Open the page (or `api.sketchfab.com/v3/models/<uid>`) and read the
+description and tags first: "Not my model", "Credit to <someone else> for the model" or game tags (`freefire`, War
+Thunder) mean the uploader may not hold the rights. Propose only models whose maker uploaded them.
+
