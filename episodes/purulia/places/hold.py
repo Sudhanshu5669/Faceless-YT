@@ -66,7 +66,7 @@ SHOTS = {
         cam(P(-0.28, 1.08, -0.75), P(0.12, 1.05, 1.1), 42), "out")},
     # He shoves the pallet down the ramp; it tips into the night and the chute snaps it away.
     "ramp_push": {"look": LOOK, "camera": move(
-        cam(P(-1.35, 1.75, -0.45), P(0.05, 0.75, 2.2), 22),
+        cam(P(-1.38, 1.8, -0.7), P(-0.2, 0.7, 2.0), 22),
         cam(P(-1.35, 1.7, -0.1), P(0.1, 0.65, 3.7), 22), "in_out"),
         "shake": [{"t": W("l7b", "out.", 0.1), "amount": 0.35}]},
 }

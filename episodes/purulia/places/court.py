@@ -18,7 +18,7 @@ def actor(i, character, pos, face, first, after, action="idle", cues=None, **kw)
 ACTORS = [
     actor("pk_judge1", "toon_pur_judge", (0.1, 0.0, -0.8), (0.0, 0.0, 3.0), "court_stamp", "marga_house",
           cues=[{"t": 0.0, "expression": "determined"}]),
-    actor("pk_cbi", "toon_pur_official", (PX, 0.0, -0.55), (PX, 0.0, 3.0), "denied", "empty_table", action="shake_head",
+    actor("pk_cbi", "toon_pur_official", (PX, 0.3, -0.55), (PX, 0.0, 3.0), "denied", "empty_table", action="shake_head",
           cues=[{"t": 0.0, "expression": "deadpan"}, {"t": W("l22a", "false.", 0.0), "expression": "angry"}]),
     *[actor(f"pk_dk{k}", ch, (DX - 1.15 + k * 1.15, 0.15, -1.15), (DX - 0.5 + k * 0.5, 0.0, 3.0), first, after,
             cues=[{"t": 0.0, "expression": face, "head": [10 if first == "dk_judges" else 0, 0, 0]},

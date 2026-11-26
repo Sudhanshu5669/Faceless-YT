@@ -56,7 +56,7 @@ ACTORS = [
                                      ("toon_pur_crew_b", (-0.65, 0.0, -14.7))])],
     *[actor(f"pa_cop{k}", "toon_pur_police", pos, (-1.9, 0.0, -15.0), "arrest", "train", action="pistol_aim" if k == 9 else "idle",
             cues=[{"t": 0.0, "expression": "determined"}])
-      for k, pos in enumerate([(-2.95, 0.0, -17.1), (-0.85, 0.0, -17.0)])],
+      for k, pos in enumerate([(-3.35, 0.0, -16.1), (-0.15, 0.0, -16.0)])],
 ]
 
 GAGS = [{"id": "apron_set", "script": "gags/apron.gd", "t": 0, "at": P(0, 0, 0), "params": {

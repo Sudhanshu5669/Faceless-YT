@@ -851,15 +851,6 @@
     "offset": -0.1
    },
    "gain": -8.0
-  },
-  {
-   "file": "audio/lib/sfx/latch.wav",
-   "at": {
-    "line": "l26c",
-    "word": "is...",
-    "offset": 0.3
-   },
-   "gain": -9.0
   }
  ],
  "lines": [
@@ -2473,9 +2464,9 @@
    "at": {
     "anchor": "apron",
     "offset": [
-     2.95,
+     3.35,
      0.0,
-     -17.1
+     -16.1
     ]
    },
    "keep_y": true,
@@ -2511,9 +2502,9 @@
    "at": {
     "anchor": "apron",
     "offset": [
-     0.85,
+     0.15,
      0.0,
-     -17.0
+     -16.0
     ]
    },
    "keep_y": true,
@@ -3991,7 +3982,7 @@
     "anchor": "court",
     "offset": [
      -20.0,
-     0.0,
+     0.3,
      -0.55
     ]
    },
@@ -4729,8 +4720,7 @@
     },
     "door2": {
      "line": "l26c",
-     "word": "is...",
-     "offset": 0.3
+     "offset": 30.0
     },
     "rain": [
      {
@@ -7229,17 +7219,17 @@
      "at": {
       "anchor": "hold",
       "offset": [
-       1.35,
-       1.75,
-       -0.45
+       1.38,
+       1.8,
+       -0.7
       ]
      },
      "look_at": {
       "anchor": "hold",
       "offset": [
-       -0.05,
-       0.75,
-       2.2
+       0.2,
+       0.7,
+       2.0
       ]
      },
      "lens_mm": 22
@@ -7554,28 +7544,28 @@
      "at": {
       "anchor": "field",
       "offset": [
-       -4.9,
-       3.7,
-       -2.8
+       -6.7,
+       2.9,
+       -2.6
       ]
      },
      "look_at": {
       "anchor": "field",
       "offset": [
-       -4.6,
+       -4.55,
        0.8,
        -7.4
       ]
      },
-     "lens_mm": 32
+     "lens_mm": 34
     },
     "to": {
      "at": {
       "anchor": "field",
       "offset": [
-       -4.75,
-       3.2,
-       -3.9
+       -5.35,
+       3.05,
+       -3.8
       ]
      },
      "look_at": {

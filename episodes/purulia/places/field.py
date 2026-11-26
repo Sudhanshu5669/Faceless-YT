@@ -62,7 +62,7 @@ ACTORS = [
 
 GAGS = [{"id": "field_set", "script": "gags/field.gd", "t": 0, "at": P(0, 0, 0), "params": {
     "door": W("l1a", offset=0.25), "lid": W("l1b", "AK-47s.", -0.02),
-    "loop": W("l26c", offset=-0.05), "door2": W("l26c", "is...", 0.3),
+    "loop": W("l26c", offset=-0.05), "door2": W("l26c", offset=30.0),
     "rain": [W("l2a", offset=-0.2), W("l2b", "sky.", 3.0)],
     "miss": [W("l8b", offset=-0.5), W("l8b", offset=5.0)],
     "flight": W("l7a", offset=0.55),
@@ -94,8 +94,8 @@ SHOTS = {
         cam(P(45.0, 32.0, 24.0), P(45.0, 2.0, -18.0), 30),
         cam(P(45.0, 25.0, 19.0), P(45.0, 1.5, -16.0), 30), "in_out")},
     "crowd_box": {"look": DAWN, "camera": move(
-        cam(P(4.9, 3.7, -2.8), P(4.6, 0.8, -7.4), 32),
-        cam(P(4.75, 3.2, -3.9), P(4.6, 0.8, -7.25), 35), "out")},
+        cam(P(6.7, 2.9, -2.6), P(4.55, 0.8, -7.4), 34),
+        cam(P(5.35, 3.05, -3.8), P(4.6, 0.8, -7.25), 35), "out")},
     "bury": {"look": DAWN, "camera": move(
         cam(P(-5.5, 1.7, 4.9), P(-7.35, 0.75, 1.55), 32),
         cam(P(-5.9, 1.5, 4.25), P(-7.4, 0.75, 1.5), 33), "in_out")},

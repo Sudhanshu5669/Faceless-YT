@@ -63,7 +63,6 @@ SFX = [
     fx("thud", W("l25b", "come.", 0.0), -10.0),
     fx("whoosh", W("l26a", offset=-0.1), -9.0), fx("jet", W("l26b", offset=0.15), -14.0),
     fx("boom_big", W("l26b", "in?", -0.1), -8.0),
-    fx("latch", W("l26c", "is...", 0.3), -9.0),
 ]
 
 MUSIC = [

@@ -364,7 +364,7 @@ func _train_set(root: Node3D) -> void:
 			Kit.box(_paper, Vector3(0.32, 0.016, 0.002), Vector3(sx, 0.12 - k * 0.055, 0.006), Kit.mat("#55504a", 0.9))
 	for k in 6:
 		var pole = C.node(root, o)
-		Kit.rod(pole, Vector3(0, 0, 0), Vector3(0, 5.0, 0), 0.07, Kit.mat("#0c0a08", 0.9), 8)
+		Kit.rod(pole, Vector3(0, 0, 0), Vector3(0, 5.0, 0), 0.035, Kit.mat("#0c0a08", 0.9), 8)
 		Kit.box(pole, Vector3(0.9, 0.07, 0.07), Vector3(0, 4.6, 0), Kit.mat("#0c0a08", 0.9))
 		_train_poles.append(pole)
 
@@ -531,7 +531,7 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	# The train: poles flick past; the newspaper comes down.
 	for i in _train_poles.size():
 		var pole: Node3D = _train_poles[i]
-		pole.position = TRAIN + Vector3(fposmod(t * 19.0 + i * 4.7, 28.0) - 14.0, 0, 2.9)
+		pole.position = TRAIN + Vector3(fposmod(t * 19.0 + i * 4.7, 28.0) - 14.0, 0, 1.6)
 	var lw := _t("lower")
 	var down := Motion.smooth(clampf((t - lw) / 0.5, 0.0, 1.0))
 	_paper.position = TRAIN + Vector3(0.0, 2.05 - 0.55 * down + 0.008 * sin(t * 23.0), -0.28)

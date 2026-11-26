@@ -5,31 +5,59 @@
 **The video:** "Who Dropped Hundreds of AK-47s on an Indian Village?", a 9:16 Short (~99 s, 58 shots) on the 17
 December 1995 Purulia arms drop, told as a mystery. Target upload ~17 December.
 
+## Where we stopped
+
+All 58 shots built, sound and captions in, `tf framing` clean. Next: **the user's verdicts**
+(`python pipeline/tf.py shot purulia --serve`), fixes, then the final render (`tf render purulia`; it refuses until
+every shot is approved; do not `--force`; check `BatteryStatus` 2 first).
+
 ## The user's decisions
 
 - 2026-11-26: "make it like a big mystery"; "include the topple motive too. and start making the video and dont stop
-  till u are done". Build autonomously, self-review every shot, then present for review.
-- Model downloads were proposed (An-26, MiG-21, AK-47, parachute, bicycle; Sketchfab CC BY); **not yet approved**.
-  Do not download without a yes. Stand-ins are built in `gags/heroes.gd`.
+  till u are done". Built autonomously.
+- Model downloads were proposed (An-26 by 42manako, Indian MiG-21 Bison by 42manako, AK47 by DavidFalke, Parachute
+  Simple by TopNotch Assets, vintage bicycle by Viktor Van Hulle; Sketchfab CC BY); **not yet approved**. Do not
+  download without a yes. The stand-ins are our own builds in `gags/common.gd` (`cargo_plane`, `fighter`, `rifle`,
+  `parachute`) and `gags/field.gd` (bicycle); swap them there.
 
-## State
+## Before publishing
 
-- Voice done: one Gemini take (cached), 58 lines, 98.8 s. Changing line text costs a new take. The take check in
-  `pipeline/episode_audio.py` was loosened to a fuzzy match (it failed on "in Bengal" heard as "AND BINGAL").
-- Building places (`places/*.py` + `gags/*.gd`). Edit `make_episode.py`, never `episode.json`.
+- **The Danish High Court ruling** on Holck's extradition (hearing ended 26 Nov 2026) can change lines l3a/l3b,
+  l24b-l25b. Check, and check again on upload day.
+- Open the 1997 judgment before relying on the Ananda Marga line (read only through Wikipedia).
+- Likenesses (Davy, Bleach) are generic styling, not checked against photos.
+- Credits: "'Unraveling' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au". Sonniss effects need
+  none. Poly Haven textures and models are CC0. The jeep is our own Blender build.
+
+## Voice
+
+One Gemini lite take (cached), 58 lines (one per shot), 98.8 s. Changing line text costs a new take. The take check in
+`pipeline/episode_audio.py` now compares the first four words fuzzily (it failed on "in Bengal" heard as "AND
+BINGAL").
 
 ## Places
 
-| Place | Shots |
+Edit `make_episode.py`, `places/*.py`, `gags/*.gd`; never `episode.json`. `python episodes/purulia/make_audio.py`
+rebuilds `audio/lib/` (git-ignored). Each gag's params are in its header comment.
+
+| Gag | Shots |
 |---|---|
-| field (village, night/dawn, white building, postman, train) | h_door h_rifles h_crane flyover white_house crowd_box bury well sell postman_ride postman_door train marga_house loop_door |
+| field (village, white building, postman, train) | h_door h_rifles h_crane flyover white_house crowd_box bury well sell train postman_ride postman_door marga_house loop_door |
 | sky | h_sky drift_top return_sky jet |
 | apron (Karachi, Mumbai) | k_apron k_takeoff touchdown argue stroll empty_door arrest |
-| hold (cargo hold, cockpit) | hold_boxes hold_grenades cockpit hold_bleach hold_davy ramp_push |
+| hold (hold, cockpit) | hold_boxes hold_grenades cockpit hold_bleach hold_davy ramp_push |
 | insert | h_calendar h_qmark q1_card q2_card map_plane end_qmark |
 | cell | cell_lean cell_slam release |
 | office | phone desks teacup |
 | radar | switch radar_dark |
 | court | court_stamp denied empty_table dk_gavel dk_judges |
 | studio | interview secretariat shutters interview_push shadows |
-| denmark (Danish street, courthouse steps, Nepal mountain road) | mountain dk_street dk_steps |
+| denmark | mountain dk_street dk_steps |
+
+## Lessons and traps
+
+- Values from the runtime-loaded helper (`C.…`) have no static type: write `var x = C.tex(...)` or an explicit type.
+- Toon actors cannot stand inside a solid box: the hero hut uses `open_door` (a real doorway).
+- Kimodo: `purulia_shove`, `purulia_argue`, `purulia_look_up` read well. The shovelling motion did **not** (the bent
+  head hides the face), so `bury` uses the library `chop`.
+- Danish courts use no gavel: `dk_gavel` is a REFUSED stamp (the shot name is only a name).
