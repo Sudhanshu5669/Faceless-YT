@@ -13,10 +13,9 @@ captions in, `tf framing` clean, tests pass. Next: **the user's verdicts**
 (`python pipeline/tf.py shot purulia --serve`), fixes, then the final render (`tf render purulia`; it refuses until
 every shot is approved; do not `--force`; check `BatteryStatus` 2 first).
 
-**2026-11-26 evening: the user said "dont render anything now" (the laptop was on battery). Render nothing until they
-say so.** Pending after that: check the new AK-47 model (`gags/common.gd` `rifle()`, untested), re-render the shots
-that show rifles (h_door h_rifles h_crane flyover crowd_box bury well sell loop_door hold_boxes hold_grenades
-hold_davy ramp_push h_qmark end_qmark h_calendar interview), rebuild the preview, run `tf test`.
+2026-11-26 evening: rendering paused for a power cut, then resumed ("light is back"). The AK-47 model is now in
+(`gags/common.gd` `rifle()`; pass `sling = false` for packed or racked rifles); the 17 rifle shots were re-rendered,
+the preview rebuilt, framing clean, `tf test` passed (43 Godot, 20 Python).
 
 ## The user's decisions
 

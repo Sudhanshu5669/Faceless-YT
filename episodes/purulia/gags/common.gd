@@ -263,15 +263,69 @@ void fragment() {
 	vec3 brown = mix(vec3(0.17, 0.055, 0.018), vec3(0.42, 0.17, 0.055), grain);
 	vec3 steel = vec3(0.075, 0.082, 0.092) * (0.85 + 0.3 * n3(lp * 1.3));
 	ALBEDO = mix(steel, brown, wood);
-	METALLIC = mix(0.8, 0.0, wood);
-	ROUGHNESS = mix(0.36, 0.42, wood);
+	METALLIC = mix(0.45, 0.0, wood);
+	ROUGHNESS = mix(0.52, 0.42, wood);
 }
 """
 
+static var _no_sling := {}
+
+
+## The model's mesh without its hanging sling and buckles.
+static func _strip_sling(mesh: Mesh) -> Mesh:
+	if _no_sling.has(mesh):
+		return _no_sling[mesh]
+	var arr := mesh.surface_get_arrays(0)
+	var verts: PackedVector3Array = arr[Mesh.ARRAY_VERTEX]
+	var idx: PackedInt32Array = arr[Mesh.ARRAY_INDEX]
+	# union-find over welded positions
+	var weld := {}
+	var id := PackedInt32Array()
+	for v in verts:
+		var key := Vector3i((v * 1000.0).round())
+		if not weld.has(key):
+			weld[key] = weld.size()
+		id.append(weld[key])
+	var up := PackedInt32Array(range(weld.size()))
+	var top := func(x: int) -> int:
+		while up[x] != x:
+			x = up[x]
+		return x
+	for t in range(0, idx.size(), 3):
+		var a: int = top.call(id[idx[t]])
+		for j in [1, 2]:
+			var b: int = top.call(id[idx[t + j]])
+			if b != a:
+				up[b] = a
+	# the strap reaches y -8.65; its buckles sit wholly below the gun (grip and magazine reach up into it)
+	var low := {}
+	var high := {}
+	for i in verts.size():
+		var r: int = top.call(id[i])
+		low[r] = minf(low.get(r, INF), verts[i].y)
+		high[r] = maxf(high.get(r, -INF), verts[i].y)
+	var hanging := {}
+	for r in low:
+		if low[r] < -8.0 or high[r] < -1.5:
+			hanging[r] = true
+	var out := mesh
+	if not hanging.is_empty():
+		var keep := PackedInt32Array()
+		for t in range(0, idx.size(), 3):
+			if not hanging.has(top.call(id[idx[t]])):
+				keep.append_array(idx.slice(t, t + 3))
+		arr[Mesh.ARRAY_INDEX] = keep
+		var am := ArrayMesh.new()
+		am.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arr)
+		out = am
+	_no_sling[mesh] = out
+	return out
+
 
 ## An AK-pattern rifle, 0.89 m, lying along x (muzzle +x), grip down; origin at the receiver. The downloaded model
-## when it is on disk, else our own build.
-static func rifle(parent: Node3D, pos: Vector3, rot: Vector3 = Vector3.ZERO, s: float = 1.0) -> Node3D:
+## when it is on disk, else our own build. `sling` false for packed or racked rifles, where the strap would clip.
+static func rifle(parent: Node3D, pos: Vector3, rot: Vector3 = Vector3.ZERO, s: float = 1.0,
+		sling: bool = true) -> Node3D:
 	var n := node(parent, pos)
 	n.rotation = rot
 	n.scale = Vector3.ONE * s
@@ -284,7 +338,10 @@ static func rifle(parent: Node3D, pos: Vector3, rot: Vector3 = Vector3.ZERO, s: 
 		gun.position = Vector3(0.012, -2.3 * k, 0.0)
 		var paint := Kit.shader(AK_PAINT)
 		for mi in gun.find_children("*", "MeshInstance3D", true, false):
-			(mi as MeshInstance3D).material_override = paint
+			var part := mi as MeshInstance3D
+			if not sling:
+				part.mesh = _strip_sling(part.mesh)
+			part.material_override = paint
 		n.add_child(gun)
 		return n
 	var steel := Kit.mat("#3b3f44", 0.3, 0.85)
@@ -328,9 +385,10 @@ static func ammo_crate(parent: Node3D, pos: Vector3, yaw: float = 0.0, filled: b
 	for k in 3:
 		Kit.box(lid, Vector3(0.06, 0.02, 0.52), Vector3(-0.42 + k * 0.42, 0.028, 0.26), edge)
 	if filled:
-		Kit.box(n, Vector3(1.04, 0.1, 0.44), Vector3(0, 0.09, 0), Kit.mat("#b89a5a", 0.95))
+		Kit.box(n, Vector3(1.04, 0.18, 0.44), Vector3(0, 0.13, 0), Kit.mat("#b89a5a", 0.95))
 		for k in 4:
-			rifle(n, Vector3(-0.02 + 0.03 * (k % 2), 0.17 + 0.012 * (k % 2), -0.14 + k * 0.095), Vector3(-PI * 0.5, 0, 0.04 * (h(k, 3) - 0.5)), 1.05)
+			# magazines point to the front wall (+z), 0.2 m past the receiver: keep them inside it
+			rifle(n, Vector3(-0.02 + 0.03 * (k % 2), 0.24 + 0.016 * k, -0.135 + k * 0.047), Vector3(-PI * 0.5, 0, 0.04 * (h(k, 3) - 0.5)), 1.05, false)
 	return {"root": n, "lid": lid}
 
 

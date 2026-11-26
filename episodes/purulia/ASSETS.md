@@ -4,7 +4,7 @@
 
 | Folder | Model | Author | Status |
 |---|---|---|---|
-| `ak47/` | [AK47 - Low Poly](https://sketchfab.com/3d-models/ak47-low-poly-free-download-5598cacf57a744728bb499cf8aaeb8c1), CC BY 4.0 | DavidFalke ("I made this model in university") | **Wired into `gags/common.gd` `rifle()`; not yet rendered or checked** (laptop on battery) |
+| `ak47/` | [AK47 - Low Poly](https://sketchfab.com/3d-models/ak47-low-poly-free-download-5598cacf57a744728bb499cf8aaeb8c1), CC BY 4.0 | DavidFalke ("I made this model in university") | **In use** (`gags/common.gd` `rifle()`): repainted wood and steel; sling and buckles removed on crated and racked rifles |
 | `an26/` | [Antonov An-26 - full interior](https://sketchfab.com/3d-models/antonov-an-26-full-interior-df3d6b1359144a459d170abef262211d), labelled CC BY 4.0 | uploaded by 42manako, who writes "Credit to Otavio B. for the model" | **Not used.** The uploader is not the maker (the file holds SketchUp camera data); needs the user's yes |
 
 ## Proposed but not downloaded
@@ -26,4 +26,4 @@ The plane, fighter, parachutes and bicycle are our own builds (`gags/common.gd`,
 ## Description credit lines
 
 'Unraveling' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
-3D model: "AK47 - Low Poly - Free Download" by DavidFalke (https://sketchfab.com/davidfalke), CC BY 4.0, via Sketchfab.
+3D model: "AK47 - Low Poly - Free Download" by DavidFalke (https://sketchfab.com/davidfalke), CC BY 4.0, via Sketchfab. Recoloured; sling removed in some shots.

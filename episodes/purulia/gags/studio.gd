@@ -81,7 +81,7 @@ func build(g: Dictionary) -> Node3D:
 		for y: float in [0.55, 1.75]:
 			Kit.box(_rack, Vector3(1.1, 0.06, 0.1), Vector3(sx, y, 0), steel)
 		for k in 5:
-			C.rifle(_rack, Vector3(sx - 0.42 + k * 0.21, 1.15, 0.07), Vector3(0, 0, PI * 0.5), 1.3)
+			C.rifle(_rack, Vector3(sx - 0.42 + k * 0.21, 1.15, 0.07 + 0.07 * (k % 2)), Vector3(0, 0, PI * 0.5), 1.3, false)
 	_rack_light = Kit.spot(root, Vector3(0.0, 3.6, -0.9), Vector3(0, 1.1, -2.3), "#ffd098", 0.0, 6.0, 34.0, false, 2.0)
 	# The secretariat: a long red facade with white columns, set far back, red flags in front.
 	_sec = C.node(root, Vector3(0, 0, -5.55))
