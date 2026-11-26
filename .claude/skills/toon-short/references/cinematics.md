@@ -129,6 +129,8 @@ Atmosphere (fog, haze, dust) separates the layers: see references/realism.md.
 - When the layout is unclear, render one diagnostic view from far away with `"exposure": 3.5`,
   then restore the real camera.
 - Compare against an approved shot of the same episode side by side.
+- A huge flat shape filling one frame is usually the lens inside foliage (leaf cards) or a prop: a moving camera shows
+  it only at one end of the move (Purulia `crowd_box`, 2026-11-26). Re-storyboard after **every** camera change.
 
 ## 10. Make it grand (the user's bar since 2026-11-24)
 
