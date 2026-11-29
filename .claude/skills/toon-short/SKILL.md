@@ -112,5 +112,7 @@ to make; the docs tell you how to write it.
 - [ ] Counters land on the spoken number, then `ding`.
 - [ ] Faces swap every ~0.4–1.5 s in character beats and match the line's emotion.
 - [ ] The ending loops to the opening set (transformed) or lands a clear final image.
-- [ ] Sound: a bed under everything plus about one effect per second; −14 LUFS.
+- [ ] Sound: a bed under everything plus 1.5-2 effects per second (a whoosh on every whip); no gap over 150 ms; −14 LUFS.
+- [ ] 3-4 recurring devices (calendar, map, the lair, the metaphor object) planned in the beat sheet; every number on a real display.
+- [ ] Nearly every payoff is followed by a 0.5-1 s reaction face.
 - [ ] Every downloaded asset has its LICENSE kept and its credit line in the video description.

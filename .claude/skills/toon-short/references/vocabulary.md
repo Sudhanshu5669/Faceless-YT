@@ -72,6 +72,11 @@ time, weather, fog, palette and grade overrides.
 
 Approximate with what exists and note the gap in your report; don't fake it with coordinates.
 - Push-through / light-tunnel transitions (whips and the binocular iris exist).
+- Dissolves (time and city jumps in the afterhour grammar; references/cinematics.md section 6).
+- Emotion symbols by the head ("?", music notes, shake lines; only the sweat drop, blush and tears exist as face
+  parts), and a CCTV overlay (REC, camera id, timestamp, grain).
+- A kit of real displays for counters: LED board, wall calendar, phone screen, stopwatch, TV chart, hanging scale.
+  Today each one is a per-episode gag.
 - A sunburst "shock" background; UI cards with real content (tweets, chats, posts) as a vocabulary
   item (build per episode as a gag for now).
 - Blending between actions (switches are instant); routes are straight lines between waypoints.

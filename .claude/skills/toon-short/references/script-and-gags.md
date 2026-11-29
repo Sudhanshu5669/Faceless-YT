@@ -62,6 +62,31 @@ Being tested from `reg_spiers` on (82 s, 190 wpm).
 - The last line is a new fact that snaps back to line one; stop there. No summary or "follow for more".
 - Pick stories most people have not heard.
 
+## Second afterhour pass (2026-11-29, `docs/research/afterhour_casino_breakdown_2026-11-29.md`)
+
+Five more of the channel's Shorts (656k-3.8M views; casino hacker viewed at 10 fps throughout) confirmed the rules below and added these:
+- **"You are <person>, and you…"** in every title and first line; the protagonist is in nearly every scene and the
+  story is his plan. ~170-180 wpm, 2-3 min.
+- **The hook is a 6 s sequence:** push through a window into the place → identity reveal on the name (chair spin,
+  throne) → the claim acted out on its last word (coins spray on "phone") → a reaction close-up.
+- **One sustained metaphor** carries the video and turns over in the last line ("selling shovels" → he digs his own
+  grave under an NVIDIA tombstone; "the house always wins" → the marquee re-lights as Σ π = %).
+- **Recurring devices:** pick 3-4 objects that return every time their kind of information returns: a wall
+  calendar for every date, a globe or wall map for every journey (planes out, the video flies back, pins = "still
+  out there"), the protagonist's lair as the hub, the metaphor object. Plan them in the beat sheet.
+- **Every number lives on a real display that fits the place:** LED money board in a casino, the phone screen for a
+  spin count, a stopwatch for 0.25 s, a TV chart for profit, a hanging scale for 75 kg, a chalkboard sign for 160
+  donkeys, the wall calendar for years. Never a floating number.
+- **Every action gets a reaction:** after almost every payoff, 0.5-1 s on a face (grin, laugh, wink, shock), with
+  manga emotion symbols by the head ("?", sweat drop, music notes, shake lines).
+- **Roles are costumes:** one readable item per role (FBI cap, hard hat + hi-vis, a company logo on a hard hat or
+  kart, matching sunglasses and colour-coded shirts for a crew). The antagonist (the casino manager) gets his own
+  set and recurs.
+- **Places are named by landmark + flag + a sign in the local script** (Gateway Arch + WELCOME TO MISSOURI,
+  Marina Bay Sands + flag, Cyrillic КАЗИНО), and adjectives by detail inserts (a MADE IN AUSTRALIA plate).
+- **Real clips are part of the vocabulary:** Jensen's real "I've cleaned more toilets" clip plays on a tablet
+  prop with his real voice. Ask the user before using any third-party footage.
+
 ## The ten style rules
 
 1. **Show every noun on its word.** A list becomes items arriving one per word (reveals with

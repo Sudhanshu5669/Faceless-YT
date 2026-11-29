@@ -108,6 +108,17 @@ Atmosphere (fog, haze, dust) separates the layers: see references/realism.md.
   lens and come out in the next place.
 - **Continuity:** props, damage, light and time of day carry from shot to shot (the demolished room
   stays demolished).
+- **Transitions are grammar** (afterhour, 2026-11-29): the kind of change picks the transition.
+  Same place or sequence, new angle → whip pan (3-4 blurred frames + whoosh). Going inside something (a building,
+  a machine, a book, a screen) → push through it in one move. Time jump → dissolve onto the wall calendar. City
+  jump → dissolve onto landmark + flag. Following an object between places → pan with it (the truck carries us to
+  the lab). A contact (a finger on a button) → hard cut on the hit.
+- **Shoot it the way the story saw it:** "they check the cameras" is a high corner angle with a REC / CAM 07 /
+  timestamp overlay and grain; the app is the phone screen; the report is the newspaper.
+- **Explainers run long, the story runs fast.** A mechanism ("a slot machine isn't random") gets an explainer stage
+  (the thing as a museum exhibit behind a velvet rope, the protagonist presenting) and one 15-20 s continuous camera
+  journey (push inside the exhibit, truck from the formula to the gauge, arc to the giant metaphor object), while
+  story beats cut every 1-1.5 s.
 
 ## 7. Pacing
 
