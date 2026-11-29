@@ -1,0 +1,30 @@
+{
+ "id": "toon_ml_worker_b",
+ "description": "A Louvre workman, 1911: blue smock, grey flat cap, a beard.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.66,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bowl",
+   "color": "#2c2420"
+  },
+  "hat": {
+   "style": "flatcap",
+   "color": "#585a5e"
+  },
+  "beard": "#2c2420",
+  "outfit": {
+   "style": "smock",
+   "color": "#3f5f8a"
+  },
+  "shoes": "#221a14",
+  "face": "sleepy",
+  "girth": 1.06
+ }
+}

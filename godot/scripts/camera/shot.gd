@@ -23,7 +23,7 @@ const Anchors = preload("res://scripts/camera/anchors.gd")
 const Views = preload("res://scripts/camera/views.gd")
 
 const KEYS := ["name", "t", "view", "template", "subject", "at", "look_at", "direction", "height",
-	"lens_mm", "fov", "roll", "pan", "tilt", "dof", "exposure", "orthographic", "far"]
+	"lens_mm", "fov", "roll", "pan", "tilt", "dof", "exposure", "orthographic", "far", "near"]
 
 
 static func lens_to_fov(mm: float) -> float:
@@ -203,6 +203,8 @@ static func resolve(entry, L: Dictionary, look: Dictionary = {}) -> Dictionary:
 		"exposure": float(spec.get("exposure", 0.0)),
 		# Far clip (metres): raise it for planets and orbit shots (default 4000).
 		"far": float(spec.get("far", 4000.0)),
+		# Near clip (metres): lower it for a lens pressed against something (inside a glass case, 0.01).
+		"near": clampf(float(spec.get("near", 0.05)), 0.001, 10.0),
 	}
 
 
@@ -259,6 +261,7 @@ static func apply(camera: Camera3D, s: Dictionary) -> void:
 		camera.projection = Camera3D.PROJECTION_PERSPECTIVE
 		camera.fov = float(s["fov"])
 	camera.far = float(s.get("far", 4000.0))
+	camera.near = float(s.get("near", 0.05))
 	var attrs := CameraAttributesPractical.new()
 	var strength := float(s["dof_strength"])
 	if strength > 0.0:

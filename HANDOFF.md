@@ -36,6 +36,7 @@ Older session notes (detailed per-shot history, plans, gotchas) are in
 | `reg_spiers` | **Script v1 written (2026-11-29)**: [`script.md`](episodes/reg_spiers/script.md), about 82 s, first global test Short. | The user approves the script; then asset request, voice, hook shot. |
 | `purulia` | **Final rendered (2026-11-29).** 58 shots approved; `renders/purulia.mp4` 1080x1920, 60 fps, 98.8 s, -14 LUFS. Posting kit `POST.md`, thumbnails in `thumbnail/`. [Episode handoff](episodes/purulia/HANDOFF.md). Other researched topics: `docs/TOPIC_BACKLOG.md`. | The user picks a thumbnail and uploads **before 18 Dec** (reported date of the Danish ruling; check on upload day). |
 | `chasnala` | Dropped (2026-11-26): the user found the story not interesting enough. | — |
+| `mona_lisa` | **New Short (2026-11-29):** the 1911 Mona Lisa theft, "you are Peruggia". Script v4 by Claude approved; voice cached (84 s). Brief: grand, film-like, living places, not gag-heavy. Hook (Salon Carré, 2 shots) rendered for review. New engine vocabulary: period toon hats and outfits, camera `near`. **Full handoff: [`episodes/mona_lisa/HANDOFF.md`](episodes/mona_lisa/HANDOFF.md).** | The user's verdict on the hook (`tf shot mona_lisa --serve`), then sound, then beat 2 (the Seine quay). |
 | `supermarket_silence`, `blackwood_333` | Early pipeline tests, parked. | — |
 
 ## Practical notes

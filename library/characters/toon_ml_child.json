@@ -1,0 +1,29 @@
+{
+ "id": "toon_ml_child",
+ "description": "A 1911 boy in a sailor suit and boater.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.15,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bowl",
+   "color": "#c08a4a"
+  },
+  "hat": {
+   "style": "boater",
+   "band": "#2a3a6a"
+  },
+  "outfit": {
+   "style": "shirt",
+   "color": "#f2f2ee",
+   "tie": "#2a3a6a"
+  },
+  "shoes": "#1a1410",
+  "face": "happy"
+ }
+}

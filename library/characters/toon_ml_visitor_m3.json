@@ -1,0 +1,33 @@
+{
+ "id": "toon_ml_visitor_m3",
+ "description": "A 1911 gentleman visitor: brown suit, top hat, round glasses.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.72,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "horseshoe",
+   "color": "#bdb6aa"
+  },
+  "hat": {
+   "style": "tophat"
+  },
+  "mustache": "#bdb6aa",
+  "outfit": {
+   "style": "suit",
+   "color": "#5a4634",
+   "tie": "#2a3a5a"
+  },
+  "shoes": "#1a1410",
+  "accessories": [
+   "round_glasses"
+  ],
+  "face": "thinking",
+  "girth": 1.18
+ }
+}

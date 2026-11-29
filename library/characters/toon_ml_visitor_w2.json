@@ -1,0 +1,30 @@
+{
+ "id": "toon_ml_visitor_w2",
+ "description": "A 1911 lady visitor: long navy dress, white sash, straw hat with blue flowers.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.62,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bun",
+   "color": "#2a1e18"
+  },
+  "hat": {
+   "style": "widehat",
+   "color": "#e2cf98",
+   "band": "#4a6ab0"
+  },
+  "outfit": {
+   "style": "longdress",
+   "color": "#2c3a5e",
+   "accent": "#efeae0"
+  },
+  "shoes": "#1a1410",
+  "face": "neutral"
+ }
+}

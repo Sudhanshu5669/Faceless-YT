@@ -1161,8 +1161,17 @@ func _t_downtown() -> Array:
 
 func _t_toons() -> Array:
 	var e := Toon.validate_faces()
-	var bad := Toon.validate({"hair": {"style": "mohawk"}, "outfit": {"style": "tee", "color": "nope"}, "hat": 1}, "x")
-	for want in ["hair style", "not a hex", "unknown key 'hat'"]:
+	var bad := Toon.validate({"hair": {"style": "mohawk"}, "outfit": {"style": "tee", "color": "nope"}, "cape": 1}, "x")
+	for want in ["hair style", "not a hex", "unknown key 'cape'"]:
+		if not bad.any(func(m): return String(m).contains(want)):
+			e.append("toon validation did not report: " + want)
+	var bad_hat := Toon.validate({"hat": {"style": "sombrero", "band": "nope"}}, "x")
+	for want in ["hat style", "toon.hat.band"]:
+		if not bad_hat.any(func(m): return String(m).contains(want)):
+			e.append("toon hat validation did not report: " + want)
+	if not Toon.validate({"hat": {"style": "bowler"}, "outfit": {"style": "longdress"}}, "x").is_empty():
+		e.append("a bowler and a long dress should be valid")
+	for want in []:
 		if not bad.any(func(m): return String(m).contains(want)):
 			e.append("toon validation did not report: " + want)
 	if ActorDirector.validate([{"id": "a", "character": "toon_you", "at": "town_center",

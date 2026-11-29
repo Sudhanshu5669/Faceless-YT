@@ -460,3 +460,4 @@ static func mix(a: Dictionary, b: Dictionary, w: float) -> Dictionary:
 		out["orthographic"] = b["orthographic"]
 		out["blocked_by"] = b["blocked_by"]
 	return out
+	out["near"] = minf(float(a.get("near", 0.05)), float(b.get("near", 0.05)))

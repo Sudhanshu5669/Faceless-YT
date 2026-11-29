@@ -38,11 +38,15 @@ const LIMB_COLOR := Color("17171a")
 const INK := Color("0a0a0c")
 const SHORTEN := ["calf_l", "foot_l", "calf_r", "foot_r"]
 
-const KEYS := ["skin", "hair", "outfit", "shoes", "accessories", "face", "girth", "mustache", "beard", "goatee"]
+const KEYS := ["skin", "hair", "hat", "outfit", "shoes", "accessories", "face", "girth", "mustache", "beard", "goatee"]
 const HAIR_KEYS := ["style", "color", "lamp"]
 const OUTFIT_KEYS := ["style", "color", "chain", "tie", "accent", "vest", "bow", "badge", "camo"]
 const HAIR_STYLES := ["bowl", "tuft", "slick", "curly", "cap", "beanie", "bob", "bun", "bald", "hardhat", "hood", "turban", "side", "patrol", "horseshoe", "mop"]
-const OUTFIT_STYLES := ["hoodie", "suit", "tee", "labcoat", "dress", "shirt", "hivis", "kurta", "coverall", "fatigues", "safari"]
+const OUTFIT_STYLES := ["hoodie", "suit", "tee", "labcoat", "dress", "shirt", "hivis", "kurta", "coverall", "fatigues", "safari",
+	"smock", "uniform", "longdress"]
+## Hats worn over the hair (period dress, 1900s-1910s and uniforms): "hat": {"style", "color", "band", "tilt"}.
+const HAT_KEYS := ["style", "color", "band", "tilt"]
+const HAT_STYLES := ["flatcap", "bowler", "boater", "kepi", "bicorne", "widehat", "beret", "tophat"]
 const ACCESSORIES := ["glasses", "round_glasses", "sunglasses", "smart_glasses", "rimless", "mask"]
 const EYES := ["lazy", "dot", "wide", "happy", "closed", "x", "star", "heart", "sleepy", "none"]
 const MOUTHS := ["smirk", "smile", "flat", "frown", "open", "grin", "laugh", "wavy", "o", "none"]
@@ -138,6 +142,19 @@ static func validate(t, where: String) -> Array:
 	for a in t.get("accessories", []):
 		if not (String(a) in ACCESSORIES):
 			e.append("%s: accessory '%s' (known: %s)" % [where, a, ", ".join(PackedStringArray(ACCESSORIES))])
+	if t.has("hat"):
+		var hat = t["hat"]
+		if typeof(hat) != TYPE_DICTIONARY:
+			e.append("%s: toon.hat must be an object" % where)
+		else:
+			for k in hat:
+				if not (k in HAT_KEYS):
+					e.append("%s: toon.hat has unknown key '%s' (known: %s)" % [where, k, ", ".join(PackedStringArray(HAT_KEYS))])
+			if not (String(hat.get("style", "")) in HAT_STYLES):
+				e.append("%s: hat style '%s' (known: %s)" % [where, hat.get("style"), ", ".join(PackedStringArray(HAT_STYLES))])
+			for k in ["color", "band"]:
+				if hat.has(k) and not Color.html_is_valid(String(hat[k])):
+					e.append("%s: toon.hat.%s is not a hex colour" % [where, k])
 	if t.has("face") and not faces().has(String(t["face"])):
 		e.append("%s: face '%s' is not in library/toon/faces.json" % [where, t["face"]])
 	if t.has("girth") and (float(t["girth"]) < 0.7 or float(t["girth"]) > 1.5):
@@ -191,14 +208,16 @@ static func build(body: Node3D, src: Skeleton3D, t: Dictionary) -> Dictionary:
 	_attach(ctx, "Head", Transform3D(Basis.IDENTITY, hc), head_root)
 	head_root.add_child(head)
 	_hair(head_root, t.get("hair", {}), hr)
+	if t.has("hat"):
+		_hat(head_root, t["hat"], hr)
 	for a in t.get("accessories", []):
 		_accessory(head_root, String(a), hr)
 	# Torso (the outfit).
 	var o: Dictionary = t.get("outfit", {})
 	var style := String(o.get("style", "tee"))
-	var col := Color(String(o.get("color", "#2f7be0" if style == "hoodie" else ("#f2f2f2" if style in ["labcoat", "shirt", "kurta", "coverall"] else "#1c1c20"))))
+	var col := Color(String(o.get("color", "#2f7be0" if style == "hoodie" else ("#f2f2f2" if style in ["labcoat", "shirt", "kurta", "coverall", "smock"] else "#1c1c20"))))
 	var bh := (BEAN_TOP - BEAN_BOTTOM) * H
-	var rb := BEAN_R * H * girth * (1.25 if style == "dress" else 1.0)
+	var rb := BEAN_R * H * girth * (1.25 if style == "dress" else (1.08 if style in ["smock", "longdress"] else 1.0))
 	var rt := BEAN_R_TOP * H * lerpf(1.0, girth, 0.5)
 	var torso := Node3D.new()
 	torso.name = "toon_torso"
@@ -590,6 +609,120 @@ static func _hardhat(head: Node3D, h: Dictionary, hr: float) -> void:
 	hat.add_child(lens)
 
 
+## A hat over the hair (period dress and uniforms). Head-local: the head sphere is centred on the origin, the face
+## looks down +Z, hair shells reach about 1.05 hr. `tilt` (degrees) tips the hat forward (negative: back).
+## Every part hangs on a "hat" node so a gag can knock it off, lift it or tip it.
+static func _hat(head: Node3D, h: Dictionary, hr: float) -> void:
+	var style := String(h.get("style", "bowler"))
+	var defaults := {"flatcap": ["#5f5446", "#4a4236"], "bowler": ["#1c1b1e", "#0e0e10"], "boater": ["#e6cf8e", "#1e2433"],
+		"kepi": ["#1f2a48", "#b8323a"], "bicorne": ["#121214", "#c9ccd2"], "widehat": ["#efe4cf", "#c4566a"],
+		"beret": ["#24242a", "#24242a"], "tophat": ["#141416", "#0a0a0b"]}
+	var col := Color(String(h.get("color", defaults[style][0])))
+	var band := Color(String(h.get("band", defaults[style][1])))
+	var hat := Node3D.new()
+	hat.name = "hat"
+	var tilt := float(h.get("tilt", {"widehat": -7.0, "boater": -3.0, "bicorne": 0.0, "beret": 0.0}.get(style, 5.0)))
+	hat.rotation_degrees = Vector3(tilt, 0, 0)
+	head.add_child(hat)
+	var m := _mat(col, OUTLINE * 0.6)
+	var mb := _mat(band, OUTLINE * 0.4)
+	match style:
+		"bowler":
+			_hat_ball(hat, m, Vector3(0.82, 0.6, 0.86) * hr, Vector3(0, 0.74, 0) * hr)
+			_hat_cyl(hat, mb, 0.835 * hr, 0.835 * hr, 0.1 * hr, Vector3(0, 0.76, 0) * hr)
+			_hat_cyl(hat, m, 1.04 * hr, 1.04 * hr, 0.035 * hr, Vector3(0, 0.69, 0) * hr)
+			_hat_ring(hat, m, 0.95 * hr, 1.08 * hr, Vector3(0, 0.7, 0) * hr, 0.45)
+		"boater":
+			_hat_cyl(hat, m, 0.74 * hr, 0.76 * hr, 0.3 * hr, Vector3(0, 0.95, 0) * hr)
+			_hat_cyl(hat, mb, 0.77 * hr, 0.77 * hr, 0.11 * hr, Vector3(0, 0.86, 0) * hr)
+			_hat_cyl(hat, m, 1.34 * hr, 1.34 * hr, 0.035 * hr, Vector3(0, 0.8, 0) * hr)
+		"flatcap":
+			_hat_ball(hat, m, Vector3(0.99, 0.42, 1.07) * hr, Vector3(0, 0.8, 0.05) * hr)
+			var peak := _hat_ball(hat, _mat(col.darkened(0.12), OUTLINE * 0.5), Vector3(0.62, 0.05, 0.36) * hr, Vector3(0, 0.6, 0.86) * hr)
+			peak.rotation_degrees = Vector3(14, 0, 0)
+		"kepi":
+			_hat_cyl(hat, m, 0.72 * hr, 0.82 * hr, 0.56 * hr, Vector3(0, 0.92, -0.03) * hr)
+			_hat_cyl(hat, mb, 0.825 * hr, 0.835 * hr, 0.13 * hr, Vector3(0, 0.71, -0.03) * hr)
+			_hat_cyl(hat, _mat(band.lightened(0.1), 0.0), 0.7 * hr, 0.7 * hr, 0.02 * hr, Vector3(0, 1.2, -0.03) * hr)
+			var visor := _hat_ball(hat, _mat(Color("0d0d10"), OUTLINE * 0.5), Vector3(0.52, 0.045, 0.32) * hr, Vector3(0, 0.63, 0.8) * hr)
+			visor.rotation_degrees = Vector3(18, 0, 0)
+			var badge := _hat_ball(hat, _mat(Color("d8b04a"), 0.0), Vector3(0.09, 0.11, 0.03) * hr, Vector3(0, 0.88, 0.8) * hr)
+			badge.name = "badge"
+		"bicorne":
+			# The carabinieri's lucerna: a tall half-moon worn side to side, a cockade at the front.
+			_hat_ball(hat, m, Vector3(1.3, 0.66, 0.34) * hr, Vector3(0, 0.98, -0.02) * hr)
+			_hat_cyl(hat, mb, 0.6 * hr, 0.6 * hr, 0.05 * hr, Vector3(0, 0.66, -0.02) * hr)
+			for k in 3:
+				var c := MeshInstance3D.new()
+				c.mesh = _cylinder()
+				c.material_override = _mat([Color("2f8a4c"), Color("f4f4f0"), Color("c8323a")][k], 0.0)
+				c.transform = Transform3D(Basis.from_euler(Vector3(PI / 2, 0, 0)).scaled(Vector3(0.17 - 0.05 * k, 0.02, 0.17 - 0.05 * k) * hr),
+					Vector3(0, 0.98, 0.33 + 0.012 * k) * hr)
+				hat.add_child(c)
+		"widehat":
+			# An Edwardian lady's hat: a deep crown, a wide brim tipped back, a ribbon and a bunch of silk flowers.
+			_hat_cyl(hat, m, 0.7 * hr, 0.76 * hr, 0.44 * hr, Vector3(0, 1.0, -0.04) * hr)
+			_hat_cyl(hat, mb, 0.77 * hr, 0.775 * hr, 0.12 * hr, Vector3(0, 0.86, -0.04) * hr)
+			_hat_cyl(hat, m, 1.58 * hr, 1.58 * hr, 0.035 * hr, Vector3(0, 0.8, -0.04) * hr)
+			for k in 5:
+				var a := deg_to_rad(28.0 + 17.0 * k)
+				var f := MeshInstance3D.new()
+				f.mesh = _sphere(1.0, 14, 7)
+				f.material_override = _mat(band.lightened(0.12 * float(k % 3)), OUTLINE * 0.35)
+				f.transform = Transform3D(Basis.IDENTITY.scaled(Vector3.ONE * hr * (0.15 - 0.012 * k)),
+					Vector3(sin(a) * 0.8, 0.95 + 0.04 * float(k % 2), cos(a) * 0.8 - 0.04) * hr)
+				hat.add_child(f)
+		"beret":
+			var b := _hat_ball(hat, m, Vector3(1.02, 0.3, 1.02) * hr, Vector3(0.06, 0.93, -0.02) * hr)
+			b.rotation_degrees = Vector3(0, 0, -11)
+			_hat_cyl(hat, m, 0.02 * hr, 0.035 * hr, 0.08 * hr, Vector3(0.0, 1.25, -0.02) * hr)
+		"tophat":
+			_hat_cyl(hat, m, 0.68 * hr, 0.64 * hr, 0.98 * hr, Vector3(0, 1.24, -0.02) * hr)
+			_hat_cyl(hat, mb, 0.65 * hr, 0.65 * hr, 0.12 * hr, Vector3(0, 0.82, -0.02) * hr)
+			_hat_cyl(hat, m, 1.02 * hr, 1.02 * hr, 0.035 * hr, Vector3(0, 0.76, -0.02) * hr)
+			_hat_ring(hat, m, 0.93 * hr, 1.06 * hr, Vector3(0, 0.77, -0.02) * hr, 0.4)
+
+
+static func _hat_ball(hat: Node3D, m: Material, scale: Vector3, at: Vector3) -> MeshInstance3D:
+	var mi := MeshInstance3D.new()
+	mi.mesh = _sphere(1.0, 32, 16)
+	mi.material_override = m
+	mi.transform = Transform3D(Basis.IDENTITY.scaled(scale), at)
+	hat.add_child(mi)
+	return mi
+
+
+static func _hat_cyl(hat: Node3D, m: Material, top: float, bottom: float, height: float, at: Vector3) -> MeshInstance3D:
+	var key := "hatcyl|%.4f|%.4f|%.4f" % [top, bottom, height]
+	if not _meshes.has(key):
+		var cm := CylinderMesh.new()
+		cm.top_radius = top
+		cm.bottom_radius = bottom
+		cm.height = height
+		cm.radial_segments = 36
+		cm.rings = 1
+		_meshes[key] = cm
+	var mi := MeshInstance3D.new()
+	mi.mesh = _meshes[key]
+	mi.material_override = m
+	mi.position = at
+	hat.add_child(mi)
+	return mi
+
+
+## A rolled brim edge: a torus flattened to `squash` of its height.
+static func _hat_ring(hat: Node3D, m: Material, inner: float, outer: float, at: Vector3, squash: float) -> void:
+	var tm := TorusMesh.new()
+	tm.inner_radius = inner
+	tm.outer_radius = outer
+	tm.rings = 36
+	tm.ring_segments = 8
+	var mi := MeshInstance3D.new()
+	mi.mesh = tm
+	mi.material_override = m
+	mi.transform = Transform3D(Basis.IDENTITY.scaled(Vector3(1, squash, 1)), at)
+	hat.add_child(mi)
+
 ## A wrapped turban (pagdi): a full dome over the crown with diagonal wraps crossing in front.
 static func _turban(head: Node3D, h: Dictionary, hr: float) -> void:
 	var col := Color(String(h.get("color", "#f2efe6")))
@@ -836,6 +969,82 @@ static func _outfit(torso: Node3D, o: Dictionary, style: String, col: Color, rb:
 			_surface_line(torso, [Vector2(0.04, 0.72), Vector2(0.11, 0.72)], rb, rt, bh, 0.003, col.darkened(0.2))
 			for s in [-1.0, 1.0]:
 				_surface_line(torso, [Vector2(0.08 * s, 0.97), Vector2(0.02 * s, 0.9)], rb, rt, bh, 0.012, col.darkened(0.08))
+		"smock":
+			# A workman's smock (a French blouse de travail): loose white cloth to the hips, a band collar, a buttoned
+			# placket, two patch pockets, soft folds, and a flared hem.
+			var fold := col.darkened(0.09)
+			_surface_line(torso, [Vector2(-0.045, 0.975), Vector2(0.045, 0.975)], rb, rt, bh, 0.012, col.darkened(0.06))
+			_surface_line(torso, [Vector2(0.0, 0.95), Vector2(0.0, 0.5)], rb, rt, bh, 0.004, col.darkened(0.22))
+			for s2 in [0.88, 0.76, 0.64, 0.52]:
+				var bt := MeshInstance3D.new()
+				bt.mesh = _sphere(0.009, 8, 4)
+				bt.material_override = _mat(Color("d9d4c8"), 0.0)
+				bt.position = _surface(0.01, s2, rb, rt, bh) + Vector3(0, 0, 0.005)
+				torso.add_child(bt)
+			for x in [-0.075, -0.035, 0.035, 0.075]:
+				_surface_line(torso, [Vector2(x, 0.82), Vector2(x * 1.25, 0.12)], rb, rt, bh, 0.0035, fold)
+			for sx in [-1.0, 1.0]:
+				var pk := MeshInstance3D.new()
+				pk.mesh = BoxMesh.new()
+				(pk.mesh as BoxMesh).size = Vector3(0.07, 0.06, 0.008)
+				pk.material_override = _mat(col.darkened(0.05), OUTLINE * 0.25)
+				pk.position = _surface(0.085 * sx, 0.3, rb, rt, bh) + Vector3(0, 0, 0.004)
+				torso.add_child(pk)
+			_patch(torso, _bean_patch(rb, rt, bh, 0.0, 0.1, 0.0, 360.0, 0.07), _mat(col.darkened(0.04), OUTLINE * 0.4))
+		"uniform":
+			# A buttoned service tunic (museum guards, gendarmes): a stand collar piped in `accent`, two rows of brass
+			# buttons, a belt with a buckle, shoulder boards.
+			var brass := Color("d6ac4a")
+			var pipe := Color(String(o.get("accent", "#b8323a")))
+			_surface_line(torso, [Vector2(-0.05, 0.975), Vector2(0.05, 0.975)], rb, rt, bh, 0.014, pipe)
+			for sx in [-1.0, 1.0]:
+				for s2 in [0.86, 0.74, 0.62, 0.5]:
+					var bt := MeshInstance3D.new()
+					bt.mesh = _sphere(0.011, 8, 4)
+					bt.material_override = _mat(brass, 0.0)
+					bt.position = _surface(0.042 * sx, s2, rb, rt, bh) + Vector3(0, 0, 0.006)
+					torso.add_child(bt)
+				var ep := MeshInstance3D.new()
+				ep.mesh = _sphere(1.0, 12, 6)
+				ep.material_override = _mat(col.darkened(0.25), OUTLINE * 0.3)
+				ep.transform = Transform3D(Basis.IDENTITY.scaled(Vector3(0.05, 0.014, 0.035)), Vector3(sx * rt * 0.82, bh * 0.965, 0.0))
+				torso.add_child(ep)
+			_patch(torso, _bean_patch(rb, rt, bh, 0.3, 0.36, 0.0, 360.0, 0.03), _mat(Color("15120e"), OUTLINE * 0.3))
+			var bk := MeshInstance3D.new()
+			bk.mesh = BoxMesh.new()
+			(bk.mesh as BoxMesh).size = Vector3(0.036, 0.028, 0.01)
+			bk.material_override = _mat(brass, 0.0)
+			bk.position = _surface(0.0, 0.33, rb, rt, bh) * Vector3(1, 1, 1.03) + Vector3(0, 0, 0.01)
+			torso.add_child(bk)
+		"longdress":
+			# An Edwardian day dress: the bean is the fitted bodice, a sash at the waist in `accent`, a lace collar, and a
+			# long bell skirt from the waist down to the ankles (the legs walk inside it; the shoes peep out at the hem).
+			var acc := Color(String(o.get("accent", "#f2ece0")))
+			_surface_line(torso, [Vector2(-0.05, 0.97), Vector2(0.0, 0.9), Vector2(0.05, 0.97)], rb, rt, bh, 0.012, Color("f6f2ea"))
+			_patch(torso, _bean_patch(rb, rt, bh, 0.2, 0.28, 0.0, 360.0, 0.04), _mat(acc, OUTLINE * 0.3))
+			var sk_h := (BEAN_BOTTOM - ANKLE) * H * 1.02 + bh * 0.22
+			var skirt := MeshInstance3D.new()
+			var cm := CylinderMesh.new()
+			cm.top_radius = _bean_r(0.22, rb, rt) * 1.02
+			cm.bottom_radius = rb * 1.18
+			cm.height = sk_h
+			cm.radial_segments = 32
+			cm.rings = 4
+			skirt.mesh = cm
+			skirt.name = "skirt"
+			skirt.material_override = _mat(col.darkened(0.05), OUTLINE * 0.8)
+			skirt.transform = Transform3D(Basis.IDENTITY.scaled(Vector3(1.0, 1.0, BEAN_DEPTH * 1.08)), Vector3(0, bh * 0.22 - sk_h * 0.5, 0.0))
+			torso.add_child(skirt)
+			var hem := MeshInstance3D.new()
+			var tm := TorusMesh.new()
+			tm.inner_radius = rb * 1.12
+			tm.outer_radius = rb * 1.22
+			tm.rings = 32
+			tm.ring_segments = 6
+			hem.mesh = tm
+			hem.material_override = _mat(acc.darkened(0.05), 0.0)
+			hem.transform = Transform3D(Basis.IDENTITY.scaled(Vector3(1.0, 0.6, BEAN_DEPTH * 1.08)), Vector3(0, bh * 0.22 - sk_h + 0.03, 0.0))
+			torso.add_child(hem)
 	if bool(o.get("bow", false)):
 		# A black bow tie at the collar (tuxedo).
 		for s in [-1.0, 1.0]:

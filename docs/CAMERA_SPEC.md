@@ -48,6 +48,7 @@ Listed in `manifest.json` next to every preview render.
 | `pan`, `tilt` | Extra rotation after aiming, in degrees (tilt −15 = look a bit lower). |
 | `dof` | `{"strength": 0–1, "focus": metres}`. Focus defaults to the `look_at` distance. |
 | `far` | Far clip in metres (default 4000). Raise it for planets seen from orbit. |
+| `near` | Near clip in metres (default 0.05). Lower it (0.01) for a lens pressed against something: inside a glass case, behind a keyhole. |
 | `exposure` | EV offset: +1 = twice as bright, −1 = half. |
 | `orthographic` | View height in metres. Switches to a flat map-like projection. |
 | `name` | Used for the output file name. |

@@ -1,0 +1,30 @@
+{
+ "id": "toon_ml_visitor_w1",
+ "description": "A 1911 lady visitor: long rose day dress, wide cream hat with flowers.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.6,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bun",
+   "color": "#5a3a24"
+  },
+  "hat": {
+   "style": "widehat",
+   "color": "#efe4cf",
+   "band": "#c4566a"
+  },
+  "outfit": {
+   "style": "longdress",
+   "color": "#d98a96",
+   "accent": "#f6efe2"
+  },
+  "shoes": "#3a2a20",
+  "face": "happy"
+ }
+}

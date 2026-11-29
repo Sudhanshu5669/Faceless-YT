@@ -1,0 +1,29 @@
+{
+ "id": "toon_ml_visitor_m4",
+ "description": "A 1911 young man: navy suit, boater with a red band.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.66,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "tuft",
+   "color": "#8a5a30"
+  },
+  "hat": {
+   "style": "boater",
+   "band": "#9a2a30"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#26324a",
+   "tie": "#d8c27a"
+  },
+  "shoes": "#1a1410",
+  "face": "smug"
+ }
+}

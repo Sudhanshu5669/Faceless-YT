@@ -1,0 +1,32 @@
+{
+ "id": "toon_ml_guard",
+ "description": "A Louvre gallery guard (gardien), 1911: dark blue buttoned tunic piped red, kepi, grey moustache.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.62,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#8a8580"
+  },
+  "hat": {
+   "style": "kepi",
+   "color": "#1f2a48",
+   "band": "#1f2a48"
+  },
+  "mustache": "#9a958e",
+  "outfit": {
+   "style": "uniform",
+   "color": "#1f2a48",
+   "accent": "#b8323a"
+  },
+  "shoes": "#141414",
+  "face": "deadpan",
+  "girth": 1.12
+ }
+}

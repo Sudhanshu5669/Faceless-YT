@@ -1,0 +1,30 @@
+{
+ "id": "toon_ml_visitor_w3",
+ "description": "A 1911 lady visitor: long sage-green dress, wide white hat.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.58,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bob",
+   "color": "#b07a40"
+  },
+  "hat": {
+   "style": "widehat",
+   "color": "#f4f0e8",
+   "band": "#7aa070"
+  },
+  "outfit": {
+   "style": "longdress",
+   "color": "#8aa88a",
+   "accent": "#f2e8d4"
+  },
+  "shoes": "#3a2a20",
+  "face": "surprised"
+ }
+}

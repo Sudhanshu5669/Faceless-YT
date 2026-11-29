@@ -1,0 +1,29 @@
+{
+ "id": "toon_ml_copyist",
+ "description": "Louis Beroud, painter and copyist: beard, beret, a cream painting smock.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.64,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#6b4a30"
+  },
+  "hat": {
+   "style": "beret",
+   "color": "#2a2a30"
+  },
+  "beard": "#6b4a30",
+  "outfit": {
+   "style": "smock",
+   "color": "#e6dcc4"
+  },
+  "shoes": "#3a2a1e",
+  "face": "thinking"
+ }
+}

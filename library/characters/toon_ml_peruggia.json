@@ -1,0 +1,26 @@
+{
+ "id": "toon_ml_peruggia",
+ "description": "Vincenzo Peruggia in 1911: a small, wiry 30-year-old Italian glazier, dark slick hair, a full dark moustache, the white work smock of the Louvre's workmen.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.55,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#2a1b12"
+  },
+  "mustache": "#2a1b12",
+  "outfit": {
+   "style": "smock",
+   "color": "#f0ede4"
+  },
+  "shoes": "#2a2018",
+  "face": "scheming",
+  "girth": 0.92
+ }
+}

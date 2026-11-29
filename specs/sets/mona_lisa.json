@@ -1,0 +1,223 @@
+{
+ "schema_version": "0.1",
+ "look": "toon_bright",
+ "set": {
+  "id": "mona_lisa",
+  "generator": "stage",
+  "seed": 1911,
+  "params": {
+   "bays": [
+    {
+     "id": "gallery",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "quay",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "service",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "stairs",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "street",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "room",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "police",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "magistrate",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "florence",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "hotel",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "court",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "alps",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "modern",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    },
+    {
+     "id": "insert",
+     "size": [
+      12,
+      12
+     ],
+     "wall": "none",
+     "floor": "none",
+     "neon": [],
+     "light": "#000000",
+     "neon_colors": [
+      "#000000",
+      "#000000"
+     ]
+    }
+   ]
+  }
+ }
+}

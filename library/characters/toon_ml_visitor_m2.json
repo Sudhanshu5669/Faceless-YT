@@ -1,0 +1,30 @@
+{
+ "id": "toon_ml_visitor_m2",
+ "description": "A 1911 gentleman visitor: black frock suit, bowler.",
+ "tags": [
+  "toon",
+  "human",
+  "mona_lisa"
+ ],
+ "height": 1.7,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#1e1a18"
+  },
+  "hat": {
+   "style": "bowler"
+  },
+  "beard": "#1e1a18",
+  "outfit": {
+   "style": "suit",
+   "color": "#24252b",
+   "tie": "#e8e4da"
+  },
+  "shoes": "#101010",
+  "face": "neutral",
+  "girth": 1.1
+ }
+}
