@@ -134,6 +134,69 @@
    "duck": 0.5
   }
  ],
+ "music": [
+  {
+   "file": "audio/lib/music/sneaky_snitch.wav",
+   "at": {
+    "line": "l01a"
+   },
+   "offset": 0.0,
+   "gain": -19.0,
+   "fade_in": 0.4,
+   "fade_out": 1.5,
+   "duck": 0.55
+  },
+  {
+   "file": "audio/lib/sfx/gallery_amb.wav",
+   "at": {
+    "shot": "h_crane"
+   },
+   "until": {
+    "shot": "v_l02a"
+   },
+   "gain": -21.0,
+   "fade_in": 0.2,
+   "fade_out": 0.3,
+   "duck": 0.6
+  }
+ ],
+ "sfx": [
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l01a",
+    "word": "helped"
+   },
+   "gain": -16.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l01a",
+    "word": "case",
+    "offset": -0.05
+   },
+   "gain": -9.0
+  },
+  {
+   "file": "audio/lib/sfx/glass_tink.wav",
+   "at": {
+    "line": "l01b",
+    "word": "out",
+    "offset": -0.02
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l01b",
+    "word": "out",
+    "offset": 0.18
+   },
+   "gain": -15.0
+  }
+ ],
  "actors": [
   {
    "id": "peruggia",

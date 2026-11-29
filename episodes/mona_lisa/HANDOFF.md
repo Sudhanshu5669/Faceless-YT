@@ -18,8 +18,12 @@ words and styles must not change, or the take is re-recorded.
   LICENSE.txt and URLS.txt.
 - `incoming/paintings_monalisa/`: public-domain paintings from Wikimedia Commons (SOURCES.md), downscaled copies in
   `tex/`. `ref_*` = the 1911 empty-wall photo, Peruggia's police photo, the 1875 painting of the Salon Carré (study only).
-- Waiting for the user to save: the Quaternius Horse (poly.pizza/m/D3hAeqeDBE, CC0) into `incoming/quaternius_horse/`
-  and Kevin MacLeod's "Sneaky Snitch" (incompetech, CC BY 4.0: credit line needed) into `incoming/music_monalisa/`.
+- `incoming/quaternius_horse/horse.glb`: Quaternius "Horse" (poly.pizza/m/qvTrSG9pZF, CC0, animated). Not the blocky
+  Cube World horse (D3hAeqeDBE) first proposed: that one clashes with the realistic sets.
+- `incoming/music_monalisa/Sneaky Snitch.mp3`: Kevin MacLeod, CC BY 4.0. **Credit line in the description** (in its
+  LICENSE.txt).
+- Sound library: `python episodes/mona_lisa/make_audio.py` builds `audio/lib/` (Sonniss cuts, a synthesised glass
+  tink, the music as WAV).
 - Sounds: the Sonniss GDC 2026 bundle already in `incoming/sonniss_gdc2026/` (antique clocks, luggage, locks, paper,
   crowds, church bells).
 
@@ -33,13 +37,14 @@ with lozenges, gilded cornice and cove, glass roof with sun shafts and dust, ben
 Mona Lisa in her walnut box on four pegs, the pane Peruggia fits (`glass_in`, `tap`), the Grande Galerie through the
 east and south doors. Params: `mona` hung | empty | back (for later beats).
 
-**State (2026-11-29):** the hook (line 1) is built as two shots, rendered for review in `review/shot_loop/`:
+**State (2026-11-29):** the hook (line 1) is **approved by the user** ("the two shots are amazing"), with sound: Sneaky
+Snitch from the first word, the gallery murmur, the latch as the pane seats, the glass tink on "out" (-13.5 LUFS). It is
+two shots, rendered for review in `review/shot_loop/`:
 `h_crane` (a crane down through the light shafts to Peruggia at the Mona Lisa, the hall full of visitors) and `h_glass`
-(close on the glass: the pane seats, he taps it on "out", a sheen runs across, he turns and winks). Narration and room
-tone only; no sound effects or music yet. All other lines are still placeholder stills (`v_l..`).
+(close on the glass: the pane seats, he taps it on "out", a sheen runs across, he turns and winks). All other lines are
+still placeholder stills (`v_l..`).
 
-**Next:** the user's verdict on the hook (`python pipeline/tf.py shot mona_lisa --serve`). Then sound for the hook
-(gallery walla, glass click, knuckle tap, footsteps on parquet), then beat 2 (the quay along the Seine: needs a
+**Next:** beat 2 (the quay along the Seine: needs a
 procedural Haussmann/Louvre façade gag, fiacres with the horse, pigeons) following `beats.md`.
 **Known softness:** in `h_glass` his left hand on the glass is small in frame (short toon arms); the sheen and the
 wink carry the beat. The ceiling cove's painted panels barely show.

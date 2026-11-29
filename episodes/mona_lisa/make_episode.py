@@ -190,6 +190,23 @@ def hook():
     return shots, [gag], lines
 
 
+# --- sound ----------------------------------------------------------------------------------------------------------
+# Built by make_audio.py into audio/lib/ (git-ignored). The music bed runs under everything; ambiences follow the places.
+LIB = "audio/lib/"
+MUSIC = [
+    {"file": LIB + "music/sneaky_snitch.wav", "at": {"line": "l01a"}, "offset": 0.0, "gain": -19.0,
+     "fade_in": 0.4, "fade_out": 1.5, "duck": 0.55},
+    {"file": LIB + "sfx/gallery_amb.wav", "at": {"shot": "h_crane"}, "until": {"shot": "v_l02a"}, "gain": -21.0,
+     "fade_in": 0.2, "fade_out": 0.3, "duck": 0.6},
+]
+SFX = [
+    {"file": LIB + "sfx/cloth.wav", "at": W("l01a", "helped"), "gain": -16.0},
+    {"file": LIB + "sfx/latch.wav", "at": W("l01a", "case", -0.05), "gain": -9.0},
+    {"file": LIB + "sfx/glass_tink.wav", "at": W("l01b", "out", -0.02), "gain": -8.0},
+    {"file": LIB + "sfx/cloth.wav", "at": W("l01b", "out", 0.18), "gain": -15.0},
+]
+
+
 def build():
     hook_shots, gags, assigned = hook()
     shots, lines = [], []
@@ -213,6 +230,8 @@ def build():
         "narration": narration,
         "captions": {"enabled": True, "max_words": 2, "style": "toon"},
         "ambience": [{"sound": "room_tone", "gain": -30, "duck": 0.5}],
+        "music": MUSIC,
+        "sfx": SFX,
         "actors": gallery_actors({"shot": "v_l02a"}),
         "gags": gags,
         "lines": lines, "shots": shots,
