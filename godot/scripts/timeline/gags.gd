@@ -129,6 +129,9 @@ static func pose(root: Node3D, gags, t: float, L: Dictionary, actors: Node3D = n
 		var holder := root.get_node_or_null(NodePath(id)) as Node3D
 		if holder == null:
 			continue
+		_refresh_actor(L, g["at"], actors)
+		if g.has("face"):
+			_refresh_actor(L, g["face"], actors)
 		var p := Shot.point(L, g["at"])
 		if p.has("error"):
 			holder.visible = false
@@ -159,6 +162,20 @@ static func pose(root: Node3D, gags, t: float, L: Dictionary, actors: Node3D = n
 		if L.has("actor_anchors"):
 			L["actor_anchors"].merge(out, true)
 	return out
+
+
+## An earlier gag may have moved an actor this frame (aim_hand, position, sit_on_floor): re-read the anchors of the
+## actor a point refers to, so a gag placed on "<actor>.head" (an emote) follows the moved actor, not where the
+## actor stood before the gags ran.
+static func _refresh_actor(L: Dictionary, ref, actors: Node3D) -> void:
+	if actors == null or not L.has("actor_anchors"):
+		return
+	var name := String(ref.get("anchor", "")) if ref is Dictionary else (String(ref) if ref is String else "")
+	if name == "":
+		return
+	var node := actors.get_node_or_null(NodePath(name.get_slice(".", 0)))
+	if node != null and node.has_method("anchor_points") and node.visible:
+		L["actor_anchors"].merge(node.anchor_points(), true)
 
 
 ## "shown": [[from, to], ...] in scene seconds (resolved by the pipeline). Without it the gag is always eligible.
