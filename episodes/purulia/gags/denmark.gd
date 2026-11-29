@@ -156,7 +156,7 @@ func build(g: Dictionary) -> Node3D:
 		Kit.box(root, Vector3(0.85, 0.2, 0.85), c + Vector3(x, 1.18, -4.7), stone)
 	Kit.box(root, Vector3(8.4, 0.8, 1.2), c + Vector3(0, 6.3, -4.7), stone)
 	C.plate(root, C.poly([[-4.4, 0.0], [4.4, 0.0], [0.0, 1.9]]), 1.1, stone, "xy", c + Vector3(0, 6.7, -4.7))
-	Kit.text(root, "ØSTRE LANDSRET", 0.5, "#2a241c", c + Vector3(0, 6.3, -4.08), Vector3.ZERO)
+	Kit.text(root, "ØSTRE LANDSRET", 0.42, "#2a241c", c + Vector3(0, 6.12, -4.08), Vector3.ZERO)
 	Kit.box(root, Vector3(2.0, 3.3, 0.1), c + Vector3(0, 2.75, -5.96), Kit.mat("#2c1a10", 0.5))
 	Kit.box(root, Vector3(0.05, 3.3, 0.12), c + Vector3(0, 2.75, -5.95), Kit.mat("#b8892e", 0.3, 0.9))
 	for sx: float in [-3.0, 3.0]:

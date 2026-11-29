@@ -90,8 +90,8 @@ func build(g: Dictionary) -> Node3D:
 	var p := PODIUM
 	Kit.box(root, Vector3(1.1, 1.05, 0.55), p + Vector3(0, 0.52, 0), wood)
 	Kit.box(root, Vector3(1.25, 0.07, 0.68), p + Vector3(0, 1.08, 0), wood)
-	Kit.box(root, Vector3(0.86, 0.36, 0.03), p + Vector3(0, 0.66, 0.29), Kit.mat("#10284a", 0.5))
-	Kit.text(root, "CBI", 0.24, "#f0e4b8", p + Vector3(0, 0.66, 0.31), Vector3.ZERO)
+	Kit.box(root, Vector3(0.86, 0.3, 0.03), p + Vector3(0, 0.87, 0.29), Kit.mat("#10284a", 0.5))
+	Kit.text(root, "CBI", 0.22, "#f0e4b8", p + Vector3(0, 0.87, 0.31), Vector3.ZERO)
 	for k in 4:
 		var x := -0.42 + k * 0.28
 		Kit.rod(root, p + Vector3(x, 1.1, 0.18), p + Vector3(x * 0.6, 1.36, 0.28), 0.011, Kit.mat("#141414", 0.35, 0.8), 6)

@@ -49,8 +49,8 @@ SHOTS = {
         cam(P(0.18, 2.1, 1.75), P(0.02, 1.25, -0.3), 33), "out"),
         "shake": [{"t": W("l19a", "ruled", 0.17), "amount": 0.4}]},
     "denied": {"look": LOOK, "camera": move(
-        cam(P(PX + 0.35, 1.65, 3.0), P(PX, 1.65, -0.6), 33),
-        cam(P(PX + 0.2, 1.6, 2.45), P(PX, 1.68, -0.6), 35), "in_out"),
+        cam(P(PX + 0.35, 1.65, 3.0), P(PX, 1.5, -0.6), 33),
+        cam(P(PX + 0.2, 1.6, 2.45), P(PX, 1.32, -0.6), 35), "in_out"),
         "shake": [{"t": W("l22a", "false.", -0.03), "amount": 0.4}]},
     "empty_table": {"look": LOOK, "camera": move(
         cam(P(EX + 0.0, 2.35, 2.6), P(EX, 1.35, 0.0), 32),

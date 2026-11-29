@@ -68,7 +68,7 @@ SHOTS = {
         cam(P(SX - 0.05, 1.35, 2.6), P(SX + 0.1, 1.4, -2.0), 32), "in_out")},
     "dk_steps": {"look": NOVEMBER, "camera": move(
         cam(P(CX + 0.3, 1.3, 4.6), P(CX, 3.1, -4.0), 27),
-        cam(P(CX + 0.3, 1.8, 1.9), P(CX + 0.38, 2.42, -3.0), 31), "in_out")},
+        cam(P(CX + 0.3, 1.8, 1.9), P(CX + 0.38, 2.5, -3.0), 31), "in_out")},
 }
 
 PLACE = {"gags": GAGS, "actors": ACTORS, "reveals": REVEALS, "shots": SHOTS}

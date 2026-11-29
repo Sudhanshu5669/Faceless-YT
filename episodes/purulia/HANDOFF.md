@@ -12,9 +12,10 @@ December 1995 Purulia arms drop, told as a mystery. Target upload ~17 December.
 (`make_thumbnail.py` renders a dedicated hero still with `thumb.gd` and adds the words; `--text` only redoes the
 words). Waiting for the user to pick a thumbnail and upload.
 
-Two small things seen in the final, left as approved (a fix is a one-shot re-render, ask first): in `denied` the
-caption "The CBI" sits on top of the CBI lettering on the podium; at the end of `dk_steps` the first letter of the
-court sign is cut by the frame edge.
+Two flaws seen in the first final were fixed the same day at the user's request ("fix both flaws and re-render"):
+`denied` (CBI nameplate moved up the podium and the camera tilted down, so the caption sits below it) and `dk_steps`
+(smaller, lower court sign, camera slightly higher: the whole name is in frame). Only those two shots were re-rendered
+(`tf render purulia --shots ...`); their review clips in `review/shot_loop/` still show the old look.
 
 **Upload before 18 December:** that is the reported date of the Danish High Court ruling (search, 2026-11-29; the TV 2
 page gives none). A ruling makes lines l25a/l25b stale.
@@ -65,6 +66,7 @@ rebuilds `audio/lib/` (git-ignored). Each gag's params are in its header comment
 
 ## Lessons and traps
 
+- Captions sit at about 0.84 of the frame height: keep signs and lettering above 0.8, at both ends of a camera move.
 - Thumbnails: a close-up toon in a turban reads as bandages and hides the brows; use hair. A low camera puts the
   parachutes in clear sky; at eye height the hut roof covers them.
 - Seated toons: actor `perch()` + `place_hips()` + `aim_foot()` (docs/GAGS_SPEC.md); a held sheet is placed from
