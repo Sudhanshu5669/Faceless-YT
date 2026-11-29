@@ -44,7 +44,19 @@ two shots, rendered for review in `review/shot_loop/`:
 (close on the glass: the pane seats, he taps it on "out", a sheen runs across, he turns and winks). All other lines are
 still placeholder stills (`v_l..`).
 
-**Next:** beat 2 (the quay along the Seine: needs a
-procedural Haussmann/Louvre façade gag, fiacres with the horse, pigeons) following `beats.md`.
+`gags/quai.gd` is the Quai du Louvre (origin `Q` = world z 6000, far from the gallery): the Louvre's river front in pale
+limestone (plaster colour + ashlar relief), arcades, pedimented windows, mansard with dormers, a domed pavilion with
+the tricolour, the Guichets (three vaulted passages onto the Cour du Carrousel, iron gates that swing shut on `gate`,
+the plaque LE MUSÉE EST FERMÉ LE LUNDI), the workers' ENTRÉE DU SERVICE door (for line 3), plane trees, gas lamps,
+bouquinistes, the Seine with a barge, the Pont des Arts, the Left Bank (procedural Haussmann fronts), the Institut de
+France dome, the Eiffel Tower far downriver; fiacres pulled by the Quaternius horse (walk cycle synced to speed),
+pigeons that burst up on `lift`.
+
+Line 2 is built as `q_walk` (crane from over the road down to Peruggia in his flat cap walking along the arcade; a
+fiacre rolls under the crane; pigeons lift on "Peruggia") and `q_gate` (the guard swings the Guichets gate shut on
+"closed" beside the plaque). Rendered for review, **waiting for the user's verdict**.
+
+**Next:** after the verdict, line 3 (the workers' door at dawn, same set), then lines 4-8 in the gallery (mona: empty)
+and the service stair (new gag), following `beats.md`.
 **Known softness:** in `h_glass` his left hand on the glass is small in frame (short toon arms); the sheen and the
 wink carry the beat. The ceiling cove's painted panels barely show.

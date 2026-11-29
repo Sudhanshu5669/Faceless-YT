@@ -185,9 +185,83 @@ def hook():
     gag = {"id": "salon", "script": "gags/salon_carre.gd", "t": 0, "at": P(0, 0, 0),
            "params": {"mona": "hung", "peruggia": "peruggia", "glass_in": W("l01a", "case", -0.05),
                       "tap": W("l01b", "out", -0.02), "sun": [18, 56], "shafts": 0.12, "stool": [-0.74, -6.98]},
-           "shown": [[0.0, {"shot": "v_l02a"}]]}
+           "shown": [[0.0, {"shot": "q_walk"}]]}
     lines = {"l01a": "h_crane", "l01b": "h_glass"}
     return shots, [gag], lines
+
+
+# --- line 2: the Quai du Louvre -----------------------------------------------------------------------------------
+
+Q = (0.0, 0.0, 6000.0)      # the quay set's origin (far from the gallery so neither sees the other)
+
+
+def QP(x, y, z):
+    return P(Q[0] + x, Q[1] + y, Q[2] + z)
+
+
+def qcam(at, look, mm, **kw):
+    return {"at": QP(*at), "look_at": QP(*look), "lens_mm": mm, **kw}
+
+
+QUAY = {
+    "base": "toon_bright", "time": "10:30",
+    "sun": {"elevation": 42, "azimuth": 160, "color": "#ffe2b4", "energy": 1.65, "shadows": True},
+    "sky": {"panorama": "incoming/polyhaven_monalisa/hdris/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+            "panorama_energy": 1.0, "panorama_yaw": 40},
+    "ambient": {"color": "#ffe8cc", "energy": 0.8, "sky": 0.4},
+    "fog": {"begin": 160, "end": 3000, "curve": 1.1, "volumetric": 0.0, "color": "#e4dccf"},
+    "glow": {"enabled": True, "intensity": 0.45, "bloom": 0.03, "threshold": 1.3},
+    "ssao": True,
+    "grade": {"contrast": 1.1, "saturation": 1.32, "vignette": 0.12, "grain": 0.0},
+}
+
+
+def quay_line2():
+    shots = [
+        # A crane from high over the road down to him walking along the Louvre's arcade; pigeons burst up on his name.
+        {"name": "q_walk", "duration": "fit", "look": QUAY,
+         "camera": {"from": qcam((10.0, 10.5, -2.0), (-2.0, 3.0, -15.0), 22, far=6000),
+                    "to": qcam((4.0, 1.65, -9.4), (-0.4, 1.4, -13.6), 40, far=6000, dof={"strength": 0.15}),
+                    "ease": "in_out"}},
+        # The Guichets: the guard swings the iron gate shut beside the plaque.
+        {"name": "q_gate", "duration": "fit", "look": QUAY, "hold": 0.25,
+         "camera": {"from": qcam((-8.2, 1.7, -9.2), (-10.3, 2.4, -16.0), 30, far=6000, dof={"strength": 0.12}),
+                    "to": qcam((-8.6, 1.65, -10.1), (-10.3, 2.35, -16.0), 34, far=6000, dof={"strength": 0.12}),
+                    "ease": "in_out"}},
+    ]
+    show = [[{"shot": "q_walk"}, {"shot": "v_l03"}]]
+    gag = {"id": "quai", "script": "gags/quai.gd", "t": 0, "at": QP(0, 0, 0), "shown": show,
+           "params": {"pigeons": [-0.4, -13.0], "lift": W("l02a", "Peruggia", -0.25),
+                      "gate": {"close": W("l02b", "Louvre", -0.3)}, "notice": True,
+                      "fiacres": [[-16.8, 0, 3.2, 0.0], [21.2, 1, 2.8, 0.4], [-80.0, 0, 3.0, 0.7], [60.0, 1, 3.4, 0.2]]}}
+    A = []
+    A.append({"id": "peruggia_q", "character": "toon_ml_peruggia_cap", "at": QP(-3.6, 0, -13.6), "shown": show,
+              "facing": 90, "route": {"via": [QP(9.0, 0, -13.4)], "gait": "walk", "speed": 0.95, "start": {"shot": "q_walk"}},
+              "cues": [{"t": 0.0, "expression": "smug"},
+                       {"t": W("l02a", "Peruggia", 0.2), "expression": "grin"},
+                       {"t": W("l02a", "handyman"), "expression": "scheming"}]})
+    A.append({"id": "guard_q", "character": "toon_ml_guard", "at": QP(-10.9, 0, -15.0), "shown": show,
+              "facing": QP(-11.6, 0, -16.5), "action": "idle_formal",
+              "cues": [{"t": W("l02b", "on", 0.0), "action": "push"}, {"t": W("l02b", "closed", 0.3), "action": "idle_formal"}]})
+    walkers = [
+        ("q_w1", "toon_ml_visitor_w1", (14.0, 0, -13.9), (-20.0, 0, -13.9), 0.85),
+        ("q_m1", "toon_ml_visitor_m2", (16.0, 0, -14.6), (-20.0, 0, -14.6), 0.95),
+        ("q_m2", "toon_ml_visitor_m1", (-14.0, 0, -14.2), (20.0, 0, -14.2), 0.9),
+        ("q_w2", "toon_ml_visitor_w3", (-34.0, 0, -13.7), (20.0, 0, -13.7), 0.8),
+        ("q_c1", "toon_ml_child", (-33.0, 0, -13.2), (20.0, 0, -13.2), 0.85),
+        ("q_far1", "toon_ml_visitor_m3", (20.0, 0, 4.6), (-20.0, 0, 4.6), 0.8),
+        ("q_far2", "toon_ml_visitor_w2", (-20.0, 0, 5.2), (20.0, 0, 5.2), 0.75),
+        ("q_far3", "toon_ml_visitor_m4", (8.0, 0, 3.8), (-20.0, 0, 3.8), 0.9),
+        ("q_wk1", "toon_ml_worker_b", (-12.0, 0, -12.8), (20.0, 0, -12.8), 1.0),
+    ]
+    for aid, ch, at, to, sp in walkers:
+        A.append({"id": aid, "character": ch, "at": QP(*at), "shown": show,
+                  "route": {"via": [QP(*to)], "gait": "walk", "speed": sp}})
+    for aid, ch, at, look in [("q_book", "toon_ml_visitor_m3", (2.5, 0, 7.3), (2.5, 1.2, 9.0)),
+                              ("q_book2", "toon_ml_visitor_w4", (-6.0, 0, 7.2), (-6.0, 1.2, 9.0))]:
+        A.append({"id": aid, "character": ch, "at": QP(*at), "facing": QP(*look), "action": "idle", "shown": show})
+    lines = {"l02a": "q_walk", "l02b": "q_gate"}
+    return shots, [gag], A, lines
 
 
 # --- sound ----------------------------------------------------------------------------------------------------------
@@ -196,7 +270,7 @@ LIB = "audio/lib/"
 MUSIC = [
     {"file": LIB + "music/sneaky_snitch.wav", "at": {"line": "l01a"}, "offset": 0.0, "gain": -19.0,
      "fade_in": 0.4, "fade_out": 1.5, "duck": 0.55},
-    {"file": LIB + "sfx/gallery_amb.wav", "at": {"shot": "h_crane"}, "until": {"shot": "v_l02a"}, "gain": -21.0,
+    {"file": LIB + "sfx/gallery_amb.wav", "at": {"shot": "h_crane"}, "until": {"shot": "q_walk"}, "gain": -21.0,
      "fade_in": 0.2, "fade_out": 0.3, "duck": 0.6},
 ]
 SFX = [
@@ -209,8 +283,12 @@ SFX = [
 
 def build():
     hook_shots, gags, assigned = hook()
+    q_shots, q_gags, q_actors, q_lines = quay_line2()
+    gags = gags + q_gags
+    assigned = {**assigned, **q_lines}
     shots, lines = [], []
     shots.extend(hook_shots)
+    shots.extend(q_shots)
     for lid, text, style in LINES:
         if lid in assigned:
             lines.append({"id": lid, "shot": assigned[lid], "at": 0.0, "text": text, "style": style})
@@ -232,7 +310,7 @@ def build():
         "ambience": [{"sound": "room_tone", "gain": -30, "duck": 0.5}],
         "music": MUSIC,
         "sfx": SFX,
-        "actors": gallery_actors({"shot": "v_l02a"}),
+        "actors": gallery_actors({"shot": "q_walk"}) + q_actors,
         "gags": gags,
         "lines": lines, "shots": shots,
     }
