@@ -172,3 +172,14 @@ of grand I am looking for." What made it grand, and how to get it again:
   a gag named like its bay shadows the bay's anchor (camera offsets double); places must sit kilometres apart when
   one of them is huge (the hall bled into the lab).
 
+
+## 11. Lessons from the Mona Lisa hook (approved 2026-11-29)
+
+- **A toon facing a wall shows only its profile.** A person working at a picture, a door or a machine on a wall: stand
+  them beside it, turned three-quarters to the room, working across it with the near hand; the camera in the room
+  then gets the face and the object together. Inside-the-object POVs fail: the big head fills the lens.
+- **A grand establishing move:** crane from high in the room's light (shafts, dust) down to the subject at work, the
+  place full of life on the way; then cut to the close-up for the payoff.
+- **Glass reads through motion, not transparency:** a bright sheen sweeping across the pane on the contact word
+  (a seat, a tap), a faint fresnel edge, a pane slightly smaller than its frame so the wood shows.
+- **Hold the payoff:** when the contact lands on the last word, add `hold` (~0.5 s) so the reaction (turn, wink) plays.

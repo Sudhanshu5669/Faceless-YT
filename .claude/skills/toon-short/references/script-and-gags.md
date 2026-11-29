@@ -95,7 +95,9 @@ Five more of the channel's Shorts (656k-3.8M views; casino hacker viewed at 10 f
    and `ding`.
 3. **Make every metaphor literal.** "Losing the race" = rowing a cardboard box past speedboats.
 4. **Faces do the acting.** Swap expressions every 0.4–1.5 s (smug → star_eyes → shocked).
-5. **One idea per shot**, ~1.8 s per shot.
+5. **Cut on a change in the action, information or point of view.** A single setup can run
+   through multiple lines as the joke develops. Use a reframe, a cutaway or a foreground wipe
+   when it reveals something the audience could not see before.
 6. **The camera always moves** (references/cinematics.md).
 7. **Reuse sets only for callbacks**; each beat gets its own place.
 8. **Escalate.** Each beat is bigger than the last; end lists on the biggest.
@@ -105,7 +107,7 @@ Five more of the channel's Shorts (656k-3.8M views; casino hacker viewed at 10 f
 
 ## Ideation: the gag for each line (before any JSON)
 
-For every line, write 3–5 candidate sight gags, then pick the funniest one with a clear action and
+For every sequence, write 3–5 candidate sight gags, then pick the funniest one with a clear action and
 payoff. A good gag is:
 - **Literal and physical:** the metaphor happens to objects ("needs energy" → he hauls a nuclear
   plant on a rope; "buys the company" → a cash cannon buries the founder).

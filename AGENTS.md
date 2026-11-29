@@ -25,9 +25,14 @@ Read `docs/ARCHITECTURE.md` before changing structure. The director's vocabulary
   impact tiers + camera shake, timing, stagger) and `godot/scripts/timeline/motion.gd`, the helpers every
   gag uses. Distilled from the installed skills `disney-animation-rule-skill`, `game-feel`, `animation-principles`
 
-**Making a video in the house style?** Follow the `toon-short` skill
-(`.claude/skills/toon-short/SKILL.md`): workflow, rules and checklists, with references for
-cinematics, realism, assets (how to ask before downloading), motion, script and gags, vocabulary.
+**Making a video in the house style?** Follow the `toon-short` skill: workflow, rules and checklists, with
+references for cinematics, realism, assets (how to ask before downloading), motion, script and gags, vocabulary.
+It exists in two identical copies, one per agent: `.claude/skills/toon-short/` (Claude Code) and
+`.agents/skills/toon-short/` (Codex, Google Antigravity: the open Agent Skills location). Edit either, then run
+`python pipeline/sync_skills.py`; the tests fail while the copies differ.
+
+**Working on an episode someone else started?** Read `episodes/<id>/HANDOFF.md` first: it holds the vision, the
+user's verdicts, what is built and the exact next steps.
 
 ## The user's standing rules (for every model: Claude, Codex, anyone)
 
@@ -96,6 +101,11 @@ These come from the user's own feedback; they override defaults. The `toon-short
     contact with a prop or the scenery (it cannot see them), clips over 10 s, looping idles and walks along a
     `route` (keep the library clips). Look at the result on the toon; if it does not read, say so and fall back.
     How: docs/ACTOR_SPEC.md "Generated motions".
+13. **Feels like a film, not a gag reel** (user, 2026-11-29, briefing the Mona Lisa Short). The viewer should feel they
+    are watching it happen: every place alive (people walking their own routes, guards, cabs, pigeons, dust in the
+    light), small true details of the real place, film coverage (an establishing wide, then in; cut on action;
+    continuity), and gags only where the true story is funny, played straight inside the scene. Model: the afterhour
+    casino breakdown and the approved Mona Lisa hook. How: the `toon-short` skill, standing rule 13.
 
 ## Commands
 

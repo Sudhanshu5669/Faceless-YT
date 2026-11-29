@@ -39,7 +39,7 @@ licences, anything with no stated licence.
 ## 4. Ask the user (one batched request)
 
 Collect every missing asset for the episode (or the next few shots) and ask once. Use
-AskUserQuestion (or a clear message) with a table:
+your ask-the-user tool (Claude Code: AskUserQuestion; Codex or Antigravity: a clear message) with a table:
 
 | # | Asset | For (shot / beat) | Source (URL) | Author | Licence | Size | Format |
 |---|---|---|---|---|---|---|---|
@@ -51,8 +51,11 @@ explicit yes per item; approval for one asset isn't approval for others.
 ## 5. Download and register (after the yes)
 
 1. **The download goes into `incoming/`.** Direct links: download with the user's approval. Sites
-   that need a login or a click (Fab, itch.io): open the page in the user's Chrome
-   (claude-in-chrome), trigger the download, and the user saves it into `incoming/`.
+   that need a login or a click (Fab, itch.io, Poly Pizza, incompetech): open the page with a browser tool (Claude in
+   Chrome, Antigravity's browser agent; with none, send the user the link), **you click Download, the user clicks
+   Save** (the user's split, 2026-11-29). Files often land in the root of `incoming/`: look there and move them into
+   their own folder with a LICENSE.txt. Check the model's style on the page before downloading (a blocky "Cube World"
+   horse clashes with realistic sets; pick the smooth one).
 2. **Name it** `<source>_<what>_<author>.zip` (wrap a bare `.glb` in a zip with its licence).
 3. **Keep the licence:** add a `LICENSE.txt` to the zip if it has none (title, author, listing URL,
    licence, credit line).

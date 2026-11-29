@@ -116,3 +116,19 @@ Gag bays placed tens of kilometres out (z 40 000 to 220 000) lose float precisio
 layered decal (poster on board, label on card, cover on comic) at least 2 cm proud at 40 km and 6 cm at 200 km, or drop
 the backing (back-face-culled quads back to back never fight). Check flicker by sampling a clip at 6 fps, not from
 three storyboard stills.
+
+## Period places from photographs (Mona Lisa, 2026-11-29)
+
+- **Find a photograph or a painting of the real room** (Wikimedia Commons, public domain) and build to it: the 1911
+  police photo of the empty wall gave the pegs, the dado, the brass post; an 1875 painting gave the gilded cove, the
+  skylight and the benches. Keep them as `ref_*` files next to the assets.
+- **A salon hang is frame to frame up to the cornice.** Place the hero pictures by hand, then fill the rest
+  deterministically (a seeded rng, mirrored repeats) so no wall reads empty.
+- **Buildings need depth.** A façade slab with openings looks like a cardboard cut-out (sky through the arches). Give
+  the wing its real depth, vaulted passages with side walls, and something lit beyond (a courtyard, a far wing).
+- **Pale cleaned limestone** (the Louvre, Haussmann Paris): a smooth plaster albedo tinted cream with the normal map of
+  an ashlar texture for the joints. Weathered sandstone albedo reads dark and dirty.
+- **Window glass in daylight** with low roughness mirrors the sky and reads as holes: roughness ~0.55, low specular,
+  visible mullions.
+- **Period dress** is in the toon vocabulary: hats (`flatcap bowler boater kepi bicorne widehat beret tophat`) and
+  outfits (`smock uniform longdress`), docs/TOON_SPEC.md.

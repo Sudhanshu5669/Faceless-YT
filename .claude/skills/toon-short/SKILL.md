@@ -43,8 +43,8 @@ to make; the docs tell you how to write it.
    self-review every shot and present them together. Never batch-render for a first look.
 2. **9:16 framing:** nothing important is cut off. Stack things vertically, never spread them
    left/right. `tf framing <ep>` must report nothing before a shot is shown.
-3. **Action, not apparition:** each line is a mini scene in which someone *does* something to an
-   object in a recognisable place, and the camera lands on the result. Nothing pops in uncaused.
+3. **Action, not apparition:** someone does something to an object in a recognisable place and the
+   camera lands on the result. Related lines can share the setup, shot, transition and payoff.
 4. **Real references, faithfully:** real logos, caricatures of real people, recreations of real
    tweets and headlines with real numbers, and real video clips on a device in the scene (user, 2026-11-29:
    `tf clip` + `library:clip_screen`, never cut to change the meaning, credited). Facts and quotes must be accurate
@@ -68,14 +68,34 @@ to make; the docs tell you how to write it.
 12. **Kimodo first for character animation** (user, 2026-11-26): if Kimodo can make the motion, generate it there
     before posing by code, downloading or reusing a clip. What counts as feasible: AGENTS.md rule 12; how:
     docs/ACTOR_SPEC.md "Generated motions".
+13. **It should feel like watching a film, not a gag reel** (user, 2026-11-29, briefing the Mona Lisa Short: "make it
+    look as if we are really watching a movie with the small details given attention to as well like people walking
+    around... not just gags all over the place in every short. kinda like the casino video we had analysed"). The
+    viewer should feel they are watching the story happen in front of them:
+    - **Every place is alive** even when nobody in the story is moving: people walking their own routes in
+      foreground, midground and background, a guard pacing, a copyist painting, horse cabs rolling past, pigeons,
+      dust in the light, a barge on the river, a flag in the wind. Life fills the frame between the beats.
+    - **Small, true details** sell the place: the four iron pegs, the brass post in the 1911 photograph, the plaque on
+      the gate, the bookstalls on the quay, wear on the floor. Research the real place (references/realism.md).
+    - **Cover it like a film:** an establishing wide (often a crane down through the place), then go in. Use eyelines,
+      cut on action, keep continuity of light, props and people across cuts, and let the camera discover the action.
+    - **Gags only where the true story is funny** (the plumber who holds the door, the left thumb, Napoleon). Play them
+      straight, inside the scene, with a reaction. Everything else is observed action, not pop-ins or emoji.
+    - **Every beat still has its payoff on its word** (rule 3); the payoff happens to the world, not on top of it.
+    Model: the afterhour casino video (`docs/research/afterhour_casino_breakdown_2026-11-29.md`) and the approved
+    Mona Lisa hook (`episodes/mona_lisa`: a crane through the Salon Carré's light shafts, then the glass close-up).
+14. **Scripts written to go viral.** When the user asks for a script (or a script from another tool is weak), write it
+    with references/script-and-gags.md: line one is the paradox with its reason in about 4 s, then a chain of "but /
+    so", one picture per sentence, the worst complication late, the last line snapping back to the first. Every fact
+    is sourced, and the length suits the story (the user accepts up to ~100 s when it makes a good Short).
 
 ## The workflow
 
 1. **Pitch** three angles (hook, title, escalation, ending); the user picks one.
 2. **Script** with the formula in references/script-and-gags.md. Check every fact and number and
    keep the sources. The user approves the script.
-3. **Beat sheet** (`episodes/<id>/beats.md`): per line, the gag, the place, what lands on which
-   word, faces, camera and sound. Every row needs a word-anchored action or a face swap.
+3. **Beat sheet** (`episodes/<id>/beats.md`): group the lines that belong to one action. For each
+   setup, record the place, the word-anchored actions and reactions, and what motivates each cut.
 4. **Places, cast and assets.** List every place, character and hero prop the beats need. Run
    `python pipeline/tf.py props <words>` and `tf library`. For anything missing, prepare an asset
    request (references/assets.md) and ask the user **once, batched**, before building.
@@ -107,11 +127,13 @@ to make; the docs tell you how to write it.
 - [ ] `tf framing` is clean and `tf test` passes.
 - [ ] Compared side by side with an approved shot of the same episode: no less depth, contrast or motion.
 - [ ] Grand (rule 11): scale you can feel, visible light, backlit subjects, a payoff that fills the frame.
+- [ ] Alive (rule 13): people with their own business in every layer, ambient motion (cabs, birds, dust, flags),
+      true small details of the place; it reads as a scene being filmed, not a gag pasted on a set.
 
 ## Episode checklist
 
-- [ ] The hook lands in the first 2 s; the hook is several shots, not one static wide.
-- [ ] Mean shot ≈ 1.5–2.2 s; no static shot over 4 s; at most one or two slower breathers a minute.
+- [ ] The hook lands in the first 2 s. A new action, reveal or reaction keeps the frame alive.
+- [ ] Related lines share coverage when the action keeps developing. Longer takes and transitions earn their time by revealing something or changing the viewer's point of view.
 - [ ] Counters land on the spoken number, then `ding`.
 - [ ] Faces swap every ~0.4–1.5 s in character beats and match the line's emotion.
 - [ ] The ending loops to the opening set (transformed) or lands a clear final image.
