@@ -92,6 +92,17 @@ class ResolveTest(unittest.TestCase):
         self.assertEqual(len(pops), 1)
         self.assertAlmostEqual(pops[0]["t"], 1.0, places=3)
 
+    def test_whip_in_gets_a_whoosh_at_the_cut(self):
+        ep = self._episode()
+        ep["shots"][1]["whip_in"] = "in"
+        res = self._resolve(ep)
+        whooshes = [s for s in res["sfx"] if s["sound"] == "whoosh"]
+        self.assertEqual(len(whooshes), 1)
+        self.assertAlmostEqual(whooshes[0]["t"], res["shots"][0]["duration"] - episode_audio.WHIP_TIME * 0.3, places=3)
+        ep["shots"][0]["whip_out"] = "left"                     # a whip out already carries the whoosh
+        res = self._resolve(ep)
+        self.assertEqual(len([s for s in res["sfx"] if s["sound"] == "whoosh"]), 1)
+
     def test_errors_are_loud(self):
         ep = self._episode()
         ep["lines"][0]["shot"] = "nope"

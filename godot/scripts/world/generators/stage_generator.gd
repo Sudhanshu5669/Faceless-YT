@@ -22,8 +22,9 @@ const PEDESTALS := ["neon", "drums", "cash", "crates", "plain"]
 const BAY_KEYS := ["id", "floor", "floor_colors", "wall", "wall_color", "neon", "neon_colors", "size",
 	"pedestal", "sides", "light", "mood", "note"]
 ## Lighting moods: "flat" (even, the original) or "dramatic" (a pool of key light on the subject,
-## a coloured rim light from behind, weak fill: the subject is the brightest thing in frame).
-const MOODS := ["flat", "dramatic"]
+## a coloured rim light from behind, weak fill: the subject is the brightest thing in frame) or "bright"
+## (the house look since 2026-11-29: high key, saturated, soft key + warm fill + even wall washes, a gentle rim).
+const MOODS := ["flat", "dramatic", "bright"]
 const PEDESTAL_KEYS := ["style", "height", "radius", "color"]
 const SPACING := 60.0
 const WALL_H := 6.0

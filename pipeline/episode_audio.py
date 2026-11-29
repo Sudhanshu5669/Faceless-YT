@@ -557,9 +557,14 @@ def _finish_resolve(ep: dict, lines: list, forced: dict, verbose: bool, ep_dir: 
             g["params"] = deep(g["params"], f"{w}.params")
     # 4. Sound placements on the edit timeline.
     # Every whip pan out of a shot gets a whoosh (edit time, centred on the swing).
+    # A whip into a shot whose previous shot has no whip out gets one at the cut.
+    prev = None
     for s, rs in zip(ep["shots"], shots):
         if s.get("whip_out"):
             reveal_sfx.append({"sound": "whoosh", "at": round(rs["edit"] + rs["duration"] - WHIP_TIME * 0.9, 3), "gain": -8.0})
+        elif s.get("whip_in") and not (prev or {}).get("whip_out"):
+            reveal_sfx.append({"sound": "whoosh", "at": round(max(0.0, rs["edit"] - WHIP_TIME * 0.3), 3), "gain": -8.0})
+        prev = s
     sfx = []
     for i, s in enumerate(list(ep.get("sfx", [])) + reveal_sfx):
         t0 = ref(s["at"], "edit", f"sfx[{i}]")

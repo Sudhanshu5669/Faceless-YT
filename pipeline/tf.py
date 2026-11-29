@@ -709,6 +709,56 @@ def cmd_preview_set(cfg: dict, args) -> int:
     return 0
 
 
+def cmd_clip(cfg: dict, args) -> int:
+    """Cut a real clip into an episode: frames for library:clip_screen + its audio for an sfx.
+    episodes/<id>/clips/<name>/00001.jpg..., clip.json (fps, frames, size, source); episodes/<id>/audio/clip_<name>.wav."""
+    ep_dir = episode_path(args.episode).parent
+    src = Path(args.source)
+    if not src.exists():
+        print(f"ERROR: no such video: {src}", file=sys.stderr)
+        return 2
+    if not args.name.replace("_", "").isalnum():
+        print("ERROR: clip name: letters, digits and _ only", file=sys.stderr)
+        return 2
+    if args.to <= args.start:
+        print("ERROR: --to must be after --from", file=sys.stderr)
+        return 2
+    out = ep_dir / "clips" / args.name
+    out.mkdir(parents=True, exist_ok=True)
+    for f in out.glob("*.jpg"):
+        f.unlink()
+    dur = args.to - args.start
+    ff = cfg["ffmpeg"]
+    subprocess.run([ff, "-y", "-loglevel", "error", "-ss", f"{args.start:.3f}", "-t", f"{dur:.3f}", "-i", str(src),
+                    "-vf", f"fps={args.fps},scale={args.width}:-2", "-q:v", "3", str(out / "%05d.jpg")], check=True)
+    frames = sorted(out.glob("*.jpg"))
+    if not frames:
+        print("ERROR: ffmpeg produced no frames (check --from/--to)", file=sys.stderr)
+        return 1
+    probe = subprocess.run([ff, "-hide_banner", "-i", str(frames[0])], capture_output=True, text=True).stderr
+    import re as _re
+    m = _re.search(r", (\d+)x(\d+)", probe)
+    w, h = (int(m.group(1)), int(m.group(2))) if m else (args.width, args.width * 9 // 16)
+    audio = None
+    if not args.no_audio:
+        (ep_dir / "audio").mkdir(exist_ok=True)
+        audio = ep_dir / "audio" / f"clip_{args.name}.wav"
+        r = subprocess.run([ff, "-y", "-loglevel", "error", "-ss", f"{args.start:.3f}", "-t", f"{dur:.3f}", "-i", str(src),
+                            "-vn", "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le", str(audio)])
+        if r.returncode != 0 or not audio.exists():
+            audio = None
+    meta = {"fps": args.fps, "frames": len(frames), "size": [w, h], "source": args.credit or src.name,
+            "from": args.start, "to": args.to}
+    (out / "clip.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    rel = out.relative_to(ROOT).as_posix()
+    print(f"[TownForge] clip {args.name}: {len(frames)} frames {w}x{h} at {args.fps} fps -> {rel}")
+    print(f'  gag:   {{"script": "library:clip_screen", "params": {{"clip": "{rel}", "start": <time>, "device": "tablet"}}}}')
+    if audio:
+        print(f'  sound: {{"file": "audio/{audio.name}", "at": <same time>}} in "sfx"')
+    print("  Record where it came from in the episode's SOURCES.md (AGENTS.md rule 4).")
+    return 0
+
+
 def cmd_explore(cfg: dict, args) -> int:
     cmd = [cfg["godot_gui"], "--path", str(GODOT_PROJECT), "--", "--spec", args.spec, *_overrides(args)]
     subprocess.Popen(cmd)
@@ -768,6 +818,16 @@ def main(argv: list[str] | None = None) -> int:
     sb.add_argument("episode", help="episodes/<id>/episode.json or <id>")
     sb.add_argument("--shots", help="only these shots (comma-separated)")
     sb.add_argument("--scale", type=float, help="still size as a fraction of the episode resolution (default 1/3)")
+    cl = sub.add_parser("clip", help="cut a real video clip into an episode (frames for library:clip_screen + audio)")
+    cl.add_argument("episode", help="episodes/<id>/episode.json or <id>")
+    cl.add_argument("name", help="clip name (letters, digits, _)")
+    cl.add_argument("source", help="the source video file")
+    cl.add_argument("--from", dest="start", type=float, required=True, help="start in the source (seconds)")
+    cl.add_argument("--to", type=float, required=True, help="end in the source (seconds)")
+    cl.add_argument("--fps", type=int, default=30)
+    cl.add_argument("--width", type=int, default=720, help="frame width in pixels")
+    cl.add_argument("--credit", help="source / credit line stored in clip.json")
+    cl.add_argument("--no-audio", action="store_true")
     sub.add_parser("library", help="list looks, shot templates and views")
     lk = sub.add_parser("look", help="manage looks")
     lk_sub = lk.add_subparsers(dest="look_command", required=True)
@@ -790,7 +850,7 @@ def main(argv: list[str] | None = None) -> int:
     handlers = {"test": cmd_test, "validate": cmd_validate, "library": cmd_library,
                 "preview-set": cmd_preview_set, "explore": cmd_explore,
                 "render": cmd_render, "storyboard": cmd_storyboard, "voice": cmd_voice, "review": cmd_review,
-                "framing": cmd_framing, "shot": cmd_shot, "props": cmd_props}
+                "framing": cmd_framing, "shot": cmd_shot, "props": cmd_props, "clip": cmd_clip}
     return handlers[args.command](cfg, args)
 
 

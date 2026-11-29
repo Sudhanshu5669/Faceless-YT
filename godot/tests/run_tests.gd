@@ -82,6 +82,8 @@ func _run_all() -> void:
 	_run("episode validation catches bad shots and moves", _t_episode_validation)
 	_run("episode timeline: frames, cuts and scene_t jumps", _t_episode_timeline)
 	_run("camera moves start at 'from' and end at 'to'", _t_camera_move)
+	_run("transitions: dissolve, flash and push-through", _t_transitions)
+	_run("hud overlay, display and emote gags", _t_hud_display_emote)
 	_run("sample episodes in episodes/ validate", _t_sample_episodes)
 	_run("supermarket: deterministic, anchors, shelves occlude, switchable toys", _t_supermarket)
 	_run("supermarket kit: segments tile the aisles, toys on real boards, primitive fallback", _t_supermarket_kit)
@@ -828,6 +830,114 @@ func _t_episode_timeline() -> Array:
 	var last := Episode.frame_time(tl[0], 59, 30)
 	if absf(float(last["p"]) - 1.0) > 0.0001 or absf(float(last["t"]) - 59.0 / 30.0) > 0.0001:
 		e.append("last frame of a shot should have progress 1 at its own time")
+	return e
+
+
+func _t_transitions() -> Array:
+	var e := []
+	var L := _actor_layout()
+	var cam := {"at": {"anchor": "town_center", "offset": [0, 2, 10]}, "look_at": "town_center", "lens_mm": 35}
+	var ok := _episode([{"name": "a", "duration": 2, "camera": cam, "whip_out": "in", "flash_in": 0.2},
+		{"name": "b", "duration": 2, "camera": cam, "dissolve_in": 0.4, "whip_out": "out"},
+		{"name": "c", "duration": 2, "camera": cam, "whip_in": "in"}])
+	if not Episode.validate(ok).is_empty():
+		e.append("valid transitions rejected: %s" % [Episode.validate(ok)])
+	for bad in [
+			[{"name": "a", "duration": 2, "camera": cam, "dissolve_in": 0.4}],
+			[{"name": "a", "duration": 2, "camera": cam}, {"name": "b", "duration": 2, "camera": cam, "dissolve_in": 3.0}],
+			[{"name": "a", "duration": 2, "camera": cam}, {"name": "b", "duration": 2, "camera": cam, "dissolve_in": 0.3, "whip_in": "left"}],
+			[{"name": "a", "duration": 2, "camera": cam, "flash_in": "white"}],
+			[{"name": "a", "duration": 2, "camera": cam, "whip_in": "sideways"}]]:
+		if Episode.validate(_episode(bad)).is_empty():
+			e.append("not reported: %s" % [bad])
+	var tl := Episode.timeline(ok, 30)
+	var d0 := Episode.transition_at(tl[1], 0.0)
+	var d1 := Episode.transition_at(tl[1], 0.1)   # 0.2 s in: halfway through the 0.4 s dissolve
+	var d2 := Episode.transition_at(tl[1], 0.5)
+	if absf(float(d0["mix"]) - 1.0) > 0.001 or int(d0["mode"]) != 0 or absf(float(d1["mix"]) - 0.5) > 0.01 or float(d2["mix"]) != 0.0:
+		e.append("dissolve should fade the previous frame 1 -> 0 over dissolve_in: %s %s %s" % [d0, d1, d2])
+	if float(d1["zoom"]) <= 1.0:
+		e.append("the held frame should keep pushing in during a dissolve")
+	var f0 := Episode.transition_at(tl[0], 0.0)
+	if int(f0["mode"]) != 1 or absf(float(f0["mix"]) - 1.0) > 0.001 or float(Episode.transition_at(tl[0], 0.2)["mix"]) != 0.0:
+		e.append("flash_in should start white and be gone after its time")
+	var base := Shot.resolve(cam, L)
+	var end_a := Episode.camera_at(tl[0], 1.0, L, {})
+	var fwd: Vector3 = -(base["transform"] as Transform3D).basis.z.normalized()
+	var moved: Vector3 = (end_a["transform"] as Transform3D).origin - (base["transform"] as Transform3D).origin
+	if moved.dot(fwd) < 0.5 or float(end_a["fov"]) >= float(base["fov"]):
+		e.append("whip_out 'in' should rush forward and narrow the lens (moved %.2f m, fov %.1f)" % [moved.dot(fwd), end_a["fov"]])
+	var start_c := Episode.camera_at(tl[2], 0.0, L, {})
+	if float(start_c["fov"]) <= float(base["fov"]) * 1.5 or not (start_c["transform"] as Transform3D).is_equal_approx(base["transform"]):
+		e.append("whip_in 'in' should land on a crash zoom without moving the camera")
+	var mid_c := Episode.camera_at(tl[2], 0.5, L, {})
+	if absf(float(mid_c["fov"]) - float(base["fov"])) > 0.001:
+		e.append("a push-through must be over after WHIP_TIME")
+	var end_b := Episode.camera_at(tl[1], 1.0, L, {})
+	if float(end_b["fov"]) <= float(base["fov"]) or not (end_b["transform"] as Transform3D).is_equal_approx(base["transform"]):
+		e.append("whip_out 'out' should widen in place")
+	if absf(Episode.transition_in_time(tl[1]) - 0.4) > 0.001 or absf(Episode.transition_in_time(tl[2]) - Episode.WHIP_TIME) > 0.001:
+		e.append("transition_in_time should cover the dissolve / whip")
+	return e
+
+
+func _gag_script(name: String) -> GDScript:
+	var gs := GDScript.new()
+	gs.source_code = FileAccess.get_file_as_string(Paths.repo_path("library/gags/%s.gd" % name))
+	return gs if gs.reload() == OK else null
+
+
+func _t_hud_display_emote() -> Array:
+	var e := []
+	if Episode.hud_clock("06/14/2014 21:37:14", 2.7) != "06/14/2014 21:37:16":
+		e.append("hud clock should tick whole seconds: %s" % Episode.hud_clock("06/14/2014 21:37:14", 2.7))
+	if Episode.hud_clock("23:59:59", 1.0) != "00:00:00":
+		e.append("hud clock should wrap at midnight")
+	var cam := {"at": "town_center", "look_at": "int_0_0"}
+	if not Episode.validate(_episode([{"name": "a", "duration": 2, "camera": cam, "hud": {"style": "cctv", "camera": "CAM 07", "clock": "06/14/2014 21:37:14"}}])).is_empty():
+		e.append("a valid cctv hud was rejected")
+	for bad in [{"style": "vhs"}, {"style": "cctv", "clock": "9pm"}, "cctv"]:
+		if Episode.validate(_episode([{"name": "a", "duration": 2, "camera": cam, "hud": bad}])).is_empty():
+			e.append("bad hud not reported: %s" % [bad])
+	var disp := _gag_script("display")
+	var emote := _gag_script("emote")
+	if disp == null or emote == null:
+		return e + ["library display / emote gags do not compile"]
+	var v0: Dictionary = disp.value_at({"from": 0, "to": 24, "land": 2.0}, 1.0, 0.0)
+	var v1: Dictionary = disp.value_at({"from": 0, "to": 24, "land": 2.0}, 2.0, 0.0)
+	if bool(v0["landed"]) or float(v0["v"]) <= 12.0 or float(v0["v"]) >= 24.0 or not bool(v1["landed"]) or float(v1["v"]) != 24.0:
+		e.append("display counter should ease out and land exactly on time: %s %s" % [v0, v1])
+	var d = disp.new()
+	if not d.validate({"params": {"kind": "led_board", "count": {"from": 0, "to": 5, "land": 1.0}}}).is_empty():
+		e.append("a valid led_board was rejected")
+	for bad in [{"kind": "hologram"}, {"kind": "calendar"}, {"kind": "calendar", "pages": ["2006", "2007"]},
+			{"kind": "tv_chart", "points": [0.5]}, {"kind": "led_board"}, {"kind": "phone", "count": {"to": 3}, "wobble": 1}]:
+		if d.validate({"params": bad}).is_empty():
+			e.append("display: bad params not reported: %s" % [bad])
+	for kind in ["led_board", "calendar", "phone", "stopwatch", "tv_chart", "scale"]:
+		var g := {"id": "d", "t": 0.0, "params": {"kind": kind, "count": {"from": 0, "to": 10, "land": 1.0},
+			"pages": ["2006", "2009"], "flips": {"from": 0.2, "land": 1.0}, "points": [0.1, 0.5, 0.9],
+			"draw": {"from": 0.0, "until": 1.0}, "turn": {"t": 1.2, "points": [0.9, 0.5, 0.1]}}}
+		var inst = disp.new()
+		var n: Node3D = inst.build(g)
+		var holder := Node3D.new()
+		holder.add_child(n)
+		for t in [0.0, 0.6, 1.1, 2.0]:
+			var out: Dictionary = inst.pose(holder, g, t, {"age": t})
+			if not out.has("top"):
+				e.append("display %s: no 'top' anchor" % kind)
+				break
+		holder.free()
+	var em = emote.new()
+	if em.validate({"params": {"kind": "smile"}}).is_empty():
+		e.append("emote: unknown kind not reported")
+	for kind in ["question", "exclaim", "notes", "sweat", "shake", "sparkle", "anger"]:
+		var inst2 = emote.new()
+		var g2 := {"id": "x", "params": {"kind": kind}}
+		var holder2 := Node3D.new()
+		holder2.add_child(inst2.build(g2))
+		inst2.pose(holder2, g2, 0.5, {"age": 0.5})
+		holder2.free()
 	return e
 
 

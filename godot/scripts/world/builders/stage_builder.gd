@@ -185,6 +185,9 @@ static func _lights(n: Node3D, b: Dictionary, w: float, d: float) -> void:
 	if String(b.get("mood", "flat")) == "dramatic":
 		_lights_dramatic(n, b, w, d)
 		return
+	if String(b.get("mood", "flat")) == "bright":
+		_lights_bright(n, b, w, d)
+		return
 	var key := SpotLight3D.new()
 	key.name = "key"
 	key.light_color = Color(String(b["light"]))
@@ -209,6 +212,49 @@ static func _lights(n: Node3D, b: Dictionary, w: float, d: float) -> void:
 	fill.omni_range = maxf(w, d) * 1.4
 	fill.position = Vector3(0, 3.0, d * 0.6)
 	n.add_child(fill)
+
+
+## "bright" (the reference channel's look): everything readable at phone size. A broad soft key from the front,
+## a warm fill from the other side, the back wall washed evenly in the bay's own colours (so the set reads as one
+## saturated hue), and a gentle rim so heads still separate. No dark corners; the subject is still the brightest.
+static func _lights_bright(n: Node3D, b: Dictionary, w: float, d: float) -> void:
+	var nc: Array = b["neon_colors"]
+	var key := SpotLight3D.new()
+	key.name = "key"
+	key.light_color = Color(String(b["light"]))
+	key.light_energy = 5.5
+	key.spot_range = 26.0
+	key.spot_angle = 55.0
+	key.spot_angle_attenuation = 0.7
+	key.spot_attenuation = 0.5
+	key.shadow_enabled = true
+	key.shadow_blur = 2.5
+	key.position = Vector3(-w * 0.18, 7.5, d * 0.65)
+	n.add_child(key)
+	key.look_at_from_position(key.position, Vector3(0, 0.9, 0.0), Vector3.UP)
+	var fill := OmniLight3D.new()
+	fill.name = "fill"
+	fill.light_color = Color("ffe6c8")
+	fill.light_energy = 1.5
+	fill.omni_range = maxf(w, d) * 1.3
+	fill.position = Vector3(w * 0.3, 3.5, d * 0.55)
+	n.add_child(fill)
+	var rim := SpotLight3D.new()
+	rim.name = "rim"
+	rim.light_color = Color(String(nc[0])).lerp(Color.WHITE, 0.4)
+	rim.light_energy = 3.0
+	rim.spot_range = 16.0
+	rim.spot_angle = 40.0
+	rim.position = Vector3(0.0, 4.8, -d * 0.45)
+	n.add_child(rim)
+	rim.look_at_from_position(rim.position, Vector3(0, 1.1, 0.6), Vector3.UP)
+	for s in [-1.0, 0.0, 1.0]:
+		var o := OmniLight3D.new()
+		o.light_color = Color(String(nc[0 if s < 0 else min(1, nc.size() - 1)])).lerp(Color.WHITE, 0.2)
+		o.light_energy = 1.3
+		o.omni_range = maxf(w, d) * 0.8
+		o.position = Vector3(s * w * 0.36, 3.6, -d * 0.5 + 1.6)
+		n.add_child(o)
 
 
 ## "dramatic": a tight pool of warm key light on the subject (front, high), a coloured rim light

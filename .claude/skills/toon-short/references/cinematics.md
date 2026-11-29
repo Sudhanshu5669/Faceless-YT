@@ -83,14 +83,17 @@ Atmosphere (fog, haze, dust) separates the layers: see references/realism.md.
   streetlamp, a window, the lit mouth of a pipe, a phone screen).
 - **Rim / back light:** a second source behind the subject draws an edge that separates it from the
   dark background. Coloured rims (cool behind, warm key) are the cheapest way to look cinematic.
-- **Faint fill** so blacks keep detail; never flat ambient.
-- **Subject brightest**, surroundings darker. If a backdrop competes with the face, darken it.
+- **Bright and colourful is the default** (user, 2026-11-29, after the reference breakdown: its frames average a
+  luma of ~100/255 with almost no dark frames; ours averaged ~62 with ~41 % dark). A warm fill so nothing goes
+  murky, the place washed in one saturated hue, the subject still the brightest thing with a gentle rim.
+- **Darkness is a story beat, not a style:** drop to a single pool of light, a sunset, then night only at the turn
+  ("but here's the scary part", the fall); the light follows the story's curve.
 - **Contrast of colour temperature:** sodium orange vs LED white, warm interior vs blue night, cyan
   dawn vs warm floods. Two or three colours a shot, not a rainbow.
 - **Expose for the face.** Toon heads are white and clip first: keep lights within 1 m of a face
   under ~0.4 energy and check it reads grey with shading.
-- Use the `toon_drama` look (low ambient, SSAO, bloom, vignette) or a night/dusk look as the base,
-  and stage bays with `"mood": "dramatic"`.
+- Use the `toon_bright` look as the base and stage bays with `"mood": "bright"`; `toon_drama` / night looks and
+  `"mood": "dramatic"` for the turn. Measure: sample frames should average a luma near 100 (ffmpeg `signalstats`).
 
 ## 6. Coverage: cutting a beat into shots
 
@@ -163,8 +166,8 @@ of grand I am looking for." What made it grand, and how to get it again:
   scene and tell the story.
 - **Payoffs that fill the frame.** A portal that swirls, arcs that strike, a fireball with sparks and debris, a
   wall of cards that rains down, a crowd that erupts; camera shake and a held beat after the hit.
-- **Contrast is part of grand.** Dark surroundings, a vignette, colour: one dominant hue per place (Doom green,
-  warm tungsten, cold moonlight) against its opposite.
+- **Contrast is part of grand.** Colour contrast first: one dominant saturated hue per place (Doom green, warm
+  tungsten, cold moonlight) against its opposite, a light vignette. Dark surroundings only where the story turns.
 - **Gotchas met on the way:** `smoothstep(a, b, x)` needs a < b; `pow(x, y)` with x < 0 is NaN (a white square);
   a gag named like its bay shadows the bay's anchor (camera offsets double); places must sit kilometres apart when
   one of them is huge (the hall bled into the lab).

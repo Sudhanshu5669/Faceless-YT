@@ -36,3 +36,23 @@ iris_radius={
 "type": "float",
 "value": 9.0
 }
+transition_mix={
+"type": "float",
+"value": 0.0
+}
+transition_mode={
+"type": "float",
+"value": 0.0
+}
+transition_zoom={
+"type": "float",
+"value": 1.0
+}
+cctv={
+"type": "float",
+"value": 0.0
+}
+transition_tex={
+"type": "sampler2D",
+"value": ""
+}

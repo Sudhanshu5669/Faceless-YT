@@ -12,7 +12,7 @@ objects (AGENTS.md rule 1).
 **The house style in one breath.** Narrated fast and in second person or as a true story. Toon
 characters (sphere heads, drawn faces that swap to act) **do physical things to real objects in
 real-looking places**. Every noun appears on its word and every number is a counter that lands on
-the spoken number. The camera never stops moving; light is dramatic and motivated; the end loops
+the spoken number. The camera never stops moving; light is bright, colourful and motivated; the end loops
 back to the opening. Quality bar: the channel @afterhourtheories, pushed further toward realism.
 
 **Toon actors, realistic world.** The people are stylised; everything around them (the tunnel, the
@@ -46,15 +46,17 @@ to make; the docs tell you how to write it.
 3. **Action, not apparition:** each line is a mini scene in which someone *does* something to an
    object in a recognisable place, and the camera lands on the result. Nothing pops in uncaused.
 4. **Real references, faithfully:** real logos, caricatures of real people, recreations of real
-   tweets and headlines with real numbers. Facts and quotes must be accurate and sourced; never
-   invent a quote or a post.
+   tweets and headlines with real numbers, and real video clips on a device in the scene (user, 2026-11-29:
+   `tf clip` + `library:clip_screen`, never cut to change the meaning, credited). Facts and quotes must be accurate
+   and sourced; never invent a quote or a post.
 5. **Every beat in its own place:** build and dress the place the story names. Reuse a set only for
    a deliberate callback.
 6. **No labelled cubes:** show the real object (a film reel, a recharge card, the company's real
    sign). Text only where text exists in reality.
 7. **Reuse before you build, and ask before you download:** search the catalog first; propose free
    packs (with name, source, size and licence) and wait for a yes. See references/assets.md.
-8. **India-first sets** (no plain blue grid or tile), dramatic light, soft continuous motion, held
+8. **India-first sets** (no plain blue grid or tile), bright and colourful light (user, 2026-11-29: the `toon_bright`
+   look; darkness only for the story's turn), soft continuous motion, held
    props really held.
 9. **No generative image or video services.** Everything is rendered by Godot.
 10. Commit directly on `main`.
@@ -96,7 +98,8 @@ to make; the docs tell you how to write it.
 - [ ] The action reads from three stills (start, contact, settle) with no effects or captions.
 - [ ] Someone causes what happens; contacts land on their words; the payoff holds ≥ 0.4 s, still alive.
 - [ ] The place is the one the story names, dressed with real objects, signage and wear.
-- [ ] Lit like a film set: motivated key, rim/back light, faint fill, subject brightest, air (fog, dust).
+- [ ] Bright and colourful (`toon_bright`, bays `"mood": "bright"`): soft motivated key, warm fill, a gentle rim,
+      one dominant hue per place, subject brightest, readable on a phone; dark only at the story's turn.
 - [ ] The camera moves with purpose; the lens suits the shot; there is foreground/midground/background depth.
 - [ ] Faces are readable (grey with shading, not a white disc) and fill 15 %+ of the frame in character beats.
 - [ ] Nothing important is cut off in 9:16 or hidden under the captions (lower third) or the Shorts UI (right edge).

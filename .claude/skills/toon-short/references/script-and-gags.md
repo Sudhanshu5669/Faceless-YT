@@ -124,14 +124,27 @@ time) and move generic ones to `library/gags/`.
 
 ## Beat sheet
 
-Write it in `episodes/<id>/beats.md` before any JSON:
+Write it in `episodes/<id>/beats.md` before any JSON. Start with a header that plans the whole video
+(afterhour pass 2, 2026-11-29):
 
-| # | Line (exact words) | Place | Gag / action | On screen, on which word | Faces | Camera | Sound |
-|---|---|---|---|---|---|---|---|
-| 1 | "Imagine you're a tech billionaire…" | glass tower, night | boss at the window | boss on "billionaire" | smug | crane down the tower into the office | whoosh |
-| 2 | "…but you're losing the AI race." | river | boss rows a cardboard box past speedboats | box on "losing", boats on "race" | smug → shocked | dolly alongside | splash |
+```
+Protagonist: <who "you" are>, the lair/hub set: <place>
+Running metaphor: <"selling shovels in a gold rush">, and how it turns in the last line: <"digging his own grave">
+Recurring devices (3-4): dates → <wall calendar>; journeys → <globe / wall map>; hub → <the lair>; <metaphor object>
+Antagonist / opponent and his set: <the casino manager, his office with the PROFIT chart>
+Light curve: bright (toon_bright) until <the turn line>, then <single pool / sunset / night>
+```
 
-Every row needs at least one word-anchored action or a face swap. If a row has neither, rewrite it.
+Then one row per beat:
+
+| # | Line (exact words) | Place (landmark/sign) | Gag / action | On screen, on which word | Number on what display | Reaction (face + emote) | Camera | Transition in | Sound |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | "You are a Russian hacker," | snowy St Petersburg house → his lab | chair spins round to reveal him holding a phone | spin lands on "hacker" | — | smug grin | push through the lit window | `whip_in: "in"` | whoosh |
+| 2 | "…and it starts in 2009." | Russian office (wall calendar, flag) | calendar pages flip | 2009 lands on "2009" | `display` calendar | — | pull back from the calendar | `dissolve_in: 0.35` | flip ×3, ding |
+| 3 | "…holding his iPhone weirdly close to the screen." | casino floor, security-camera corner | player holds the phone to his face | phone on "iPhone" | — | side-eye + `emote` sweat | high corner, slow push | cut (`hud: cctv`) | CCTV hum |
+
+Every row needs at least one word-anchored action or a face swap. If a row has neither, rewrite it. Nearly every
+payoff row is followed by a reaction (a face swap, an emote) before the next idea.
 
 ## Cast
 

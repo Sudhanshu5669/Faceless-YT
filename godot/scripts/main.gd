@@ -62,6 +62,8 @@ var hud: Label
 var seed_value := 0
 var view_idx := 0
 var exploring := false
+var hud_layer: CanvasLayer = null   # the per-shot screen overlay ("hud": cctv), built on first use
+var transitions_on := false   # dissolves / flashes are drawn only when filming frames (not stills or storyboards)
 
 
 func _ready() -> void:
@@ -303,7 +305,105 @@ func _frame_state(shot: Dictionary, k: int) -> Dictionary:
 	var iris := Episode.iris_at(shot, float(ft["p"]))
 	RenderingServer.global_shader_parameter_set("iris_shape", float(iris["shape"]))
 	RenderingServer.global_shader_parameter_set("iris_radius", float(iris["radius"]))
+	_pose_hud(shot, float(ft["p"]) * float(shot["duration"]), float(ft["t"]))
+	var tr := Episode.transition_at(shot, float(ft["p"])) if transitions_on else {"mix": 0.0, "mode": 0, "zoom": 1.0}
+	RenderingServer.global_shader_parameter_set("transition_mix", float(tr["mix"]))
+	RenderingServer.global_shader_parameter_set("transition_mode", float(tr["mode"]))
+	RenderingServer.global_shader_parameter_set("transition_zoom", float(tr["zoom"]))
 	return s
+
+
+## The shot's screen overlay. CCTV: REC (blinking) and the timestamp top left, the camera id top right, corner
+## brackets; the grade shader adds scanlines, grain and the desaturated green cast. Sized from the frame height.
+func _pose_hud(shot: Dictionary, elapsed: float, t: float) -> void:
+	var hd: Dictionary = shot.get("hud", {})
+	RenderingServer.global_shader_parameter_set("cctv", 1.0 if String(hd.get("style", "")) == "cctv" else 0.0)
+	if hd.is_empty():
+		if hud_layer != null:
+			hud_layer.visible = false
+		return
+	if hud_layer == null:
+		hud_layer = _build_hud()
+	hud_layer.visible = true
+	var vs := get_viewport().get_visible_rect().size
+	var u := vs.y / 1920.0
+	var rec := hud_layer.get_node("rec") as Label
+	var cam := hud_layer.get_node("cam") as Label
+	var clock := hud_layer.get_node("clock") as Label
+	var dot := hud_layer.get_node("dot") as ColorRect
+	for l in [rec, cam, clock]:
+		(l as Label).add_theme_font_size_override("font_size", int(54 * u))
+	dot.size = Vector2(34, 34) * u
+	dot.position = Vector2(80, 172) * u
+	dot.visible = fmod(t, 1.0) < 0.6
+	rec.position = Vector2(130, 155) * u
+	cam.text = String(hd.get("camera", "CAM 01"))
+	cam.position = Vector2(vs.x - 80 * u - cam.get_minimum_size().x, 155 * u)
+	clock.text = Episode.hud_clock(String(hd.get("clock", "")), elapsed)
+	clock.position = Vector2(80, 225) * u
+	var m := 50.0 * u
+	var L := 120.0 * u
+	var th := 6.0 * u
+	var corners := hud_layer.get_node("corners")
+	var spots := [Vector2(m, m), Vector2(vs.x - m, m), Vector2(m, vs.y - m), Vector2(vs.x - m, vs.y - m)]
+	for i in 4:
+		var sx := 1.0 if i % 2 == 0 else -1.0
+		var sy := 1.0 if i < 2 else -1.0
+		var h := corners.get_child(i * 2) as ColorRect
+		var v := corners.get_child(i * 2 + 1) as ColorRect
+		h.size = Vector2(L, th)
+		h.position = spots[i] + Vector2(0.0 if sx > 0 else -L, 0.0 if sy > 0 else -th)
+		v.size = Vector2(th, L)
+		v.position = spots[i] + Vector2(0.0 if sx > 0 else -th, 0.0 if sy > 0 else -L)
+
+
+func _build_hud() -> CanvasLayer:
+	var layer := CanvasLayer.new()
+	layer.name = "Shot_HUD"
+	layer.layer = 6
+	add_child(layer)
+	var white := Color(1, 1, 1, 0.92)
+	var dot := ColorRect.new()
+	dot.name = "dot"
+	dot.color = Color("ff2a2a")
+	layer.add_child(dot)
+	for nm in ["rec", "cam", "clock"]:
+		var l := Label.new()
+		l.name = nm
+		l.text = "REC" if nm == "rec" else ""
+		l.add_theme_color_override("font_color", white)
+		l.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.6))
+		l.add_theme_constant_override("shadow_offset_x", 2)
+		l.add_theme_constant_override("shadow_offset_y", 2)
+		layer.add_child(l)
+	var corners := Control.new()
+	corners.name = "corners"
+	layer.add_child(corners)
+	for i in 8:
+		var r := ColorRect.new()
+		r.color = white
+		corners.add_child(r)
+	return layer
+
+
+## A dissolve starts from the previous shot's last frame: film that frame (with no overlay) and hand it to
+## the grade shader. Works when the shot is rendered alone (tf shot), since every frame is a pure function of time.
+func _capture_previous_frame(shots: Array, shot: Dictionary) -> void:
+	var i := int(shot["index"])
+	if float(shot.get("dissolve_in", 0.0)) <= 0.0 or i == 0:
+		return
+	var prev: Dictionary = shots[i - 1]
+	var was := transitions_on
+	transitions_on = false
+	_frame_state(prev, int(prev["frames"]) - 1)
+	_restart_particles()
+	for w in CUT_WARMUP_FRAMES:
+		await get_tree().process_frame
+	_frame_state(prev, int(prev["frames"]) - 1)
+	await RenderingServer.frame_post_draw
+	var img := get_viewport().get_texture().get_image()
+	RenderingServer.global_shader_parameter_set("transition_tex", ImageTexture.create_from_image(img))
+	transitions_on = was
 
 
 func _look_for_shot(shot: Dictionary) -> Dictionary:
@@ -379,6 +479,8 @@ func _run_frames(out_dir: String) -> void:
 		var dir := out_dir.path_join(_shot_dir_name(shot))
 		if stream_dir == "":
 			DirAccess.make_dir_recursive_absolute(dir)
+		transitions_on = true
+		await _capture_previous_frame(shots, shot)
 		_frame_state(shot, 0)
 		_restart_particles()
 		for w in CUT_WARMUP_FRAMES:
@@ -487,7 +589,7 @@ func _framing_report(path: String) -> void:
 			var t := t0 + p * float(shot["duration"])
 			# Whip pans and irises sweep or mask the frame on purpose: don't judge those moments.
 			var tt := t - t0
-			if (String(shot.get("whip_in", "")) != "" and tt < Episode.WHIP_TIME) 					or (String(shot.get("whip_out", "")) != "" and tt > float(shot["duration"]) - Episode.WHIP_TIME) 					or (String(shot.get("iris_in", "")) != "" and tt < Episode.IRIS_HOLD + Episode.IRIS_OPEN):
+			if tt < Episode.transition_in_time(shot) 					or (String(shot.get("whip_out", "")) != "" and tt > float(shot["duration"]) - Episode.WHIP_TIME):
 				continue
 			var L := _at_time(t)
 			var cam := Episode.camera_at(shot, p, L, _look_for_shot(shot))

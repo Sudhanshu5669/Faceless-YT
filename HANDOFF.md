@@ -12,6 +12,13 @@ Older session notes (detailed per-shot history, plans, gotchas) are in
 - **Skill:** `.claude/skills/toon-short/` was reorganised on 2026-11-18 into `SKILL.md` (workflow,
   standing rules, checklists) plus `references/` (cinematics, realism, assets, motion,
   script-and-gags, vocabulary). Add new lessons to the matching reference file.
+- **House style updated (2026-11-29)** after a second frame-by-frame breakdown of @afterhourtheories
+  ([`docs/research/afterhour_casino_breakdown_2026-11-29.md`](docs/research/afterhour_casino_breakdown_2026-11-29.md)).
+  The user decided: **bright and colourful** (`toon_bright` look, stage bays `"mood": "bright"`; darkness only at the
+  story's turn) and **real video clips are allowed** (credited). New engine vocabulary: `dissolve_in`, `flash_in`,
+  whip `in`/`out` push-throughs, `hud: cctv`; library gags `display` (LED board, flip calendar, phone, stopwatch,
+  TV chart, scale), `emote` (manga symbols by a head), `clip_screen` + `tf clip`. The beat-sheet template in
+  `references/script-and-gags.md` now plans the running metaphor, recurring devices and light curve first.
 
 ## Episodes
 

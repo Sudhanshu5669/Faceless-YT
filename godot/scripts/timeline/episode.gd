@@ -27,7 +27,11 @@ const KEYS := ["schema_version", "id", "title", "description", "set", "look", "a
 ## also turns "fit" durations and time references into numbers before Godot runs.
 const AUDIO_KEYS := ["narration", "lines", "sfx", "music", "ambience", "captions", "end_black", "review", "overlays"]
 const FORMAT_KEYS := ["resolution", "fps", "motion_blur"]
-const SHOT_KEYS := ["name", "duration", "scene_t", "camera", "look", "note", "whip_in", "whip_out", "iris_in", "iris_out", "shake", "slowmo"]
+const SHOT_KEYS := ["name", "duration", "scene_t", "camera", "look", "note", "whip_in", "whip_out", "iris_in", "iris_out", "dissolve_in", "flash_in", "hud", "shake", "slowmo"]
+## A screen overlay that changes the medium of a shot (afterhour: "they check the cameras" is shot as CCTV):
+## "hud": {"style": "cctv", "camera": "CAM 07", "clock": "06/14/2014 21:37:14"} draws REC, the camera id and a
+## timestamp that ticks with the shot, plus scanlines, grain and a desaturated, slightly green image.
+const HUD_STYLES := ["cctv"]
 const LookCompiler = preload("res://scripts/look/look_compiler.gd")
 ## Camera shake on impacts: "shake": [{"t": word ref, "amount": 0..1}] (docs/MOTION_SPEC.md).
 ## Trauma model: light 0.15, medium 0.4, heavy 0.8. These are the offsets at full trauma.
@@ -39,7 +43,17 @@ const IRISES := ["circle", "binoculars"]
 const IRIS_HOLD := 0.7   # iris_in: seconds the mask holds before opening
 const IRIS_OPEN := 0.6   # seconds to open / close
 ## Whip pans: the camera swings this far (degrees) in this long (s) at a cut.
-const WHIPS := ["left", "right", "up", "down"]
+## "in" / "out" are push-throughs: whip_out "in" rushes the camera into what it looks at (a window, a
+## screen, a machine) and whip_in "in" lands the next shot on a crash zoom; "out" is the reverse (a rush back).
+const WHIPS := ["left", "right", "up", "down", "in", "out"]
+const PUSH_DOLLY := 0.6     # whip_out "in": fraction of the focus distance the camera travels
+const PUSH_ZOOM := 0.55     # how far the lens narrows (fraction of the field of view) at the end of a push
+const CRASH_ZOOM := 0.9     # whip_in "in": how much wider (fraction) the lens starts before it lands
+## Dissolves (time and place jumps): the previous shot's last frame fades out over this shot, still
+## pushing in a little so it never looks frozen. Flash: a white frame that fades into the shot.
+const DISSOLVE_MAX := 2.0
+const DISSOLVE_ZOOM := 0.04
+const FLASH_MAX := 1.0
 const WHIP_ANGLE := 55.0
 const WHIP_TIME := 0.3
 const MOVE_KEYS := ["from", "to", "ease", "start", "end"]
@@ -122,6 +136,20 @@ static func validate(ep: Dictionary) -> Array:
 		for k in ["iris_in", "iris_out"]:
 			if s.has(k) and not (String(s[k]) in IRISES):
 				e.append("%s: %s must be one of %s" % [where, k, IRISES])
+		for k in ["dissolve_in", "flash_in"]:
+			var cap := DISSOLVE_MAX if k == "dissolve_in" else FLASH_MAX
+			if s.has(k) and (not (typeof(s[k]) in [TYPE_INT, TYPE_FLOAT]) or float(s[k]) <= 0.0 or float(s[k]) > cap):
+				e.append("%s: %s must be seconds in (0, %s]" % [where, k, cap])
+		if s.has("hud"):
+			var hd = s["hud"]
+			if typeof(hd) != TYPE_DICTIONARY or not (String(hd.get("style", "")) in HUD_STYLES):
+				e.append("%s: hud must be {\"style\": one of %s, \"camera\", \"clock\"}" % [where, HUD_STYLES])
+			elif hd.has("clock") and not RegEx.create_from_string("[0-9]{2}:[0-9]{2}:[0-9]{2}$").search(String(hd["clock"])):
+				e.append(where + ": hud.clock must end in HH:MM:SS (e.g. \"06/14/2014 21:37:14\")")
+		if s.has("dissolve_in") and i == 0:
+			e.append(where + ": dissolve_in needs a shot before it (use flash_in or iris_in on the first shot)")
+		if s.has("dissolve_in") and (s.has("whip_in") or s.has("iris_in")):
+			e.append(where + ": dissolve_in replaces whip_in / iris_in (pick one transition into the shot)")
 		if s.has("shake"):
 			if typeof(s["shake"]) != TYPE_ARRAY:
 				e.append(where + ": shake must be a list of {\"t\", \"amount\"}")
@@ -214,6 +242,8 @@ static func timeline(ep: Dictionary, fps: int, blur: int = 1) -> Array:
 			"first_frame": frame, "scene_t": scene_t, "camera": s["camera"], "look": s.get("look"),
 			"whip_in": String(s.get("whip_in", "")), "whip_out": String(s.get("whip_out", "")),
 			"iris_in": String(s.get("iris_in", "")), "iris_out": String(s.get("iris_out", "")),
+			"dissolve_in": float(s.get("dissolve_in", 0.0)), "flash_in": float(s.get("flash_in", 0.0)),
+			"hud": s.get("hud", {}),
 			"shake": s.get("shake", []), "slowmo": s.get("slowmo", {})})
 		scene_t += dur
 		frame += frames
@@ -318,8 +348,44 @@ static func iris_at(shot: Dictionary, p: float) -> Dictionary:
 	return {"shape": IRISES.find(shape), "radius": r}
 
 
+## The dissolve / flash overlay at move progress p (main.gd feeds it to the grade shader):
+## {"mix": 0..1 weight of the overlay, "mode": 0 previous frame | 1 white, "zoom": scale of the held frame}.
+static func transition_at(shot: Dictionary, p: float) -> Dictionary:
+	var t := p * float(shot.get("duration", 1.0))
+	var d := float(shot.get("dissolve_in", 0.0))
+	if d > 0.0 and t < d:
+		var k := clampf(t / d, 0.0, 1.0)
+		return {"mix": 1.0 - k * k * (3.0 - 2.0 * k), "mode": 0, "zoom": 1.0 + DISSOLVE_ZOOM * k}
+	var f := float(shot.get("flash_in", 0.0))
+	if f > 0.0 and t < f:
+		var k := clampf(t / f, 0.0, 1.0)
+		return {"mix": (1.0 - k) * (1.0 - k), "mode": 1, "zoom": 1.0}
+	return {"mix": 0.0, "mode": 0, "zoom": 1.0}
+
+
+## The HUD clock `elapsed` seconds into the shot: the clock's HH:MM:SS advanced, its prefix kept.
+static func hud_clock(clock: String, elapsed: float) -> String:
+	if clock.length() < 8:
+		return clock
+	var hms := clock.right(8).split(":")
+	var secs := int(hms[0]) * 3600 + int(hms[1]) * 60 + int(hms[2]) + int(floor(maxf(elapsed, 0.0)))
+	secs = secs % 86400
+	return clock.left(clock.length() - 8) + "%02d:%02d:%02d" % [secs / 3600, (secs / 60) % 60, secs % 60]
+
+
+## Seconds at the start of a shot that a transition covers (the framing check skips them).
+static func transition_in_time(shot: Dictionary) -> float:
+	var t := 0.0
+	if String(shot.get("whip_in", "")) != "":
+		t = WHIP_TIME
+	if String(shot.get("iris_in", "")) != "":
+		t = maxf(t, IRIS_HOLD + IRIS_OPEN)
+	return maxf(t, maxf(float(shot.get("dissolve_in", 0.0)), float(shot.get("flash_in", 0.0)) * 0.6))
+
+
 ## Whip pans at the cuts: the camera swings in from (or out toward) a side,
 ## fast, so motion blur smears the frame (the style's main transition).
+## "in" / "out" push through instead: the camera rushes along its view (dolly + lens), never sideways.
 static func _whip(s: Dictionary, shot: Dictionary, p: float) -> Dictionary:
 	var dur := float(shot.get("duration", 1.0))
 	var t := p * dur
@@ -335,11 +401,48 @@ static func _whip(s: Dictionary, shot: Dictionary, p: float) -> Dictionary:
 		dir = String(shot["whip_out"])
 	if dir == "":
 		return s
+	if dir in ["in", "out"]:
+		return _push(s, shot, t, dur)
 	var tr: Transform3D = s["transform"]
 	var axis: Vector3 = tr.basis.y if dir in ["left", "right"] else tr.basis.x
 	var sign := 1.0 if dir in ["left", "up"] else -1.0
 	var out := s.duplicate()
 	out["transform"] = Transform3D(tr.basis.rotated(axis.normalized(), deg_to_rad(angle * sign)), tr.origin)
+	return out
+
+
+## Push-through at a cut (whip "in" / "out"). Out of a shot, e rises 0 -> 1 over the last WHIP_TIME; into a shot,
+## e falls 1 -> 0 over the first. "in" moves forward / narrows; "out" pulls back by widening only (no wall behind).
+static func _push(s: Dictionary, shot: Dictionary, t: float, dur: float) -> Dictionary:
+	var out := s.duplicate()
+	var tr: Transform3D = s["transform"]
+	var fov := float(s.get("fov", 50.0))
+	var ortho := float(s.get("orthographic", 0.0)) > 0.0
+	if String(shot.get("whip_in", "")) in ["in", "out"] and t < WHIP_TIME:
+		var e := pow(1.0 - t / WHIP_TIME, 3.0)
+		var f := (1.0 + CRASH_ZOOM * e) if String(shot["whip_in"]) == "in" else (1.0 - PUSH_ZOOM * e)
+		if ortho:
+			out["orthographic"] = float(s["orthographic"]) * f
+		else:
+			out["fov"] = clampf(fov * f, 4.0, 150.0)
+		return out
+	var k := clampf((t - (dur - WHIP_TIME)) / WHIP_TIME, 0.0, 1.0)
+	var e2 := k * k * k
+	if String(shot.get("whip_out", "")) == "in":
+		var fd := float(s.get("focus_distance", 3.0))
+		out["transform"] = Transform3D(tr.basis, tr.origin - tr.basis.z.normalized() * fd * PUSH_DOLLY * e2)
+		out["focus_distance"] = maxf(0.3, fd * (1.0 - PUSH_DOLLY * e2))
+		var f2 := 1.0 - PUSH_ZOOM * e2
+		if ortho:
+			out["orthographic"] = float(s["orthographic"]) * f2
+		else:
+			out["fov"] = clampf(fov * f2, 4.0, 150.0)
+	else:
+		var f3 := 1.0 + CRASH_ZOOM * e2
+		if ortho:
+			out["orthographic"] = float(s["orthographic"]) * f3
+		else:
+			out["fov"] = clampf(fov * f3, 4.0, 150.0)
 	return out
 
 

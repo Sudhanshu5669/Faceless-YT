@@ -72,7 +72,8 @@ A crowd of identical idle toons reads as dead ("it just added the numbers but it
 ## 6. Light that exists in the world
 
 - **Three depths:** a key from a practical in the scene, a rim/back light from another practical
-  behind the subject, a faint fill so blacks keep detail. Subject brightest, surroundings dark.
+  behind the subject, a warm fill so nothing goes murky. Subject brightest; the place bright and saturated
+  (the house look since 2026-11-29), dark only at the story's turn.
 - A headlamp's *lens* glows (emissive + bloom); its *beam* is a separate spot aimed at the work,
   never into the lens.
 - Night exteriors: sodium streetlamps, floods on masts, beacons, window spill. Wet ground reflects

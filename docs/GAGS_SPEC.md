@@ -90,6 +90,9 @@ When an episode's gag turns out generic, move it there and reference it as `libr
 | `beard` | A beard that grows from a toon's chin to the floor on a word (time-lapse ease, lands with a squash and curl, sways), + moustache, + optional cobweb. Anchors: `tip`, `web`. |
 | `doom_suit` | Doctor Doom's costume on any toon: riveted faceplate with eye slits (the drawn eyes act through them), hood, mantle, cloak, tunic and belt; `unmask` lifts the mask off and drops the hood. Anchors: `<actor>_mask`. |
 | `cash_stream` | Bills fly in arcs from a source and pile up into a growing heap (cash cannons, money rain, burying someone). Anchors: `top`, `landing`. |
+| `display` | **Numbers on real objects** (a number never floats): `kind` `led_board` (LED board with bulbs; can hang), `calendar` (pages flip to the spoken year/month), `phone` (counter on the screen, screen states like a green NOW, buzzes, REC), `stopwatch` (hand sweeps to 0.25 s), `tv_chart` (draws a line chart, turns red and dives), `scale` (needle swings to 75 kg). `count` lands on its word; `then` swaps in the unit ("$10,000 / DAY"). Anchors: `top`, `screen`, `hook`. |
+| `emote` | Manga emotion symbols by a head (`at: "<actor>.head"`): `question`, `exclaim`, `notes` (whistling innocently), `sweat`, `shake` (buzzing, shivering), `sparkle` (smug win), `anger` (the vein mark). Pops in, stays alive, gone at `until`. Anchor: `top`. |
+| `clip_screen` | A **real video clip** playing on a `tablet`, `phone`, `tv` or `bare` screen, frame-exact with time. Cut it with `python pipeline/tf.py clip <ep> <name> <video> --from S --to E --credit "..."` (frames in `episodes/<id>/clips/<name>/`, git-ignored; sound in `audio/clip_<name>.wav` for an sfx). Credit every clip in SOURCES.md and the description. Anchors: `screen`, `top`. |
 
 Example of an episode gag: `episodes/jio_story/gags/cash_cannon.gd` (rolls in, recoils and flashes
 on each shot; anchors `muzzle`, `breech`).

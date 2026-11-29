@@ -10,6 +10,14 @@ global uniform float scene_time;
 // heights, >= 2 = no mask.
 global uniform float iris_shape;
 global uniform float iris_radius;
+// Dissolve / flash into a shot (main.gd, Episode.transition_at): the previous shot's last frame (mode 0) or white
+// (mode 1) laid over the new shot with weight transition_mix; the held frame keeps pushing in (transition_zoom).
+global uniform float transition_mix;
+global uniform float transition_mode;
+global uniform float transition_zoom;
+global uniform sampler2D transition_tex : filter_linear;
+// CCTV look for a shot with "hud": {"style": "cctv"} (main.gd): desaturated, green-tinted, scanlines, grain.
+global uniform float cctv;
 
 void fragment() {
 	vec3 c = texture(screen_tex, SCREEN_UV).rgb;
@@ -17,6 +25,13 @@ void fragment() {
 	c *= 1.0 - vignette * smoothstep(0.2, 0.85, length(q * vec2(1.2, 1.0)));
 	float n = fract(sin(dot(SCREEN_UV * (1.0 + fract(scene_time * 7.0)), vec2(12.9898, 78.233))) * 43758.5453) - 0.5;
 	c += n * grain * 0.12;
+	if (cctv > 0.5) {
+		float l = dot(c, vec3(0.299, 0.587, 0.114));
+		c = mix(c, vec3(l) * vec3(0.92, 1.04, 0.95), 0.75);
+		c *= 0.9 + 0.1 * sin(SCREEN_UV.y / SCREEN_PIXEL_SIZE.y * 1.6);
+		c += n * 0.09;
+		c *= 1.0 - 0.35 * smoothstep(0.35, 0.8, length(q * vec2(1.2, 1.0)));
+	}
 	if (iris_radius < 2.0) {
 		vec2 px = q * vec2(SCREEN_PIXEL_SIZE.y / SCREEN_PIXEL_SIZE.x, 1.0);  // aspect-correct, height = 1
 		float d;
@@ -29,6 +44,13 @@ void fragment() {
 		}
 		c *= 1.0 - smoothstep(-0.012, 0.004, d);
 		c *= 1.0 - 0.45 * smoothstep(-0.08, 0.0, d);  // soft inner rim, like looking through glass
+	}
+	if (transition_mix > 0.0) {
+		vec3 o = vec3(1.0);
+		if (transition_mode < 0.5) {
+			o = texture(transition_tex, (SCREEN_UV - 0.5) / transition_zoom + 0.5).rgb;
+		}
+		c = mix(c, o, clamp(transition_mix, 0.0, 1.0));
 	}
 	COLOR = vec4(c, 1.0);
 }

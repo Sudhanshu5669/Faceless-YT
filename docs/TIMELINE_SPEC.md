@@ -50,8 +50,16 @@ An **episode** films one set with a cast as an ordered list of timed shots. It l
 | `look` | Optional preset name or inline look for the shot's sky, lighting and grade. The episode look applies on shots without an override. |
 | `scene_t` | Optional: scene time at the start of this shot. Default: where the previous shot ended. Use it for replays, overlapping coverage of the same moment, or time jumps. |
 | `note` | Free text for the director (intent, what must read). |
-| `whip_in`, `whip_out` | `left` `right` `up` `down`: a fast camera swing at the cut (adds a whoosh; use `format.motion_blur`). |
+| `whip_in`, `whip_out` | `left` `right` `up` `down`: a fast camera swing at the cut (adds a whoosh; use `format.motion_blur`). `in` / `out` push through instead: `whip_out: "in"` rushes the camera into what it looks at (dolly + narrowing lens over the last 0.3 s: into a window, a screen, a machine), `whip_in: "in"` lands the next shot on a crash zoom; `out` is the reverse (a rush back, widening only, so no wall behind the camera). A whip into a shot gets a whoosh at the cut when the previous shot has no whip out. |
+| `dissolve_in` | Seconds (0-2], e.g. `0.4`: the previous shot's last frame fades out over this shot, still pushing in a little (it never looks frozen). Use it for **time and place jumps** (onto the wall calendar, onto a landmark and flag). Not on the first shot, not with `whip_in`/`iris_in`. Works in `tf shot` too (the previous frame is filmed on the spot). Storyboards show the shot without it. |
+| `flash_in` | Seconds (0-1], e.g. `0.2`: a white flash fades into the shot (a buzz, a jolt, a camera flash). |
+| `hud` | A screen overlay that changes the medium: `{"style": "cctv", "camera": "CAM 07", "clock": "06/14/2014 21:37:14"}` draws a blinking REC, the camera id, a timestamp ticking with the shot and corner brackets, and grades the shot desaturated and green with scanlines and grain ("they check the cameras": shoot it from the security camera's corner). |
 | `iris_in`, `iris_out` | `binoculars` or `circle`: the frame seen through a mask; `iris_in` holds 0.7 s, then opens over 0.6 s. Push the previous shot's camera into a pair of binoculars for a point-of-view cut. Drawn by the grade overlay (`iris_shape` / `iris_radius` shader globals, set per frame). |
+
+**Transition grammar** (the reference channel, 2026-11-29): the kind of change picks the transition. Same place, new
+angle → `whip_*` left/right/up/down. Going inside something → `whip_out: "in"` then `whip_in: "in"`. A time jump →
+`dissolve_in` onto the calendar. A city jump → `dissolve_in` onto landmark + flag. Following an object → a camera move
+that pans with it. A hard contact (a finger on a button) → a plain cut on the hit.
 | `shake` | `[{"t": word ref, "amount": 0..1}]`: camera shake on impacts (trauma model: light 0.15, medium 0.4, heavy 0.8; decays by itself). See docs/MOTION_SPEC.md. |
 | `hold` | Seconds (0-3) of silence after the shot's lines, so a payoff can land; later shots shift (also with the single take). |
 | `slowmo` | `{"from": ref, "to": ref, "rate": 0.2}`: slow motion. `from`/`to` are the on-screen (real-time) window; inside it the scene clock runs at `rate` (a 1.25 s window at 0.2 shows 0.25 s of action) (actors, gags, camera-move timing, shake); the narration and the cut keep real time. Everything later in the shot happens later by (1 - rate) × (to - from), so set those cue times knowing it. |

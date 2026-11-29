@@ -8,6 +8,9 @@ episodes/*/renders/
 episodes/*/preview/
 episodes/*/final/
 episodes/*/build/
+# Real clips cut with `tf clip` (third-party footage): frames and sound are rebuilt from the source; clip.json stays.
+episodes/*/clips/*/*.jpg
+episodes/*/audio/clip_*.wav
 # Review media is regenerated; the decisions and Claude's suggestions are the record.
 episodes/*/review/*
 !episodes/*/review/decisions.json

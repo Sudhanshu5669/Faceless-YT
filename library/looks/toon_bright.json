@@ -1,0 +1,47 @@
+{
+  "id": "toon_bright",
+  "tags": [
+    "day",
+    "toon",
+    "bright",
+    "colorful",
+    "stage",
+    "house"
+  ],
+  "description": "The house look since 2026-11-29 (reference: @afterhourtheories): high key and saturated, readable at phone size; bright sky fill, soft sun, AO for contact, light bloom, a gentle vignette. Pair with stage bays \"mood\": \"bright\". Save darkness for the story's turn (night_fog, toon_drama).",
+  "time": "13:30",
+  "weather": {
+    "clouds": 0.2,
+    "wind": 0.1
+  },
+  "sky": {
+    "top": "#3f8fe8",
+    "horizon": "#bfe4ff",
+    "clouds": 0.25
+  },
+  "sun": {
+    "energy": 1.15,
+    "softness": 2.5,
+    "color": "#fff2dc"
+  },
+  "ambient": {
+    "color": "#fff1e0",
+    "energy": 0.55,
+    "sky": 0.5
+  },
+  "exposure": 0.85,
+  "ssao": true,
+  "glow": {
+    "enabled": true,
+    "intensity": 0.3,
+    "bloom": 0.02,
+    "threshold": 1.5
+  },
+  "grade": {
+    "saturation": 1.4,
+    "contrast": 1.15,
+    "brightness": 1.0,
+    "vignette": 0.14,
+    "grain": 0.0
+  }
+}

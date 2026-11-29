@@ -34,7 +34,12 @@ A quick index. The authoritative lists are in the docs named in each row; `tf li
 
 `episodes/<id>/gags/*.gd` or `library:<name>`: `build()` + `pose(t)`, anchors `<gag>.<name>`,
 params with word-time refs. Library: `cash_stream`, `balance_scale`, `balloon`, `beard`, `door`,
-`snail`.
+`snail`, `post_card` (a real tweet), and since 2026-11-29:
+- `display`: **every number on a real object**: `led_board`, `calendar` (flips to the year), `phone` (counter, NOW
+  screen, buzz, REC), `stopwatch`, `tv_chart` (draws, turns red and dives), `scale`. `count` lands on its word,
+  `then` swaps in the unit.
+- `emote`: manga symbols by a head: `question`, `exclaim`, `notes`, `sweat`, `shake`, `sparkle`, `anger`.
+- `clip_screen`: a **real video clip** on a tablet / phone / TV / bare screen (`tf clip` cuts it; credit it).
 
 ## Sets (docs/SET_SPEC.md)
 
@@ -42,7 +47,8 @@ params with word-time refs. Library: `cash_stream`, `balance_scale`, `balloon`, 
   autos, wires, fairy lights); wall `haveli` + floor `marble`/`wood` for interiors (`"sides": true`
   for a room). Never the plain blue grid/tile look.
 - **`generator: "stage"`** (example `specs/sets/jio_stage.json`): bays with floors, walls, neon,
-  pedestals, `"mood": "dramatic"`. Anchors `<bay>`, `.left/.right/.back/.front/.wall/.sky/.pedestal`.
+  pedestals, `"mood": "bright"` (the house look: soft key, warm fill, even colour washes) or `"dramatic"` (a pool of
+  light, for the story's turn). Anchors `<bay>`, `.left/.right/.back/.front/.wall/.sky/.pedestal`.
 - Other generators: town (suburban), supermarket, downtown. Bespoke places (tunnels, rigs, lanes)
   are gag scripts.
 
@@ -50,14 +56,16 @@ params with word-time refs. Library: `cash_stream`, `balance_scale`, `balloon`, 
 
 - Shots: `at`, `look_at`, `lens_mm`, `dof`, `roll`, `pan`, `tilt`, `exposure`, templates
   (`low_hero`, `worm_eye`, `god_view`, `dutch_dread`, `establishing_drone`, `long_lens_watcher`).
-- Moves: `from` / `to` / `ease`. Transitions: `whip_in`/`whip_out` (`left|right|up|down`),
-  `iris_in`/`iris_out` (`binoculars|circle`). `shake`, `hold`.
+- Moves: `from` / `to` / `ease`. Transitions: `whip_in`/`whip_out` (`left|right|up|down`, and `in|out` = push
+  through / crash zoom), `dissolve_in` (seconds; time and place jumps), `flash_in` (white flash),
+  `iris_in`/`iris_out` (`binoculars|circle`). `hud: {"style": "cctv", ...}` (security-camera overlay). `shake`, `hold`.
 - Format: `"format": {"resolution": [1080, 1920], "fps": 60, "motion_blur": 2}`.
 
 ## Looks (docs/LOOK_SPEC.md)
 
-`toon_drama`, `dusk`, `day`, `night_fog`, `neon_night`, `storm_night`, `blood_moon`, `eclipse_noon`;
-time, weather, fog, palette and grade overrides.
+**`toon_bright` is the house look** (user, 2026-11-29: bright and colourful like the reference): high key,
+saturated, readable at phone size. Darker looks are for the story's turn: `toon_drama`, `dusk`, `night_fog`,
+`neon_night`, `storm_night`, `blood_moon`, `eclipse_noon`; also `day`. Time, weather, fog, palette and grade overrides.
 
 ## Sound and voice (docs/AUDIO_SPEC.md)
 
@@ -71,12 +79,7 @@ time, weather, fog, palette and grade overrides.
 ## Not built yet
 
 Approximate with what exists and note the gap in your report; don't fake it with coordinates.
-- Push-through / light-tunnel transitions (whips and the binocular iris exist).
-- Dissolves (time and city jumps in the afterhour grammar; references/cinematics.md section 6).
-- Emotion symbols by the head ("?", music notes, shake lines; only the sweat drop, blush and tears exist as face
-  parts), and a CCTV overlay (REC, camera id, timestamp, grain).
-- A kit of real displays for counters: LED board, wall calendar, phone screen, stopwatch, TV chart, hanging scale.
-  Today each one is a per-episode gag.
+- A light-tunnel transition (push-throughs, dissolves, flashes, whips and irises exist).
 - A sunburst "shock" background; UI cards with real content (tweets, chats, posts) as a vocabulary
   item (build per episode as a gag for now).
 - Blending between actions (switches are instant); routes are straight lines between waypoints.

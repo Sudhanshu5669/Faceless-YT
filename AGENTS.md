@@ -49,9 +49,13 @@ These come from the user's own feedback; they override defaults. The `toon-short
    speech): real company logos, caricatures of the real people, faithful recreations of real tweets
    and headlines with real counts. Facts and quotes must be accurate; never invent a quote or a post.
    Keep logo files under `library/logos/` with a SOURCES.md (where each came from); ask the user
-   before downloading files.
-5. **Look:** India-first sets (no plain blue grid/tile), dramatic lighting (subject brightest, rim
-   light, dark surroundings, depth of field), soft continuous motion, held props really held.
+   before downloading files. **Real video clips are allowed too** (user, 2026-11-29): a real interview or news clip
+   playing on a device in the scene (`tf clip` + `library:clip_screen`), short, accurate, never cut to change its
+   meaning, credited in the episode's SOURCES.md and the video description.
+5. **Look:** India-first sets (no plain blue grid/tile), **bright and colourful** (user, 2026-11-29, matching the
+   reference: high key, saturated, one dominant hue per place, readable at phone size; the `toon_bright` look and
+   `"mood": "bright"` bays), subject still brightest with a gentle rim and depth of field. Darkness is a story tool:
+   drop the light only at the turn (the fall, "the scary part"). Soft continuous motion, held props really held.
 6. Quality bar: the reference channel @afterhourtheories. Commit directly on `main`.
 7. **Invent, then implement.** For every line, brainstorm several literal, physical sight gags and
    pick the funniest one with a clear action and payoff (Zuckerberg needs energy → he hauls a

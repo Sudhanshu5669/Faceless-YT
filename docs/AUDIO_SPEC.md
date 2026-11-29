@@ -121,6 +121,11 @@ The resolver writes `episodes/<id>/build/episode.resolved.json` (numbers only) f
   episode; placed at `at` starting `offset` seconds into the track, cut at `until` (default: the end) with fades, ducked
   under the narration. Keep licensed source audio out of git (`episodes/*/audio/lib/` is ignored; rebuild it with the
   episode's `make_audio.py`) and its licence and credit line with the episode.
+- **Automatic whooshes:** every `whip_out` gets one centred on the swing; a `whip_in` whose previous shot has no
+  `whip_out` gets one at the cut. Aim for 1.5-2 sound events a second overall (the reference channel's rate).
+- **Real clips:** `tf clip` writes the clip's sound to `audio/clip_<name>.wav` (mono 16-bit, 48 kHz); place it with
+  `{"file": "audio/clip_<name>.wav", "at": <the clip_screen's start>}` and duck nothing else under it (the clip's own
+  speech is the line). Git-ignored like the frames: rebuild with the same `tf clip` command.
 - The mix is limited and normalised to **−14 LUFS**, −1.5 dBTP (YouTube).
 
 ## Captions
