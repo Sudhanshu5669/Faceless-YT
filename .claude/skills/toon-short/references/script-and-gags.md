@@ -52,6 +52,16 @@ Once people stayed, every Short held about the same (63-69% viewed). The differe
   his home"; the narration didn't).
 - Titles: no spoiler-only titles and no typos ("it's bitter outcome").
 
+## What viral story Shorts do (2026-11-29, `docs/research/viral_scripts_2026-11-29.md`)
+
+From 16 narrated Shorts with 2M+ views (median 57 s, ~197 words a minute). A small sample: patterns, not proof.
+Being tested from `reg_spiers` on (82 s, 190 wpm).
+- Line one is the whole paradox, with the reason, in about 5 s; names and years wait.
+- Then why the odd act is the only way; then a chain of "but" and "so", each fix causing the next problem.
+- One picture per sentence. The worst complication lands mid-way or later.
+- The last line is a new fact that snaps back to line one; stop there. No summary or "follow for more".
+- Pick stories most people have not heard.
+
 ## The ten style rules
 
 1. **Show every noun on its word.** A list becomes items arriving one per word (reveals with
