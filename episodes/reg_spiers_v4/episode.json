@@ -4283,7 +4283,7 @@
       },
       "params": {
         "kind": "notes",
-        "side": 1
+        "side": -1
       }
     },
     {
@@ -4406,9 +4406,9 @@
       "face": {
         "anchor": "crate_in",
         "offset": [
-          0.16,
-          0.61,
-          1.48
+          0.14,
+          0.6,
+          0.95
         ]
       },
       "params": {
@@ -4432,9 +4432,9 @@
       "face": {
         "anchor": "crate_in",
         "offset": [
-          0.16,
-          0.61,
-          1.48
+          0.14,
+          0.6,
+          0.95
         ]
       },
       "params": {
@@ -4458,9 +4458,9 @@
       "face": {
         "anchor": "crate_in",
         "offset": [
-          0.16,
-          0.61,
-          1.48
+          0.14,
+          0.6,
+          0.95
         ]
       },
       "params": {
@@ -8342,9 +8342,9 @@
         "at": {
           "anchor": "crate_in",
           "offset": [
-            0.16,
-            0.61,
-            1.48
+            0.14,
+            0.6,
+            0.95
           ]
         },
         "look_at": {
@@ -8355,7 +8355,7 @@
             -0.1
           ]
         },
-        "lens_mm": 42,
+        "lens_mm": 34,
         "dof": {
           "strength": 0.3
         }
@@ -9691,20 +9691,20 @@
           "at": {
             "anchor": "adelaide",
             "offset": [
-              -0.04,
-              1.65,
-              -0.3
+              -0.25,
+              2.05,
+              3.0
             ]
           },
           "look_at": {
             "anchor": "adelaide",
             "offset": [
-              -0.0,
-              1.11,
-              2.1
+              0.1,
+              1.15,
+              -0.6
             ]
           },
-          "lens_mm": 28,
+          "lens_mm": 30,
           "dof": {
             "strength": 0.3
           }
@@ -9713,20 +9713,20 @@
           "at": {
             "anchor": "adelaide",
             "offset": [
-              -0.04,
-              1.51,
-              -0.37
+              -0.2,
+              2.0,
+              2.6
             ]
           },
           "look_at": {
             "anchor": "adelaide",
             "offset": [
-              0.03,
-              1.05,
-              2.5
+              0.1,
+              1.15,
+              -0.6
             ]
           },
-          "lens_mm": 28,
+          "lens_mm": 32,
           "dof": {
             "strength": 0.3
           }

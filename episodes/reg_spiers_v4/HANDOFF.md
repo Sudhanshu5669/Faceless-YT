@@ -19,8 +19,12 @@ identical, so the cached take is reused; without the key a cache miss fails loud
 - Cameras aim at explicit points, not `<actor>.head`, for actors the sequence gag moves (v3 anchors are read
   before the gag moves them). The engine now refreshes them for gags placed on actors (emotes).
 
-**State (2026-11-29):** whole storyboard reviewed and fixed. The opening sequence (postcard_hook → freight_3,
-~14 s) is rendered as clips in `review/shot_loop/` (+ `opening.mp4`) for the user's look approval.
-**Next:** the user's verdict on the opening look; then render and self-review the remaining 49 shots, present them
-together, then the final render (`tf render reg_spiers_v4`, 60 fps, motion blur 2).
-**Known softness:** the pocket-turned-out gag on "broke," doesn't read from any angle, so it's a face + sweat shot.
+**State (2026-11-29):** all 56 shots rendered as clips in `review/shot_loop/` and self-reviewed at 4 fps; the joined
+review cut is `review/shot_loop/full_review.mp4` (79.8 s, 30 fps, no motion blur). Fixed after review: press_2 (the
+closed door filled the frame; now from the street over the reporters, Mum's face above them), heat_3 (the passing
+shadow prop sat between camera and Reg), hold_2 (notes off frame).
+**Next:** the user's verdicts (`tf shot reg_spiers_v4 --serve`); then the final render
+(`env -u GEMINI_API_KEY python pipeline/tf.py render reg_spiers_v4`: 1080x1920, 60 fps, motion blur 2; it needs every
+shot approved or `--force`).
+**Known softness:** the pocket-turned-out gag on "broke," doesn't read from any angle, so it's a face + sweat shot;
+the clerk's head partly covers the UNPAID bill at the start of unpaid_1.
