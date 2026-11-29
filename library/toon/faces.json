@@ -102,6 +102,16 @@
       "brow_tilt": 0.35,
       "sweat": 1.0
     },
+    "aghast": {
+      "description": "Thumbnail-size panic: huge eyes, wide-open mouth, brows up, sweat.",
+      "eyes": "wide",
+      "eye_size": 1.18,
+      "mouth": "open",
+      "mouth_w": 1.7,
+      "brow_y": 0.1,
+      "brow_tilt": 0.4,
+      "sweat": 1.0
+    },
     "surprised": {
       "description": "Small 'oh'.",
       "eyes": "dot",

@@ -1,0 +1,26 @@
+{
+  "id": "toon_pur_villager",
+  "description": "Purulia thumbnail villager: blue shirt, side parting, moustache.",
+  "tags": [
+    "toon",
+    "human",
+    "purulia"
+  ],
+  "height": 1.4,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {
+      "style": "side",
+      "color": "#17161b"
+    },
+    "outfit": {
+      "style": "shirt",
+      "color": "#1f86c9"
+    },
+    "shoes": "#3a2a20",
+    "mustache": "#17161b",
+    "face": "aghast",
+    "girth": 1.0
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "h_door": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:26",
+    "fingerprint": "8711d612cbd8",
+    "history": []
+  },
+  "h_rifles": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:28",
+    "fingerprint": "db4f8e4f1650",
+    "history": []
+  },
+  "h_crane": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:30",
+    "fingerprint": "7365984cb352",
+    "history": []
+  },
+  "h_sky": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:33",
+    "fingerprint": "8a3d676602e1",
+    "history": []
+  },
+  "h_calendar": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:36",
+    "fingerprint": "2c121af9bff2",
+    "history": []
+  },
+  "h_qmark": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:39",
+    "fingerprint": "7caee90588fd",
+    "history": []
+  },
+  "q1_card": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:40",
+    "fingerprint": "64cd8c958cdb",
+    "history": []
+  },
+  "k_apron": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:43",
+    "fingerprint": "123f7ab21819",
+    "history": []
+  },
+  "k_takeoff": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:45",
+    "fingerprint": "db826a995824",
+    "history": []
+  },
+  "hold_boxes": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:49",
+    "fingerprint": "d1bf6d2d8c81",
+    "history": []
+  },
+  "hold_grenades": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:50",
+    "fingerprint": "3a7f4cdb63b4",
+    "history": []
+  },
+  "cockpit": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:53",
+    "fingerprint": "00e27e80bc14",
+    "history": []
+  },
+  "hold_bleach": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:55",
+    "fingerprint": "625d93b1d60e",
+    "history": []
+  },
+  "hold_davy": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:06:58",
+    "fingerprint": "3d3b14dca663",
+    "history": []
+  },
+  "flyover": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:01",
+    "fingerprint": "08a015c1dfcd",
+    "history": []
+  },
+  "ramp_push": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:04",
+    "fingerprint": "17639e73ed1f",
+    "history": []
+  },
+  "drift_top": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:06",
+    "fingerprint": "1c691f946984",
+    "history": []
+  },
+  "white_house": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:08",
+    "fingerprint": "db66a0c49410",
+    "history": []
+  },
+  "crowd_box": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:10",
+    "fingerprint": "7153ae46cf14",
+    "history": []
+  },
+  "bury": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:12",
+    "fingerprint": "5c114a560277",
+    "history": []
+  },
+  "well": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:14",
+    "fingerprint": "5e8e67cf022d",
+    "history": []
+  },
+  "sell": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:18",
+    "fingerprint": "bbf385f36876",
+    "history": []
+  },
+  "q2_card": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:19",
+    "fingerprint": "69920e7a06f8",
+    "history": []
+  },
+  "return_sky": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:23",
+    "fingerprint": "3e109ac42286",
+    "history": []
+  },
+  "jet": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:25",
+    "fingerprint": "d278be8ebc81",
+    "history": []
+  },
+  "touchdown": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:27",
+    "fingerprint": "41bf43232adc",
+    "history": []
+  },
+  "argue": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:31",
+    "fingerprint": "d2407d624e29",
+    "history": []
+  },
+  "stroll": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:33",
+    "fingerprint": "640d2248d3b1",
+    "history": []
+  },
+  "empty_door": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:35",
+    "fingerprint": "81093e6df388",
+    "history": []
+  },
+  "arrest": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:37",
+    "fingerprint": "a257058d0ba0",
+    "history": []
+  },
+  "train": {
+    "status": "approved",
+    "note": "the newspaper is floating in the air",
+    "updated": "2026-11-26 21:51:24",
+    "fingerprint": "cb1310be801c",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-11-26 21:07:41",
+        "fingerprint": "cb1310be801c"
+      },
+      {
+        "status": "changes",
+        "note": "the newspaper is floating in the air",
+        "updated": "2026-11-26 21:10:44",
+        "fingerprint": "cb1310be801c"
+      }
+    ]
+  },
+  "mountain": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:42",
+    "fingerprint": "5a7edb160df9",
+    "history": []
+  },
+  "cell_lean": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:46",
+    "fingerprint": "38070e1fccfc",
+    "history": []
+  },
+  "phone": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:51",
+    "fingerprint": "de9c032c0128",
+    "history": []
+  },
+  "desks": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:54",
+    "fingerprint": "3487b2193d65",
+    "history": []
+  },
+  "teacup": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:07:56",
+    "fingerprint": "40fed70b3191",
+    "history": []
+  },
+  "postman_ride": {
+    "status": "approved",
+    "note": "he is riding wrong. he is sitting on the tyre",
+    "updated": "2026-11-26 21:51:29",
+    "fingerprint": "da7c7d8fd4da",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-11-26 21:07:59",
+        "fingerprint": "da7c7d8fd4da"
+      },
+      {
+        "status": "changes",
+        "note": "he is riding wrong. he is sitting on the tyre",
+        "updated": "2026-11-26 21:11:08",
+        "fingerprint": "da7c7d8fd4da"
+      }
+    ]
+  },
+  "postman_door": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:02",
+    "fingerprint": "79aab2b084dc",
+    "history": []
+  },
+  "switch": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:07",
+    "fingerprint": "2bd374141299",
+    "history": []
+  },
+  "radar_dark": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:08",
+    "fingerprint": "fb991c294de9",
+    "history": []
+  },
+  "court_stamp": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:11",
+    "fingerprint": "f983d07c518d",
+    "history": []
+  },
+  "marga_house": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:15",
+    "fingerprint": "03c03f46c16c",
+    "history": []
+  },
+  "interview": {
+    "status": "approved",
+    "note": "he is clipping in the chair",
+    "updated": "2026-11-26 21:51:32",
+    "fingerprint": "7156fc783372",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-11-26 21:08:18",
+        "fingerprint": "7156fc783372"
+      },
+      {
+        "status": "changes",
+        "note": "he is clipping in the chair",
+        "updated": "2026-11-26 21:11:25",
+        "fingerprint": "7156fc783372"
+      }
+    ]
+  },
+  "secretariat": {
+    "status": "approved",
+    "note": "same as 42",
+    "updated": "2026-11-26 21:51:35",
+    "fingerprint": "6ec0e7ffd992",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-11-26 21:08:21",
+        "fingerprint": "6ec0e7ffd992"
+      },
+      {
+        "status": "changes",
+        "note": "same as 42",
+        "updated": "2026-11-26 21:11:33",
+        "fingerprint": "6ec0e7ffd992"
+      }
+    ]
+  },
+  "shutters": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:24",
+    "fingerprint": "d657e5e0fbc4",
+    "history": []
+  },
+  "interview_push": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:26",
+    "fingerprint": "4e6ccf075798",
+    "history": []
+  },
+  "shadows": {
+    "status": "approved",
+    "note": "clipped in chair",
+    "updated": "2026-11-26 21:51:39",
+    "fingerprint": "f96b0110fdb6",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-11-26 21:08:29",
+        "fingerprint": "f96b0110fdb6"
+      },
+      {
+        "status": "changes",
+        "note": "clipped in chair",
+        "updated": "2026-11-26 21:11:44",
+        "fingerprint": "f96b0110fdb6"
+      }
+    ]
+  },
+  "denied": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:31",
+    "fingerprint": "c495cded3c64",
+    "history": []
+  },
+  "empty_table": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:33",
+    "fingerprint": "45e1a93ea5c1",
+    "history": []
+  },
+  "cell_slam": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:37",
+    "fingerprint": "5de9ca57f9fc",
+    "history": []
+  },
+  "release": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:39",
+    "fingerprint": "278c3ee42b49",
+    "history": []
+  },
+  "dk_street": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:42",
+    "fingerprint": "897b26f6242f",
+    "history": []
+  },
+  "dk_gavel": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:08:45",
+    "fingerprint": "71dd27d805e6",
+    "history": []
+  },
+  "dk_steps": {
+    "status": "approved",
+    "note": "The guy is clipped inside the stairs",
+    "updated": "2026-11-26 21:51:43",
+    "fingerprint": "2ce905523b23",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-11-26 21:08:47",
+        "fingerprint": "48254f13a57b"
+      },
+      {
+        "status": "changes",
+        "note": "The guy is clipped inside the stairs",
+        "updated": "2026-11-26 21:09:03",
+        "fingerprint": "48254f13a57b"
+      }
+    ]
+  },
+  "dk_judges": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:09:07",
+    "fingerprint": "6caa2514b93c",
+    "history": []
+  },
+  "map_plane": {
+    "status": "approved",
+    "note": "Bro last time people said we showed wrong india map, fix it. use the image of the correct indian map for this",
+    "updated": "2026-11-26 21:51:46",
+    "fingerprint": "8f5ec4e7a69f",
+    "history": [
+      {
+        "status": "changes",
+        "note": "Bro last time people said we showed wrong india map, fix it. use the image of the correct indian map for this",
+        "updated": "2026-11-26 21:09:40",
+        "fingerprint": "8f5ec4e7a69f"
+      }
+    ]
+  },
+  "end_qmark": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:09:45",
+    "fingerprint": "087e1e1d3324",
+    "history": []
+  },
+  "loop_door": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-26 21:09:50",
+    "fingerprint": "dd823bdd4bb8",
+    "history": []
+  }
+}

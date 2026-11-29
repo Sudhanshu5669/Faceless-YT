@@ -1,6 +1,6 @@
 # Handoff: where TownForge is, and what to do next
 
-*Last updated 2026-11-25. Read this first in a new session (Claude, Codex or anyone), then
+*Last updated 2026-11-29. Read this first in a new session (Claude, Codex or anyone), then
 `AGENTS.md` and the `toon-short` skill. Keep this file short: current state and next steps only.
 Older session notes (detailed per-shot history, plans, gotchas) are in
 [`docs/history/handoff-log-2026-11.md`](docs/history/handoff-log-2026-11.md).*
@@ -26,7 +26,7 @@ Older session notes (detailed per-shot history, plans, gotchas) are in
 | `mangalyaan` | **Final rendered (2026-11-19).** All 49 shots approved (21 in the shot loop, the rest by the user in chat). `renders/mangalyaan.mp4`: 1080x1920, 60 fps, motion blur 2, 154.1 s, -14.0 LUFS, Gemini single take (Charon). Effects are the built-in synthesised ones (no recorded audio to license). | Description credits: "Planet textures: Solar System Scope (solarsystemscope.com), CC BY 4.0" and "Curiosity and MAVEN 3D models: NASA/JPL-Caltech". Thumbnail, title and description if the user asks. |
 | `bombay_gold` | **New Short (2026-11-25):** "It rained gold on Bombay" (1944 Fort Stikine explosion). Research, pitch and script v1 done. **Full handoff: [`episodes/bombay_gold/HANDOFF.md`](episodes/bombay_gold/HANDOFF.md).** | User approves the script; then beats, asset request, voice, hook shot. |
 | `adani` | **Script v3 written (2026-11-26)**, a rewrite the user asked for: `script.md` (34 lines, three-blow structure, brisk 165 wpm, sources, omissions; v2 in `script_v2.md`). `motions.json` has two Kimodo prompts whose first results were weak (not imported). **Parked (2026-11-26):** the user found it boring; Purulia replaces it. Research: `docs/research/replacement_scan_2026-11-26.md`. | Only if the user asks. |
-| `purulia` | **Next Short. All 58 shots built (2026-11-26)**, ~99 s, voice, sound and captions in. Script `script.md` (a mystery in four questions). Target upload ~17 Dec. A pending Danish High Court ruling can change lines 3, 24-26. **Full handoff: [`episodes/purulia/HANDOFF.md`](episodes/purulia/HANDOFF.md).** Other researched topics: `docs/TOPIC_BACKLOG.md`. | The user's verdicts (`tf shot purulia --serve`), fixes, optional model downloads, then the final render. |
+| `purulia` | **Final rendered (2026-11-29).** 58 shots approved; `renders/purulia.mp4` 1080x1920, 60 fps, 98.8 s, -14 LUFS. Posting kit `POST.md`, thumbnails in `thumbnail/`. [Episode handoff](episodes/purulia/HANDOFF.md). Other researched topics: `docs/TOPIC_BACKLOG.md`. | The user picks a thumbnail and uploads **before 18 Dec** (reported date of the Danish ruling; check on upload day). |
 | `chasnala` | Dropped (2026-11-26): the user found the story not interesting enough. | — |
 | `supermarket_silence`, `blackwood_333` | Early pipeline tests, parked. | — |
 
