@@ -633,6 +633,33 @@
     "offset": 0.23
    },
    "gain": -28.0
+  },
+  {
+   "file": "audio/lib/sfx/glass_tink.wav",
+   "at": {
+    "line": "l13a",
+    "word": "glass",
+    "offset": -0.04
+   },
+   "gain": -24.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l13b",
+    "word": "left",
+    "offset": -0.16
+   },
+   "gain": -19.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l13c",
+    "word": "file",
+    "offset": -0.13
+   },
+   "gain": -21.0
   }
  ],
  "actors": [
@@ -6164,7 +6191,7 @@
       "shot": "m_picasso"
      },
      {
-      "shot": "v_l13a"
+      "shot": "e_thumbprint"
      }
     ]
    ],
@@ -6203,7 +6230,7 @@
       "shot": "m_picasso"
      },
      {
-      "shot": "v_l13a"
+      "shot": "e_thumbprint"
      }
     ]
    ],
@@ -6242,7 +6269,7 @@
       "shot": "m_picasso"
      },
      {
-      "shot": "v_l13a"
+      "shot": "e_thumbprint"
      }
     ]
    ],
@@ -6279,7 +6306,7 @@
       "shot": "m_picasso"
      },
      {
-      "shot": "v_l13a"
+      "shot": "e_thumbprint"
      }
     ]
    ],
@@ -6292,6 +6319,118 @@
     ]
    },
    "action": "idle_formal"
+  },
+  {
+   "id": "evidence_examiner",
+   "character": "toon_ml_inspector",
+   "at": {
+    "world": [
+     -0.36,
+     0,
+     29999.12
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_thumbprint"
+     },
+     {
+      "shot": "v_l14a"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.05,
+     0,
+     30000.04
+    ]
+   },
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "shot": "e_thumbprint"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l13a",
+      "word": "thumbprint"
+     },
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "evidence_clerk",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     0.65,
+     0,
+     29999.19
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_thumbprint"
+     },
+     {
+      "shot": "v_l14a"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0.23,
+     0,
+     29999.87
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "evidence_runner",
+   "character": "toon_ml_worker_b",
+   "at": {
+    "world": [
+     -1.48,
+     0,
+     29996.55
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_thumbprint"
+     },
+     {
+      "shot": "v_l14a"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       2.65,
+       0,
+       29996.78
+      ]
+     }
+    ],
+    "start": {
+     "shot": "e_thumbprint"
+    },
+    "speed": 1.09
+   }
   }
  ],
  "gags": [
@@ -6647,7 +6786,7 @@
       "shot": "m_picasso"
      },
      {
-      "shot": "v_l13a"
+      "shot": "e_thumbprint"
      }
     ]
    ],
@@ -6659,6 +6798,44 @@
     "recognition": {
      "line": "l12b",
      "word": "Picasso"
+    }
+   }
+  },
+  {
+   "id": "evidence",
+   "script": "gags/evidence.gd",
+   "t": {
+    "shot": "e_thumbprint"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     30000.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_thumbprint"
+     },
+     {
+      "shot": "v_l14a"
+     }
+    ]
+   ],
+   "params": {
+    "print": {
+     "line": "l13a",
+     "word": "thumbprint"
+    },
+    "left": {
+     "line": "l13b",
+     "word": "left"
+    },
+    "file": {
+     "line": "l13c",
+     "word": "file"
     }
    }
   }
@@ -6834,21 +7011,21 @@
   },
   {
    "id": "l13a",
-   "shot": "v_l13a",
+   "shot": "e_thumbprint",
    "at": 0.0,
    "text": "You left a thumbprint on the glass.",
    "style": "tense"
   },
   {
    "id": "l13b",
-   "shot": "v_l13b",
+   "shot": "e_thumbprint",
    "at": 0.0,
    "text": "Your left.",
    "style": ""
   },
   {
    "id": "l13c",
-   "shot": "v_l13c",
+   "shot": "e_thumbprint",
    "at": 0.0,
    "text": "Police only file right thumbs.",
    "style": "mischievously"
@@ -8613,66 +8790,89 @@
    }
   },
   {
-   "name": "v_l13a",
+   "name": "e_thumbprint",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#e4eddf",
+     "energy": 0.85,
+     "sky": 0.28
+    },
+    "fog": {
+     "begin": 14,
+     "end": 85,
+     "curve": 1.2,
+     "volumetric": 0.019,
+     "color": "#e7d9bb",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.42,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.68,
+       2.17,
+       30002.39
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.02,
+       1.01,
+       29999.78
+      ]
+     },
+     "lens_mm": 23
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.1,
+       1.53,
+       30000.57
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.04,
+       0.78,
+       30000.085
+      ]
+     },
+     "lens_mm": 27
     },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l13b",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l13c",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
+    "ease": "in_out",
+    "end": {
+     "line": "l13b",
+     "word": "left",
+     "offset": -0.04
+    }
    }
   },
   {

@@ -55,12 +55,13 @@ down the frame, the pane catches the window light, and the same take holds throu
 | l08b | `q_escape` | **Approved.** The same wrapped panel on the Quai du Louvre, with a passing fiacre, pedestrians and pigeons. |
 | l09a-l11 | `h_discovery`, `h_assumption`, `q_shutdown`, `q_queue`, `h_empty_wall` | **Approved.** Béroud and the guard, gates closing, the queue outside and the empty wall inside. |
 | l12a | `r_arrest` | **Approved.** The two Sûreté officers lead Apollinaire past the concierge at 37 rue Gros. |
-| l12b | `m_picasso` | [Rendered for review](review/shot_loop/18_m_picasso.mp4). Drioux slides a dossier across the desk and Picasso looks up. |
-| l13a-l26b | `v_l13a` ... `v_l26b` | Placeholders. Next is the thumbprint in the police evidence room. |
+| l12b | `m_picasso` | **Approved.** Drioux slides a dossier across the desk and Picasso looks up. |
+| l13a-l13c | `e_thumbprint` | [Rendered for review](review/shot_loop/19_e_thumbprint.mp4). A push from the recovered pane to the left-thumb mark and the right-thumb index card. |
+| l14a-l26b | `v_l14a` ... `v_l26b` | Placeholders. Next is the detectives' visit to Peruggia's room. |
 
-**Review starts at `m_picasso` (44.06 s in the current edit).** All 18 earlier verdicts are recorded in
+**Review starts at `e_thumbprint` (45.63 s in the current edit).** All 19 earlier verdicts are recorded in
 `review/shot_decisions.json`. Start the browser board with `python pipeline/tf.py shot mona_lisa --serve`.
-Resume at `v_l13a`, “You left a thumbprint on the glass,” after the first-look review.
+Resume at `v_l14a`, “They even question you at home,” after the first-look review.
 
 ## 3. How this episode is built (read before editing)
 
@@ -156,9 +157,10 @@ notifications: tell the user in your reply that shots are waiting at `tf shot mo
    Apollinaire past the concierge. The entrance is a period reconstruction. [Criminocorpus](https://criminocorpus.org/fr/expositions/les-prisons-de-guillaume-apollinaire/le-poete-incarcere-reconstruction/)
    In `m_picasso`, Picasso wears a charcoal suit and faces Judge Drioux across a desk at the Palais de Justice.
    The dossier and room are dramatized. [Musée national Picasso-Paris](https://cep.museepicassoparis.fr/explorer/guillaume-apollinaire-et-le-juge-dinstruction-me-drioux-lors-de-laffaire-du-apph4292)
-   Next, the police evidence
-   room: a magnifier over the glass, and the thumbprint fills the frame ("thumbprint", "left"); clerks flip index cards
-   of right thumbs. **Peruggia's room (the hub, `gags/room.gd`)**: iron bed, an oilcloth table, the trunk, a window over
+   `e_thumbprint` follows the recovered glass into the Paris police evidence room. The camera closes on the left-thumb
+   mark as a clerk sets a card from the right-thumb index beside it. The enlarged ridge pattern and archival cards
+   are dramatized. [Contemporary report on the filing system](https://paperspast.natlib.govt.nz/newspapers/PGAMA19150521.2.18)
+   **Next is Peruggia's room (the hub, `gags/room.gd`).** Iron bed, an oilcloth table, the trunk, a window over
    zinc roofs, a wall calendar and a map. A detective in a bowler writes his notes leaning on the table; the camera
    sinks under it to a gilded corner peeking from the cloth ("right there"); they leave; Peruggia slides down the door.
 8. **l15, the turn: the only dark part.** The same room at night by one candle, winter at the window, the calendar

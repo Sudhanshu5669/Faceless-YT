@@ -573,7 +573,7 @@ def rue_gros():
 
 def magistrate():
     start = {"shot": "m_picasso"}
-    shown = [[start, {"shot": "v_l13a"}]]
+    shown = [[start, {"shot": "e_thumbprint"}]]
 
     def mp(x, y, z):
         return P(x, y, 24000.0 + z)
@@ -598,6 +598,34 @@ def magistrate():
          "keep_y": True, "route": {"via": [mp(2.85, 0, 3.34)], "start": start, "speed": 1.06}},
         {"id": "magistrate_assistant", "character": "toon_ml_worker_b", "at": mp(2.34, 0, 3.91), "shown": shown,
          "keep_y": True, "facing": mp(2.0, 0, 4.69), "action": "idle_formal"},
+    ]
+    return shot, gag, actors
+
+
+def evidence_room():
+    start = {"shot": "e_thumbprint"}
+    shown = [[start, {"shot": "v_l14a"}]]
+
+    def ep(x, y, z):
+        return P(x, y, 30000.0 + z)
+
+    look = {**SALON, "ambient": {"color": "#e4eddf", "energy": 0.85, "sky": 0.28},
+            "fog": {**SALON["fog"], "begin": 14, "end": 85, "volumetric": 0.019, "color": "#e7d9bb"}}
+    shot = {"name": "e_thumbprint", "duration": "fit", "look": look, "hold": 0.42,
+            "camera": {"from": {"at": ep(0.68, 2.17, 2.39), "look_at": ep(0.02, 1.01, -0.22), "lens_mm": 23},
+                       "to": {"at": ep(0.10, 1.53, 0.57), "look_at": ep(0.04, 0.78, 0.085), "lens_mm": 27},
+                       "ease": "in_out", "end": W("l13b", "left", -0.04)}}
+    gag = {"id": "evidence", "script": "gags/evidence.gd", "t": start, "at": ep(0, 0, 0), "shown": shown,
+           "params": {"print": W("l13a", "thumbprint"), "left": W("l13b", "left"), "file": W("l13c", "file")}}
+    actors = [
+        {"id": "evidence_examiner", "character": "toon_ml_inspector", "at": ep(-0.36, 0, -0.88),
+         "shown": shown, "keep_y": True, "facing": ep(-0.05, 0, 0.04), "action": "idle",
+         "cues": [{"t": start, "expression": "thinking"}, {"t": W("l13a", "thumbprint"), "expression": "side_eye"}]},
+        {"id": "evidence_clerk", "character": "toon_ml_visitor_m2", "at": ep(0.65, 0, -0.81),
+         "shown": shown, "keep_y": True, "facing": ep(0.23, 0, -0.13), "action": "idle"},
+        {"id": "evidence_runner", "character": "toon_ml_worker_b", "at": ep(-1.48, 0, -3.45),
+         "shown": shown, "keep_y": True,
+         "route": {"via": [ep(2.65, 0, -3.22)], "start": start, "speed": 1.09}},
     ]
     return shot, gag, actors
 
@@ -670,6 +698,9 @@ SFX = [
     {"sound": "thud", "at": W("l12a", "poet", 0.12), "gain": -24.0},
     {"file": LIB + "sfx/paper.wav", "at": W("l12b", "question", -0.04), "gain": -19.0},
     {"sound": "thud", "at": W("l12b", "question", 0.23), "gain": -28.0},
+    {"file": LIB + "sfx/glass_tink.wav", "at": W("l13a", "glass", -0.04), "gain": -24.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l13b", "left", -0.16), "gain": -19.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l13c", "file", -0.13), "gain": -21.0},
 ]
 
 
@@ -683,7 +714,8 @@ def build():
     reopen_shots, reopen_actors, reopen_lines = reopen_sequence(q_gags[0], gags[0])
     arrest, address, arrest_actors = rue_gros()
     questioning, office, magistrate_actors = magistrate()
-    gags = gags + q_gags + [stair_gag, parcel, address, office]
+    thumbprint, evidence, evidence_actors = evidence_room()
+    gags = gags + q_gags + [stair_gag, parcel, address, office, evidence]
     assigned = {**assigned, **q_lines, "l04": "h_lift", "l04_pegs": "h_pegs"}
     assigned.update(stair_lines)
     assigned["l08b"] = "q_escape"
@@ -691,6 +723,7 @@ def build():
     assigned.update(reopen_lines)
     assigned["l12a"] = "r_arrest"
     assigned["l12b"] = "m_picasso"
+    assigned.update({line: "e_thumbprint" for line in ("l13a", "l13b", "l13c")})
     shots, lines = [], []
     shots.extend(hook_shots)
     shots.extend(q_shots)
@@ -701,6 +734,7 @@ def build():
     shots.extend(reopen_shots)
     shots.append(arrest)
     shots.append(questioning)
+    shots.append(thumbprint)
     edit_lines = [
         (f"{lid}_{i}" if lid in LINE_CUTS else lid, piece, style if i == 1 else "")
         for lid, text, style in LINES
@@ -728,7 +762,8 @@ def build():
         "music": MUSIC,
         "sfx": SFX,
         "actors": (gallery_actors({"shot": "q_walk"}) + q_actors + [lift_actor]
-                   + stair_actors + escape_actors + discovery_actors + reopen_actors + arrest_actors + magistrate_actors),
+                   + stair_actors + escape_actors + discovery_actors + reopen_actors
+                   + arrest_actors + magistrate_actors + evidence_actors),
         "gags": gags,
         "lines": lines, "shots": shots,
     }
