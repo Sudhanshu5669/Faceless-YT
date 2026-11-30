@@ -1,0 +1,16 @@
+{
+ "id": "toon_ml_drioux",
+ "description": "Paris examining magistrate Joseph-Marie Drioux in a dark civilian suit.",
+ "tags": ["toon", "human", "mona_lisa"],
+ "height": 1.76,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "horseshoe", "color": "#70665c"},
+  "mustache": "#706052",
+  "outfit": {"style": "suit", "color": "#3c4142", "tie": "#26272a"},
+  "shoes": "#211b1a",
+  "face": "thinking",
+  "girth": 1.20
+ }
+}

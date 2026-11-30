@@ -1,0 +1,15 @@
+{
+ "id": "toon_ml_picasso",
+ "description": "Pablo Picasso in 1911 with dark side-swept hair, a charcoal jacket and a white collar.",
+ "tags": ["toon", "human", "mona_lisa"],
+ "height": 1.65,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "side", "color": "#221d1b"},
+  "outfit": {"style": "suit", "color": "#37333a", "tie": "#473a37"},
+  "shoes": "#211b1a",
+  "face": "nervous",
+  "girth": 1.05
+ }
+}

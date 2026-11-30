@@ -541,7 +541,7 @@ def reopen_sequence(quay, salon):
 
 def rue_gros():
     start = {"shot": "r_arrest"}
-    shown = [[start, {"shot": "v_l12b"}]]
+    shown = [[start, {"shot": "m_picasso"}]]
 
     def rp(x, y, z):
         return P(x, y, 18000.0 + z)
@@ -571,6 +571,37 @@ def rue_gros():
     return shot, gag, actors
 
 
+def magistrate():
+    start = {"shot": "m_picasso"}
+    shown = [[start, {"shot": "v_l13a"}]]
+
+    def mp(x, y, z):
+        return P(x, y, 24000.0 + z)
+
+    look = {**SALON, "ambient": {"color": "#f5eada", "energy": 0.96, "sky": 0.22},
+            "fog": {**SALON["fog"], "volumetric": 0.015, "color": "#dec9ae"}}
+    shot = {"name": "m_picasso", "duration": "fit", "look": look, "hold": 0.5,
+            "camera": {"from": {"at": mp(1.31, 2.25, -3.36), "look_at": mp(-0.17, 1.22, 0.24), "lens_mm": 25},
+                       "to": {"at": mp(1.06, 1.87, -2.80), "look_at": mp(-0.17, 1.13, 0.34), "lens_mm": 26,
+                              "dof": {"strength": 0.14}},
+                       "ease": "in_out"}}
+    gag = {"id": "magistrate", "script": "gags/magistrate.gd", "t": start, "at": mp(0, 0, 0), "shown": shown,
+           "params": {"question": W("l12b", "question"), "recognition": W("l12b", "Picasso")}}
+    actors = [
+        {"id": "picasso", "character": "toon_ml_picasso", "at": mp(0.10, 0, 0.95), "shown": shown,
+         "keep_y": True, "facing": 180, "action": "sit",
+         "cues": [{"t": start, "expression": "thinking"}, {"t": W("l12b", "Picasso"), "expression": "nervous"}]},
+        {"id": "drioux", "character": "toon_ml_drioux", "at": mp(-0.23, 0, -1.00), "shown": shown,
+         "keep_y": True, "facing": 0, "action": "sit",
+         "cues": [{"t": start, "expression": "thinking"}, {"t": W("l12b", "question"), "expression": "deadpan"}]},
+        {"id": "magistrate_clerk", "character": "toon_ml_visitor_m2", "at": mp(-2.2, 0, 3.34), "shown": shown,
+         "keep_y": True, "route": {"via": [mp(2.85, 0, 3.34)], "start": start, "speed": 1.06}},
+        {"id": "magistrate_assistant", "character": "toon_ml_worker_b", "at": mp(2.34, 0, 3.91), "shown": shown,
+         "keep_y": True, "facing": mp(2.0, 0, 4.69), "action": "idle_formal"},
+    ]
+    return shot, gag, actors
+
+
 # --- sound ----------------------------------------------------------------------------------------------------------
 # Built by make_audio.py into audio/lib/ (git-ignored). The music bed runs under everything; ambiences follow the places.
 LIB = "audio/lib/"
@@ -591,7 +622,7 @@ MUSIC = [
      "fade_in": 0.08, "fade_out": 0.26, "duck": 0.50},
     {"file": LIB + "sfx/gallery_amb.wav", "at": {"shot": "h_empty_wall"}, "until": {"shot": "r_arrest"}, "gain": -20.0,
      "fade_in": 0.16, "fade_out": 0.20, "duck": 0.54},
-    {"file": LIB + "sfx/street_amb.wav", "at": {"shot": "r_arrest"}, "until": {"shot": "v_l12b"}, "gain": -23.0,
+    {"file": LIB + "sfx/street_amb.wav", "at": {"shot": "r_arrest"}, "until": {"shot": "m_picasso"}, "gain": -23.0,
      "fade_in": 0.08, "fade_out": 0.22, "duck": 0.55},
 ]
 SFX = [
@@ -637,6 +668,8 @@ SFX = [
     {"sound": "thud", "at": W("l11_1", "queue"), "gain": -26.0},
     {"sound": "thud", "at": W("l12a", "arrest"), "gain": -21.0},
     {"sound": "thud", "at": W("l12a", "poet", 0.12), "gain": -24.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l12b", "question", -0.04), "gain": -19.0},
+    {"sound": "thud", "at": W("l12b", "question", 0.23), "gain": -28.0},
 ]
 
 
@@ -649,13 +682,15 @@ def build():
     discovery_shots, discovery_actors, discovery_lines = gallery_discovery(gags[0])
     reopen_shots, reopen_actors, reopen_lines = reopen_sequence(q_gags[0], gags[0])
     arrest, address, arrest_actors = rue_gros()
-    gags = gags + q_gags + [stair_gag, parcel, address]
+    questioning, office, magistrate_actors = magistrate()
+    gags = gags + q_gags + [stair_gag, parcel, address, office]
     assigned = {**assigned, **q_lines, "l04": "h_lift", "l04_pegs": "h_pegs"}
     assigned.update(stair_lines)
     assigned["l08b"] = "q_escape"
     assigned.update(discovery_lines)
     assigned.update(reopen_lines)
     assigned["l12a"] = "r_arrest"
+    assigned["l12b"] = "m_picasso"
     shots, lines = [], []
     shots.extend(hook_shots)
     shots.extend(q_shots)
@@ -665,6 +700,7 @@ def build():
     shots.extend(discovery_shots)
     shots.extend(reopen_shots)
     shots.append(arrest)
+    shots.append(questioning)
     edit_lines = [
         (f"{lid}_{i}" if lid in LINE_CUTS else lid, piece, style if i == 1 else "")
         for lid, text, style in LINES
@@ -692,7 +728,7 @@ def build():
         "music": MUSIC,
         "sfx": SFX,
         "actors": (gallery_actors({"shot": "q_walk"}) + q_actors + [lift_actor]
-                   + stair_actors + escape_actors + discovery_actors + reopen_actors + arrest_actors),
+                   + stair_actors + escape_actors + discovery_actors + reopen_actors + arrest_actors + magistrate_actors),
         "gags": gags,
         "lines": lines, "shots": shots,
     }

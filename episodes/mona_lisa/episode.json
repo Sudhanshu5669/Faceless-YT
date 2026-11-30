@@ -247,7 +247,7 @@
     "shot": "r_arrest"
    },
    "until": {
-    "shot": "v_l12b"
+    "shot": "m_picasso"
    },
    "gain": -23.0,
    "fade_in": 0.08,
@@ -615,6 +615,24 @@
     "offset": 0.12
    },
    "gain": -24.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l12b",
+    "word": "question",
+    "offset": -0.04
+   },
+   "gain": -19.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l12b",
+    "word": "question",
+    "offset": 0.23
+   },
+   "gain": -28.0
   }
  ],
  "actors": [
@@ -5929,7 +5947,7 @@
       "shot": "r_arrest"
      },
      {
-      "shot": "v_l12b"
+      "shot": "m_picasso"
      }
     ]
    ],
@@ -5974,7 +5992,7 @@
       "shot": "r_arrest"
      },
      {
-      "shot": "v_l12b"
+      "shot": "m_picasso"
      }
     ]
    ],
@@ -6019,7 +6037,7 @@
       "shot": "r_arrest"
      },
      {
-      "shot": "v_l12b"
+      "shot": "m_picasso"
      }
     ]
    ],
@@ -6064,7 +6082,7 @@
       "shot": "r_arrest"
      },
      {
-      "shot": "v_l12b"
+      "shot": "m_picasso"
      }
     ]
    ],
@@ -6116,7 +6134,7 @@
       "shot": "r_arrest"
      },
      {
-      "shot": "v_l12b"
+      "shot": "m_picasso"
      }
     ]
    ],
@@ -6129,6 +6147,151 @@
      "expression": "side_eye"
     }
    ]
+  },
+  {
+   "id": "picasso",
+   "character": "toon_ml_picasso",
+   "at": {
+    "world": [
+     0.1,
+     0,
+     24000.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_picasso"
+     },
+     {
+      "shot": "v_l13a"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": 180,
+   "action": "sit",
+   "cues": [
+    {
+     "t": {
+      "shot": "m_picasso"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l12b",
+      "word": "Picasso"
+     },
+     "expression": "nervous"
+    }
+   ]
+  },
+  {
+   "id": "drioux",
+   "character": "toon_ml_drioux",
+   "at": {
+    "world": [
+     -0.23,
+     0,
+     23999.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_picasso"
+     },
+     {
+      "shot": "v_l13a"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": 0,
+   "action": "sit",
+   "cues": [
+    {
+     "t": {
+      "shot": "m_picasso"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l12b",
+      "word": "question"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "magistrate_clerk",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -2.2,
+     0,
+     24003.34
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_picasso"
+     },
+     {
+      "shot": "v_l13a"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       2.85,
+       0,
+       24003.34
+      ]
+     }
+    ],
+    "start": {
+     "shot": "m_picasso"
+    },
+    "speed": 1.06
+   }
+  },
+  {
+   "id": "magistrate_assistant",
+   "character": "toon_ml_worker_b",
+   "at": {
+    "world": [
+     2.34,
+     0,
+     24003.91
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_picasso"
+     },
+     {
+      "shot": "v_l13a"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     2.0,
+     0,
+     24004.69
+    ]
+   },
+   "action": "idle_formal"
   }
  ],
  "gags": [
@@ -6454,7 +6617,7 @@
       "shot": "r_arrest"
      },
      {
-      "shot": "v_l12b"
+      "shot": "m_picasso"
      }
     ]
    ],
@@ -6462,6 +6625,40 @@
     "poet": {
      "line": "l12a",
      "word": "poet"
+    }
+   }
+  },
+  {
+   "id": "magistrate",
+   "script": "gags/magistrate.gd",
+   "t": {
+    "shot": "m_picasso"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     24000.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_picasso"
+     },
+     {
+      "shot": "v_l13a"
+     }
+    ]
+   ],
+   "params": {
+    "question": {
+     "line": "l12b",
+     "word": "question"
+    },
+    "recognition": {
+     "line": "l12b",
+     "word": "Picasso"
     }
    }
   }
@@ -6630,7 +6827,7 @@
   },
   {
    "id": "l12b",
-   "shot": "v_l12b",
+   "shot": "m_picasso",
    "at": 0.0,
    "text": "They question Picasso.",
    "style": ""
@@ -8332,24 +8529,87 @@
    }
   },
   {
-   "name": "v_l12b",
+   "name": "m_picasso",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f5eada",
+     "energy": 0.96,
+     "sky": 0.22
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.015,
+     "color": "#dec9ae",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.5,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.31,
+       2.25,
+       23996.64
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.17,
+       1.22,
+       24000.24
+      ]
+     },
+     "lens_mm": 25
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1.06,
+       1.87,
+       23997.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.17,
+       1.13,
+       24000.34
+      ]
+     },
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
