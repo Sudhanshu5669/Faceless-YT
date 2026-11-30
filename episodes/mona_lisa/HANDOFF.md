@@ -1,6 +1,6 @@
 # mona_lisa · handoff (for Codex, Claude or anyone continuing)
 
-*Last updated 2026-11-30 by Claude. Read this whole file, then `AGENTS.md` (the user's standing rules) and the
+*Last updated 2026-11-30. Read this whole file, then `AGENTS.md` (the user's standing rules) and the
 `toon-short` skill (`.agents/skills/toon-short/SKILL.md`, the same as `.claude/skills/toon-short/`).*
 
 ## 1. The video and the vision
@@ -10,12 +10,13 @@ YouTube Short (1080x1920), told in the second person: *you* are Vincenzo Peruggi
 the Louvre's paintings and then walked out with the Mona Lisa. Narration is 84 s; the approved script is
 `script_v4.md` (sources and fact flags inside). Beat sheet, places and cast: `beats.md`.
 
-**The user's brief for this episode (2026-11-29). This is the vision, so build to it:**
+**The user's direction for the next shots, verbatim (2026-11-30)**
 
-> "make this one's animation grand and nice as well and make it look as if we are really watching a movie with the
-> small details given attention to as well like people walking around. the video should make us feel we are really
-> watching it happening in front of us, not just gags all over the place in every short. kinda like the casino video
-> we had analysed"
+> they look good, go on. make sure  this one's animation grand and nice as well and make it look as if we are really watching a movie with the small details given attention to as well like people walking around. the video should make us feel we are really watching it happening in front of us, not just gags all over the place in every short. kinda like the casino video we had analysed
+
+**The user's note after approving the stairwell shot, verbatim (2026-11-30)**
+
+> good job. write my exact wordings for the job in handoff so we can pick work up exactly where we left it next session so u can keep up this level of quality
 
 What that means in practice (also the skill's standing rule 13, "Feels like a film, not a gag reel"):
 - **Every place is alive.** Visitors, guards, workers and passers-by walk their own routes in foreground, midground
@@ -33,18 +34,35 @@ What that means in practice (also the skill's standing rule 13, "Feels like a fi
   colour. Darkness only at the story's turn (line 15, the two years in the trunk).
 - **Every payoff still lands on its word** (a contact, a reveal, an expression change on the spoken word).
 
-**The quality bar is the approved hook** (`h_crane`, `h_glass`). The user called it "amazing". Watch
+**The approved hook and stair landing set the quality bar.** The user called the hook "amazing". Watch
 `review/shot_loop/00_h_crane.mp4` and `01_h_glass.mp4` before building anything, and match or beat them: a crane
 through the Salon Carré's light shafts past 30 visitors in period dress to Peruggia at the Mona Lisa, then the glass
 seating, his knuckle tap with a sheen across the pane, a turn and a wink.
+Watch [`07_s_landing.mp4`](review/shot_loop/07_s_landing.mp4) for the approved stair coverage. The shot opens above
+the two flights with a worker crossing the upper gallery. The camera comes down into Peruggia's space while he sets
+down the frame, the pane catches the window light, and the same take holds through the smock wrapping the panel.
 
 ## 2. State
 
 | Lines | Shots | Status |
 |---|---|---|
 | l01a-l01b (hook) | `h_crane`, `h_glass` | **Approved** by the user ("the two shots are amazing"), with sound |
-| l02a-l02b | `q_walk`, `q_gate` | Built and rendered; **waiting for the user's verdict** (`tf shot mona_lisa --status`). Known weak points: the façade is cleaner and simpler than the gallery, the guard faces away from us as he shuts the gate, and the horse cab only shows in the high frames |
-| l03-l26b | `v_l03` ... `v_l26b` | Placeholder stills (one per line). Replace them, following section 4 |
+| l02a-l02b | `q_walk`, `q_gate` | **Approved** after the clipping fixes. The walkers use the raised pavement height and the gate leaves swing beneath a rebuilt barrel vault. |
+| l03 | `q_service` | **Approved.** Peruggia joins the workers at dawn and follows their ladder and bucket into the service vestibule. |
+| l04 | `h_lift`, `h_pegs` | **Approved.** An empty Salon Carré, the case coming off the wall, and an insert of the four bare pegs on the last word. |
+| l05a-l05c | `s_landing` | **Approved.** The 4.725 s review clip begins at 18.314 s. A crane move takes in the two flights, a worker crossing the upper gallery, and the frame, glass and smock handled in one take. |
+| l06-l08a | `s_locked`, `s_knob`, `s_opens` | Rendered for review. Peruggia carries the wrapped panel down the last steps, removes the knob and takes his cue from the worker on the other side of the door. |
+| l08b | `q_escape` | Rendered for review. The same wrapped panel on the Quai du Louvre, with a passing fiacre, pedestrians and pigeons. |
+| l09a-l11 | `h_discovery`, `h_assumption`, `q_shutdown`, `q_queue`, `h_empty_wall` | Rendered for review. Béroud and the guard, gates closing, the queue outside and the empty wall inside. |
+| l12a | `r_arrest` | Rendered for first-look review at 37 rue Gros. The two Sûreté officers lead Apollinaire past the concierge. |
+| l12b-l26b | `v_l12b` ... `v_l26b` | Placeholders. Next is Picasso at the magistrate's. |
+
+**Review starts at `s_locked` (23.04 s in the current edit).** The nine shots through `h_empty_wall` are also
+assembled in `output/mona_lisa_louvre_review.mp4`. The eight existing verdicts are recorded in
+`review/shot_decisions.json`. Start the browser board with `python pipeline/tf.py shot mona_lisa --serve`.
+The tenth clip, `review/shot_loop/17_r_arrest.mp4`, covers the first new set. Resume at `v_l12b`,
+“They question Picasso,” after the first-look review. Reference for Judge Drioux and the period wardrobe:
+[Musée national Picasso-Paris](https://cep.museepicassoparis.fr/explorer/guillaume-apollinaire-et-le-juge-dinstruction-me-drioux-lors-de-laffaire-du-apph4292).
 
 ## 3. How this episode is built (read before editing)
 
@@ -69,7 +87,7 @@ seating, his knuckle tap with a sheen across the pane, a turn and a wink.
 - **Timing refs:** `W(line, word, offset)` → `{"line", "word", "offset"}`, e.g. `W("l01a", "case", -0.05)`. A route
   that must begin when its shot begins: `"start": {"shot": "q_walk"}` (otherwise the walker started at scene time 0 and
   was long gone).
-- **Narration times** (scene seconds; they shift slightly if holds are added):
+- **Narration times** (voice-only reference, before editorial holds; use `tf voice mona_lisa` for the current cut):
 
 ```
  0.12 l01a  You helped build the Mona Lisa's glass case.      42.02 l13a You left a thumbprint on the glass.
@@ -117,36 +135,28 @@ they approve a place's look, build its remaining shots and present them together
 notifications: tell the user in your reply that shots are waiting at `tf shot mona_lisa --serve`
 (http://127.0.0.1:8770/).
 
-1. **l03, workers' entrance at dawn** (quay set, `quai.gd`: the `ENTRÉE DU SERVICE` door at `DOOR_X`, anchor
+1. **Built: l03, workers' entrance at dawn** (quay set, `quai.gd`: the `ENTRÉE DU SERVICE` door at `DOOR_X`, anchor
    `quai.door_service`). Same quay, Monday 7 a.m.: low golden light, long shadows, a few early carts, a sweeper. Four
    workers in smocks and flat caps (`toon_ml_worker_a/b/c`) file in with ladders and buckets; Peruggia
    (`toon_ml_peruggia_cap`) slips into the line matching their stride; the porter in the lit lodge window yawns. Camera:
    low beside the line, slow push, the lodge window in the foreground. Lands on "smock" (everyone in the same smock).
-2. **l04, the empty Monday gallery** (`salon_carre.gd`, no visitors, `mona: "hung"` until "lift", then the box is gone).
-   The same hall in silence: dust in the shafts, no people. Peruggia glances both ways and lifts the box off the wall
-   (the gag needs a `lift` param: the box rises off the pegs into his arms). Wide from the doorway, then a 60 mm insert of
-   the **four bare pegs** on "pegs" (they already exist under the box: `salon.pegs`).
-3. **l05a-l07c, the service stair (new gag `gags/stair.gd`, origin z 12000).** A narrow stone stair (the Visconti
-   stair) with an iron rail, worn treads, a window of morning light, the landing stacked with students' canvases, and a
-   locked glazed door at the bottom. Stage it as **one continuous action across the lines** (rule 3): on the landing he
-   unscrews the box and leans the frame and **his glass** against the wall (the glass flashes in the window light on
-   "glass"), and wraps the panel in his smock ("smock"). He goes down and the door won't open ("locked": handle rattle,
-   sweat drop). He kneels and unscrews the knob, which comes off in his hand ("doorknob"). Footsteps: a plumber
-   (`coverall` blue, flat cap, a tool bag; make `toon_ml_plumber`) comes down behind him (stack vertically: plumber
-   above, Peruggia below) and **opens the door with his pliers** on "opens". They nod (l08a: Peruggia's frozen polite
-   smile is the reaction).
-4. **l08b, out into Paris** (quay set again). Cut on action as the door swings into daylight: a grand high wide of the
-   quay with him small in the crowd, the bundle under his arm, a fiacre passing, pigeons, the river. Lands on
-   "Leonardo".
-5. **l09a-l09b, next day** (gallery, visitors back, `mona: "empty"`). Louis Béroud (`toon_ml_copyist`) sets up his
-   easel, looks at the gap and points. A guard shrugs toward the photographers' studio. Cut to the studio's empty camera
-   on its tripod (a small new set, or a corner of the gallery). The time jump: a calendar insert MARDI 22 AOÛT 1911
-   (`library:display` `calendar`).
-6. **l10-l11, panic and the empty wall** (quay: gendarmes run, whistles, the gates clang shut on "shuts" using the
-   existing `gate` close param; newsboys). Then a crane up over a queue snaking along the façade ("thousands"), and
-   inside, faces looking up at the four pegs while a woman lays flowers ("empty wall").
-7. **l12-l14, the hunt.** Apollinaire (caricature: big round face, slicked hair, a pipe) is led out of a Paris doorway
-   by gendarmes. Picasso (dark fringe, round dark eyes, striped shirt) sits before a magistrate. The police evidence
+2. **Built: l04, the empty Monday gallery** (`salon_carre.gd`, no visitors, the `lift` parameter moves the case and glass together).
+   Dust drifts in the empty hall. Peruggia checks the room, then lifts and pulls the box off the wall. The moving medium
+   shot cuts to an insert of the **four bare pegs** on "pegs". Keep the two text fragments joined exactly as in the cached take.
+3. **Built: l05a-l08a, the service stair** (`gags/stair.gd`, origin z 12000). Peruggia leaves the frame and pane on
+   the landing. He carries the smock-wrapped panel to the glazed door and removes its knob. The blue-clad worker
+   approaches from the other side and opens it with a key, consistent with the trial account. They exchange a polite
+   nod. The staircase, glass, daylight and background worker are reconstructed. [Florence State Archives](https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/vincenzo-peruggia-1)
+4. **Built: l08b, out into Paris.** The cut returns to the quay, where the same wrapped parcel rides under his arm.
+   A fiacre passes in the foreground and pigeons lift on "Leonardo".
+5. **Built: l09a-l09b, the next day.** The camera finds Louis Béroud beside his blank canvas, with the four pegs above
+   him. The guard gestures toward the photographers' studio. If a studio insert is requested, the [UX3D Antique Camera](https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Models-core.md)
+   is a 17.5 MB CC0 bellows camera on a tripod. Its modern maker's mark is on one tripod leg. Ask before downloading.
+6. **Built: l10-l11, panic and the empty wall.** Guards converge on the Guichets and the gates close on "shuts". The
+   camera cranes up over the reopening queue, then pushes through the Salon Carré visitors to the four pegs.
+7. **l12-l14, the hunt.** The first shot at 37 rue Gros shows the two plainclothes Sûreté officers escorting
+   Apollinaire past the concierge. The entrance is a period reconstruction. [Criminocorpus](https://criminocorpus.org/fr/expositions/les-prisons-de-guillaume-apollinaire/le-poete-incarcere-reconstruction/)
+   Next, Picasso (dark fringe, round dark eyes, striped shirt) sits before a magistrate. The police evidence
    room: a magnifier over the glass, and the thumbprint fills the frame ("thumbprint", "left"); clerks flip index cards
    of right thumbs. **Peruggia's room (the hub, `gags/room.gd`)**: iron bed, an oilcloth table, the trunk, a window over
    zinc roofs, a wall calendar and a map. A detective in a bowler writes his notes leaning on the table; the camera
@@ -174,6 +184,9 @@ notifications: tell the user in your reply that shots are waiting at `tf shot mo
 - **Buildings need depth** (the first quay pass looked like a cardboard cut-out with sky through the arches). Pale
   limestone = plaster albedo + an ashlar normal map. Window glass in daylight needs roughness ~0.55 or it mirrors the
   sky and reads as a hole.
+- The quay's stone pavements and gate threshold sit at `QUAY_PAVEMENT` (0.14 m). Use that height for actors and route
+  points on the sidewalk with `keep_y: true`, and ground level for the road. The Guichets vault uses the upper half of the arch so the
+  lower passage is clear during the gate swing.
 - **Hold the payoff** with a shot `hold` (~0.5 s) when the contact lands on the last word.
 - **Camera `near`** (new, docs/CAMERA_SPEC.md) for a lens pressed against something.
 - **Period costumes are vocabulary** (docs/TOON_SPEC.md): hats `flatcap bowler boater kepi bicorne widehat beret

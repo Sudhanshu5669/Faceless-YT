@@ -87,6 +87,10 @@ Shot `duration` can be seconds, `"fit"` (its lines plus a 0.25 s tail), or
 `{"fit": true, "min": 1.8, "tail": 0.6}`. `"skip": 6.0` on a shot jumps story time forward
 at that cut (actors are further along; the edit is shorter).
 
+An opening sample can film the first entries of a full `narration.script`. When that take uses
+`inline_tags`, set `narration.script_styles` to the original style strings for the entire script,
+including empty strings for untagged lines. This lets the sample reuse the full performance.
+
 **Time references** work anywhere a time is expected (actor cues, route `start`/`arrive`,
 `events`, `sfx.at`, `ambience` curves):
 

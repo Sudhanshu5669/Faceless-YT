@@ -1,0 +1,17 @@
+{
+  "id": "toon_ml_peruggia_shirt",
+  "description": "Vincenzo Peruggia in his work shirt, after taking off his smock on the service landing.",
+  "tags": ["toon", "human", "mona_lisa"],
+  "height": 1.55,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "slick", "color": "#2a1b12"},
+    "hat": {"style": "flatcap", "color": "#5b5144"},
+    "mustache": "#2a1b12",
+    "outfit": {"style": "shirt", "color": "#7d8d89"},
+    "shoes": "#2a2018",
+    "face": "scheming",
+    "girth": 0.92
+  }
+}

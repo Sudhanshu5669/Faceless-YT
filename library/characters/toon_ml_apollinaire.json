@@ -1,0 +1,15 @@
+{
+ "id": "toon_ml_apollinaire",
+ "description": "Guillaume Apollinaire in 1911, with a round clean-shaven face, brushed-back dark hair and a high collar.",
+ "tags": ["toon", "human", "mona_lisa"],
+ "height": 1.72,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "slick", "color": "#352724"},
+  "outfit": {"style": "suit", "color": "#504333", "tie": "#963e45"},
+  "shoes": "#231a15",
+  "face": "nervous",
+  "girth": 1.27
+ }
+}

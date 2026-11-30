@@ -25,7 +25,8 @@ from pathlib import Path
 import align
 import tts
 
-NARRATION_KEYS = {"voice", "style", "model", "speed", "batch_words", "single_take", "script", "inline_tags", "max_pause"}
+NARRATION_KEYS = {"voice", "style", "model", "speed", "batch_words", "single_take", "script", "script_styles",
+                  "inline_tags", "max_pause"}
 LINE_KEYS = {"id", "text", "voice", "style", "fx", "shot", "at", "gain", "caption", "speed"}
 SFX_KEYS = {"sound", "file", "at", "gain", "repeat", "every", "salt"}
 AMBIENCE_KEYS = {"sound", "gain", "curve", "duck"}
@@ -60,9 +61,16 @@ def _norm_word(w: str) -> str:
 
 def validate(ep: dict) -> list[str]:
     e = []
-    for k in ep.get("narration", {}):
+    narration = ep.get("narration", {})
+    for k in narration:
         if k not in NARRATION_KEYS:
             e.append(f"narration: unknown key '{k}' (known: {', '.join(sorted(NARRATION_KEYS))})")
+    if "script_styles" in narration:
+        script, styles = narration.get("script"), narration["script_styles"]
+        if (not narration.get("single_take") or not narration.get("inline_tags")
+                or not isinstance(script, list) or not isinstance(styles, list)
+                or len(styles) != len(script) or not all(isinstance(tag, str) for tag in styles)):
+            e.append("narration.script_styles: provide one string per narration.script entry with single_take and inline_tags")
     shot_names = {s.get("name") for s in ep.get("shots", [])}
     ids = set()
     for i, ln in enumerate(ep.get("lines", [])):
@@ -302,7 +310,11 @@ def _single_take(ep: dict, narr: dict, model: str) -> tuple[list, dict]:
     # the take changes mood line by line. Only short one-word tags are performed silently (whispers, laughs, sighs,
     # excited, ...), and some models read even those aloud, so the take is transcribed and leaked tags are reported.
     inline = bool(narr.get("inline_tags"))
-    tags = [eplines[k].get("style", "").strip() if inline and k < len(eplines) else "" for k in range(len(script))]
+    source_styles = narr.get("script_styles")
+    if source_styles is not None:
+        tags = [tag.strip() for tag in source_styles]
+    else:
+        tags = [eplines[k].get("style", "").strip() if inline and k < len(eplines) else "" for k in range(len(script))]
     spoken = " ".join((f"[{tags[k]}] " if tags[k] else "") + t for k, t in enumerate(script))
     wav = tts.synthesize(spoken, voice, style, model)
     if inline and any(tags):

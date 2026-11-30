@@ -27,7 +27,8 @@
    "You're Vincenzo Peruggia, a handyman in Paris.",
    "And on Mondays, the Louvre is closed.",
    "So you walk in with the workers, in the same white smock.",
-   "You lift her off four iron pegs.",
+   "You lift her off four iron",
+   "pegs.",
    "On the back stairs, you ditch her frame,",
    "and your glass,",
    "and wrap her in your smock.",
@@ -41,7 +42,8 @@
    "The guards think she's being photographed.",
    "Paris panics.",
    "The Louvre shuts for a week.",
-   "When it reopens, thousands queue just to stare at the empty wall.",
+   "When it reopens, thousands queue",
+   "just to stare at the empty wall.",
    "Police arrest a poet.",
    "They question Picasso.",
    "You left a thumbprint on the glass.",
@@ -78,6 +80,7 @@
    "mischievously",
    "",
    "whispers",
+   "",
    "tense",
    "",
    "",
@@ -90,6 +93,7 @@
    "serious",
    "mischievously",
    "excited",
+   "",
    "",
    "",
    "serious",
@@ -158,6 +162,97 @@
    "fade_in": 0.2,
    "fade_out": 0.3,
    "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/street_amb.wav",
+   "at": {
+    "shot": "q_walk"
+   },
+   "until": {
+    "shot": "q_service"
+   },
+   "gain": -21.0,
+   "fade_in": 0.2,
+   "fade_out": 0.3,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/street_amb.wav",
+   "at": {
+    "shot": "q_service"
+   },
+   "until": {
+    "shot": "h_lift"
+   },
+   "gain": -25.0,
+   "fade_in": 0.2,
+   "fade_out": 0.25,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/street_amb.wav",
+   "at": {
+    "shot": "q_escape"
+   },
+   "until": {
+    "shot": "h_discovery"
+   },
+   "gain": -17.0,
+   "fade_in": 0.15,
+   "fade_out": 0.3,
+   "duck": 0.55
+  },
+  {
+   "file": "audio/lib/sfx/gallery_amb.wav",
+   "at": {
+    "shot": "h_discovery"
+   },
+   "until": {
+    "shot": "q_shutdown"
+   },
+   "gain": -18.0,
+   "fade_in": 0.12,
+   "fade_out": 0.2,
+   "duck": 0.55
+  },
+  {
+   "file": "audio/lib/sfx/street_amb.wav",
+   "at": {
+    "shot": "q_shutdown"
+   },
+   "until": {
+    "shot": "h_empty_wall"
+   },
+   "gain": -18.0,
+   "fade_in": 0.08,
+   "fade_out": 0.26,
+   "duck": 0.5
+  },
+  {
+   "file": "audio/lib/sfx/gallery_amb.wav",
+   "at": {
+    "shot": "h_empty_wall"
+   },
+   "until": {
+    "shot": "r_arrest"
+   },
+   "gain": -20.0,
+   "fade_in": 0.16,
+   "fade_out": 0.2,
+   "duck": 0.54
+  },
+  {
+   "file": "audio/lib/sfx/street_amb.wav",
+   "at": {
+    "shot": "r_arrest"
+   },
+   "until": {
+    "shot": "v_l12b"
+   },
+   "gain": -23.0,
+   "fade_in": 0.08,
+   "fade_out": 0.22,
+   "duck": 0.55
   }
  ],
  "sfx": [
@@ -195,6 +290,331 @@
     "offset": 0.18
    },
    "gain": -15.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l03",
+    "word": "walk"
+   },
+   "gain": -25.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l03",
+    "word": "walk",
+    "offset": 0.46
+   },
+   "gain": -27.0
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l03",
+    "word": "workers"
+   },
+   "gain": -23.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l03",
+    "word": "same"
+   },
+   "gain": -25.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l03",
+    "word": "smock",
+    "offset": -0.12
+   },
+   "gain": -19.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l04",
+    "word": "lift",
+    "offset": -0.1
+   },
+   "gain": -21.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l04",
+    "word": "off"
+   },
+   "gain": -15.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l05a",
+    "word": "stairs"
+   },
+   "gain": -25.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l05a",
+    "word": "stairs",
+    "offset": 0.46
+   },
+   "gain": -28.0
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l05a",
+    "word": "frame",
+    "offset": -0.78
+   },
+   "gain": -26.0
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "line": "l05a",
+    "word": "frame",
+    "offset": -0.33
+   },
+   "gain": -23.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l05a",
+    "word": "frame"
+   },
+   "gain": -20.0
+  },
+  {
+   "file": "audio/lib/sfx/glass_tink.wav",
+   "at": {
+    "line": "l05b",
+    "word": "glass"
+   },
+   "gain": -17.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l05c",
+    "word": "wrap",
+    "offset": -0.02
+   },
+   "gain": -13.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l05c",
+    "word": "smock",
+    "offset": -0.12
+   },
+   "gain": -20.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "shot": "s_locked",
+    "offset": 0.13
+   },
+   "gain": -23.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "shot": "s_locked",
+    "offset": 0.48
+   },
+   "gain": -25.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l06",
+    "word": "locked",
+    "offset": -0.08
+   },
+   "gain": -12.0
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l07a",
+    "word": "unscrewing",
+    "offset": 0.16
+   },
+   "gain": -20.0
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l07a",
+    "word": "doorknob"
+   },
+   "gain": -18.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l07b",
+    "word": "plumber",
+    "offset": -0.17
+   },
+   "gain": -25.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l07b",
+    "word": "walks",
+    "offset": 0.13
+   },
+   "gain": -22.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l07c",
+    "word": "opens",
+    "offset": -0.18
+   },
+   "gain": -18.0
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "line": "l07c",
+    "word": "opens"
+   },
+   "gain": -15.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l08a",
+    "word": "work"
+   },
+   "gain": -23.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l08b",
+    "word": "stroll"
+   },
+   "gain": -25.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l08b",
+    "word": "into",
+    "offset": 0.08
+   },
+   "gain": -27.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l08b",
+    "word": "Leonardo",
+    "offset": -0.09
+   },
+   "gain": -21.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l09a",
+    "word": "notices",
+    "offset": -0.14
+   },
+   "gain": -24.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l09a",
+    "word": "next",
+    "offset": -0.13
+   },
+   "gain": -21.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l09b",
+    "word": "think"
+   },
+   "gain": -24.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l10a",
+    "word": "Paris",
+    "offset": 0.17
+   },
+   "gain": -20.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l10a",
+    "word": "panics",
+    "offset": 0.11
+   },
+   "gain": -22.0
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "line": "l10b",
+    "word": "shuts",
+    "offset": -0.41
+   },
+   "gain": -21.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l10b",
+    "word": "shuts"
+   },
+   "gain": -10.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l11_1",
+    "word": "queue"
+   },
+   "gain": -26.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l12a",
+    "word": "arrest"
+   },
+   "gain": -21.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l12a",
+    "word": "poet",
+    "offset": 0.12
+   },
+   "gain": -24.0
   }
  ],
  "actors": [
@@ -1065,7 +1485,7 @@
    "at": {
     "world": [
      -3.6,
-     0.0,
+     0.14,
      5986.4
     ]
    },
@@ -1075,7 +1495,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1085,7 +1505,7 @@
      {
       "world": [
        9.0,
-       0.0,
+       0.14,
        5986.6
       ]
      }
@@ -1116,7 +1536,8 @@
      },
      "expression": "scheming"
     }
-   ]
+   ],
+   "keep_y": true
   },
   {
    "id": "guard_q",
@@ -1124,8 +1545,8 @@
    "at": {
     "world": [
      -10.9,
-     0.0,
-     5985.0
+     0.14,
+     5984.7
     ]
    },
    "shown": [
@@ -1134,15 +1555,15 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
    "facing": {
     "world": [
      -11.6,
-     0.0,
-     5983.5
+     0.14,
+     5983.9
     ]
    },
    "action": "idle_formal",
@@ -1162,7 +1583,8 @@
      },
      "action": "idle_formal"
     }
-   ]
+   ],
+   "keep_y": true
   },
   {
    "id": "q_w1",
@@ -1170,7 +1592,7 @@
    "at": {
     "world": [
      14.0,
-     0.0,
+     0.14,
      5986.1
     ]
    },
@@ -1180,7 +1602,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1189,14 +1611,15 @@
      {
       "world": [
        -20.0,
-       0.0,
+       0.14,
        5986.1
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.85
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_m1",
@@ -1204,7 +1627,7 @@
    "at": {
     "world": [
      16.0,
-     0.0,
+     0.14,
      5985.4
     ]
    },
@@ -1214,7 +1637,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1223,14 +1646,15 @@
      {
       "world": [
        -20.0,
-       0.0,
+       0.14,
        5985.4
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.95
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_m2",
@@ -1238,7 +1662,7 @@
    "at": {
     "world": [
      -14.0,
-     0.0,
+     0.14,
      5985.8
     ]
    },
@@ -1248,7 +1672,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1257,14 +1681,15 @@
      {
       "world": [
        20.0,
-       0.0,
+       0.14,
        5985.8
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.9
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_w2",
@@ -1272,7 +1697,7 @@
    "at": {
     "world": [
      -34.0,
-     0.0,
+     0.14,
      5986.3
     ]
    },
@@ -1282,7 +1707,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1291,14 +1716,15 @@
      {
       "world": [
        20.0,
-       0.0,
+       0.14,
        5986.3
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.8
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_c1",
@@ -1306,7 +1732,7 @@
    "at": {
     "world": [
      -33.0,
-     0.0,
+     0.14,
      5986.8
     ]
    },
@@ -1316,7 +1742,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1325,14 +1751,15 @@
      {
       "world": [
        20.0,
-       0.0,
+       0.14,
        5986.8
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.85
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_far1",
@@ -1340,7 +1767,7 @@
    "at": {
     "world": [
      20.0,
-     0.0,
+     0.14,
      6004.6
     ]
    },
@@ -1350,7 +1777,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1359,14 +1786,15 @@
      {
       "world": [
        -20.0,
-       0.0,
+       0.14,
        6004.6
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.8
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_far2",
@@ -1374,7 +1802,7 @@
    "at": {
     "world": [
      -20.0,
-     0.0,
+     0.14,
      6005.2
     ]
    },
@@ -1384,7 +1812,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1393,14 +1821,15 @@
      {
       "world": [
        20.0,
-       0.0,
+       0.14,
        6005.2
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.75
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_far3",
@@ -1408,7 +1837,7 @@
    "at": {
     "world": [
      8.0,
-     0.0,
+     0.14,
      6003.8
     ]
    },
@@ -1418,7 +1847,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1427,14 +1856,15 @@
      {
       "world": [
        -20.0,
-       0.0,
+       0.14,
        6003.8
       ]
      }
     ],
     "gait": "walk",
     "speed": 0.9
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_wk1",
@@ -1442,7 +1872,7 @@
    "at": {
     "world": [
      -12.0,
-     0.0,
+     0.14,
      5987.2
     ]
    },
@@ -1452,7 +1882,7 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
    ],
@@ -1461,14 +1891,15 @@
      {
       "world": [
        20.0,
-       0.0,
+       0.14,
        5987.2
       ]
      }
     ],
     "gait": "walk",
     "speed": 1.0
-   }
+   },
+   "keep_y": true
   },
   {
    "id": "q_book",
@@ -1476,7 +1907,7 @@
    "at": {
     "world": [
      2.5,
-     0.0,
+     0.14,
      6007.3
     ]
    },
@@ -1494,10 +1925,11 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
-   ]
+   ],
+   "keep_y": true
   },
   {
    "id": "q_book2",
@@ -1505,7 +1937,7 @@
    "at": {
     "world": [
      -6.0,
-     0.0,
+     0.14,
      6007.2
     ]
    },
@@ -1523,9 +1955,4179 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "q_service"
      }
     ]
+   ],
+   "keep_y": true
+  },
+  {
+   "id": "q_ladder",
+   "character": "toon_ml_worker_a",
+   "at": {
+    "world": [
+     21.0,
+     0.14,
+     5986.2
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_service"
+     },
+     {
+      "shot": "h_lift"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       20.9,
+       0.14,
+       5985.6
+      ]
+     },
+     {
+      "world": [
+       20.65,
+       0.14,
+       5981.3
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 1.24,
+    "start": {
+     "shot": "q_service"
+    }
+   },
+   "keep_y": true
+  },
+  {
+   "id": "q_bucket",
+   "character": "toon_ml_worker_c",
+   "at": {
+    "world": [
+     20.0,
+     0.14,
+     5986.8
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_service"
+     },
+     {
+      "shot": "h_lift"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       21.0,
+       0.14,
+       5985.65
+      ]
+     },
+     {
+      "world": [
+       21.3,
+       0.14,
+       5981.8
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 1.22,
+    "start": {
+     "shot": "q_service"
+    }
+   },
+   "keep_y": true
+  },
+  {
+   "id": "q_entry",
+   "character": "toon_ml_peruggia_cap",
+   "at": {
+    "world": [
+     18.95,
+     0.14,
+     5987.45
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_service"
+     },
+     {
+      "shot": "h_lift"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       20.8,
+       0.14,
+       5986.1
+      ]
+     },
+     {
+      "world": [
+       20.98,
+       0.14,
+       5982.4
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 1.23,
+    "start": {
+     "shot": "q_service"
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "q_service"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l03",
+      "word": "smock"
+     },
+     "expression": "scheming"
+    }
+   ],
+   "keep_y": true
+  },
+  {
+   "id": "q_tail",
+   "character": "toon_ml_worker_a",
+   "at": {
+    "world": [
+     17.7,
+     0.14,
+     5986.9
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_service"
+     },
+     {
+      "shot": "h_lift"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       20.7,
+       0.14,
+       5986.18
+      ]
+     },
+     {
+      "world": [
+       21.0,
+       0.14,
+       5983.8
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 1.02,
+    "start": {
+     "shot": "q_service"
+    }
+   },
+   "keep_y": true
+  },
+  {
+   "id": "q_porter",
+   "character": "toon_ml_worker_b",
+   "at": {
+    "world": [
+     22.88,
+     0.14,
+     5984.64
+    ]
+   },
+   "facing": {
+    "world": [
+     20.9,
+     0.14,
+     5987.6
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "q_service"
+     },
+     {
+      "shot": "h_lift"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "q_service"
+     },
+     "expression": "sleepy"
+    },
+    {
+     "t": {
+      "line": "l03",
+      "word": "workers"
+     },
+     "expression": "surprised"
+    },
+    {
+     "t": {
+      "line": "l03",
+      "word": "same"
+     },
+     "expression": "sleepy"
+    }
+   ],
+   "keep_y": true
+  },
+  {
+   "id": "peruggia_lift",
+   "character": "toon_ml_peruggia_cap",
+   "at": {
+    "world": [
+     -0.76,
+     0.475,
+     -6.98
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     3.0,
+     0.475,
+     -8.3
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "h_lift"
+     },
+     {
+      "shot": "s_landing"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "h_lift"
+     },
+     "expression": "side_eye"
+    },
+    {
+     "t": {
+      "line": "l04",
+      "word": "lift"
+     },
+     "expression": "effort"
+    },
+    {
+     "t": {
+      "line": "l04_pegs",
+      "word": "pegs"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "stair_peruggia",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -0.48,
+     2.32,
+     12002.4
+    ]
+   },
+   "facing": {
+    "world": [
+     0.39,
+     2.32,
+     12002.29
+    ]
+   },
+   "keep_y": true,
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "s_landing"
+     },
+     {
+      "shot": "s_locked"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "s_landing"
+     },
+     "expression": "side_eye"
+    },
+    {
+     "t": {
+      "line": "l05a",
+      "word": "frame",
+      "offset": -0.35
+     },
+     "expression": "effort"
+    },
+    {
+     "t": {
+      "line": "l05b",
+      "word": "glass"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l05c",
+      "word": "smock"
+     },
+     "expression": "scheming"
+    }
+   ]
+  },
+  {
+   "id": "stair_upper_worker",
+   "character": "toon_ml_worker_b",
+   "at": {
+    "world": [
+     -1.31,
+     5.0,
+     12004.75
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "s_landing"
+     },
+     {
+      "shot": "q_escape"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -4.55,
+       5.0,
+       12004.75
+      ]
+     }
+    ],
+    "gait": "walk",
+    "speed": 0.91,
+    "start": {
+     "shot": "s_landing"
+    }
+   }
+  },
+  {
+   "id": "stair_carry",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     2.28,
+     0.31,
+     11997.11
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "s_locked"
+     },
+     {
+      "shot": "q_escape"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       2.3,
+       0.0,
+       11996.26
+      ]
+     },
+     {
+      "world": [
+       2.32,
+       0.0,
+       11995.63
+      ]
+     }
+    ],
+    "gait": "walk_carry",
+    "start": {
+     "shot": "s_locked"
+    },
+    "arrive": {
+     "line": "l06",
+     "word": "locked",
+     "offset": -0.26
+    },
+    "then_facing": {
+     "world": [
+      2.05,
+      0.0,
+      11995.32
+     ]
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "s_locked"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l06",
+      "word": "locked"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "shot": "s_knob"
+     },
+     "expression": "effort"
+    },
+    {
+     "t": {
+      "line": "l07b",
+      "word": "plumber"
+     },
+     "expression": "surprised"
+    },
+    {
+     "t": {
+      "line": "l07c",
+      "word": "opens"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l08a",
+      "word": "thinks"
+     },
+     "expression": "grin"
+    }
+   ]
+  },
+  {
+   "id": "stair_plumber",
+   "character": "toon_ml_plumber",
+   "at": {
+    "world": [
+     3.08,
+     0.0,
+     11992.45
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "s_locked"
+     },
+     {
+      "shot": "q_escape"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1.87,
+       0.0,
+       11994.66
+      ]
+     }
+    ],
+    "gait": "walk_carry",
+    "start": {
+     "line": "l07a",
+     "word": "doorknob",
+     "offset": -0.2
+    },
+    "arrive": {
+     "line": "l07c",
+     "word": "opens",
+     "offset": -0.34
+    },
+    "then_facing": {
+     "world": [
+      2.26,
+      0.0,
+      11995.62
+     ]
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "s_locked"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "shot": "s_opens"
+     },
+     "expression": "side_eye"
+    },
+    {
+     "t": {
+      "line": "l07c",
+      "word": "opens",
+      "offset": 0.34
+     },
+     "expression": "grin"
+    }
+   ]
+  },
+  {
+   "id": "peruggia_escape",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     11.55,
+     0.14,
+     5986.44
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       6.91,
+       0.14,
+       5986.51
+      ]
+     }
+    ],
+    "gait": "walk_carry",
+    "start": {
+     "shot": "q_escape"
+    },
+    "speed": 1.12
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "q_escape"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l08b",
+      "word": "Leonardo"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "escape_passer_0",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     4.2,
+     0.14,
+     5987.11
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       17.0,
+       0.14,
+       5987.11
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_escape"
+    },
+    "speed": 0.89
+   }
+  },
+  {
+   "id": "escape_passer_1",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     3.2,
+     0.14,
+     5986.98
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       18.0,
+       0.14,
+       5986.98
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_escape"
+    },
+    "speed": 0.91
+   }
+  },
+  {
+   "id": "escape_passer_2",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     17.5,
+     0.14,
+     5985.78
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -2.0,
+       0.14,
+       5985.78
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_escape"
+    },
+    "speed": 0.82
+   }
+  },
+  {
+   "id": "escape_passer_3",
+   "character": "toon_ml_worker_c",
+   "at": {
+    "world": [
+     20.8,
+     0.14,
+     5985.4
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       7.0,
+       0.14,
+       5985.4
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_escape"
+    },
+    "speed": 1.03
+   }
+  },
+  {
+   "id": "escape_passer_4",
+   "character": "toon_ml_visitor_m4",
+   "at": {
+    "world": [
+     20.8,
+     0.14,
+     6004.93
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       3.0,
+       0.14,
+       6004.93
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_escape"
+    },
+    "speed": 0.78
+   }
+  },
+  {
+   "id": "escape_passer_5",
+   "character": "toon_ml_visitor_w3",
+   "at": {
+    "world": [
+     8.4,
+     0.14,
+     6004.08
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       21.0,
+       0.14,
+       6004.08
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_escape"
+    },
+    "speed": 0.8
+   }
+  },
+  {
+   "id": "beroud",
+   "character": "toon_ml_copyist",
+   "at": {
+    "world": [
+     -0.59,
+     0,
+     -4.31
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0.24,
+     0,
+     -5.08
+    ]
+   },
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "shot": "h_discovery"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l09a",
+      "word": "day",
+      "offset": -0.25
+     },
+     "expression": "surprised"
+    },
+    {
+     "t": {
+      "shot": "h_assumption"
+     },
+     "expression": "nervous"
+    }
+   ]
+  },
+  {
+   "id": "discovery_guard",
+   "character": "toon_ml_guard",
+   "at": {
+    "world": [
+     1.1,
+     0,
+     -5.55
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     -0.72,
+     0,
+     -3.74
+    ]
+   },
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "shot": "h_discovery"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l09b",
+      "word": "think"
+     },
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "discovery_visitor_0",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -2.5,
+     0,
+     -2.6
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       5.4,
+       0,
+       -2.6
+      ]
+     }
+    ],
+    "start": {
+     "shot": "h_discovery"
+    },
+    "speed": 0.76
+   }
+  },
+  {
+   "id": "discovery_visitor_1",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -2.8,
+     0,
+     -2.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       5.9,
+       0,
+       -2.1
+      ]
+     }
+    ],
+    "start": {
+     "shot": "h_discovery"
+    },
+    "speed": 0.82
+   }
+  },
+  {
+   "id": "discovery_visitor_2",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     5.0,
+     0,
+     -6.12
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -3.2,
+       0,
+       -6.12
+      ]
+     }
+    ],
+    "start": {
+     "shot": "h_discovery"
+    },
+    "speed": 0.7
+   }
+  },
+  {
+   "id": "discovery_visitor_3",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     5.1,
+     0,
+     -4.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -5.3,
+       0,
+       -4.82
+      ]
+     }
+    ],
+    "start": {
+     "shot": "h_discovery"
+    },
+    "speed": 0.87
+   }
+  },
+  {
+   "id": "discovery_visitor_4",
+   "character": "toon_ml_visitor_w3",
+   "at": {
+    "world": [
+     2.2,
+     0,
+     -0.92
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -6.0,
+       0,
+       -0.92
+      ]
+     }
+    ],
+    "start": {
+     "shot": "h_discovery"
+    },
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "discovery_visitor_5",
+   "character": "toon_ml_visitor_m4",
+   "at": {
+    "world": [
+     -6.2,
+     0,
+     -4.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -4.2,
+       0,
+       -4.1
+      ]
+     }
+    ],
+    "start": {
+     "shot": "h_discovery"
+    },
+    "speed": 0.66
+   }
+  },
+  {
+   "id": "shutdown_0",
+   "character": "toon_ml_guard",
+   "at": {
+    "world": [
+     -9.2,
+     0.14,
+     5986.14
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_shutdown"
+     },
+     {
+      "shot": "q_queue"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -12.6,
+       0.14,
+       5984.8
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_shutdown"
+    },
+    "gait": "jog",
+    "speed": 1.88
+   }
+  },
+  {
+   "id": "shutdown_1",
+   "character": "toon_ml_guard",
+   "at": {
+    "world": [
+     -8.3,
+     0.14,
+     5986.85
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_shutdown"
+     },
+     {
+      "shot": "q_queue"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -10.7,
+       0.14,
+       5984.9
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_shutdown"
+    },
+    "gait": "jog",
+    "speed": 1.84
+   }
+  },
+  {
+   "id": "shutdown_2",
+   "character": "toon_ml_visitor_m4",
+   "at": {
+    "world": [
+     -14.9,
+     0.14,
+     5986.86
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_shutdown"
+     },
+     {
+      "shot": "q_queue"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -10.0,
+       0.14,
+       5986.86
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_shutdown"
+    },
+    "gait": "walk",
+    "speed": 1.28
+   }
+  },
+  {
+   "id": "shutdown_3",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -16.2,
+     0.14,
+     5987.22
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_shutdown"
+     },
+     {
+      "shot": "q_queue"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -8.0,
+       0.14,
+       5987.2
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_shutdown"
+    },
+    "gait": "walk",
+    "speed": 1.21
+   }
+  },
+  {
+   "id": "shutdown_4",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -6.6,
+     0.14,
+     5987.31
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_shutdown"
+     },
+     {
+      "shot": "q_queue"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -11.0,
+       0.14,
+       5986.79
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_shutdown"
+    },
+    "gait": "walk",
+    "speed": 1.1
+   }
+  },
+  {
+   "id": "shutdown_5",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -19.0,
+     0.14,
+     5985.5
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_shutdown"
+     },
+     {
+      "shot": "q_queue"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -13.6,
+       0.14,
+       5985.9
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_shutdown"
+    },
+    "gait": "walk",
+    "speed": 1.12
+   }
+  },
+  {
+   "id": "queue_0_0",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -11.514,
+     0.14,
+     5985.214
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -12.314,
+       0.14,
+       5985.214
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_1",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -10.127,
+     0.14,
+     5985.424
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -10.927000000000001,
+       0.14,
+       5985.424
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_2",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -9.108999999999998,
+     0.14,
+     5985.34
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -9.908999999999999,
+       0.14,
+       5985.34
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_3",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -8.091,
+     0.14,
+     5985.256
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -8.891,
+       0.14,
+       5985.256
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_4",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -7.0729999999999995,
+     0.14,
+     5985.466
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -7.872999999999999,
+       0.14,
+       5985.466
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_5",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -5.686,
+     0.14,
+     5985.382
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -6.486,
+       0.14,
+       5985.382
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_6",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -4.667999999999999,
+     0.14,
+     5985.298
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -5.467999999999999,
+       0.14,
+       5985.298
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_7",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -3.6499999999999986,
+     0.14,
+     5985.214
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -4.449999999999998,
+       0.14,
+       5985.214
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_8",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -2.631999999999999,
+     0.14,
+     5985.424
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -3.4319999999999986,
+       0.14,
+       5985.424
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_9",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -1.6139999999999992,
+     0.14,
+     5985.34
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -2.4139999999999993,
+       0.14,
+       5985.34
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_10",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -0.22699999999999965,
+     0.14,
+     5985.256
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -1.0269999999999997,
+       0.14,
+       5985.256
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_11",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     0.7910000000000018,
+     0.14,
+     5985.466
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -0.008999999999998232,
+       0.14,
+       5985.466
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_12",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     1.8090000000000015,
+     0.14,
+     5985.382
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       1.0090000000000015,
+       0.14,
+       5985.382
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_13",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     2.827000000000001,
+     0.14,
+     5985.298
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       2.027000000000001,
+       0.14,
+       5985.298
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_14",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     4.214000000000002,
+     0.14,
+     5985.214
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       3.4140000000000024,
+       0.14,
+       5985.214
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_15",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     5.232,
+     0.14,
+     5985.424
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       4.432,
+       0.14,
+       5985.424
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_16",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     6.250000000000002,
+     0.14,
+     5985.34
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       5.450000000000002,
+       0.14,
+       5985.34
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_17",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     7.268000000000003,
+     0.14,
+     5985.256
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       6.4680000000000035,
+       0.14,
+       5985.256
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_0_18",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     8.286000000000001,
+     0.14,
+     5985.466
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       7.4860000000000015,
+       0.14,
+       5985.466
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_0",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -11.031,
+     0.14,
+     5986.136
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -11.831000000000001,
+       0.14,
+       5986.136
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_1",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -10.013,
+     0.14,
+     5986.346
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -10.813,
+       0.14,
+       5986.346
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_2",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -8.626,
+     0.14,
+     5986.262
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -9.426,
+       0.14,
+       5986.262
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_3",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -7.607999999999999,
+     0.14,
+     5986.178
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -8.408,
+       0.14,
+       5986.178
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_4",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -6.589999999999999,
+     0.14,
+     5986.094
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -7.389999999999999,
+       0.14,
+       5986.094
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_5",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -5.571999999999999,
+     0.14,
+     5986.304
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -6.371999999999999,
+       0.14,
+       5986.304
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_6",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -4.5539999999999985,
+     0.14,
+     5986.22
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -5.353999999999998,
+       0.14,
+       5986.22
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_7",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -3.166999999999999,
+     0.14,
+     5986.136
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -3.9669999999999987,
+       0.14,
+       5986.136
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_8",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -2.148999999999999,
+     0.14,
+     5986.346
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -2.948999999999999,
+       0.14,
+       5986.346
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_9",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -1.1309999999999993,
+     0.14,
+     5986.262
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -1.9309999999999994,
+       0.14,
+       5986.262
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_10",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -0.11299999999999966,
+     0.14,
+     5986.178
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -0.9129999999999997,
+       0.14,
+       5986.178
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_11",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     1.2740000000000016,
+     0.14,
+     5986.094
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.47400000000000153,
+       0.14,
+       5986.094
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_12",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     2.292000000000001,
+     0.14,
+     5986.304
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       1.492000000000001,
+       0.14,
+       5986.304
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_13",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     3.310000000000001,
+     0.14,
+     5986.22
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       2.5100000000000007,
+       0.14,
+       5986.22
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_14",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     4.328000000000003,
+     0.14,
+     5986.136
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       3.528000000000003,
+       0.14,
+       5986.136
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_15",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     5.346000000000001,
+     0.14,
+     5986.346
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       4.546000000000001,
+       0.14,
+       5986.346
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_16",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     6.733000000000002,
+     0.14,
+     5986.262
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       5.9330000000000025,
+       0.14,
+       5986.262
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_17",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     7.751000000000004,
+     0.14,
+     5986.178
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       6.951000000000004,
+       0.14,
+       5986.178
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_1_18",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     8.769,
+     0.14,
+     5986.094
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       7.969,
+       0.14,
+       5986.094
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_0",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -10.547999999999998,
+     0.14,
+     5987.058
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -11.347999999999999,
+       0.14,
+       5987.058
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_1",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -9.53,
+     0.14,
+     5986.974
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -10.33,
+       0.14,
+       5986.974
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_2",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -8.511999999999999,
+     0.14,
+     5987.184
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -9.312,
+       0.14,
+       5987.184
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_3",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -7.493999999999999,
+     0.14,
+     5987.1
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -8.293999999999999,
+       0.14,
+       5987.1
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_4",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -6.106999999999999,
+     0.14,
+     5987.016
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -6.906999999999999,
+       0.14,
+       5987.016
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_5",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -5.0889999999999995,
+     0.14,
+     5987.226
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -5.888999999999999,
+       0.14,
+       5987.226
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_6",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -4.071,
+     0.14,
+     5987.142
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -4.8709999999999996,
+       0.14,
+       5987.142
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_7",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -3.052999999999999,
+     0.14,
+     5987.058
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -3.852999999999999,
+       0.14,
+       5987.058
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_8",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -1.665999999999999,
+     0.14,
+     5986.974
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -2.4659999999999993,
+       0.14,
+       5986.974
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_9",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -0.6479999999999994,
+     0.14,
+     5987.184
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -1.4479999999999995,
+       0.14,
+       5987.184
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_10",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     0.37000000000000033,
+     0.14,
+     5987.1
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -0.4299999999999997,
+       0.14,
+       5987.1
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_11",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     1.3880000000000017,
+     0.14,
+     5987.016
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.5880000000000016,
+       0.14,
+       5987.016
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_12",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     2.406000000000001,
+     0.14,
+     5987.226
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       1.606000000000001,
+       0.14,
+       5987.226
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_13",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     3.793000000000001,
+     0.14,
+     5987.142
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       2.993000000000001,
+       0.14,
+       5987.142
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_14",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     4.811000000000003,
+     0.14,
+     5987.058
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       4.011000000000003,
+       0.14,
+       5987.058
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.44
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_15",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     5.829,
+     0.14,
+     5986.974
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       5.029,
+       0.14,
+       5986.974
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.0
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_16",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     6.847000000000001,
+     0.14,
+     5987.184
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       6.0470000000000015,
+       0.14,
+       5987.184
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.11
+    },
+    "gait": "walk",
+    "speed": 0.47,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_17",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     8.234000000000004,
+     0.14,
+     5987.1
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       7.434000000000004,
+       0.14,
+       5987.1
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.22
+    },
+    "gait": "walk",
+    "speed": 0.51,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "queue_2_18",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     9.252000000000002,
+     0.14,
+     5987.016
+    ]
+   },
+   "facing": 270,
+   "shown": [
+    [
+     {
+      "shot": "q_queue"
+     },
+     {
+      "shot": "h_empty_wall"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       8.452000000000002,
+       0.14,
+       5987.016
+      ]
+     }
+    ],
+    "start": {
+     "shot": "q_queue",
+     "offset": 0.33
+    },
+    "gait": "walk",
+    "speed": 0.43,
+    "then_facing": 270
+   }
+  },
+  {
+   "id": "wall_visitor_0",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -1.01,
+     0,
+     -5.43
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "wall_visitor_1",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     1.08,
+     0,
+     -5.59
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "wall_visitor_2",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -1.61,
+     0,
+     -4.8
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "wall_visitor_3",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     1.68,
+     0,
+     -4.57
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "wall_visitor_4",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -1.02,
+     0,
+     -3.94
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "wall_visitor_5",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     1.06,
+     0,
+     -3.87
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "wall_visitor_6",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -2.26,
+     0,
+     -4.26
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "wall_visitor_7",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     2.18,
+     0,
+     -4.15
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
+     }
+    ]
+   ],
+   "facing": {
+    "world": [
+     0,
+     2.1,
+     -7.5
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "apollinaire",
+   "character": "toon_ml_apollinaire",
+   "at": {
+    "world": [
+     0.04,
+     0,
+     17998.86
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "r_arrest"
+     },
+     {
+      "shot": "v_l12b"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.02,
+       0,
+       18001.86
+      ]
+     }
+    ],
+    "start": {
+     "shot": "r_arrest"
+    },
+    "speed": 1.24
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "r_arrest"
+     },
+     "expression": "nervous"
+    }
+   ]
+  },
+  {
+   "id": "arrest_robert",
+   "character": "toon_ml_inspector",
+   "at": {
+    "world": [
+     0.62,
+     0,
+     17999.19
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "r_arrest"
+     },
+     {
+      "shot": "v_l12b"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.72,
+       0,
+       18001.96
+      ]
+     }
+    ],
+    "start": {
+     "shot": "r_arrest"
+    },
+    "speed": 1.19
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "r_arrest"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "arrest_coste",
+   "character": "toon_ml_visitor_m4",
+   "at": {
+    "world": [
+     -0.65,
+     0,
+     17998.33
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "r_arrest"
+     },
+     {
+      "shot": "v_l12b"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -0.76,
+       0,
+       18001.91
+      ]
+     }
+    ],
+    "start": {
+     "shot": "r_arrest"
+    },
+    "speed": 1.22
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "r_arrest"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "arrest_passer",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     2.82,
+     0,
+     18001.74
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "r_arrest"
+     },
+     {
+      "shot": "v_l12b"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -2.7,
+       0,
+       18001.74
+      ]
+     }
+    ],
+    "start": {
+     "shot": "r_arrest"
+    },
+    "speed": 0.83
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "r_arrest"
+     },
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "arrest_concierge",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -0.51,
+     0,
+     17996.79
+    ]
+   },
+   "facing": {
+    "world": [
+     0.04,
+     1.3,
+     18000.42
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "r_arrest"
+     },
+     {
+      "shot": "v_l12b"
+     }
+    ]
+   ],
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "shot": "r_arrest"
+     },
+     "expression": "side_eye"
+    }
    ]
   }
  ],
@@ -1562,13 +6164,65 @@
     "stool": [
      -0.74,
      -6.98
-    ]
+    ],
+    "lift": {
+     "actor": "peruggia_lift",
+     "start": {
+      "shot": "h_lift"
+     },
+     "off": {
+      "line": "l04",
+      "word": "off"
+     }
+    },
+    "discovery": {
+     "start": {
+      "shot": "h_discovery"
+     },
+     "notice": {
+      "line": "l09a",
+      "word": "day",
+      "offset": -0.27
+     },
+     "guard": {
+      "line": "l09b",
+      "word": "photographed",
+      "offset": -0.31
+     },
+     "end": {
+      "shot": "q_shutdown"
+     }
+    }
    },
    "shown": [
     [
      0.0,
      {
       "shot": "q_walk"
+     }
+    ],
+    [
+     {
+      "shot": "h_lift"
+     },
+     {
+      "shot": "s_landing"
+     }
+    ],
+    [
+     {
+      "shot": "h_discovery"
+     },
+     {
+      "shot": "q_shutdown"
+     }
+    ],
+    [
+     {
+      "shot": "h_empty_wall"
+     },
+     {
+      "shot": "r_arrest"
      }
     ]
    ]
@@ -1590,7 +6244,23 @@
       "shot": "q_walk"
      },
      {
-      "shot": "v_l03"
+      "shot": "h_lift"
+     }
+    ],
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ],
+    [
+     {
+      "shot": "q_shutdown"
+     },
+     {
+      "shot": "h_empty_wall"
      }
     ]
    ],
@@ -1612,6 +6282,9 @@
      }
     },
     "notice": true,
+    "service": {
+     "shot": "q_service"
+    },
     "fiacres": [
      [
       -16.8,
@@ -1636,8 +6309,160 @@
       1,
       3.4,
       0.2
+     ],
+     [
+      104.0,
+      1,
+      3.1,
+      0.52,
+      {
+       "shot": "q_escape"
+      }
      ]
+    ],
+    "escape": {
+     "start": {
+      "shot": "q_escape"
+     },
+     "lift": {
+      "line": "l08b",
+      "word": "Leonardo",
+      "offset": -0.12
+     }
+    },
+    "crisis": {
+     "start": {
+      "shot": "q_shutdown"
+     },
+     "close": {
+      "line": "l10b",
+      "word": "shuts"
+     },
+     "reopen": {
+      "shot": "q_queue"
+     }
+    }
+   }
+  },
+  {
+   "id": "stair",
+   "script": "gags/stair.gd",
+   "t": {
+    "shot": "s_landing"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     12000.0
     ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "s_landing"
+     },
+     {
+      "shot": "q_escape"
+     }
+    ]
+   ],
+   "params": {
+    "start": {
+     "shot": "s_landing"
+    },
+    "frame": {
+     "line": "l05a",
+     "word": "frame"
+    },
+    "glass": {
+     "line": "l05b",
+     "word": "glass"
+    },
+    "smock": {
+     "line": "l05c",
+     "word": "smock"
+    },
+    "lower": {
+     "shot": "s_locked"
+    },
+    "locked": {
+     "line": "l06",
+     "word": "locked"
+    },
+    "knob": {
+     "line": "l07a",
+     "word": "doorknob"
+    },
+    "approach": {
+     "line": "l07b",
+     "word": "plumber"
+    },
+    "open": {
+     "line": "l07c",
+     "word": "opens"
+    },
+    "nod": {
+     "line": "l08a",
+     "word": "work"
+    }
+   }
+  },
+  {
+   "id": "escape_parcel",
+   "script": "gags/stair.gd",
+   "t": {
+    "shot": "q_escape"
+   },
+   "at": {
+    "world": [
+     0.0,
+     0.0,
+     6000.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "q_escape"
+     },
+     {
+      "shot": "h_discovery"
+     }
+    ]
+   ],
+   "params": {
+    "carrier": "peruggia_escape"
+   }
+  },
+  {
+   "id": "rue_gros",
+   "script": "gags/rue_gros.gd",
+   "t": {
+    "shot": "r_arrest"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     18000.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "r_arrest"
+     },
+     {
+      "shot": "v_l12b"
+     }
+    ]
+   ],
+   "params": {
+    "poet": {
+     "line": "l12a",
+     "word": "poet"
+    }
    }
   }
  ],
@@ -1672,119 +6497,133 @@
   },
   {
    "id": "l03",
-   "shot": "v_l03",
+   "shot": "q_service",
    "at": 0.0,
    "text": "So you walk in with the workers, in the same white smock.",
    "style": ""
   },
   {
    "id": "l04",
-   "shot": "v_l04",
+   "shot": "h_lift",
    "at": 0.0,
-   "text": "You lift her off four iron pegs.",
+   "text": "You lift her off four iron",
    "style": "whispers"
   },
   {
+   "id": "l04_pegs",
+   "shot": "h_pegs",
+   "at": 0.0,
+   "text": "pegs.",
+   "style": ""
+  },
+  {
    "id": "l05a",
-   "shot": "v_l05a",
+   "shot": "s_landing",
    "at": 0.0,
    "text": "On the back stairs, you ditch her frame,",
    "style": "tense"
   },
   {
    "id": "l05b",
-   "shot": "v_l05b",
+   "shot": "s_landing",
    "at": 0.0,
    "text": "and your glass,",
    "style": ""
   },
   {
    "id": "l05c",
-   "shot": "v_l05c",
+   "shot": "s_landing",
    "at": 0.0,
    "text": "and wrap her in your smock.",
    "style": ""
   },
   {
    "id": "l06",
-   "shot": "v_l06",
+   "shot": "s_locked",
    "at": 0.0,
    "text": "But the door at the bottom is locked.",
    "style": "tense"
   },
   {
    "id": "l07a",
-   "shot": "v_l07a",
+   "shot": "s_knob",
    "at": 0.0,
    "text": "You're unscrewing the doorknob",
    "style": "tense"
   },
   {
    "id": "l07b",
-   "shot": "v_l07b",
+   "shot": "s_knob",
    "at": 0.0,
    "text": "when a plumber walks up,",
    "style": ""
   },
   {
    "id": "l07c",
-   "shot": "v_l07c",
+   "shot": "s_opens",
    "at": 0.0,
    "text": "and opens it for you.",
    "style": "mischievously"
   },
   {
    "id": "l08a",
-   "shot": "v_l08a",
+   "shot": "s_opens",
    "at": 0.0,
    "text": "He thinks you work there.",
    "style": "mischievously"
   },
   {
    "id": "l08b",
-   "shot": "v_l08b",
+   "shot": "q_escape",
    "at": 0.0,
    "text": "You stroll into Paris with a Leonardo.",
    "style": "excited"
   },
   {
    "id": "l09a",
-   "shot": "v_l09a",
+   "shot": "h_discovery",
    "at": 0.0,
    "text": "Nobody notices until the next day.",
    "style": "serious"
   },
   {
    "id": "l09b",
-   "shot": "v_l09b",
+   "shot": "h_assumption",
    "at": 0.0,
    "text": "The guards think she's being photographed.",
    "style": "mischievously"
   },
   {
    "id": "l10a",
-   "shot": "v_l10a",
+   "shot": "q_shutdown",
    "at": 0.0,
    "text": "Paris panics.",
    "style": "excited"
   },
   {
    "id": "l10b",
-   "shot": "v_l10b",
+   "shot": "q_shutdown",
    "at": 0.0,
    "text": "The Louvre shuts for a week.",
    "style": ""
   },
   {
-   "id": "l11",
-   "shot": "v_l11",
+   "id": "l11_1",
+   "shot": "q_queue",
    "at": 0.0,
-   "text": "When it reopens, thousands queue just to stare at the empty wall.",
+   "text": "When it reopens, thousands queue",
+   "style": ""
+  },
+  {
+   "id": "l11_2",
+   "shot": "h_empty_wall",
+   "at": 0.0,
+   "text": "just to stare at the empty wall.",
    "style": ""
   },
   {
    "id": "l12a",
-   "shot": "v_l12a",
+   "shot": "r_arrest",
    "at": 0.0,
    "text": "Police arrest a poet.",
    "style": "serious"
@@ -2220,14 +7059,14 @@
      "at": {
       "world": [
        4.0,
-       1.65,
+       1.79,
        5990.6
       ]
      },
      "look_at": {
       "world": [
        -0.4,
-       1.4,
+       1.54,
        5986.4
       ]
      },
@@ -2289,19 +7128,19 @@
     "from": {
      "at": {
       "world": [
-       -8.2,
-       1.7,
-       5990.8
+       -10.1,
+       1.95,
+       5991.0
       ]
      },
      "look_at": {
       "world": [
-       -10.3,
-       2.4,
+       -11.35,
+       2.8,
        5984.0
       ]
      },
-     "lens_mm": 30,
+     "lens_mm": 20,
      "far": 6000,
      "dof": {
       "strength": 0.12
@@ -2310,19 +7149,19 @@
     "to": {
      "at": {
       "world": [
-       -8.6,
-       1.65,
-       5989.9
+       -9.65,
+       1.85,
+       5990.4
       ]
      },
      "look_at": {
       "world": [
-       -10.3,
-       2.35,
+       -11.35,
+       2.65,
        5984.0
       ]
      },
-     "lens_mm": 34,
+     "lens_mm": 20,
      "far": 6000,
      "dof": {
       "strength": 0.12
@@ -2332,360 +7171,1164 @@
    }
   },
   {
-   "name": "v_l03",
+   "name": "q_service",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:00",
+    "sun": {
+     "elevation": 15,
+     "azimuth": 125,
+     "color": "#ffd39b",
+     "energy": 1.65,
+     "shadows": true
+    },
+    "sky": {
+     "panorama": "incoming/polyhaven_monalisa/hdris/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+     "panorama_energy": 1.0,
+     "panorama_yaw": 40
+    },
+    "ambient": {
+     "color": "#ffecd7",
+     "energy": 0.9,
+     "sky": 0.4
+    },
+    "fog": {
+     "begin": 160,
+     "end": 3000,
+     "curve": 1.1,
+     "volumetric": 0.0,
+     "color": "#e4dccf"
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.03,
+     "threshold": 1.3
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.1,
+     "saturation": 1.32,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.35,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       24.7,
+       2.1,
+       5990.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       20.8,
+       1.9,
+       5985.9
+      ]
+     },
+     "lens_mm": 21,
+     "far": 6000
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       23.55,
+       1.8,
+       5989.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       21.0,
+       1.65,
+       5985.9
+      ]
+     },
+     "lens_mm": 22,
+     "far": 6000
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l04",
+   "name": "h_lift",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#ffdfb0",
+     "energy": 1.12,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe6c8",
+     "energy": 0.95,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       2.1,
+       2.5,
+       -3.8
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.18,
+       1.91,
+       -7.1
+      ]
+     },
+     "lens_mm": 25,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1.55,
+       2.23,
+       -4.48
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.52,
+       1.85,
+       -7.2
+      ]
+     },
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.16
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l05a",
+   "name": "h_pegs",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#ffdfb0",
+     "energy": 1.12,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe6c8",
+     "energy": 0.95,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.55,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.77,
+       2.32,
+       -3.88
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.04,
+       1.9,
+       -7.47
+      ]
+     },
+     "lens_mm": 54
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.68,
+       2.25,
+       -3.97
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.04,
+       1.9,
+       -7.47
+      ]
+     },
+     "lens_mm": 57
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l05b",
+   "name": "s_landing",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#ffdfb0",
+     "energy": 0.18,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e9ca",
+     "energy": 0.91,
+     "sky": 0.16
+    },
+    "fog": {
+     "begin": 17,
+     "end": 75,
+     "curve": 1.2,
+     "volumetric": 0.017,
+     "color": "#f6dcb4",
+     "anisotropy": 0.32,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.17,
+     "vignette": 0.11,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.42,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.1,
+       6.05,
+       11997.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.15,
+       3.42,
+       12002.85
+      ]
+     },
+     "lens_mm": 18
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.76,
+       3.96,
+       12000.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.19,
+       3.5,
+       12003.03
+      ]
+     },
+     "lens_mm": 25,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l05c",
+   "name": "s_locked",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#ffdfb0",
+     "energy": 0.18,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e9ca",
+     "energy": 0.91,
+     "sky": 0.16
+    },
+    "fog": {
+     "begin": 17,
+     "end": 75,
+     "curve": 1.2,
+     "volumetric": 0.017,
+     "color": "#f6dcb4",
+     "anisotropy": 0.32,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.17,
+     "vignette": 0.11,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.45,
+       2.36,
+       11996.56
+      ]
+     },
+     "look_at": {
+      "world": [
+       2.34,
+       1.0,
+       11996.91
+      ]
+     },
+     "lens_mm": 19
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.66,
+       1.94,
+       11996.38
+      ]
+     },
+     "look_at": {
+      "world": [
+       2.2,
+       0.92,
+       11995.75
+      ]
+     },
+     "lens_mm": 19
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l06",
+   "name": "s_knob",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#ffdfb0",
+     "energy": 0.18,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e9ca",
+     "energy": 0.91,
+     "sky": 0.16
+    },
+    "fog": {
+     "begin": 17,
+     "end": 75,
+     "curve": 1.2,
+     "volumetric": 0.017,
+     "color": "#f6dcb4",
+     "anisotropy": 0.32,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.17,
+     "vignette": 0.11,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.76,
+       1.48,
+       11995.7
+      ]
+     },
+     "look_at": {
+      "world": [
+       2.28,
+       1.08,
+       11995.56
+      ]
+     },
+     "lens_mm": 28
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.72,
+       1.69,
+       11995.92
+      ]
+     },
+     "look_at": {
+      "world": [
+       2.28,
+       1.23,
+       11995.52
+      ]
+     },
+     "lens_mm": 24
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l07a",
+   "name": "s_opens",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#ffdfb0",
+     "energy": 0.18,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e9ca",
+     "energy": 0.91,
+     "sky": 0.16
+    },
+    "fog": {
+     "begin": 17,
+     "end": 75,
+     "curve": 1.2,
+     "volumetric": 0.017,
+     "color": "#f6dcb4",
+     "anisotropy": 0.32,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.17,
+     "vignette": 0.11,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.27,
+       2.12,
+       11997.06
+      ]
+     },
+     "look_at": {
+      "world": [
+       2.18,
+       1.1,
+       11995.18
+      ]
+     },
+     "lens_mm": 20
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1.2,
+       1.89,
+       11996.85
+      ]
+     },
+     "look_at": {
+      "world": [
+       2.17,
+       1.1,
+       11995.31
+      ]
+     },
+     "lens_mm": 20
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l07b",
+   "name": "q_escape",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "07:00",
+    "sun": {
+     "elevation": 15,
+     "azimuth": 125,
+     "color": "#ffd39b",
+     "energy": 1.65,
+     "shadows": true
+    },
+    "sky": {
+     "panorama": "incoming/polyhaven_monalisa/hdris/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+     "panorama_energy": 1.0,
+     "panorama_yaw": 40
+    },
+    "ambient": {
+     "color": "#ffecd7",
+     "energy": 0.9,
+     "sky": 0.4
+    },
+    "fog": {
+     "begin": 160,
+     "end": 3000,
+     "curve": 1.1,
+     "volumetric": 0.0,
+     "color": "#e4dccf"
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.03,
+     "threshold": 1.3
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.1,
+     "saturation": 1.32,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.35,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       23.8,
+       8.3,
+       5994.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       9.2,
+       2.4,
+       5985.2
+      ]
+     },
+     "lens_mm": 24,
+     "far": 6000
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       14.05,
+       3.4,
+       5990.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       8.4,
+       1.27,
+       5986.35
+      ]
+     },
+     "lens_mm": 31,
+     "far": 6000
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l07c",
+   "name": "h_discovery",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe6c8",
+     "energy": 0.95,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       2.5,
+       3.55,
+       -0.61
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.18,
+       1.52,
+       -5.85
+      ]
+     },
+     "lens_mm": 24
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.97,
+       2.38,
+       -2.91
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.17,
+       1.66,
+       -5.85
+      ]
+     },
+     "lens_mm": 23
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l08a",
+   "name": "h_assumption",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe6c8",
+     "energy": 0.95,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.32,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -0.07,
+       1.94,
+       -3.25
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.73,
+       1.32,
+       -5.43
+      ]
+     },
+     "lens_mm": 23,
+     "dof": {
+      "strength": 0.12
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.18,
+       1.89,
+       -3.44
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.9,
+       1.37,
+       -5.44
+      ]
+     },
+     "lens_mm": 24,
+     "dof": {
+      "strength": 0.12
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l08b",
+   "name": "q_shutdown",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:30",
+    "sun": {
+     "elevation": 42,
+     "azimuth": 160,
+     "color": "#ffe2b4",
+     "energy": 1.65,
+     "shadows": true
+    },
+    "sky": {
+     "panorama": "incoming/polyhaven_monalisa/hdris/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+     "panorama_energy": 1.0,
+     "panorama_yaw": 40
+    },
+    "ambient": {
+     "color": "#ffe8cc",
+     "energy": 0.8,
+     "sky": 0.4
+    },
+    "fog": {
+     "begin": 160,
+     "end": 3000,
+     "curve": 1.1,
+     "volumetric": 0.0,
+     "color": "#e4dccf"
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.03,
+     "threshold": 1.3
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.1,
+     "saturation": 1.32,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.24,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -6.9,
+       2.7,
+       5991.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       -12.2,
+       1.95,
+       5984.3
+      ]
+     },
+     "lens_mm": 23,
+     "far": 6000
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -9.9,
+       2.1,
+       5987.98
+      ]
+     },
+     "look_at": {
+      "world": [
+       -12.12,
+       1.8,
+       5984.15
+      ]
+     },
+     "lens_mm": 23,
+     "far": 6000
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l09a",
+   "name": "q_queue",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:30",
+    "sun": {
+     "elevation": 42,
+     "azimuth": 160,
+     "color": "#ffe2b4",
+     "energy": 1.65,
+     "shadows": true
+    },
+    "sky": {
+     "panorama": "incoming/polyhaven_monalisa/hdris/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+     "panorama_energy": 1.0,
+     "panorama_yaw": 40
+    },
+    "ambient": {
+     "color": "#ffe8cc",
+     "energy": 0.8,
+     "sky": 0.4
+    },
+    "fog": {
+     "begin": 160,
+     "end": 3000,
+     "curve": 1.1,
+     "volumetric": 0.0,
+     "color": "#e4dccf"
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.03,
+     "threshold": 1.3
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.1,
+     "saturation": 1.32,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       8.9,
+       5.6,
+       5990.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       -9.9,
+       1.64,
+       5985.8
+      ]
+     },
+     "lens_mm": 24,
+     "far": 6000
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       14.0,
+       12.5,
+       5995.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       -8.1,
+       2.55,
+       5985.9
+      ]
+     },
+     "lens_mm": 23,
+     "far": 6000
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l09b",
+   "name": "h_empty_wall",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe6c8",
+     "energy": 0.95,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.43,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.54,
+       2.32,
+       -2.94
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.03,
+       1.9,
+       -7.35
+      ]
+     },
+     "lens_mm": 29
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.14,
+       2.44,
+       -4.97
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.02,
+       1.99,
+       -7.45
+      ]
+     },
+     "lens_mm": 28
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l10a",
+   "name": "r_arrest",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "19:15",
+    "sun": {
+     "elevation": 11,
+     "azimuth": 113,
+     "color": "#ffd9a8",
+     "energy": 1.35,
+     "shadows": true
+    },
+    "sky": {
+     "panorama": "incoming/polyhaven_monalisa/hdris/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+     "panorama_energy": 1.0,
+     "panorama_yaw": 40
+    },
+    "ambient": {
+     "color": "#e1e8ed",
+     "energy": 0.88,
+     "sky": 0.4
+    },
+    "fog": {
+     "begin": 160,
+     "end": 3000,
+     "curve": 1.1,
+     "volumetric": 0.0,
+     "color": "#e4dccf"
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.03,
+     "threshold": 1.3
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.1,
+     "saturation": 1.32,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.45,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.61,
+       3.91,
+       18005.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.05,
+       2.13,
+       17999.53
+      ]
+     },
+     "lens_mm": 26
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.48,
+       2.22,
+       18004.17
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.15,
+       1.31,
+       18000.41
+      ]
+     },
+     "lens_mm": 26
     },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l10b",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l11",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l12a",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {

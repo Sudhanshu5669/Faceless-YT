@@ -11,9 +11,12 @@
 ## params:
 ##   pigeons      [x, z] where the flock pecks on the river-side pavement (default [0, 5])
 ##   lift         t   the flock bursts up and flies off over the river
-##   fiacres      [[x0, lane, speed, phase], ...] lane: 0 eastbound (near the river), 1 westbound; speed m/s (signed by lane)
+##   fiacres      [[x0, lane, speed, phase, optional_start], ...] lane: 0 eastbound, 1 westbound
 ##   gate         "open" | "closed" | {"close": t}  (the Guichets' iron gates swing shut on t)
 ##   notice       true: the enamel plaque "LE MUSÉE EST FERMÉ LE LUNDI" on the gate pier
+##   service      t   time of the cut to the open service entrance and its morning crew
+##   escape       {start, lift}: a second flock near the escaping Peruggia
+##   crisis       {start, close, reopen}: guards close the gates, then visitors return a week later
 ## anchors: gate, notice, pigeons, door_service, pavilion, bridge, eiffel, institut, quay_mid
 extends RefCounted
 
@@ -28,8 +31,14 @@ const PZ := 8.0            # river parapet
 const LEN := 240.0         # façade length shown
 const BAY := 6.0
 const GATE_X := -12.0      # the Guichets (three arches)
+const GATE_HALF_WIDTH := 2.0 * BAY
+const PASSAGE_DEPTH := 22.4
+const PAVEMENT_Y := 0.14
 const PAV_X := 70.0        # the domed pavilion
 const DOOR_X := 21.0       # the workers' service door
+const SERVICE_FRONT := FZ + 1.15
+const SERVICE_BACK := FZ - 4.5
+const SERVICE_HEIGHT := 4.125
 const WATER_Y := -6.5
 
 const WATER := """
@@ -101,12 +110,15 @@ var _birds := []        # [node, wing_l, wing_r, seed...]
 var _barge: Node3D
 var _flag: MeshInstance3D
 var _flag_mat: ShaderMaterial
+var _service_leaves: Array[Node3D] = []
+var _service_ladder: Node3D
+var _service_bucket: Node3D
 
 
 func validate(g: Dictionary) -> Array:
 	var e := []
 	for k in g.get("params", {}):
-		if not (k in ["pigeons", "lift", "fiacres", "gate", "notice"]):
+		if not (k in ["pigeons", "lift", "fiacres", "gate", "notice", "service", "escape", "crisis"]):
 			e.append("quai: unknown param '%s'" % k)
 	return e
 
@@ -122,6 +134,8 @@ func build(g: Dictionary) -> Node3D:
 	_eiffel(root)
 	_fiacre_build(root)
 	_pigeon_build(root)
+	if _p.has("service"):
+		_service_tools(root)
 	return root
 
 
@@ -138,10 +152,10 @@ func _ground(root: Node3D) -> void:
 	var curb := Kit.mat("#b8b0a2", 0.8)
 	# The road between the two pavements, the Louvre-side pavement, the river-side pavement.
 	Kit.box(root, Vector3(LEN + 200, 0.2, 14.0), Vector3(0, -0.1, -5.0), cobbles)
-	Kit.box(root, Vector3(LEN + 200, 0.34, 4.0), Vector3(0, -0.03, FZ + 2.0), paving)
-	Kit.box(root, Vector3(LEN + 200, 0.34, 6.0), Vector3(0, -0.03, 5.0), paving)
+	Kit.box(root, Vector3(LEN + 200, 0.34, 4.0), Vector3(0, PAVEMENT_Y - 0.17, FZ + 2.0), paving)
+	Kit.box(root, Vector3(LEN + 200, 0.34, 6.0), Vector3(0, PAVEMENT_Y - 0.17, 5.0), paving)
 	for z in [FZ + 4.0, 2.0]:
-		Kit.box(root, Vector3(LEN + 200, 0.18, 0.25), Vector3(0, 0.05, z), curb)
+		Kit.box(root, Vector3(LEN + 200, 0.18, 0.25), Vector3(0, PAVEMENT_Y - 0.08, z), curb)
 	# The parapet along the river: dressed stone, a coping, and the quay wall dropping to the water.
 	var stone := _tex("large_sandstone_blocks", 0.5, Color("e2d6c0"))
 	Kit.box(root, Vector3(LEN + 200, 1.05, 0.6), Vector3(0, 0.52, PZ + 0.3), stone)
@@ -163,21 +177,25 @@ func _louvre(root: Node3D) -> void:
 	var n := int(LEN / BAY)
 	for i in n:
 		var x := -LEN * 0.5 + (float(i) + 0.5) * BAY
-		var on_gate := absf(x - GATE_X) < 9.5
+		var on_gate := absf(x - GATE_X) < GATE_HALF_WIDTH
 		var on_pav := absf(x - PAV_X) < 15.0
+		var on_service := is_equal_approx(x, DOOR_X)
 		var z0 := FZ + (2.5 if on_pav else 0.0)
 		var lift := 2.0 if on_pav else 0.0
 		# Wall slab for the bay (ground + piano nobile), with a plinth.
-		if not on_gate:
+		if on_service:
+			var service_height := 15.5 - SERVICE_HEIGHT
+			Kit.box(root, Vector3(BAY, service_height, 1.2), Vector3(x, SERVICE_HEIGHT + service_height * 0.5, z0 - 0.6), stone)
+			Kit.box(root, Vector3(1.45, SERVICE_HEIGHT, 1.2), Vector3(x - 2.275, SERVICE_HEIGHT * 0.5, z0 - 0.6), stone)
+			Kit.box(root, Vector3(BAY, 0.35, 1.5), Vector3(x, 7.0, z0 - 0.5), trim)
+		elif not on_gate:
 			Kit.box(root, Vector3(BAY, 15.5 + lift, 1.2), Vector3(x, (15.5 + lift) * 0.5, z0 - 0.6), stone)
-		else:
-			Kit.box(root, Vector3(BAY, 15.5 - 9.0, 1.2), Vector3(x, 9.0 + (15.5 - 9.0) * 0.5, z0 - 0.6), stone)
-		Kit.box(root, Vector3(BAY, 0.8, 1.45), Vector3(x, 0.4, z0 - 0.55), trim)
-		Kit.box(root, Vector3(BAY, 0.35, 1.5), Vector3(x, 7.0, z0 - 0.5), trim)
+			Kit.box(root, Vector3(BAY, 0.8, 1.45), Vector3(x, 0.4, z0 - 0.55), trim)
+			Kit.box(root, Vector3(BAY, 0.35, 1.5), Vector3(x, 7.0, z0 - 0.5), trim)
 		if not on_gate and absf(x - DOOR_X) > 2.0:
 			# Ground floor: an arched window, a keystone.
 			Kit.box(root, Vector3(2.5, 4.2, 0.3), Vector3(x, 3.1, z0 + 0.02), dark)
-			var arch := Kit.cyl(root, 1.25, 1.25, 0.3, Vector3(x, 5.2, z0 + 0.02), dark, 20, Vector3(PI / 2, 0, 0))
+			Kit.cyl(root, 1.25, 1.25, 0.3, Vector3(x, 5.2, z0 + 0.04), dark, 20, Vector3(PI / 2, 0, 0))
 			Kit.box(root, Vector3(0.45, 0.7, 0.35), Vector3(x, 6.6, z0 + 0.1), trim)
 			for k in 3:
 				Kit.box(root, Vector3(0.06, 4.0, 0.08), Vector3(x - 0.62 + k * 0.62, 3.1, z0 + 0.18), Kit.mat("#3a3a36", 0.5))
@@ -191,8 +209,8 @@ func _louvre(root: Node3D) -> void:
 			for s in [-1.0, 1.0]:
 				Kit.box(root, Vector3(1.6, 0.22, 0.4), Vector3(x + 0.68 * s, wy + 2.75, z0 + 0.18), trim, Vector3(0, 0, -0.42 * s))
 		else:
-			var seg_p := Kit.cyl(root, 1.4, 1.4, 0.4, Vector3(x, wy + 2.4, z0 + 0.15), trim, 20, Vector3(PI / 2, 0, 0))
-			seg_p.scale = Vector3(1, 0.35, 1)
+			var seg_p := Kit.cyl(root, 1.4, 1.4, 0.4, Vector3(x, wy + 2.65, z0 + 0.15), trim, 20, Vector3(PI / 2, 0, 0))
+			seg_p.scale = Vector3(1, 1, 0.35)
 		for k in 3:
 			Kit.box(root, Vector3(0.05, 4.2, 0.08), Vector3(x - 0.55 + k * 0.55, wy, z0 + 0.18), Kit.mat("#3a3a36", 0.5))
 		Kit.box(root, Vector3(0.55, 8.4, 0.35), Vector3(x - BAY * 0.5, 11.3 + lift * 0.5, z0 + 0.12), trim)
@@ -212,20 +230,18 @@ func _louvre(root: Node3D) -> void:
 		if i % 3 == 1:
 			Kit.box(root, Vector3(0.9, 3.0, 1.4), Vector3(x + 1.8, top + 6.5, z0 - 5.0), stone)
 	# The wing behind the façade: 22 m deep, its own roof, so nothing reads as a cut-out from any angle.
-	var cuts := []
-	for k in 3:
-		var cw: float = 4.6 if k == 1 else 3.4
-		cuts.append([GATE_X + (k - 1) * 6.2 - cw * 0.5, GATE_X + (k - 1) * 6.2 + cw * 0.5, 7.6 if k == 1 else 5.8])
-	var x0 := -LEN * 0.5
-	for c in cuts:
-		Kit.box(root, Vector3(float(c[0]) - x0, 15.5, 20.0), Vector3((x0 + float(c[0])) * 0.5, 7.75, FZ - 11.2), stone)
-		Kit.box(root, Vector3(float(c[1]) - float(c[0]), 15.5 - float(c[2]), 20.0),
-			Vector3((float(c[0]) + float(c[1])) * 0.5, float(c[2]) + (15.5 - float(c[2])) * 0.5, FZ - 11.2), stone)
-		x0 = float(c[1])
-	Kit.box(root, Vector3(LEN * 0.5 - x0, 15.5, 20.0), Vector3((x0 + LEN * 0.5) * 0.5, 7.75, FZ - 11.2), stone)
+	for span in [[-LEN * 0.5, GATE_X - GATE_HALF_WIDTH], [GATE_X + GATE_HALF_WIDTH, DOOR_X - 1.55],
+			[DOOR_X + 3.0, LEN * 0.5]]:
+		var left: float = span[0]
+		var right: float = span[1]
+		Kit.box(root, Vector3(right - left, 15.5, 20.0), Vector3((right + left) * 0.5, 7.75, FZ - 11.2), stone)
+	Kit.box(root, Vector3(4.55, 15.5 - SERVICE_HEIGHT, 20.0),
+		Vector3(DOOR_X + 0.725, (15.5 + SERVICE_HEIGHT) * 0.5, FZ - 11.2), stone)
+	Kit.box(root, Vector3(4.55, SERVICE_HEIGHT, PASSAGE_DEPTH - 4.5),
+		Vector3(DOOR_X + 0.725, SERVICE_HEIGHT * 0.5, (SERVICE_BACK + FZ - PASSAGE_DEPTH) * 0.5), stone)
 	Kit.box(root, Vector3(LEN, 6.5, 14.0), Vector3(0, 18.6, FZ - 12.0), slate)
 	_pavilion(root, slate, lead, trim)
-	_guichets(root, stone, trim)
+	_guichets(root, stone)
 	_service_door(root, trim)
 
 
@@ -268,58 +284,75 @@ void fragment() {
 
 
 ## The Guichets: three arched passages through the wing (the middle one tall), iron gates in each.
-func _guichets(root: Node3D, stone: Material, trim: Material) -> void:
+func _guichets(root: Node3D, stone: Material) -> void:
 	var iron := Kit.mat("#1e2420", 0.5, 0.4)
 	var gold := Kit.mat("#c8a048", 0.35, 0.6)
+	var passage_floor := Kit.mat("#9a948a", 0.9)
+	var pier_start := GATE_X - GATE_HALF_WIDTH
 	for k in 3:
 		var cx: float = GATE_X + (k - 1) * 6.2
 		var w: float = 4.6 if k == 1 else 3.4
 		var h: float = 7.6 if k == 1 else 5.8
-		# Piers between the arches.
-		if k < 2:
-			Kit.box(root, Vector3(1.5, 9.0, 2.2), Vector3(cx + 3.1, 4.5, FZ - 0.6), stone)
-		Kit.box(root, Vector3(w + 0.6, 0.6, 2.2), Vector3(cx, h + 0.3, FZ - 0.6), trim)
-		# The passage through the wing: side walls, a barrel vault, cobbles, and the bright courtyard at the end.
-		var vm := CylinderMesh.new()
-		vm.top_radius = w * 0.5
-		vm.bottom_radius = w * 0.5
-		vm.height = 22.4
-		vm.cap_top = false
-		vm.cap_bottom = false
-		vm.radial_segments = 24
-		var inside := (stone as StandardMaterial3D).duplicate() as StandardMaterial3D
-		inside.cull_mode = BaseMaterial3D.CULL_DISABLED
-		inside.albedo_color = inside.albedo_color.darkened(0.15)
-		var vault := MeshInstance3D.new()
-		vault.mesh = vm
-		vault.material_override = inside
-		root.add_child(vault)
-		vault.position = Vector3(cx, h - w * 0.5, FZ - 11.2)
-		vault.rotation = Vector3(PI / 2, 0, 0)
-		for sd in [-1.0, 1.0]:
-			Kit.box(root, Vector3(0.3, h - w * 0.5, 22.4), Vector3(cx + sd * (w * 0.5 + 0.15), (h - w * 0.5) * 0.5, FZ - 11.2), inside)
-		Kit.box(root, Vector3(w, 0.1, 22.4), Vector3(cx, 0.02, FZ - 11.2), Kit.mat("#9a948a", 0.9))
+		_guichets_pier(root, pier_start, cx - w * 0.5, stone)
+		pier_start = cx + w * 0.5
+		_passage_vault(root, cx, w * 0.5, h, stone)
+		Kit.box(root, Vector3(w, 0.1, PASSAGE_DEPTH),
+			Vector3(cx, PAVEMENT_Y - 0.05, FZ - PASSAGE_DEPTH * 0.5), passage_floor)
 		# The gates: two leaves of bars with gilded tips, hinged at the piers.
 		for side in [-1.0, 1.0]:
 			var leaf := Node3D.new()
 			root.add_child(leaf)
-			leaf.position = Vector3(cx + side * w * 0.5, 0, FZ + 0.1)
-			var bars: int = int(w * 0.5 / 0.16)
+			leaf.position = Vector3(cx + side * (w * 0.5 - 0.05), PAVEMENT_Y, FZ + 0.1)
+			var leaf_width := w * 0.5 - 0.06
+			var bars: int = int(leaf_width / 0.16)
 			for b in bars:
 				var bx: float = -side * (0.08 + b * 0.16)
 				Kit.rod(leaf, Vector3(bx, 0.05, 0), Vector3(bx, h * 0.62, 0), 0.022, iron, 6)
 				Kit.cyl(leaf, 0.0, 0.04, 0.16, Vector3(bx, h * 0.62 + 0.08, 0), gold, 6)
-			Kit.box(leaf, Vector3(w * 0.5, 0.07, 0.05), Vector3(-side * w * 0.25, h * 0.15, 0), iron)
-			Kit.box(leaf, Vector3(w * 0.5, 0.07, 0.05), Vector3(-side * w * 0.25, h * 0.5, 0), iron)
+			Kit.box(leaf, Vector3(leaf_width, 0.07, 0.05), Vector3(-side * leaf_width * 0.5, h * 0.15, 0), iron)
+			Kit.box(leaf, Vector3(leaf_width, 0.07, 0.05), Vector3(-side * leaf_width * 0.5, h * 0.5, 0), iron)
+			Kit.box(leaf, Vector3(0.05, h * 0.55, 0.05), Vector3(-side * (leaf_width - 0.025), h * 0.325, 0), iron)
 			_gates.append([leaf, side])
-	Kit.box(root, Vector3(1.5, 9.0, 2.2), Vector3(GATE_X - 9.3, 4.5, FZ - 0.6), stone)
+	_guichets_pier(root, pier_start, GATE_X + GATE_HALF_WIDTH, stone)
 	_carrousel(root, stone)
-	Kit.box(root, Vector3(1.5, 9.0, 2.2), Vector3(GATE_X + 9.3, 4.5, FZ - 0.6), stone)
 	if bool(_p.get("notice", false)):
 		var plate := Kit.box(root, Vector3(1.1, 0.7, 0.04), Vector3(GATE_X + 3.1, 2.3, FZ + 0.52), Kit.mat("#f2f0ea", 0.25, 0.0, 0.8))
 		plate.name = "notice"
 		Kit.box(root, Vector3(1.16, 0.76, 0.03), Vector3(GATE_X + 3.1, 2.3, FZ + 0.5), Kit.mat("#1f3a7a", 0.3))
 		Kit.text(root, "LE MUSÉE\nEST FERMÉ\nLE LUNDI", 0.13, "#1f3a7a", Vector3(GATE_X + 3.1, 2.3, FZ + 0.55))
+
+
+func _guichets_pier(root: Node3D, left: float, right: float, stone: Material) -> void:
+	Kit.box(root, Vector3(right - left, 15.5, PASSAGE_DEPTH),
+		Vector3((left + right) * 0.5, 7.75, FZ - PASSAGE_DEPTH * 0.5), stone)
+
+
+func _passage_vault(root: Node3D, cx: float, radius: float, height: float, stone: Material) -> void:
+	# The curved ceiling meets the piers at the spring line. The front and rear faces fill above the same curve.
+	var mesh := SurfaceTool.new()
+	mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var depth := Vector3(0, 0, -PASSAGE_DEPTH)
+	var left := Vector3(cx - radius, height - radius, FZ)
+	for step in range(1, 25):
+		var angle := PI * float(step) / 24.0
+		var right := Vector3(cx - radius * cos(angle), height - radius + radius * sin(angle), FZ)
+		var top_left := Vector3(left.x, 15.5, FZ)
+		var top_right := Vector3(right.x, 15.5, FZ)
+		_vault_quad(mesh, 0, left, top_left, top_right, right)
+		_vault_quad(mesh, 1, right + depth, top_right + depth, top_left + depth, left + depth)
+		_vault_quad(mesh, 2, left, right, right + depth, left + depth)
+		left = right
+	mesh.generate_normals()
+	var vault := MeshInstance3D.new()
+	vault.mesh = mesh.commit()
+	vault.material_override = stone
+	root.add_child(vault)
+
+
+func _vault_quad(mesh: SurfaceTool, smooth_group: int, a: Vector3, b: Vector3, c: Vector3, d: Vector3) -> void:
+	mesh.set_smooth_group(smooth_group)
+	for point in [a, b, c, a, c, d]:
+		mesh.add_vertex(point)
 
 
 ## Beyond the passages: the Cour du Carrousel, sunlit, with the far wing of the palace across it.
@@ -335,17 +368,90 @@ func _carrousel(root: Node3D, stone: Material) -> void:
 	face.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 
 
-## The workers' entrance: a plain panelled door in the arcade with a porter's lodge window and a painted sign.
+## The workers' entrance, with a short recessed vestibule and a staffed lodge window.
 func _service_door(root: Node3D, trim: Material) -> void:
 	var wood := Kit.mat("#4a3524", 0.6)
-	Kit.box(root, Vector3(2.2, 3.6, 0.25), Vector3(DOOR_X, 1.8, FZ + 0.05), wood)
-	for s in [-1.0, 1.0]:
-		Kit.box(root, Vector3(0.9, 1.4, 0.06), Vector3(DOOR_X + 0.5 * s, 2.4, FZ + 0.2), Kit.mat("#5a4330", 0.6))
-		Kit.box(root, Vector3(0.9, 1.1, 0.06), Vector3(DOOR_X + 0.5 * s, 0.9, FZ + 0.2), Kit.mat("#5a4330", 0.6))
-	Kit.box(root, Vector3(2.7, 0.3, 0.4), Vector3(DOOR_X, 3.75, FZ + 0.15), trim)
-	Kit.box(root, Vector3(1.9, 0.38, 0.05), Vector3(DOOR_X, 4.2, FZ + 0.12), Kit.mat("#efe8d8", 0.7))
-	Kit.text(root, "ENTRÉE DU SERVICE", 0.16, "#2a2a30", Vector3(DOOR_X, 4.2, FZ + 0.16))
-	Kit.box(root, Vector3(1.0, 0.8, 0.1), Vector3(DOOR_X + 2.0, 2.0, FZ + 0.05), Kit.lit("#ffd9a0", 0.6))
+	var panel := Kit.mat("#6a5139", 0.6)
+	var lodge_x := DOOR_X + 1.88
+	var lintel_y := 3.35
+	var mid_z := (FZ + SERVICE_FRONT) * 0.5
+	var depth := SERVICE_FRONT - FZ
+	Kit.box(root, Vector3(4.97, 0.75, depth), Vector3(DOOR_X + 0.9, 3.75, mid_z), trim)
+	Kit.box(root, Vector3(0.43, lintel_y, depth), Vector3(DOOR_X - 1.32, lintel_y * 0.5, mid_z), trim)
+	Kit.box(root, Vector3(0.28, lintel_y, depth), Vector3(DOOR_X + 1.25, lintel_y * 0.5, mid_z), trim)
+	Kit.box(root, Vector3(0.75, lintel_y, depth), Vector3(DOOR_X + 2.97, lintel_y * 0.5, mid_z), trim)
+	Kit.box(root, Vector3(1.2, 0.85, depth), Vector3(lodge_x + 0.08, 0.425, mid_z), trim)
+	Kit.box(root, Vector3(1.2, 1.12, depth), Vector3(lodge_x + 0.08, 2.79, mid_z), trim)
+	Kit.box(root, Vector3(1.38, 0.12, 0.35), Vector3(lodge_x + 0.08, 0.87, SERVICE_FRONT), wood)
+	Kit.box(root, Vector3(0.046, 1.43, 0.09), Vector3(lodge_x + 0.51, 1.54, SERVICE_FRONT), wood)
+	Kit.box(root, Vector3(1.2, 0.065, 0.1), Vector3(lodge_x + 0.08, 2.18, SERVICE_FRONT), wood)
+	# The pavement continues as stone inside the vestibule. Warm plaster and a dado catch the street light.
+	var vestibule_depth := FZ - SERVICE_BACK
+	var vestibule_z := (FZ + SERVICE_BACK) * 0.5
+	Kit.box(root, Vector3(4.55, 0.2, vestibule_depth),
+		Vector3(DOOR_X + 0.725, PAVEMENT_Y - 0.1, vestibule_z), _tex("granite_tile", 0.35, Color("c5ad91")))
+	Kit.box(root, Vector3(0.12, 1.16, vestibule_depth), Vector3(DOOR_X - 1.45, 0.66, vestibule_z), panel)
+	Kit.box(root, Vector3(0.18, 3.3, vestibule_depth + depth),
+		Vector3(DOOR_X + 1.34, 1.65, (SERVICE_FRONT + SERVICE_BACK) * 0.5), trim)
+	Kit.box(root, Vector3(1.1, 1.43, 0.04), Vector3(lodge_x + 0.08, 1.55, FZ + 0.22), Kit.lit("#9b7445", 0.25))
+	var lodge_light := OmniLight3D.new()
+	lodge_light.position = Vector3(lodge_x + 0.35, 2.0, FZ + 0.7)
+	lodge_light.light_color = Color("ffd79f")
+	lodge_light.light_energy = 0.37
+	lodge_light.omni_range = 2.0
+	root.add_child(lodge_light)
+	for side in [-1.0, 1.0]:
+		var leaf := Node3D.new()
+		leaf.position = Vector3(DOOR_X + side * 1.09, PAVEMENT_Y, SERVICE_FRONT - 0.05)
+		root.add_child(leaf)
+		var x: float = -side * 0.54
+		Kit.box(leaf, Vector3(1.08, 3.15, 0.09), Vector3(x, 1.59, 0), wood)
+		for y in [0.8, 2.16]:
+			Kit.box(leaf, Vector3(0.84, 1.09, 0.04), Vector3(x, y, 0.055), panel)
+		Kit.ball(leaf, 0.05, Vector3(-side * 0.91, 1.2, 0.08), Kit.mat("#a1814a", 0.45, 0.35), 10)
+		_service_leaves.append(leaf)
+	Kit.box(root, Vector3(2.4, 0.31, 0.05), Vector3(DOOR_X, 3.63, SERVICE_FRONT + 0.03), Kit.mat("#efe8d8", 0.7))
+	Kit.text(root, "ENTRÉE DU SERVICE", 0.15, "#2a2a30", Vector3(DOOR_X, 3.63, SERVICE_FRONT + 0.07))
+
+
+func _service_tools(root: Node3D) -> void:
+	_service_bucket = _catalog("quaternius_fantasy_props/Bucket_Metal", 0.82)
+	root.add_child(_service_bucket)
+	_service_bucket.visible = false
+	_service_ladder = Node3D.new()
+	root.add_child(_service_ladder)
+	_service_ladder.visible = false
+	# The museum's small wood ladder from the Salon Carré, carried folded by its top step.
+	var step := Kit.mat("#8a6a48", 0.6)
+	var rail := Kit.mat("#6a4a30", 0.6)
+	Kit.box(_service_ladder, Vector3(0.35, 0.05, 0.24), Vector3(0, -0.042, 0), step)
+	Kit.box(_service_ladder, Vector3(0.35, 0.045, 0.21), Vector3(0, -0.25, 0.05), step)
+	for x in [-0.15, 0.15]:
+		Kit.rod(_service_ladder, Vector3(x, -0.44, -0.1), Vector3(x, -0.04, -0.09), 0.018, rail, 6)
+		Kit.rod(_service_ladder, Vector3(x, -0.44, 0.18), Vector3(x, -0.04, 0.09), 0.018, rail, 6)
+
+
+func _pose_service(node: Node3D, t: float, ctx: Dictionary) -> void:
+	var start := float(_p.get("service", INF))
+	var escape: Dictionary = _p.get("escape", {})
+	var active := t >= start and t < float(escape.get("start", INF))
+	for i in _service_leaves.size():
+		_service_leaves[i].rotation.y = (1.0 if i == 0 else -1.0) * (1.5 if active else 0.0)
+	if _service_ladder == null:
+		return
+	_service_ladder.visible = active
+	_service_bucket.visible = active
+	if not active:
+		return
+	var ladder_carrier = ctx["actor"].call("q_ladder")
+	var bucket_carrier = ctx["actor"].call("q_bucket")
+	_service_ladder.position = node.to_local(ladder_carrier.bone_world("hand_r"))
+	_service_ladder.rotation = Vector3(0.14 + 0.09 * sin(7.0 * (t - start)), ladder_carrier.rotation.y, 0.0)
+	_service_bucket.position = node.to_local(bucket_carrier.bone_world("hand_l")) - Vector3.UP * 0.26
+	_service_bucket.rotation = Vector3(0.12 * sin(8.0 * (t - start) - 0.4), bucket_carrier.rotation.y, 0.0)
+	var porter = ctx["actor"].call("q_porter")
+	var yawn := Motion.in_out(Motion.seg(t - start, 0.75, 1.35)) * (1.0 - Motion.in_out(Motion.seg(t - start, 1.4, 2.05)))
+	porter.tilt_head(-0.25 * yawn, 0.0)
 
 
 # --- dressing: trees, lamps, bouquinistes -----------------------------------------------------------------------
@@ -553,7 +659,8 @@ func _fiacre_build(root: Node3D) -> void:
 			for nm in ap.get_animation_list():
 				if String(nm).ends_with("Walk"):
 					anim = nm
-		_fiacres.append([node, ap, anim, wheels, float(f[0]), int(f[1]), float(f[2]), float(f[3])])
+		var from := float(f[4]) if f.size() > 4 else 0.0
+		_fiacres.append([node, ap, anim, wheels, float(f[0]), int(f[1]), float(f[2]), float(f[3]), from])
 
 
 ## A coachman on the box: a dark caped coat, a white toon head, a top hat, the reins in front.
@@ -595,6 +702,7 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	# Fiacres roll at a walk; wheels turn with the distance; the horse's walk cycle follows.
 	for f in _fiacres:
 		var n: Node3D = f[0]
+		n.visible = t >= float(f[8])
 		var lane: int = f[5]
 		var sp: float = f[6]
 		var dir := 1.0 if lane == 0 else -1.0
@@ -615,13 +723,26 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 		shut = Motion.in_out(Motion.seg(t, float(gate.get("close", 1e9)), float(gate.get("close", 1e9)) + 1.4))
 	elif String(gate) == "closed":
 		shut = 1.0
+	var crisis: Dictionary = _p.get("crisis", {})
+	if t >= float(crisis.get("start", INF)):
+		var close_t := float(crisis["close"])
+		shut = Motion.in_out(Motion.seg(t, close_t - 0.63, close_t))
+		if t >= float(crisis["reopen"]):
+			shut = 0.0
 	for gl in _gates:
 		(gl[0] as Node3D).rotation.y = float(gl[1]) * lerpf(-1.45, 0.0, shut)
+	_pose_service(node, t, ctx)
 	# Pigeons: pecking and shuffling, then all up at `lift` and away over the river.
 	var lift := float(_p.get("lift", 1e9))
+	var escape: Dictionary = _p.get("escape", {})
+	var second_flock := t >= float(escape.get("start", INF))
+	if second_flock:
+		lift = float(escape["lift"])
 	for b in _birds:
 		var bn: Node3D = b[0]
 		var home: Vector3 = b[4]
+		if second_flock:
+			home += Vector3(8.0, 0, 0.0)
 		var ph: float = b[5]
 		var delay: float = b[7]
 		var lt := t - lift - delay
@@ -644,7 +765,7 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 		"gate": node.to_global(Vector3(GATE_X, 3.0, FZ + 0.2)),
 		"notice": node.to_global(Vector3(GATE_X + 3.1, 2.3, FZ + 0.6)),
 		"pigeons": node.to_global(Vector3(float(_p.get("pigeons", [0.0, 5.0])[0]), 0.3, float(_p.get("pigeons", [0.0, 5.0])[1]))),
-		"door_service": node.to_global(Vector3(DOOR_X, 1.8, FZ + 0.3)),
+		"door_service": node.to_global(Vector3(DOOR_X, 1.8, SERVICE_FRONT)),
 		"pavilion": node.to_global(Vector3(PAV_X, 20.0, FZ + 2.5)),
 		"bridge": node.to_global(Vector3(-55.0, 1.5, PZ + 30.0)),
 		"eiffel": node.to_global(Vector3(-2300.0, 150.0, 760.0)),

@@ -1,0 +1,16 @@
+{
+ "id": "toon_ml_plumber",
+ "description": "The Louvre maintenance worker who opens the service-stair door in 1911.",
+ "tags": ["toon", "human", "mona_lisa"],
+ "height": 1.72,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "bowl", "color": "#50352a"},
+  "hat": {"style": "flatcap", "color": "#7d7367"},
+  "outfit": {"style": "coverall", "color": "#3b5c80"},
+  "shoes": "#33231d",
+  "face": "neutral",
+  "girth": 1.16
+ }
+}

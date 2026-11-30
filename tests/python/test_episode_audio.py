@@ -115,6 +115,33 @@ class ResolveTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self._resolve(ep)
 
+    def test_tagged_single_take_can_preview_two_lines_in_one_shot(self):
+        ep = self._episode()
+        ep["lines"][1]["shot"] = "s1"
+        ep["shots"] = ep["shots"][:1]
+        ep["narration"] = {
+            "single_take": True, "inline_tags": True,
+            "script": ["one two three", "grab the batteries now", "leave tomorrow"],
+            "script_styles": ["tense", "", "whispers"],
+        }
+        wav = _wav(self.tmp / "take.wav", 4.0)
+        plain = "one two three grab the batteries now leave tomorrow"
+        words = [{"w": w, "s": 0.10 + i * 0.35, "e": 0.31 + i * 0.35}
+                 for i, w in enumerate(plain.split())]
+        with mock.patch.object(episode_audio.tts, "synthesize", return_value=wav) as synth, \
+             mock.patch.object(episode_audio, "_scrub_tags", return_value=wav), \
+             mock.patch.object(episode_audio, "_check_tags_silent"), \
+             mock.patch.object(episode_audio, "_check_verbatim"), \
+             mock.patch.object(episode_audio.align, "words", return_value=words):
+            res = self._resolve(ep)
+        self.assertEqual(synth.call_args.args[0], "[tense] one two three grab the batteries now [whispers] leave tomorrow")
+        self.assertEqual([line["shot"] for line in res["lines"]], ["s1", "s1"])
+        self.assertGreater(res["lines"][1]["at"], res["lines"][0]["at"])
+        self.assertLess(res["duration"], 4.0)
+
+        ep["narration"]["script_styles"].pop()
+        self.assertTrue(any("narration.script_styles" in error for error in episode_audio.validate(ep)))
+
     def test_captions_chunk_and_highlight(self):
         res = self._resolve(self._episode())
         res["resolution"] = [1080, 1920]

@@ -16,6 +16,8 @@
 ##   stool      [x, z] of Peruggia's library ladder (default [-0.85, -6.95]: beside the box, so he works across it)
 ##   sun        [azimuth_deg, elevation_deg] of the look's sun, so the light shafts line up (default [200, 58])
 ##   shafts     strength of the visible light shafts (default 0.11)
+##   lift       {actor, start, off}: removal on Monday, with the case and glass moving as one piece
+##   discovery  {start, notice, guard, end}: Béroud and the guard find four bare pegs on Tuesday
 ## anchors: mona (the painting's face), glass, box, stool, pegs, easel, door_e, cana
 extends RefCounted
 
@@ -39,6 +41,8 @@ const BOX_W := 1.16
 const BOX_H := 1.52
 const BOX_D := 0.15
 const BOX_Y := DADO + 0.06 + BOX_H * 0.5
+const EASEL_HOME := Vector3(-W * 0.5 + 3.6, 0, 2.2)
+const EASEL_DISCOVERY := Vector3(0.08, 0, -5.00)
 
 ## Hang: [file, width, height, wall, u (m along the wall from its centre, to the viewer's right), y centre, frame, flip]
 ## frame: "a" carved rococo (fancy_picture_frame_02), "b" lighter carved (01), "plain" a deep gilt moulding.
@@ -123,6 +127,8 @@ var _glass: MeshInstance3D
 var _glass_mat: ShaderMaterial
 var _box: Node3D
 var _painting: Node3D
+var _easel: Node3D
+var _easel_painting: MeshInstance3D
 var _motes: MultiMesh
 var _mote_seed := []
 
@@ -131,7 +137,7 @@ func validate(g: Dictionary) -> Array:
 	var e := []
 	var p: Dictionary = g.get("params", {})
 	for k in p:
-		if not (k in ["mona", "peruggia", "glass_in", "tap", "hold_from", "sun", "shafts", "stool"]):
+		if not (k in ["mona", "peruggia", "glass_in", "tap", "hold_from", "sun", "shafts", "stool", "lift", "discovery"]):
 			e.append("salon_carre: unknown param '%s'" % k)
 	if not (String(p.get("mona", "hung")) in ["hung", "empty", "back"]):
 		e.append("salon_carre: mona must be hung | empty | back")
@@ -406,7 +412,7 @@ func _mona(root: Node3D) -> void:
 	root.add_child(holder)
 	var iron := Kit.mat("#2a2522", 0.5, 0.3)
 	for p in [Vector2(-0.34, 0.47), Vector2(0.34, 0.47), Vector2(-0.34, -0.34), Vector2(0.34, -0.34)]:
-		var peg := Kit.rod(holder, Vector3(p.x, p.y, 0.0), Vector3(p.x, p.y + 0.02, 0.07), 0.012, iron, 8)
+		var peg := Kit.rod(holder, Vector3(p.x, p.y, 0.0), Vector3(p.x, p.y + 0.02, 0.07), 0.016, iron, 8)
 		peg.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON
 	_box = Node3D.new()
 	_box.name = "box"
@@ -464,18 +470,18 @@ func _furniture(root: Node3D) -> void:
 		Kit.rod(root, st + Vector3(sx, 0, -0.16), st + Vector3(sx, 0.45, -0.14), 0.02, Kit.mat("#6a4a30", 0.6), 6)
 		Kit.rod(root, st + Vector3(sx, 0, 0.36), st + Vector3(sx, 0.45, 0.14), 0.02, Kit.mat("#6a4a30", 0.6), 6)
 	# A copyist's easel by the west wall with a half-finished copy of the Concert champêtre.
-	var e := Vector3(-W * 0.5 + 3.6, 0, 2.2)
+	_easel = Node3D.new()
+	_easel.position = EASEL_HOME
+	root.add_child(_easel)
 	var oak := Kit.mat("#8a6440", 0.55)
-	Kit.rod(root, e + Vector3(-0.35, 0, 0.15), e + Vector3(0, 1.9, 0), 0.025, oak, 6)
-	Kit.rod(root, e + Vector3(0.35, 0, 0.15), e + Vector3(0, 1.9, 0), 0.025, oak, 6)
-	Kit.rod(root, e + Vector3(0, 0, -0.5), e + Vector3(0, 1.75, -0.02), 0.025, oak, 6)
-	Kit.box(root, Vector3(0.8, 0.04, 0.08), e + Vector3(0, 0.82, 0.12), oak)
-	var cnv := Kit.quad(root, Vector2(0.78, 0.62), e + Vector3(0, 1.16, 0.12), _painting_mat("concert_champetre", false), Vector3(-0.12, 0, 0))
-	cnv.rotation = Vector3(-0.1, 0, 0)
-	Kit.box(root, Vector3(0.8, 0.64, 0.02), e + Vector3(0, 1.16, 0.1), Kit.mat("#e8e0cc", 0.9), Vector3(-0.1, 0, 0))
-	cnv.position.z += 0.012
-	# A paint box on the floor.
-	Kit.box(root, Vector3(0.4, 0.1, 0.28), e + Vector3(0.55, 0.05, 0.35), Kit.mat("#5a3a22", 0.6))
+	Kit.rod(_easel, Vector3(-0.35, 0, 0.15), Vector3(0, 1.9, 0), 0.025, oak, 6)
+	Kit.rod(_easel, Vector3(0.35, 0, 0.15), Vector3(0, 1.9, 0), 0.025, oak, 6)
+	Kit.rod(_easel, Vector3(0, 0, -0.5), Vector3(0, 1.75, -0.02), 0.025, oak, 6)
+	Kit.box(_easel, Vector3(0.8, 0.04, 0.08), Vector3(0, 0.82, 0.12), oak)
+	_easel_painting = Kit.quad(_easel, Vector2(0.78, 0.62), Vector3(0, 1.16, 0.132),
+		_painting_mat("concert_champetre", false), Vector3(-0.1, 0, 0))
+	Kit.box(_easel, Vector3(0.8, 0.64, 0.02), Vector3(0, 1.16, 0.1), Kit.mat("#e8e0cc", 0.9), Vector3(-0.1, 0, 0))
+	Kit.box(_easel, Vector3(0.4, 0.1, 0.28), Vector3(0.55, 0.05, 0.35), Kit.mat("#5a3a22", 0.6))
 
 
 # --- light and air -----------------------------------------------------------------------------------------------
@@ -545,11 +551,60 @@ func _dust(root: Node3D) -> void:
 
 # --- every frame -------------------------------------------------------------------------------------------------
 
+func _pose_lift(node: Node3D, t: float, ctx: Dictionary) -> void:
+	var lift: Dictionary = _p.get("lift", {})
+	var start := float(lift.get("start", INF))
+	_box.position = Vector3.ZERO
+	_box.rotation = Vector3.ZERO
+	if t < start:
+		return
+	var off := float(lift["off"])
+	var rise := Motion.out_cubic(Motion.seg(t, off - 0.30, off))
+	var pull := Motion.in_out(Motion.seg(t, off - 0.06, off + 0.43))
+	var cradle := Motion.in_out(Motion.seg(t, off + 0.23, off + 1.0))
+	_box.position = Vector3(0.15 * pull - 1.36 * cradle, 0.15 * rise - 0.83 * cradle, 0.91 * pull)
+	_box.rotation = Vector3(-0.09 * cradle, -0.14 * cradle, 0.11 * cradle)
+	_glass.position = node.to_local(_box.to_global(Vector3(0, 0, BOX_D + 0.006)))
+	_glass.rotation = _box.rotation
+	var actor = ctx["actor"].call(String(lift["actor"]))
+	if actor == null:
+		return
+	var grip := Motion.in_out(Motion.seg(t, off - 0.68, off - 0.29))
+	actor.aim_hand("l", _box.to_global(Vector3(-0.53 + 0.69 * cradle, -0.39, lerpf(0.13, 0.0, pull))), grip)
+	actor.aim_hand("r", _box.to_global(Vector3(-0.28 + 0.70 * cradle, -0.68, lerpf(0.12, 0.0, pull))), grip)
+	var glance := sin(PI * Motion.seg(t, start, off - 0.38))
+	actor.tilt_head(-0.14 + 0.37 * cradle, -0.62 * glance)
+
+
+func _pose_discovery(t: float, discovery: Dictionary, ctx: Dictionary) -> void:
+	var start := float(discovery["start"])
+	var notice := float(discovery["notice"])
+	var gesture := float(discovery["guard"])
+	var look_up := Motion.in_out(Motion.seg(t, notice - 0.28, notice))
+	var dismiss := Motion.in_out(Motion.seg(t, gesture - 0.24, gesture + 0.12))
+	dismiss *= 1.0 - Motion.in_out(Motion.seg(t, gesture + 0.34, gesture + 0.66))
+	var painter = ctx["actor"].call("beroud")
+	if painter != null:
+		var place := Motion.in_out(Motion.seg(t, start, start + 0.36)) * (1.0 - look_up)
+		painter.aim_hand("l", _easel.to_global(Vector3(-0.40, 0.99, 0.13)), place)
+		painter.tilt_head(0.16 - 0.47 * look_up, -0.58 * look_up + 0.61 * dismiss)
+	var guard = ctx["actor"].call("discovery_guard")
+	if guard != null:
+		var shoulder: Vector3 = guard.bone_world("upperarm_l")
+		guard.aim_hand("l", shoulder + Vector3(0.48, 0.28, 0.29), dismiss)
+		guard.tilt_head(-0.13 * dismiss, -0.42 * dismiss)
+
+
 func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	_p = g.get("params", {})
 	var mode := String(_p.get("mona", "hung"))
-	_box.visible = mode != "empty"
-	var wall: Node3D = _box.get_parent()
+	var discovery: Dictionary = _p.get("discovery", {})
+	var discovered := t >= float(discovery.get("start", INF))
+	var copyist_present := discovered and t < float(discovery.get("end", INF))
+	_box.visible = mode != "empty" and not discovered
+	_easel.position = EASEL_DISCOVERY if copyist_present else EASEL_HOME
+	_easel.rotation.y = 0.28 if copyist_present else 0.0
+	_easel_painting.visible = not copyist_present
 	# The glass pane: in Peruggia's hands, then pressed into the box face and seated on `glass_in`.
 	var box_face := Vector3(0, BOX_Y, -D * 0.5 + BOX_D + 0.006)
 	var seat_t := float(_p.get("glass_in", -100.0))
@@ -560,7 +615,7 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	var tilt := lerpf(0.22, 0.0, k)
 	var settle := Motion.impact(t - seat_t, 0.012, 9.0, 14.0) if t >= seat_t else 0.0
 	pos.z += settle
-	_glass.visible = mode != "empty" and t >= hold_t
+	_glass.visible = mode != "empty" and not discovered and t >= hold_t
 	_glass.position = pos
 	_glass.rotation = Vector3(-tilt, 0, 0)
 	var tap_t := float(_p.get("tap", -100.0))
@@ -588,18 +643,21 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 			a.aim_hand("r", r_at, rw)
 			var glance := Motion.in_out(Motion.seg(t, tap_t + 0.12, tap_t + 0.42))
 			a.tilt_head(-0.1 + 0.08 * glance, 0.35 - 0.8 * glance)
+	_pose_lift(node, t, ctx)
+	if copyist_present:
+		_pose_discovery(t, discovery, ctx)
 	# Dust drifting in the light.
 	for i in _mote_seed.size():
 		var s: Array = _mote_seed[i]
 		var ph := float(s[3]) + t * float(s[4]) * 6.0
 		var p := Vector3(float(s[0]) + sin(ph) * 0.25, fposmod(float(s[1]) + t * float(s[4]), 9.0) + 0.3, float(s[2]) + cos(ph * 0.7) * 0.25)
 		_motes.set_instance_transform(i, Transform3D(Basis.IDENTITY, p))
-	var face := node.to_global(Vector3(0, BOX_Y, -D * 0.5 + BOX_D + 0.02))
+	var face := _box.to_global(Vector3(0, 0, BOX_D + 0.02))
 	return {
 		"mona": face, "glass": node.to_global(pos), "box": face,
 		"stool": node.to_global(Vector3(float(_p.get("stool", [-0.85, -6.95])[0]), 0.47, float(_p.get("stool", [-0.85, -6.95])[1]))),
 		"pegs": node.to_global(Vector3(0, BOX_Y, -D * 0.5 + 0.03)),
-		"easel": node.to_global(Vector3(-W * 0.5 + 3.6, 1.2, 2.3)),
+		"easel": _easel.to_global(Vector3(0, 1.2, 0.1)),
 		"door_e": node.to_global(Vector3(W * 0.5, 2.5, 0)),
 		"cana": node.to_global(Vector3(-W * 0.5 + 0.1, 5.0, 0)),
 	}

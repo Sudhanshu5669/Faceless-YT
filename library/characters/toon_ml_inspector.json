@@ -1,0 +1,17 @@
+{
+ "id": "toon_ml_inspector",
+ "description": "A plainclothes Paris Sûreté inspector in a charcoal suit and bowler in 1911.",
+ "tags": ["toon", "human", "mona_lisa"],
+ "height": 1.75,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "side", "color": "#453934"},
+  "hat": {"style": "bowler", "color": "#282a2b"},
+  "mustache": "#483d35",
+  "outfit": {"style": "suit", "color": "#3a4446", "tie": "#342c29"},
+  "shoes": "#231a15",
+  "face": "deadpan",
+  "girth": 1.10
+ }
+}
