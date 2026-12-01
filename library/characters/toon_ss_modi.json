@@ -1,0 +1,31 @@
+{
+  "id": "toon_ss_modi",
+  "description": "Narendra Modi (caricature) for sindoor_shield: silver hair and trimmed silver beard (greyer than toon_modi so they read on the white toon head), rimless glasses, cream kurta, saffron sleeveless jacket.",
+  "tags": [
+    "toon",
+    "human",
+    "sindoor_shield"
+  ],
+  "height": 1.42,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {
+      "style": "slick",
+      "color": "#b9b6ae"
+    },
+    "outfit": {
+      "style": "kurta",
+      "color": "#efe7d6",
+      "vest": "#d3823a"
+    },
+    "shoes": "#3a2a20",
+    "mustache": "#a9a69e",
+    "beard": "#aeaba3",
+    "accessories": [
+      "rimless"
+    ],
+    "face": "neutral",
+    "girth": 1.12
+  }
+}

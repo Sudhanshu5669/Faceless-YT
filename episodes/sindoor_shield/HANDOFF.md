@@ -40,6 +40,17 @@ How we apply it, every shot:
 - script.md (v2, sources per line), SOURCES.md, make_audio.py (fetches + converts the track), beats.md (draft 1),
   ASSETS.md, blender/l70.py (-> incoming/sindoor_shield/blender/l70.glb).
 
+## Shots
+
+| Shot | Lines | Place | State |
+|---|---|---|---|
+| hook_tv | 1 | dhaba (gags/dhaba.gd, world x 3000): night, bulbs, tandoor, steam, highway; push into the TV (tex/tv_claim.png) | built, waiting for the user's first look |
+| adampur_hook | 2 | Adampur (gags/adampur.gd, origin): apron, shelters, S-400 raised 86 deg behind the dais, MiG-29 IAF, flag, honour line, airmen blocks; low crane up on Modi (toon_ss_modi), sun visible behind the canisters | built, waiting for the user's first look |
+
+Engine notes: `Kit.use_vertex_colors(node)` (gag_kit.gd) makes the Blender weathering bakes show (Godot's glTF
+import ignores COLOR_0 otherwise). `godot/.godot` had been wiped on 2026-12-01: rebuild with
+`Godot --headless --path godot --import` (~5 min) if actors or Quaternius models fail to load.
+
 ## Next
 1. All hero models are ready (ASSETS.md "Ready for Godot"); gags load them at runtime with
    `Kit.model("incoming/sindoor_shield/blender/<file>")` like pokhran. Check in Godot that COLOR_0 shows.

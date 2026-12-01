@@ -155,6 +155,19 @@ static func model(rel: String) -> Node3D:
 	return ps2.instantiate() if ps2 else Node3D.new()
 
 
+## Models whose finish is baked into vertex colours (glTF COLOR_0, e.g. the Blender weathering bakes): Godot's glTF
+## import keeps the colours on the mesh but its materials ignore them; switch every material under `n` to use them.
+static func use_vertex_colors(n: Node) -> void:
+	for mi in n.find_children("*", "MeshInstance3D", true, false):
+		var m := mi as MeshInstance3D
+		if m.mesh == null:
+			continue
+		for i in m.mesh.get_surface_count():
+			var mat := m.get_active_material(i) as BaseMaterial3D
+			if mat != null:
+				mat.vertex_color_use_as_albedo = true
+
+
 static func _own(n: Node, owner: Node) -> void:
 	for c in n.get_children():
 		c.owner = owner

@@ -1,0 +1,27 @@
+{
+  "id": "toon_ss_dhaba_owner",
+  "description": "Dhaba owner: white vest-kurta, towel on the shoulder (drawn as the vest), moustache, balding.",
+  "tags": [
+    "toon",
+    "human",
+    "sindoor_shield"
+  ],
+  "height": 1.55,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {
+      "style": "horseshoe",
+      "color": "#2a241e"
+    },
+    "outfit": {
+      "style": "kurta",
+      "color": "#f2ede2",
+      "vest": "#c8b48a"
+    },
+    "shoes": "#3a2a20",
+    "mustache": "#1f1a15",
+    "face": "neutral",
+    "girth": 1.3
+  }
+}

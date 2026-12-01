@@ -1,0 +1,33 @@
+{
+  "id": "toon_ss_iaf_officer",
+  "description": "Indian Air Force officer: blue-grey service uniform with shoulder boards, dark blue beret, moustache.",
+  "tags": [
+    "toon",
+    "human",
+    "sindoor_shield",
+    "soldier"
+  ],
+  "height": 1.6,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {
+      "style": "side",
+      "color": "#1b1714"
+    },
+    "hat": {
+      "style": "beret",
+      "color": "#26344d",
+      "tilt": 6
+    },
+    "outfit": {
+      "style": "uniform",
+      "color": "#7f93ad",
+      "accent": "#26344d"
+    },
+    "shoes": "#0f0e0d",
+    "mustache": "#2a2019",
+    "face": "determined",
+    "girth": 1.05
+  }
+}

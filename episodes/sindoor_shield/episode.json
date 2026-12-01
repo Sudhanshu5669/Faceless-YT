@@ -2,7 +2,7 @@
  "schema_version": "0.1",
  "id": "sindoor_shield",
  "title": "India's sky has layers (Operation Sindoor air defence)",
- "set": "specs/sets/pokhran.json",
+ "set": "specs/sets/sindoor_shield.json",
  "look": {
   "base": "toon_bright",
   "time": "13:00"
@@ -359,277 +359,1108 @@
    "duck": 0.55
   }
  ],
+ "actors": [
+  {
+   "id": "trucker",
+   "character": "toon_ss_trucker_a",
+   "at": {
+    "world": [
+     3001.05,
+     0.0,
+     1.35
+    ]
+   },
+   "facing": {
+    "world": [
+     3000.6,
+     0.0,
+     -2.4
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     0.0,
+     {
+      "shot": "adampur_hook"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l1",
+      "word": "destroyed"
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "trucker_2",
+   "character": "toon_ss_trucker_b",
+   "at": {
+    "world": [
+     2999.1,
+     0.0,
+     0.6
+    ]
+   },
+   "facing": {
+    "world": [
+     3000.6,
+     0.0,
+     -2.4
+    ]
+   },
+   "action": "fold_arms",
+   "shown": [
+    [
+     0.0,
+     {
+      "shot": "adampur_hook"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "owner",
+   "character": "toon_ss_dhaba_owner",
+   "at": {
+    "world": [
+     2997.7,
+     0.0,
+     -1.25
+    ]
+   },
+   "facing": {
+    "world": [
+     2997.8,
+     0.0,
+     -1.9
+    ]
+   },
+   "action": "interact",
+   "shown": [
+    [
+     0.0,
+     {
+      "shot": "adampur_hook"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "modi",
+   "character": "toon_ss_modi",
+   "at": {
+    "world": [
+     0.0,
+     0.46,
+     0.3
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0.5,
+     0.46,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "adampur_hook"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l2",
+      "word": "front",
+      "offset": -0.1
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "officer",
+   "character": "toon_ss_iaf_officer",
+   "at": {
+    "world": [
+     -2.0,
+     0.46,
+     -0.3
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -1.5,
+     0.46,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_0",
+   "character": "toon_ss_airman_a",
+   "at": {
+    "world": [
+     -6.4,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     -6.4,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_1",
+   "character": "toon_ss_airman_b",
+   "at": {
+    "world": [
+     -4.98,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     -4.98,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_2",
+   "character": "toon_ss_airman_c",
+   "at": {
+    "world": [
+     -3.5600000000000005,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     -3.5600000000000005,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_3",
+   "character": "toon_ss_airman_d",
+   "at": {
+    "world": [
+     -2.1400000000000006,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     -2.1400000000000006,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_6",
+   "character": "toon_ss_airman_c",
+   "at": {
+    "world": [
+     2.119999999999999,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     2.119999999999999,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_7",
+   "character": "toon_ss_airman_d",
+   "at": {
+    "world": [
+     3.539999999999999,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     3.539999999999999,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_8",
+   "character": "toon_ss_airman_a",
+   "at": {
+    "world": [
+     4.959999999999999,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     4.959999999999999,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard_9",
+   "character": "toon_ss_airman_b",
+   "at": {
+    "world": [
+     6.379999999999999,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     6.379999999999999,
+     0.0,
+     10.0
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crew_0",
+   "character": "toon_jawan_a",
+   "at": {
+    "world": [
+     4.0,
+     0.0,
+     -6.0
+    ]
+   },
+   "facing": {
+    "world": [
+     6.0,
+     0.0,
+     -8.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crew_1",
+   "character": "toon_jawan_b",
+   "at": {
+    "world": [
+     7.2,
+     0.0,
+     -5.6
+    ]
+   },
+   "facing": {
+    "world": [
+     8.0,
+     0.0,
+     -8.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crew_2",
+   "character": "toon_jawan_c",
+   "at": {
+    "world": [
+     -3.0,
+     0.0,
+     -6.4
+    ]
+   },
+   "facing": {
+    "world": [
+     -1.0,
+     0.0,
+     -9.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "airmen_0",
+   "character": "toon_ss_airman_a",
+   "at": {
+    "world": [
+     -4.7,
+     0.0,
+     6.95
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "action": "idle_formal",
+   "crowd": {
+    "count": 30,
+    "area": [
+     6.6,
+     7.5
+    ],
+    "spacing": 1.1,
+    "characters": [
+     "toon_ss_airman_a",
+     "toon_ss_airman_b",
+     "toon_ss_airman_c",
+     "toon_ss_airman_d"
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "airmen_1",
+   "character": "toon_ss_airman_a",
+   "at": {
+    "world": [
+     4.699999999999999,
+     0.0,
+     6.95
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "action": "idle_formal",
+   "crowd": {
+    "count": 30,
+    "area": [
+     6.6,
+     7.5
+    ],
+    "spacing": 1.1,
+    "characters": [
+     "toon_ss_airman_a",
+     "toon_ss_airman_b",
+     "toon_ss_airman_c",
+     "toon_ss_airman_d"
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "adampur_hook"
+     },
+     {
+      "shot": "ops_room"
+     }
+    ]
+   ]
+  }
+ ],
+ "gags": [
+  {
+   "id": "dhaba",
+   "script": "gags/dhaba.gd",
+   "t": 0,
+   "at": {
+    "world": [
+     3000.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "flicker": 0.12
+   }
+  },
+  {
+   "id": "adampur",
+   "script": "gags/adampur.gd",
+   "t": 0,
+   "at": {
+    "world": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "raise": 86,
+    "key": [
+     0.0,
+     1.5,
+     0.3
+    ]
+   }
+  }
+ ],
  "shots": [
   {
    "name": "hook_tv",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "22:40",
+    "ambient": {
+     "color": "#8fa4d8",
+     "energy": 0.42,
+     "sky": 0.15
+    },
+    "fog": {
+     "begin": 12,
+     "end": 70,
+     "curve": 1.1,
+     "volumetric": 0.02,
+     "color": "#6f7fa8"
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.7,
+     "bloom": 0.06,
+     "threshold": 1.0
+    },
+    "grade": {
+     "contrast": 1.06,
+     "saturation": 1.25,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.12
+   },
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "from": {
+     "at": {
+      "world": [
+       3002.7,
+       1.85,
+       4.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       3000.0,
+       1.7,
+       -2.2
+      ]
+     },
+     "lens_mm": 24,
+     "dof": {
+      "strength": 0.18
+     }
+    },
+    "to": {
+     "at": {
+      "world": [
+       3000.6,
+       2.42,
+       0.55
+      ]
+     },
+     "look_at": {
+      "world": [
+       3000.6,
+       2.55,
+       -2.45
+      ]
+     },
+     "lens_mm": 30,
+     "dof": {
+      "strength": 0.12
+     }
+    },
+    "ease": "in"
    }
   },
   {
    "name": "adampur_hook",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:20",
+    "sun": {
+     "elevation": 30,
+     "azimuth": 195,
+     "color": "#ffe9c8",
+     "energy": 1.7,
+     "shadows": true,
+     "visible": true
+    },
+    "ambient": {
+     "color": "#ffe2c2",
+     "energy": 0.62,
+     "sky": 0.22
+    },
+    "weather": {
+     "clouds": 0.3,
+     "wind": 0.35
+    },
+    "fog": {
+     "begin": 40,
+     "end": 260,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#f3dcb6",
+     "anisotropy": 0.6,
+     "length": 40
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.25,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "flash_in": 0.16,
+   "hold": 0.35,
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "from": {
+     "at": {
+      "world": [
+       0.35,
+       1.35,
+       7.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.0,
+       1.9,
+       0.0
+      ]
+     },
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.2
+     }
+    },
+    "to": {
+     "at": {
+      "world": [
+       0.15,
+       0.66,
+       2.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.05,
+       4.0,
+       -6.0
+      ]
+     },
+     "lens_mm": 20,
+     "dof": {
+      "strength": 0.12
+     }
+    },
+    "ease": "in_out"
    }
   },
   {
    "name": "ops_room",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "night_one",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "akashteer",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "golden_temple",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "amritsar_fire",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "lpu_watch",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "lpu_flash",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "night_two",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "guns_jam",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "night_three",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "sirsa",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "claim_tv",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "ceasefire",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "briefing",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   },
   {
    "name": "adampur_end",
    "duration": "fit",
    "camera": {
-    "at": [
-     0,
-     1.6,
-     6
-    ],
-    "look_at": [
-     0,
-     1.4,
-     0
-    ]
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
    }
   }
  ]

@@ -1,0 +1,27 @@
+{
+  "id": "toon_ss_trucker_a",
+  "description": "Punjabi truck driver at a highway dhaba: turban, full beard, kurta.",
+  "tags": [
+    "toon",
+    "human",
+    "sindoor_shield"
+  ],
+  "height": 1.62,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {
+      "style": "turban",
+      "color": "#e0a020"
+    },
+    "outfit": {
+      "style": "kurta",
+      "color": "#7a4a2a"
+    },
+    "shoes": "#2a1f16",
+    "beard": "#1a1612",
+    "mustache": "#1a1612",
+    "face": "neutral",
+    "girth": 1.2
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "toon_ss_airman_b",
+  "description": "Indian Air Force airman, 2025: blue-grey disruptive-pattern fatigues, dark blue beret.",
+  "tags": [
+    "toon",
+    "human",
+    "sindoor_shield",
+    "soldier"
+  ],
+  "height": 1.6,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {
+      "style": "bowl",
+      "color": "#1b1714"
+    },
+    "hat": {
+      "style": "beret",
+      "color": "#26344d",
+      "tilt": 6
+    },
+    "outfit": {
+      "style": "fatigues",
+      "color": "#56677c",
+      "camo": [
+        "#56677c",
+        "#33404f",
+        "#8796a8"
+      ]
+    },
+    "shoes": "#141210",
+    "face": "determined",
+    "girth": 0.95
+  }
+}
