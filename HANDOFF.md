@@ -1,6 +1,6 @@
 # Handoff: where TownForge is, and what to do next
 
-*Last updated 2026-11-29. Read this first in a new session (Claude, Codex or anyone), then
+*Last updated 2026-11-30. Read this first in a new session (Claude, Codex or anyone), then
 `AGENTS.md` and the `toon-short` skill. Keep this file short: current state and next steps only.
 Older session notes (detailed per-shot history, plans, gotchas) are in
 [`docs/history/handoff-log-2026-11.md`](docs/history/handoff-log-2026-11.md).*
@@ -24,7 +24,7 @@ Older session notes (detailed per-shot history, plans, gotchas) are in
 
 | Episode | State | Next |
 |---|---|---|
-| `sindoor_shield` | **Active (2026-12-01).** Operation Sindoor air-defence Short with an NCS phonk bed: script v2 approved, narration recorded (77.7 s), all hero models ready, the look approved on the first two shots ("i like it"). The user's exact brief ("aura, epic and grand animation ... impact frames") is in its HANDOFF. | Read `episodes/sindoor_shield/HANDOFF.md` first; build the impact-frame effect, then the remaining 15 shots autonomously and present them as a batch. |
+| `sindoor_shield` | **Final rendered (2026-12-01).** All 20 shots approved; `renders/sindoor_shield.mp4` 1080x1920, 60 fps, 78.4 s, -14.0 LUFS. Thumbnails in `thumbnail/`, posting kit in `POST.md`. | The user's verdict on the thumbnail, then upload. [Episode handoff](episodes/sindoor_shield/HANDOFF.md). |
 | `silkyara_rescue` | All 55 shots approved; final render done at 60 fps (`renders/silkyara_rescue.mp4`, 134.5 s, −14.1 LUFS). Thumbnail scripts in `thumbnail/`. | The user reviews the final MP4. Open accuracy flag: the approved `demolition` shows a two-storey facade; reporting describes Hasan's house as single-storey (tell the user before changing an approved shot). **Before publishing:** `audio/` (cough, mountain_wind, rockfall, underground) has no SOURCES.md; find where these recordings came from and confirm their licence. |
 | `jio_story` | Final rendered (`renders/jio_story.mp4`, 129.6 s, 60 fps). Some early shots still have labelled-cube debt (see the history log, "No generic labelled cubes"). | Only if the user asks for a v2. |
 | `mumbai_lunch` | First shot (`00_kitchen`) built with local Qwen narration and recorded effects; plan in `beats.md`. | Wait for the user's verdict on the kitchen shot, then the Dadar lane shot. |
@@ -34,10 +34,11 @@ Older session notes (detailed per-shot history, plans, gotchas) are in
 | `mangalyaan` | **Final rendered (2026-11-19).** All 49 shots approved (21 in the shot loop, the rest by the user in chat). `renders/mangalyaan.mp4`: 1080x1920, 60 fps, motion blur 2, 154.1 s, -14.0 LUFS, Gemini single take (Charon). Effects are the built-in synthesised ones (no recorded audio to license). | Description credits: "Planet textures: Solar System Scope (solarsystemscope.com), CC BY 4.0" and "Curiosity and MAVEN 3D models: NASA/JPL-Caltech". Thumbnail, title and description if the user asks. |
 | `bombay_gold` | **New Short (2026-11-25):** "It rained gold on Bombay" (1944 Fort Stikine explosion). Research, pitch and script v1 done. **Full handoff: [`episodes/bombay_gold/HANDOFF.md`](episodes/bombay_gold/HANDOFF.md).** | User approves the script; then beats, asset request, voice, hook shot. |
 | `adani` | **Script v3 written (2026-11-26)**, a rewrite the user asked for: `script.md` (34 lines, three-blow structure, brisk 165 wpm, sources, omissions; v2 in `script_v2.md`). `motions.json` has two Kimodo prompts whose first results were weak (not imported). **Parked (2026-11-26):** the user found it boring; Purulia replaces it. Research: `docs/research/replacement_scan_2026-11-26.md`. | Only if the user asks. |
-| `reg_spiers` | **Script v1 written (2026-11-29)**: [`script.md`](episodes/reg_spiers/script.md), about 82 s, first global test Short. | The user approves the script; then asset request, voice, hook shot. |
+| `reg_spiers_v2` | Deleted 2026-11-30 (superseded by v4). The original 42-shot cut remains at `episodes/reg_spiers/renders/reg_spiers.mp4`. | None. |
+| `reg_spiers_v3` | Deleted 2026-11-30 (superseded by v4). v4 now carries its `sequences.py` and `freight_audio.py`. | None. |
 | `purulia` | **Final rendered (2026-11-29).** 58 shots approved; `renders/purulia.mp4` 1080x1920, 60 fps, 98.8 s, -14 LUFS. Posting kit `POST.md`, thumbnails in `thumbnail/`. [Episode handoff](episodes/purulia/HANDOFF.md). Other researched topics: `docs/TOPIC_BACKLOG.md`. | The user picks a thumbnail and uploads **before 18 Dec** (reported date of the Danish ruling; check on upload day). |
+| `mona_lisa` | **Final rendered (2026-11-30).** 38 shots, 1080×1920, 60 fps, 97.11 s, −14.2 LUFS. The [episode handoff](episodes/mona_lisa/HANDOFF.md) records the user's direction and the sources. | [Watch the completed Short](episodes/mona_lisa/renders/mona_lisa.mp4). |
 | `chasnala` | Dropped (2026-11-26): the user found the story not interesting enough. | — |
-| `mona_lisa` | **New Short (2026-11-29):** the 1911 Mona Lisa theft, "you are Peruggia". Script v4 by Claude approved; voice cached (84 s). Brief: grand, film-like, living places, not gag-heavy. Hook (Salon Carré, 2 shots) rendered for review. New engine vocabulary: period toon hats and outfits, camera `near`. **Full handoff: [`episodes/mona_lisa/HANDOFF.md`](episodes/mona_lisa/HANDOFF.md).** | The user's verdict on the hook (`tf shot mona_lisa --serve`), then sound, then beat 2 (the Seine quay). |
 | `supermarket_silence`, `blackwood_333` | Early pipeline tests, parked. | — |
 
 ## Practical notes
