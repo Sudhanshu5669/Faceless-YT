@@ -1,0 +1,30 @@
+# sindoor_shield: asset request (2026-12-01)
+
+Our catalog has no military models. Sketchfab search (downloadable, licence and description read for each).
+Download target: `incoming/sindoor_shield/sketchfab/` (glTF/GLB). All CC BY 4.0: credit line in the video description.
+
+## Approved (user, 2026-12-01; the user downloads them from Sketchfab)
+
+| Need (script line) | Model | Author | Faces | Licence | Notes |
+|---|---|---|---|---|---|
+| Golden Temple (6, 7) | [Golden Temple Amritsar](https://sketchfab.com/3d-models/f1d25df7f2f841209ae81468241a15d4) | sanjaysinghfazilka | 956k | CC BY | hero set; we add the sarovar water, causeway, lights, sangat |
+| S-400 launcher (13, 14, 17) | [s-400](https://sketchfab.com/3d-models/3458009aa5df425f9bd3e1651709d54d) | sami1230 | 1.07M | CC BY | "made in Blender", untextured: we paint it olive in Godot; decimate in Blender |
+| Akash launcher (7) | [Akash Air defence](https://sketchfab.com/3d-models/9203b581632f49db9ebceee61ad4d51c) | UttamChejara | 1.94M | CC BY | the real Indian system; decimate in Blender |
+| MRSAM / Barak-8 (13) | [Barak 8 air defence system](https://sketchfab.com/3d-models/663ee44ba3a54bb5ac5eb68e3a847f66) | ANIMATIONRO | 13k | CC BY | author: "air defence system of india … free" |
+| MiG-29 at Adampur (2, 17) | [Mig 29 (9-13)](https://sketchfab.com/3d-models/2c8a8f454fa04a8b914aa9a227f67bbe) | Rifeor | 899k | CC BY | high quality, ArtStation author; repaint IAF grey |
+| Fixed-wing kamikaze drone, YIHA stand-in (10, 13) | [RAM UAV](https://sketchfab.com/3d-models/d2ac624b602c42b7a5d3805e8a3bfb54) | SpinoCactus | 10k | CC BY | small pusher-prop loitering munition, the same class as YIHA-III |
+| Rotor drone, Songar stand-in (4, 10) | [Realistic FPV Kamikaze Drone](https://sketchfab.com/3d-models/cd3a5d5aef7041d7a324fe1939cd5e54) | loundzzz | 25k | CC BY | quadcopter; we hang a payload under it |
+| Radar (5) | [ZIL157 P-15 Flat Face radar](https://sketchfab.com/3d-models/372a9b60ec134ed29b881ac6de57e7aa) | JLabus | 550k | CC BY | "Blender + Substance": a rotating truck radar (India used P-15/P-18 class) |
+
+## Rejected (provenance or licence)
+
+- Chenzoss S-400 / Akash / Barak / S-300 (exactly 120k faces, no description: looks AI-generated).
+- 42manako radars ("Not my model", "generated with Tripo AI"); ammar_ssr Bofors ("not mine").
+- noe-3d Bofors L/70 photogrammetry (CC BY-NC: no monetised use). bohmerang MiG-29 (CC BY-NC).
+
+## Open
+
+- **L-70 gun (7, 11): BUILT** (user, 2026-12-01: "build the L-70 in blender"): `blender/l70.py` ->
+  `incoming/sindoor_shield/blender/l70.glb` (+ `--preview` still). Nodes `traverse` / `elevate` for aiming.
+- **Ballistic missile (12-13):** seen as a burning streak at night; build a slim Fatah-like body from primitives.
+- Cast: `toon_modi`, `toon_jawan_a..d` exist. New: IAF crew, LPU students (if the clip is verified), Air Marshal Bharti.
