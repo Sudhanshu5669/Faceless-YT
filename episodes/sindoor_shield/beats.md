@@ -17,9 +17,11 @@ the 10 May claim on a TV screen (the real claim, paraphrased as a headline; no i
 Light curve: bright day at Adampur (hook) → night for the three nights (deep blue night, the gold of the temple,
 orange tracers, white flashes: colourful, never murky) → the turn of the ceasefire at sunset (music cuts) → bright day
 at the 12 May briefing and Adampur (ending).
-Music (Montagem Toma, 130 BPM): intro 0-14.5 s under lines 1-4 · DROP 1 (14.5 s) on "Akashteer" · breakdown
-(30.9 s) on "The Golden Temple" · DROP 2 (43.4 s) on "Night two" · breakdown (74.8 s) on "ceasefire" · DROP 3 (87.5 s)
-on the last line. Exact track offsets set after `tf voice`.
+Music (Montagem Toma, 130 BPM), set to the recorded take (make_episode.py MUSIC): DROP 1 on "India kept
+catching" (8.6 s) · the breakdown right after "The Golden Temple" (25 s) · the build under the Amritsar guns and the
+LPU students · DROP 2 on "Flash. Flash. Flash." (37.1 s) · full beat through nights two and three · cut on
+"ceasefire" (68 s) · the breakdown returns under the briefing and builds to DROP 3 on "stood right in front of it"
+(77.1 s). Narration 77.7 s.
 
 | # | Line | Place | Action / gag | On screen, on which word | Number on what display | Reaction | Camera | In | Sound |
 |---|---|---|---|---|---|---|---|---|---|

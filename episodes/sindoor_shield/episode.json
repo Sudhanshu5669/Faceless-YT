@@ -1,0 +1,636 @@
+{
+ "schema_version": "0.1",
+ "id": "sindoor_shield",
+ "title": "India's sky has layers (Operation Sindoor air defence)",
+ "set": "specs/sets/pokhran.json",
+ "look": {
+  "base": "toon_bright",
+  "time": "13:00"
+ },
+ "format": {
+  "resolution": [
+   1080,
+   1920
+  ],
+  "fps": 60,
+  "motion_blur": 2
+ },
+ "narration": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Charon",
+  "single_take": true,
+  "inline_tags": true,
+  "max_pause": 0.25,
+  "speed": 1.1,
+  "style": "",
+  "script": [
+   "Pakistan said it destroyed India's S-400.",
+   "Three days later, Modi stood right in front of it.",
+   "Because for three nights,",
+   "Pakistan kept firing,",
+   "and India kept catching.",
+   "Night one.",
+   "Drones and missiles at fifteen Indian military bases,",
+   "from Srinagar to Bhuj.",
+   "India's radars see every one.",
+   "The Army's network, Akashteer,",
+   "hands each target to the nearest gun.",
+   "Then Pakistan aims at something that isn't a base at all.",
+   "The Golden Temple.",
+   "Over Amritsar, Akash missiles, made in India,",
+   "and L-70 guns fire into the dark.",
+   "The Army says every drone and missile came down.",
+   "Near Jalandhar, students at LPU watch from their hostel as lights race across the sky.",
+   "Flash. Flash. Flash.",
+   "Blown apart in the air, one after another.",
+   "And the students are cheering.",
+   "Night two.",
+   "Three to four hundred drones, at thirty-six places,",
+   "from Leh to Sir Creek.",
+   "Many of them Turkish.",
+   "Guns from a 1950s design spit five shells a second.",
+   "Other drones are jammed until they fall.",
+   "Night three.",
+   "A ballistic missile streaks toward Delhi.",
+   "India's long-range layer is waiting:",
+   "MRSAM, and the S-400, which reaches four hundred kilometres.",
+   "The missile is shot down over Sirsa.",
+   "So Pakistan announces it destroyed that S-400, at Adampur.",
+   "That evening: ceasefire.",
+   "Two days later, the Air Force lays out what it shot down.",
+   "Turkish drones. Pieces of a Chinese missile.",
+   "And that destroyed S-400?",
+   "Modi went to Adampur, and stood right in front of it."
+  ],
+  "script_styles": [
+   "",
+   "mischievously",
+   "tense",
+   "",
+   "excited",
+   "tense",
+   "",
+   "",
+   "",
+   "excited",
+   "",
+   "tense",
+   "whispers",
+   "excited",
+   "excited",
+   "",
+   "tense",
+   "excited",
+   "",
+   "excited",
+   "tense",
+   "",
+   "",
+   "",
+   "excited",
+   "",
+   "tense",
+   "",
+   "",
+   "",
+   "excited",
+   "mischievously",
+   "sighs",
+   "",
+   "",
+   "mischievously",
+   "excited"
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Pakistan said it destroyed India's S-400.",
+   "style": "",
+   "shot": "hook_tv"
+  },
+  {
+   "id": "l2",
+   "text": "Three days later, Modi stood right in front of it.",
+   "style": "mischievously",
+   "shot": "adampur_hook"
+  },
+  {
+   "id": "l3a",
+   "text": "Because for three nights,",
+   "style": "tense",
+   "shot": "ops_room"
+  },
+  {
+   "id": "l3b",
+   "text": "Pakistan kept firing,",
+   "style": "",
+   "shot": "ops_room"
+  },
+  {
+   "id": "l3c",
+   "text": "and India kept catching.",
+   "style": "excited",
+   "shot": "ops_room"
+  },
+  {
+   "id": "l4a",
+   "text": "Night one.",
+   "style": "tense",
+   "shot": "night_one"
+  },
+  {
+   "id": "l4b",
+   "text": "Drones and missiles at fifteen Indian military bases,",
+   "style": "",
+   "shot": "night_one"
+  },
+  {
+   "id": "l4c",
+   "text": "from Srinagar to Bhuj.",
+   "style": "",
+   "shot": "night_one"
+  },
+  {
+   "id": "l5a",
+   "text": "India's radars see every one.",
+   "style": "",
+   "shot": "akashteer"
+  },
+  {
+   "id": "l5b",
+   "text": "The Army's network, Akashteer,",
+   "style": "excited",
+   "shot": "akashteer"
+  },
+  {
+   "id": "l5c",
+   "text": "hands each target to the nearest gun.",
+   "style": "",
+   "shot": "akashteer"
+  },
+  {
+   "id": "l6a",
+   "text": "Then Pakistan aims at something that isn't a base at all.",
+   "style": "tense",
+   "shot": "golden_temple"
+  },
+  {
+   "id": "l6b",
+   "text": "The Golden Temple.",
+   "style": "whispers",
+   "shot": "golden_temple"
+  },
+  {
+   "id": "l7a",
+   "text": "Over Amritsar, Akash missiles, made in India,",
+   "style": "excited",
+   "shot": "amritsar_fire"
+  },
+  {
+   "id": "l7b",
+   "text": "and L-70 guns fire into the dark.",
+   "style": "excited",
+   "shot": "amritsar_fire"
+  },
+  {
+   "id": "l7c",
+   "text": "The Army says every drone and missile came down.",
+   "style": "",
+   "shot": "amritsar_fire"
+  },
+  {
+   "id": "l8",
+   "text": "Near Jalandhar, students at LPU watch from their hostel as lights race across the sky.",
+   "style": "tense",
+   "shot": "lpu_watch"
+  },
+  {
+   "id": "l9a",
+   "text": "Flash. Flash. Flash.",
+   "style": "excited",
+   "shot": "lpu_flash"
+  },
+  {
+   "id": "l9b",
+   "text": "Blown apart in the air, one after another.",
+   "style": "",
+   "shot": "lpu_flash"
+  },
+  {
+   "id": "l9c",
+   "text": "And the students are cheering.",
+   "style": "excited",
+   "shot": "lpu_flash"
+  },
+  {
+   "id": "l10a",
+   "text": "Night two.",
+   "style": "tense",
+   "shot": "night_two"
+  },
+  {
+   "id": "l10b",
+   "text": "Three to four hundred drones, at thirty-six places,",
+   "style": "",
+   "shot": "night_two"
+  },
+  {
+   "id": "l10c",
+   "text": "from Leh to Sir Creek.",
+   "style": "",
+   "shot": "night_two"
+  },
+  {
+   "id": "l10d",
+   "text": "Many of them Turkish.",
+   "style": "",
+   "shot": "night_two"
+  },
+  {
+   "id": "l11a",
+   "text": "Guns from a 1950s design spit five shells a second.",
+   "style": "excited",
+   "shot": "guns_jam"
+  },
+  {
+   "id": "l11b",
+   "text": "Other drones are jammed until they fall.",
+   "style": "",
+   "shot": "guns_jam"
+  },
+  {
+   "id": "l12a",
+   "text": "Night three.",
+   "style": "tense",
+   "shot": "night_three"
+  },
+  {
+   "id": "l12b",
+   "text": "A ballistic missile streaks toward Delhi.",
+   "style": "",
+   "shot": "night_three"
+  },
+  {
+   "id": "l13a",
+   "text": "India's long-range layer is waiting:",
+   "style": "",
+   "shot": "sirsa"
+  },
+  {
+   "id": "l13b",
+   "text": "MRSAM, and the S-400, which reaches four hundred kilometres.",
+   "style": "",
+   "shot": "sirsa"
+  },
+  {
+   "id": "l13c",
+   "text": "The missile is shot down over Sirsa.",
+   "style": "excited",
+   "shot": "sirsa"
+  },
+  {
+   "id": "l14",
+   "text": "So Pakistan announces it destroyed that S-400, at Adampur.",
+   "style": "mischievously",
+   "shot": "claim_tv"
+  },
+  {
+   "id": "l15",
+   "text": "That evening: ceasefire.",
+   "style": "sighs",
+   "shot": "ceasefire"
+  },
+  {
+   "id": "l16a",
+   "text": "Two days later, the Air Force lays out what it shot down.",
+   "style": "",
+   "shot": "briefing"
+  },
+  {
+   "id": "l16b",
+   "text": "Turkish drones. Pieces of a Chinese missile.",
+   "style": "",
+   "shot": "briefing"
+  },
+  {
+   "id": "l17a",
+   "text": "And that destroyed S-400?",
+   "style": "mischievously",
+   "shot": "adampur_end"
+  },
+  {
+   "id": "l17b",
+   "text": "Modi went to Adampur, and stood right in front of it.",
+   "style": "excited",
+   "shot": "adampur_end"
+  }
+ ],
+ "captions": {
+  "style": "toon",
+  "max_words": 2,
+  "position": 0.78
+ },
+ "music": [
+  {
+   "file": "audio/lib/music/montagem_toma.wav",
+   "at": 0.0,
+   "offset": 5.95,
+   "until": {
+    "line": "l15",
+    "word": "ceasefire",
+    "edge": "end",
+    "offset": 0.15
+   },
+   "gain": -13,
+   "fade_in": 0.0,
+   "fade_out": 0.35,
+   "duck": 0.55
+  },
+  {
+   "file": "audio/lib/music/montagem_toma.wav",
+   "at": {
+    "line": "l16a"
+   },
+   "offset": 79.07,
+   "gain": -13,
+   "fade_in": 0.6,
+   "fade_out": 0.8,
+   "duck": 0.55
+  }
+ ],
+ "shots": [
+  {
+   "name": "hook_tv",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "adampur_hook",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "ops_room",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "night_one",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "akashteer",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "golden_temple",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "amritsar_fire",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "lpu_watch",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "lpu_flash",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "night_two",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "guns_jam",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "night_three",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "sirsa",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "claim_tv",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "ceasefire",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "briefing",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "adampur_end",
+   "duration": "fit",
+   "camera": {
+    "at": [
+     0,
+     1.6,
+     6
+    ],
+    "look_at": [
+     0,
+     1.4,
+     0
+    ]
+   }
+  }
+ ]
+}
