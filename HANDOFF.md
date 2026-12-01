@@ -24,6 +24,7 @@ Older session notes (detailed per-shot history, plans, gotchas) are in
 
 | Episode | State | Next |
 |---|---|---|
+| `sindoor_shield` | **Active (2026-12-01).** Operation Sindoor air-defence Short with an NCS phonk bed: script v2 approved, narration recorded (77.7 s), all hero models ready, the look approved on the first two shots ("i like it"). The user's exact brief ("aura, epic and grand animation ... impact frames") is in its HANDOFF. | Read `episodes/sindoor_shield/HANDOFF.md` first; build the impact-frame effect, then the remaining 15 shots autonomously and present them as a batch. |
 | `silkyara_rescue` | All 55 shots approved; final render done at 60 fps (`renders/silkyara_rescue.mp4`, 134.5 s, −14.1 LUFS). Thumbnail scripts in `thumbnail/`. | The user reviews the final MP4. Open accuracy flag: the approved `demolition` shows a two-storey facade; reporting describes Hasan's house as single-storey (tell the user before changing an approved shot). **Before publishing:** `audio/` (cough, mountain_wind, rockfall, underground) has no SOURCES.md; find where these recordings came from and confirm their licence. |
 | `jio_story` | Final rendered (`renders/jio_story.mp4`, 129.6 s, 60 fps). Some early shots still have labelled-cube debt (see the history log, "No generic labelled cubes"). | Only if the user asks for a v2. |
 | `mumbai_lunch` | First shot (`00_kitchen`) built with local Qwen narration and recorded effects; plan in `beats.md`. | Wait for the user's verdict on the kitchen shot, then the Dadar lane shot. |
