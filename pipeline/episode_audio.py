@@ -490,6 +490,11 @@ def _finish_resolve(ep: dict, lines: list, forced: dict, verbose: bool, ep_dir: 
         for j, sh in enumerate(s.get("shake", [])):
             if isinstance(sh, dict) and "t" in sh:
                 sh["t"] = round(ref(sh["t"], "scene", f"shot {s['name']} shake[{j}]"), 3)
+        impacts = s.get("impacts")
+        if isinstance(impacts, list):
+            for j, impact in enumerate(impacts):
+                if isinstance(impact, dict) and "t" in impact:
+                    impact["t"] = round(ref(impact["t"], "scene", f"shot {s['name']} impacts[{j}]"), 3)
         # Slow motion: the scene clock slows between two moments (time references).
         sm = s.get("slowmo")
         if isinstance(sm, dict):

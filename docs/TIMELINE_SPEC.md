@@ -63,6 +63,11 @@ that pans with it. A hard contact (a finger on a button) → a plain cut on the 
 | `shake` | `[{"t": word ref, "amount": 0..1}]`: camera shake on impacts (trauma model: light 0.15, medium 0.4, heavy 0.8; decays by itself). See docs/MOTION_SPEC.md. |
 | `hold` | Seconds (0-3) of silence after the shot's lines, so a payoff can land; later shots shift (also with the single take). |
 | `slowmo` | `{"from": ref, "to": ref, "rate": 0.2}`: slow motion. `from`/`to` are the on-screen (real-time) window; inside it the scene clock runs at `rate` (a 1.25 s window at 0.2 shows 0.25 s of action) (actors, gags, camera-move timing, shake); the narration and the cut keep real time. Everything later in the shot happens later by (1 - rate) × (to - from), so set those cue times knowing it. |
+| `impacts` | `[{"t": ref, "frames": 2, "center": [0.5, 0.4]}]`: high-contrast silhouettes and speed lines at contact. `t` follows the narration even during slow motion. `frames` is 2 or 3 final output frames, including with motion blur. `center` is normalized screen position from the upper left. Optional `invert` (default true) and `threshold` (default 0.36) tune ink polarity and the luminance cutoff for the lighting. Visible in rendered clips. |
+
+For a large impact, slow the scene clock for roughly 0.10 seconds at contact. Let the ink
+frames land on the spoken word, then return to colour on the bloom. Start the camera recoil
+as the bloom opens and let the trails and debris carry the movement while it settles.
 
 **Scene time** runs continuously across cuts: shot 2 starts where shot 1 ended unless it sets
 `scene_t`. Actor cues are in scene time, so the edit never changes what the actors do, only

@@ -27,7 +27,7 @@ const KEYS := ["schema_version", "id", "title", "description", "set", "look", "a
 ## also turns "fit" durations and time references into numbers before Godot runs.
 const AUDIO_KEYS := ["narration", "lines", "sfx", "music", "ambience", "captions", "end_black", "review", "overlays"]
 const FORMAT_KEYS := ["resolution", "fps", "motion_blur"]
-const SHOT_KEYS := ["name", "duration", "scene_t", "camera", "look", "note", "whip_in", "whip_out", "iris_in", "iris_out", "dissolve_in", "flash_in", "hud", "shake", "slowmo"]
+const SHOT_KEYS := ["name", "duration", "scene_t", "camera", "look", "note", "whip_in", "whip_out", "iris_in", "iris_out", "dissolve_in", "flash_in", "hud", "shake", "slowmo", "impacts"]
 ## A screen overlay that changes the medium of a shot (afterhour: "they check the cameras" is shot as CCTV):
 ## "hud": {"style": "cctv", "camera": "CAM 07", "clock": "06/14/2014 21:37:14"} draws REC, the camera id and a
 ## timestamp that ticks with the shot, plus scanlines, grain and a desaturated, slightly green image.
@@ -150,6 +150,8 @@ static func validate(ep: Dictionary) -> Array:
 			e.append(where + ": dissolve_in needs a shot before it (use flash_in or iris_in on the first shot)")
 		if s.has("dissolve_in") and (s.has("whip_in") or s.has("iris_in")):
 			e.append(where + ": dissolve_in replaces whip_in / iris_in (pick one transition into the shot)")
+		if s.has("impacts"):
+			_validate_impacts(s["impacts"], where, e)
 		if s.has("shake"):
 			if typeof(s["shake"]) != TYPE_ARRAY:
 				e.append(where + ": shake must be a list of {\"t\", \"amount\"}")
@@ -244,10 +246,53 @@ static func timeline(ep: Dictionary, fps: int, blur: int = 1) -> Array:
 			"iris_in": String(s.get("iris_in", "")), "iris_out": String(s.get("iris_out", "")),
 			"dissolve_in": float(s.get("dissolve_in", 0.0)), "flash_in": float(s.get("flash_in", 0.0)),
 			"hud": s.get("hud", {}),
-			"shake": s.get("shake", []), "slowmo": s.get("slowmo", {})})
+			"shake": s.get("shake", []), "slowmo": s.get("slowmo", {}),
+			"impacts": s.get("impacts", []), "blur_samples": b})
 		scene_t += dur
 		frame += frames
 	return out
+
+
+static func _validate_impacts(impacts: Variant, where: String, errors: Array) -> void:
+	if not impacts is Array:
+		errors.append(where + ": impacts must be an array")
+		return
+	for i in impacts.size():
+		var impact = impacts[i]
+		var label := "%s impacts[%d]" % [where, i]
+		if not impact is Dictionary or not (typeof(impact.get("t")) in [TYPE_INT, TYPE_FLOAT]):
+			errors.append(label + ": needs 't' in scene seconds (word references are resolved by tf)")
+			continue
+		for key in impact:
+			if not key in ["t", "frames", "center", "invert", "threshold"]:
+				errors.append(label + ": unknown key '%s'" % key)
+		var frames = impact.get("frames", 2)
+		if not (typeof(frames) in [TYPE_INT, TYPE_FLOAT]) or (float(frames) != 2.0 and float(frames) != 3.0):
+			errors.append(label + ": frames must be 2 or 3")
+		var center = impact.get("center", [0.5, 0.5])
+		if not center is Array or center.size() != 2 or not _in_unit_interval(center[0]) or not _in_unit_interval(center[1]):
+			errors.append(label + ": center must be [x, y] in 0..1")
+		if typeof(impact.get("invert", true)) != TYPE_BOOL or not _in_unit_interval(impact.get("threshold", 0.36)):
+			errors.append(label + ": invert must be boolean and threshold must be in 0..1")
+
+
+static func _in_unit_interval(value: Variant) -> bool:
+	return typeof(value) in [TYPE_INT, TYPE_FLOAT] and float(value) >= 0.0 and float(value) <= 1.0
+
+
+## Use the unwarped clock and whole output frames so a cue stays with its word and
+## every motion-blur sample in a given frame gets the same ink treatment.
+static func impact_at(shot: Dictionary, sample: int, fps: int) -> Vector4:
+	var blur := int(shot.get("blur_samples", 1))
+	var frame := floori(float(sample) / blur)
+	var start := float(shot["scene_t"])
+	for impact in shot.get("impacts", []):
+		var first := ceili((float(impact["t"]) - start) * fps / blur - 0.00001)
+		if first >= 0 and frame >= first and frame < first + int(impact.get("frames", 2)):
+			var center: Array = impact.get("center", [0.5, 0.5])
+			var polarity := -1.0 if impact.get("invert", true) else 1.0
+			return Vector4(float(center[0]), float(center[1]), polarity, float(impact.get("threshold", 0.36)))
+	return Vector4.ZERO
 
 
 ## Slow motion: between slowmo.from and slowmo.to the scene clock runs at `rate` of real time (the narration and
@@ -270,7 +315,11 @@ static func warp(shot: Dictionary, e: float) -> float:
 ## Scene time and move progress (0..1) of frame k of a timeline shot.
 static func frame_time(shot: Dictionary, k: int, fps: int) -> Dictionary:
 	var frames := int(shot["frames"])
-	return {"t": warp(shot, float(shot["scene_t"]) + float(k) / fps),
+	# Cumulative frame rounding can put the final motion-blur sample past the
+	# cut. Keep it inside the shot's half-open actor and gag visibility spans.
+	var last_in_shot := maxf(0.0, float(shot["duration"]) - 0.000001)
+	var elapsed := minf(float(k) / fps, last_in_shot)
+	return {"t": warp(shot, float(shot["scene_t"]) + elapsed),
 		"p": 0.0 if frames <= 1 else float(k) / (frames - 1)}
 
 
@@ -456,8 +505,8 @@ static func mix(a: Dictionary, b: Dictionary, w: float) -> Dictionary:
 	for k in ["fov", "dof_strength", "focus_distance", "exposure"]:
 		out[k] = lerpf(float(a[k]), float(b[k]), w)
 	out["far"] = maxf(float(a.get("far", 4000.0)), float(b.get("far", 4000.0)))
+	out["near"] = minf(float(a.get("near", 0.05)), float(b.get("near", 0.05)))
 	if w >= 0.5:
 		out["orthographic"] = b["orthographic"]
 		out["blocked_by"] = b["blocked_by"]
 	return out
-	out["near"] = minf(float(a.get("near", 0.05)), float(b.get("near", 0.05)))

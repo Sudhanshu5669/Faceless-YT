@@ -47,9 +47,9 @@ These come from the user's own feedback; they override defaults. The `toon-short
    batch is finished and waiting for their approval (user, 2026-11-23).
 2. **9:16 framing.** Nothing may be cut off by the narrow frame: stack reveals vertically on/above a
    character, never left/right; `tf framing EPISODE` must report nothing before a shot is shown.
-3. **Action, not apparition.** Each narration line is a mini scene: a character DOES something to an
-   object in a recognisable place, and the camera lands on the result (fire, throw, give, carry,
-   bury, pile up). Things arrive because someone causes them, not by popping in.
+3. **Action, not apparition.** Stage consecutive narration beats as one physical action when they
+   share a cause and payoff. A shot can span several lines. Hold a gag through its reaction, and
+   cut for a new point of view, place, time, or reveal. Things arrive because someone causes them.
 4. **Real references are allowed and wanted** (user's decision, 2026-11-11: news commentary / free
    speech): real company logos, caricatures of the real people, faithful recreations of real tweets
    and headlines with real counts. Facts and quotes must be accurate; never invent a quote or a post.
@@ -62,7 +62,7 @@ These come from the user's own feedback; they override defaults. The `toon-short
    `"mood": "bright"` bays), subject still brightest with a gentle rim and depth of field. Darkness is a story tool:
    drop the light only at the turn (the fall, "the scary part"). Soft continuous motion, held props really held.
 6. Quality bar: the reference channel @afterhourtheories. Commit directly on `main`.
-7. **Invent, then implement.** For every line, brainstorm several literal, physical sight gags and
+7. **Invent, then implement.** For every sequence, brainstorm several literal, physical sight gags and
    pick the funniest one with a clear action and payoff (Zuckerberg needs energy → he hauls a
    nuclear plant on a rope). If the vocabulary can't express it, write a gag script
    (`episodes/<id>/gags/*.gd`, docs/GAGS_SPEC.md) instead of settling for a pop-in. Move generic

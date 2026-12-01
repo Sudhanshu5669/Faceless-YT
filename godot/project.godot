@@ -48,6 +48,10 @@ transition_zoom={
 "type": "float",
 "value": 1.0
 }
+impact_frame={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
 cctv={
 "type": "float",
 "value": 0.0

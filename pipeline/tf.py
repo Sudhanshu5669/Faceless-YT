@@ -198,7 +198,8 @@ def encode_frames(cfg: dict, frames_dir: Path, fps: int, out: Path, blur: int = 
     """Frames -> H.264. With blur > 1 the frames were rendered at fps * blur and every
     output frame is the average of `blur` sub-frames: real motion blur (whip pans)."""
     out.parent.mkdir(parents=True, exist_ok=True)
-    vf = ["-vf", f"tmix=frames={blur},framestep={blur}"] if blur > 1 else []
+    # Match the streaming encoder: average the samples within each output frame.
+    vf = ["-vf", f"tmix=frames={blur},trim=start_frame={blur - 1},setpts=PTS-STARTPTS,framestep={blur}"] if blur > 1 else []
     subprocess.run([cfg["ffmpeg"], "-y", "-loglevel", "error", "-framerate", str(fps * blur),
                     "-i", str(frames_dir / "%05d.png"), *vf, *video_codec(cfg), "-pix_fmt", "yuv420p", "-r", str(fps), "-movflags", "+faststart",
                     str(out)], check=True)

@@ -18,6 +18,28 @@ global uniform float transition_zoom;
 global uniform sampler2D transition_tex : filter_linear;
 // CCTV look for a shot with "hud": {"style": "cctv"} (main.gd): desaturated, green-tinted, scanlines, grain.
 global uniform float cctv;
+// Screen origin, polarity (zero when inactive), silhouette threshold.
+global uniform vec4 impact_frame;
+
+vec3 impact_ink(vec3 scene, vec2 uv, vec2 pixel) {
+	float luminance = dot(scene, vec3(0.2126, 0.7152, 0.0722));
+	float silhouette = smoothstep(impact_frame.w - 0.04, impact_frame.w + 0.04, luminance);
+	vec2 p = (uv - impact_frame.xy) * vec2(pixel.y / pixel.x, 1.0);
+	float radius = length(p);
+	float angle = atan(p.y, p.x) / 6.2831853 + 0.5;
+	float spoke = angle * 88.0;
+	float variation = fract(sin(mod(floor(spoke), 88.0) * 17.91 + 3.7) * 43758.5453);
+	float line_width = mix(0.025, 0.17, variation * variation) * smoothstep(0.07, 0.4, radius);
+	float line_distance = abs(fract(spoke) - 0.5);
+	float edge = clamp(pixel.y * 15.0 / max(radius, 0.07), 0.004, 0.08);
+	float ray = (1.0 - smoothstep(line_width, line_width + edge, line_distance))
+		* smoothstep(0.08 + variation * 0.31, 0.16 + variation * 0.31, radius);
+	float ink = max(silhouette, ray * (1.0 - 0.75 * silhouette));
+	if (impact_frame.z < 0.0) {
+		ink = 1.0 - ink;
+	}
+	return mix(vec3(0.018, 0.023, 0.037), vec3(1.0, 0.975, 0.905), ink);
+}
 
 void fragment() {
 	vec3 c = texture(screen_tex, SCREEN_UV).rgb;
@@ -51,6 +73,9 @@ void fragment() {
 			o = texture(transition_tex, (SCREEN_UV - 0.5) / transition_zoom + 0.5).rgb;
 		}
 		c = mix(c, o, clamp(transition_mix, 0.0, 1.0));
+	}
+	if (impact_frame.z != 0.0) {
+		c = impact_ink(c, SCREEN_UV, SCREEN_PIXEL_SIZE);
 	}
 	COLOR = vec4(c, 1.0);
 }

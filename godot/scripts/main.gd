@@ -277,6 +277,8 @@ func _run_stills(out_dir: String) -> void:
 		var path := out_dir.path_join("%02d_%s.png" % [i, _shot_name(entries[i], i)])
 		img.save_png(path)
 		_log("still %s -> %s (%dx%d)" % [_shot_name(entries[i], i), path, img.get_width(), img.get_height()])
+	# Let the frame_post_draw callback return to the renderer before ending the scene tree.
+	await get_tree().process_frame
 	get_tree().quit(0)
 
 
@@ -310,6 +312,8 @@ func _frame_state(shot: Dictionary, k: int) -> Dictionary:
 	RenderingServer.global_shader_parameter_set("transition_mix", float(tr["mix"]))
 	RenderingServer.global_shader_parameter_set("transition_mode", float(tr["mode"]))
 	RenderingServer.global_shader_parameter_set("transition_zoom", float(tr["zoom"]))
+	var impact := Episode.impact_at(shot, k, _fps()) if transitions_on else Vector4.ZERO
+	RenderingServer.global_shader_parameter_set("impact_frame", impact)
 	return s
 
 
@@ -516,6 +520,7 @@ func _run_frames(out_dir: String) -> void:
 	for p in pending:
 		WorkerThreadPool.wait_for_task_completion(p[0])
 	_log("rendered %s at %dx%d %d fps in %.1f s" % [episode["id"], size.x, size.y, fps, (Time.get_ticks_msec() - t0) / 1000.0])
+	await get_tree().process_frame
 	get_tree().quit(0)
 
 
@@ -533,7 +538,8 @@ func _open_encoder(out_path: String, img: Image) -> Dictionary:
 	var a := PackedStringArray(["-y", "-loglevel", "error", "-nostats", "-f", "rawvideo", "-pix_fmt", pix,
 		"-s", "%dx%d" % [img.get_width(), img.get_height()], "-r", str(_fps()), "-i", "-"])
 	if blur > 1:
-		a.append_array(["-vf", "tmix=frames=%d,framestep=%d" % [blur, blur]])
+		# tmix looks backward. Sample at the end of each output frame's shutter.
+		a.append_array(["-vf", "tmix=frames=%d,trim=start_frame=%d,setpts=PTS-STARTPTS,framestep=%d" % [blur, blur - 1, blur]])
 	a.append_array(String(args.get("vcodec", "-c:v|libx264|-preset|medium|-crf|18")).split("|", false))
 	a.append_array(["-pix_fmt", "yuv420p", "-r", str(args.get("out_fps", _fps())), "-movflags", "+faststart", out_path])
 	var p := OS.execute_with_pipe(String(args.get("ffmpeg", "ffmpeg")), a)
@@ -688,6 +694,7 @@ func _run_storyboard(out_dir: String) -> void:
 			var path := out_dir.path_join("%s_%s.png" % [_shot_dir_name(shot), "abc"[j]])
 			get_viewport().get_texture().get_image().save_png(path)
 		_log("storyboard %s (scene %.1f-%.1f s)" % [shot["name"], shot["scene_t"], float(shot["scene_t"]) + float(shot["duration"])])
+	await get_tree().process_frame
 	get_tree().quit(0)
 
 

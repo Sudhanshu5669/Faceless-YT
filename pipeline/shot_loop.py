@@ -121,8 +121,9 @@ def state(ep_path: Path) -> dict:
                       "framing": meta.get("framing", []), "stale_clip": rendered and meta.get("fingerprint") != s["fingerprint"],
                       "decision": dd, "stale_decision": bool(dd) and dd.get("fingerprint") not in ("", s["fingerprint"]),
                       "versions": [f"versions/{v}" for v in versions]})
+    full_cut = "full_cut.mp4" if (d / "full_cut.mp4").is_file() else ""
     return {"episode": idx.get("episode", ep_path.parent.name), "title": idx.get("title", ""), "updated": idx.get("updated", ""),
-            "shots": shots, "job": JOB.status()}
+            "full_cut": full_cut, "shots": shots, "job": JOB.status()}
 
 
 # --- render jobs started from the UI --------------------------------------------------------

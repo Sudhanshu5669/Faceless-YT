@@ -83,6 +83,7 @@ func _run_all() -> void:
 	_run("episode timeline: frames, cuts and scene_t jumps", _t_episode_timeline)
 	_run("camera moves start at 'from' and end at 'to'", _t_camera_move)
 	_run("transitions: dissolve, flash and push-through", _t_transitions)
+	_run("impact frames: word clock and motion-blur samples", _t_impact_frames)
 	_run("hud overlay, display and emote gags", _t_hud_display_emote)
 	_run("sample episodes in episodes/ validate", _t_sample_episodes)
 	_run("supermarket: deterministic, anchors, shelves occlude, switchable toys", _t_supermarket)
@@ -830,6 +831,35 @@ func _t_episode_timeline() -> Array:
 	var last := Episode.frame_time(tl[0], 59, 30)
 	if absf(float(last["p"]) - 1.0) > 0.0001 or absf(float(last["t"]) - 59.0 / 30.0) > 0.0001:
 		e.append("last frame of a shot should have progress 1 at its own time")
+	var rounded := Episode.timeline(_episode([
+		{"name": "a", "duration": 0.0249, "camera": cam},
+		{"name": "b", "duration": 0.01685, "camera": cam},
+		{"name": "c", "duration": 1.0, "camera": cam},
+	]), 120, 2)
+	var last_sample := Episode.frame_time(rounded[1], int(rounded[1]["frames"]) - 1, 120)
+	if float(last_sample["t"]) >= float(rounded[2]["scene_t"]):
+		e.append("the final motion-blur sample must remain inside its shot")
+	return e
+
+
+func _t_impact_frames() -> Array:
+	var e := []
+	var impact := {"t": 5.104, "frames": 3.0, "center": [0.4, 0.25], "invert": false}
+	var spec := _episode([{"name": "impact", "duration": 1.0, "scene_t": 5.0, "camera": "street",
+		"slowmo": {"from": 5.05, "to": 5.2, "rate": 0.25}, "impacts": [impact]}])
+	if not Episode.validate(spec).is_empty():
+		e.append("valid impact rejected: %s" % [Episode.validate(spec)])
+	var shot: Dictionary = Episode.timeline(spec, 120, 2)[0]
+	for sample in range(12, 21):
+		var ink := Episode.impact_at(shot, sample, 120)
+		var expected := Vector4(0.4, 0.25, 1.0, 0.36) if sample >= 14 and sample < 20 else Vector4.ZERO
+		if not ink.is_equal_approx(expected):
+			e.append("sample %d: expected %s, got %s" % [sample, expected, ink])
+	impact["frames"] = 1.5
+	impact["center"] = [0.5, 1.2]
+	var invalid := Episode.validate(spec)
+	if invalid.size() != 2:
+		e.append("expected errors for fractional frame count and off-screen center, got %s" % [invalid])
 	return e
 
 
