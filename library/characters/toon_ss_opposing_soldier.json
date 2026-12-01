@@ -1,0 +1,15 @@
+{
+  "id": "toon_ss_opposing_soldier",
+  "description": "Opposing soldier for the stylized air-defence metaphor. Sand uniform and olive beret.",
+  "tags": ["toon", "human", "sindoor_shield"],
+  "height": 1.58,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "side", "color": "#231811"},
+    "hat": {"style": "beret", "color": "#354236", "tilt": 7},
+    "outfit": {"style": "uniform", "color": "#a08a61", "accent": "#44513a"},
+    "shoes": "#2d2923",
+    "face": "determined"
+  }
+}

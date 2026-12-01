@@ -1,11 +1,62 @@
 # sindoor_shield: handoff
 
-*Last updated 2026-12-01 (end of session 1). Read this whole file before touching the episode, then `script.md`,
+*Last updated 2026-12-01 (review revisions). Read this whole file before touching the episode, then `script.md`,
 `beats.md`, `ASSETS.md`, `SOURCES.md`, AGENTS.md and the `toon-short` skill.*
 
 **What:** a Short (77.7 s) explaining how India's layered air defence caught Pakistan's drones and missiles in
 Operation Sindoor (7-10 May 2025). Ping-pong structure: each Pakistani attempt, then the Indian layer that caught it.
 Hook and loop = the Adampur S-400 paradox. Phonk bed: NCS "Montagem Toma" (licensed for monetised use, SOURCES.md).
+
+## Final export (2026-12-01)
+
+The user: "the operation sindhoor final video is done, make the final render and then make the thumbnail".
+
+- All 20 shots are approved. `renders/sindoor_shield.mp4`: 1080x1920, 60 fps, motion blur 2, 78.35 s, -14.0 LUFS,
+  peak -1.6 dBFS; framing check clean; no black or frozen stretches.
+- Thumbnails: `thumbnail/make_thumbnail.py` -> `sindoor_shorts_cover.png` and `sindoor_youtube_thumbnail.png`
+  ("S-400 DESTROYED?", Modi smiling in front of the raised launcher). **Awaiting the user's verdict.**
+- Title, description and required credits: `POST.md`.
+- The sections below are the history of the build.
+
+## Shot 02 reference pass
+
+The user linked [Nintendo Fighting Meme Template](https://youtu.be/Qe8_ikj5EUo) for the duel at
+`02 · ops_room`. The new cut opens on each soldier in turn, establishes the pair, then compresses six
+attacks and deflections into the voice-over's middle beat. The movement trails frame the final held clash
+and ink frame on “catching.” The sequence uses the episode's original toon staging.
+The shot and [updated full review cut](preview/review_cut/sindoor_shield_review_v3.mp4) are live on
+the Windows review server. The shot rendered at 60 fps with two motion samples per frame.
+
+The next pass responds to “can you make it look even faster?” The introductions are shorter,
+the middle packs in fourteen fast exchanges with shorter windups, and the cuts, hand smears,
+moving speed lines and staggered foley carry that rhythm through to the held catch.
+
+## First review revisions
+
+The user asked for “cinema level quality no matter how much hardwork this takes.” The nine notes are in
+`review/shot_decisions.json` and remain the current verdicts.
+
+- `ops_room`: visual metaphor staged as an exchange between two soldiers. Three quick attacks lead to the held deflection and ink frame on “catching.”
+- `night_one_map` and `akashteer`: push alongside the formation with strong depth and speed lines. Pull back from the corresponding aerial footage to the monitor, then bring in graphic tracking brackets on “Akashteer.”
+- `amritsar_fire`: close Akash launch with a rapidly rising motor, trailing smoke and camera recoil. Split across the frame on “L-70” and show the gun firing below. The old firing thud is removed.
+- `lpu_watch` and `lpu_flash`: keep the balcony establishing shot, cut to a macro eye insert on “watch,” and let the incoming lights sweep through its reflection. Cut into the three aerial contacts, see them again from wider coverage on “one after another,” and return to the balcony for the cheer.
+- `guns_jam`: follow the leading drone and the formation. The lead is hit on “spit,” subsequent shots land one by one, and the other drones tumble down.
+- `night_three` and `sirsa`: speed-lines chase coverage for the incoming missile. Retain the opening ground setup at Sirsa, return to the chase angle on “four hundred kilometres,” and break up the missile on “shot down.”
+
+The [revised review cut](preview/review_cut/sindoor_shield_review_v2.mp4) is 78.35 s at −14.0 LUFS.
+The Windows host review server at `http://127.0.0.1:8780/` serves the cut and all 20 clips.
+The nine revised clips are 60 fps with two motion samples per frame. All eleven other shots have approval.
+The word-cue frame checks, framing check and 71 tests passed. Get the new verdicts before the production export.
+
+## Session 2 status
+
+The user said: “YES, DO IT. look for cool impact frame and impact techniques to make it feel like the impact is real, like slow mo for a split second etc etc to make it look cool af. now continue”
+
+- The 15 remaining beats have been built. Three extra coverage cuts bring the sequence to 20 shots. The additional cuts are the first-night map, radar truck, and second-night swarm.
+- The first two decision fingerprints still match the user's approvals. The new shots are rendered at 1080×1920 and 30 fps for the batch review. The 60 fps final remains gated on approval.
+- `impacts` uses the unwarped narration clock and lasts two or three delivered frames. The strongest hits use a 110–120 ms burst of slow motion, then warm light, camera recoil, sparks and drifting smoke. The LPU trio escalates from two dark ink frames to an inverted third hit. The first flash aligns with the existing phonk drop.
+- Motion-blur export now samples the end of each shutter interval so the averaging stays within each output frame. A 60 fps study checked the ink frames with two samples per frame. References: [Masahiro Sakurai on hit stop](https://www.youtube.com/watch?v=OdVkEOzdCPw) and [Junya Motomura's Guilty Gear Xrd animation talk](https://www.ggxrd.com/Motomura_Junya_GuiltyGearXrd.pdf#page=27).
+- Next is batch feedback and any revisions, then the 60 fps final render and posting kit. The user reviews the [cut](preview/review_cut/sindoor_shield_animatic.mp4) or the per-shot clips in `tf shot sindoor_shield --serve`.
 
 ## The user's instructions, word for word (2026-12-01, in order)
 
@@ -106,7 +157,7 @@ Known polish for the approved two (do only if it doesn't change the look):
 - the shelter fronts are plain walls
 - the S-400's raised canisters show baked "upward" dust on their sides
 
-## Next (in order)
+## Session 1 build plan (historical)
 
 1. **Impact-frame effect** (engine): 2-3 frames of inverted silhouette and radial speed lines on a word, then the
    flash and shake. A test in a small shot first.

@@ -12,5 +12,200 @@
     "updated": "2026-12-01 20:19:56",
     "fingerprint": "ba62ed2653fa",
     "history": []
+  },
+  "ops_room": {
+    "status": "approved",
+    "note": "in this shot, show a pakistani soldier attacking and an indian soldier in front of each other, and show a very fast paced effect of pakistan's soldier punching and india's soldier deflecting, like in anime.",
+    "updated": "2026-12-01 22:30:26",
+    "fingerprint": "fc26ec2ce570",
+    "history": [
+      {
+        "status": "changes",
+        "note": "in this shot, show a pakistani soldier attacking and an indian soldier in front of each other, and show a very fast paced effect of pakistan's soldier punching and india's soldier deflecting, like in anime.",
+        "updated": "2026-12-01 21:30:20",
+        "fingerprint": "5a337493937f"
+      }
+    ]
+  },
+  "night_one_map": {
+    "status": "approved",
+    "note": "show a very epic shot, with action lines and everything of drones and missiles advancing in the air really fast. make it have a very nice sense of speed and power.",
+    "updated": "2026-12-01 22:21:36",
+    "fingerprint": "cc171e402e07",
+    "history": [
+      {
+        "status": "changes",
+        "note": "show a very epic shot, with action lines and everything of drones and missiles advancing in the air really fast. make it have a very nice sense of speed and power.",
+        "updated": "2026-12-01 21:32:02",
+        "fingerprint": "666f3434facf"
+      }
+    ]
+  },
+  "akashteer": {
+    "status": "approved",
+    "note": "in this shot, show the shot of night_one_map, but then zoom it out to show that it is a computer screen and add a target market over each drone, as if akashteer just targeted them",
+    "updated": "2026-12-01 22:21:42",
+    "fingerprint": "943981cda44f",
+    "history": [
+      {
+        "status": "changes",
+        "note": "in this shot, show the shot of night_one_map, but then zoom it out to show that it is a computer screen and add a target market over each drone, as if akashteer just targeted them",
+        "updated": "2026-12-01 21:33:09",
+        "fingerprint": "763d0c54c35d"
+      }
+    ]
+  },
+  "golden_temple": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:33:16",
+    "fingerprint": "63a8c2ab272b",
+    "history": []
+  },
+  "amritsar_fire": {
+    "status": "approved",
+    "note": "This needs to look more realistic, show the akash missile launching so fast, with the same sense of speed that we tried to create in night_one_map. make it move so fast, make everything shake as it launches. then, split the screen in half at L-70 guns and show the L-70 gun being fired, dont add that sound effect to it, remove it and show it firing so aggressively, impacts and all being created, make it look cinematic af.",
+    "updated": "2026-12-01 22:22:53",
+    "fingerprint": "e7de13d27ae0",
+    "history": [
+      {
+        "status": "changes",
+        "note": "This needs to look more realistic, show the akash missile launching so fast, with the same sense of speed that we tried to create in night_one_map. make it move so fast, make everything shake as it launches. then, split the screen in half at L-70 guns and show the L-70 gun being fired, dont add that sound effect to it, remove it and show it firing so aggressively, impacts and all being created, make it look cinematic af.",
+        "updated": "2026-12-01 21:35:24",
+        "fingerprint": "463ce258748d"
+      }
+    ]
+  },
+  "lpu_watch": {
+    "status": "approved",
+    "note": "In this shot, show the students panned out, like rn, but on the word \"watch\", suddenly cut the shot to show their eyes, highly realistic, and in it there is a reflection of lights racing across the sky, as if they are approaching them, highly realistic, download some model if needed.",
+    "updated": "2026-12-01 22:22:05",
+    "fingerprint": "08804a9f3180",
+    "history": [
+      {
+        "status": "changes",
+        "note": "In this shot, show the students panned out, like rn, but on the word \"watch\", suddenly cut the shot to show their eyes, highly realistic, and in it there is a reflection of lights racing across the sky, as if they are approaching them, highly realistic, download some model if needed.",
+        "updated": "2026-12-01 21:36:59",
+        "fingerprint": "5c48349915b1"
+      }
+    ]
+  },
+  "lpu_flash": {
+    "status": "approved",
+    "note": "This one needs to be a shot of the sky, the drones speeding, but suddenly, all three are intercepted by our own missiles, show really grand blasts, realistic, download something if needed, but i want you to show it as really epic ones. then on the line \"one after another\", show a zoomed out shot of all the missiles being intercepted in the air itself.",
+    "updated": "2026-12-01 22:22:12",
+    "fingerprint": "7b76f8ab6d9c",
+    "history": [
+      {
+        "status": "changes",
+        "note": "This one needs to be a shot of the sky, the drones speeding, but suddenly, all three are intercepted by our own missiles, show really grand blasts, realistic, download something if needed, but i want you to show it as really epic ones. then on the line \"one after another\", show a zoomed out shot of all the missiles being intercepted in the air itself.",
+        "updated": "2026-12-01 21:38:52",
+        "fingerprint": "125377645667"
+      }
+    ]
+  },
+  "guns_jam": {
+    "status": "approved",
+    "note": "Start this shot from the start of a drone flying fast with other drones, then on \"spit\" the drone is suddenly destroyed, use the same realistic fireball and destruction i made you make in a previous shot for this. then the camera pants back and shows all the drones getting destroyed one by one using shells. some fall themselves. give it a sense of speed too.",
+    "updated": "2026-12-01 22:22:19",
+    "fingerprint": "11ac4acb3b37",
+    "history": [
+      {
+        "status": "changes",
+        "note": "Start this shot from the start of a drone flying fast with other drones, then on \"spit\" the drone is suddenly destroyed, use the same realistic fireball and destruction i made you make in a previous shot for this. then the camera pants back and shows all the drones getting destroyed one by one using shells. some fall themselves. give it a sense of speed too.",
+        "updated": "2026-12-01 21:41:13",
+        "fingerprint": "ddbec755fc70"
+      }
+    ]
+  },
+  "night_three": {
+    "status": "approved",
+    "note": "Show this as a fast paced missile racing so fast in the air.",
+    "updated": "2026-12-01 22:22:22",
+    "fingerprint": "1b252db9cac8",
+    "history": [
+      {
+        "status": "changes",
+        "note": "Show this as a fast paced missile racing so fast in the air towards delhi on the indian map.",
+        "updated": "2026-12-01 21:42:18",
+        "fingerprint": "12256c9bedf8"
+      },
+      {
+        "status": "changes",
+        "note": "Show this as a fast paced missile racing so fast in the air.",
+        "updated": "2026-12-01 21:42:26",
+        "fingerprint": "12256c9bedf8"
+      }
+    ]
+  },
+  "sirsa": {
+    "status": "approved",
+    "note": "the starting of the shot is good, but from \"four hundred kilometers\" move to the night_three shot again, and on \"Shot down\", the missile is suddenly destroyed in the air again. realistic",
+    "updated": "2026-12-01 22:22:32",
+    "fingerprint": "596b73e5ff3c",
+    "history": [
+      {
+        "status": "changes",
+        "note": "the starting of the shot is good, but from \"four hundred kilometers\" move to the night_three shot again, and on \"Shot down\", the missile is suddenly destroyed in the air again. realistic",
+        "updated": "2026-12-01 21:43:52",
+        "fingerprint": "7c2c36c21b1d"
+      }
+    ]
+  },
+  "claim_tv": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:43:58",
+    "fingerprint": "732a4e1fde41",
+    "history": []
+  },
+  "ceasefire": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:44:01",
+    "fingerprint": "03665cea1735",
+    "history": []
+  },
+  "briefing": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:44:06",
+    "fingerprint": "dcd5dbe6c2da",
+    "history": []
+  },
+  "adampur_end": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:44:12",
+    "fingerprint": "6bd99f1592f5",
+    "history": []
+  },
+  "night_one": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:44:16",
+    "fingerprint": "028a6d45b749",
+    "history": []
+  },
+  "radar": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:44:19",
+    "fingerprint": "42f43fe1649c",
+    "history": []
+  },
+  "night_two": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:44:24",
+    "fingerprint": "7546442a5133",
+    "history": []
+  },
+  "night_two_sky": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-01 21:44:27",
+    "fingerprint": "c367def91df1",
+    "history": []
   }
 }

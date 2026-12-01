@@ -12,6 +12,12 @@
 
 Description credit:
 ```
+
+## Set references
+
+- The university's [hostel brochure](https://www.lpu.in/lpu-assets/download/hostel-brochure.pdf#page=1) informed the brick façades, stacked balconies and courtyard lighting. The night sequence is a staged illustration of the approved narration.
+- The [SGPC account of Harmandir Sahib](https://sgpc.net/sri-harmandir-sahib-2/) informed the sarovar, causeway and circumambulatory path.
+- The [PIB event archive](https://www.pib.gov.in/EventDetail.aspx?ID=1206&lang=1&reg=3) records the 12 May briefing. The debris in the Godot scene is illustrated.
 Track: "MXZI, sk3tch01, X972 - Montagem Toma"
 Music provided by NoCopyrightSounds.
 Watch: http://ncs.lnk.to/MontagemTomaAT/youtube

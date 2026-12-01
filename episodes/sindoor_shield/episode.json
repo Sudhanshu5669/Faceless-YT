@@ -143,19 +143,19 @@
    "id": "l4b",
    "text": "Drones and missiles at fifteen Indian military bases,",
    "style": "",
-   "shot": "night_one"
+   "shot": "night_one_map"
   },
   {
    "id": "l4c",
    "text": "from Srinagar to Bhuj.",
    "style": "",
-   "shot": "night_one"
+   "shot": "night_one_map"
   },
   {
    "id": "l5a",
    "text": "India's radars see every one.",
    "style": "",
-   "shot": "akashteer"
+   "shot": "radar"
   },
   {
    "id": "l5b",
@@ -239,13 +239,13 @@
    "id": "l10c",
    "text": "from Leh to Sir Creek.",
    "style": "",
-   "shot": "night_two"
+   "shot": "night_two_sky"
   },
   {
    "id": "l10d",
    "text": "Many of them Turkish.",
    "style": "",
-   "shot": "night_two"
+   "shot": "night_two_sky"
   },
   {
    "id": "l11a",
@@ -359,6 +359,478 @@
    "duck": 0.55
   }
  ],
+ "sfx": [
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l8",
+    "word": "race",
+    "offset": -0.18
+   },
+   "gain": -10
+  },
+  {
+   "sound": "cheer",
+   "at": {
+    "line": "l9c",
+    "word": "cheering",
+    "offset": 0.04
+   },
+   "gain": -10
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l5a",
+    "word": "radars"
+   },
+   "gain": -13
+  },
+  {
+   "sound": "glass_bang",
+   "at": {
+    "line": "l7c",
+    "word": "down",
+    "offset": 0.053
+   },
+   "gain": -9
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l7c",
+    "word": "down",
+    "offset": 0.07
+   },
+   "gain": -4
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "line": "l7c",
+    "word": "down",
+    "offset": 0.22
+   },
+   "gain": -17
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l7a",
+    "word": "Akash"
+   },
+   "gain": -6
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l10d",
+    "word": "Turkish",
+    "offset": -0.18
+   },
+   "gain": -10
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l12b",
+    "word": "missile",
+    "offset": -0.11
+   },
+   "gain": -3
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l13b",
+    "word": "MRSAM"
+   },
+   "gain": -7
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l16a",
+    "word": "Force"
+   },
+   "repeat": 4,
+   "every": 0.19,
+   "gain": -11
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l16b",
+    "word": "drones"
+   },
+   "gain": -15
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l17b",
+    "word": "front"
+   },
+   "gain": -9
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": -0.164
+   },
+   "gain": -18
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.006
+   },
+   "gain": -22
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.074
+   },
+   "gain": -18
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.218
+   },
+   "gain": -22
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.275
+   },
+   "gain": -18
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.40900000000000003
+   },
+   "gain": -22
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.45699999999999996
+   },
+   "gain": -18
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.581
+   },
+   "gain": -22
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.62
+   },
+   "gain": -18
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.734
+   },
+   "gain": -22
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.813
+   },
+   "gain": -18
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 0.981
+   },
+   "gain": -22
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 1.068
+   },
+   "gain": -18
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3b",
+    "word": "firing",
+    "offset": 1.224
+   },
+   "gain": -22
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l3c",
+    "word": "catching"
+   },
+   "gain": -7
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l4b",
+    "word": "Drones",
+    "offset": -0.04
+   },
+   "gain": -8
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l4b",
+    "word": "missiles",
+    "offset": -0.03
+   },
+   "gain": -9
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l5b",
+    "word": "Akashteer",
+    "offset": 0.025
+   },
+   "gain": -14
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l9a",
+    "word": "Flash",
+    "offset": 0.058
+   },
+   "gain": -5
+  },
+  {
+   "sound": "glass_bang",
+   "at": {
+    "line": "l9a",
+    "word": "Flash",
+    "offset": 0.066
+   },
+   "gain": -11
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l9a",
+    "word": "Flash",
+    "offset": 0.058,
+    "occurrence": 2
+   },
+   "gain": -4
+  },
+  {
+   "sound": "glass_bang",
+   "at": {
+    "line": "l9a",
+    "word": "Flash",
+    "offset": 0.066,
+    "occurrence": 2
+   },
+   "gain": -10
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l9a",
+    "word": "Flash",
+    "offset": 0.058,
+    "occurrence": 3
+   },
+   "gain": -3
+  },
+  {
+   "sound": "glass_bang",
+   "at": {
+    "line": "l9a",
+    "word": "Flash",
+    "offset": 0.066,
+    "occurrence": 3
+   },
+   "gain": -9
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "line": "l9b",
+    "word": "one",
+    "offset": 0.1
+   },
+   "gain": -16
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l11a",
+    "word": "spit",
+    "offset": -0.16
+   },
+   "gain": -11
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l11a",
+    "word": "spit",
+    "offset": 0.034
+   },
+   "gain": -10
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l11a",
+    "word": "five",
+    "offset": 0.053
+   },
+   "gain": -10
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l11a",
+    "word": "shells",
+    "offset": 0.082
+   },
+   "gain": -10
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l11a",
+    "word": "second",
+    "offset": 0.019
+   },
+   "gain": -10
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "line": "l11b",
+    "word": "jammed"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l13b",
+    "word": "four",
+    "offset": -0.068
+   },
+   "gain": -10
+  },
+  {
+   "sound": "glass_bang",
+   "at": {
+    "line": "l13c",
+    "word": "shot",
+    "offset": 0.068
+   },
+   "gain": -7
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l13c",
+    "word": "shot",
+    "offset": 0.084
+   },
+   "gain": -4
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "room_tone",
+   "gain": -23,
+   "duck": 0.4
+  },
+  {
+   "sound": "drone",
+   "gain": -26,
+   "duck": 0.35,
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     {
+      "line": "l4a"
+     },
+     0.63
+    ],
+    [
+     {
+      "line": "l6b"
+     },
+     0.14
+    ],
+    [
+     {
+      "line": "l8"
+     },
+     0.53
+    ],
+    [
+     {
+      "line": "l12a"
+     },
+     0.66
+    ],
+    [
+     {
+      "line": "l15",
+      "word": "ceasefire"
+     },
+     0.0
+    ]
+   ]
+  }
+ ],
  "actors": [
   {
    "id": "trucker",
@@ -383,6 +855,14 @@
      0.0,
      {
       "shot": "adampur_hook"
+     }
+    ],
+    [
+     {
+      "shot": "claim_tv"
+     },
+     {
+      "shot": "ceasefire"
      }
     ]
    ],
@@ -424,6 +904,14 @@
      {
       "shot": "adampur_hook"
      }
+    ],
+    [
+     {
+      "shot": "claim_tv"
+     },
+     {
+      "shot": "ceasefire"
+     }
     ]
    ],
    "cues": [
@@ -457,6 +945,14 @@
      {
       "shot": "adampur_hook"
      }
+    ],
+    [
+     {
+      "shot": "claim_tv"
+     },
+     {
+      "shot": "ceasefire"
+     }
     ]
    ]
   },
@@ -487,6 +983,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ],
    "cues": [
@@ -499,6 +1005,14 @@
     {
      "t": {
       "line": "l2",
+      "word": "front",
+      "offset": -0.1
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l17b",
       "word": "front",
       "offset": -0.1
      },
@@ -533,6 +1047,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ]
   },
@@ -561,6 +1085,16 @@
      },
      {
       "shot": "ops_room"
+     }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
      }
     ]
    ]
@@ -591,6 +1125,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ]
   },
@@ -619,6 +1163,16 @@
      },
      {
       "shot": "ops_room"
+     }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
      }
     ]
    ]
@@ -649,6 +1203,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ]
   },
@@ -677,6 +1241,16 @@
      },
      {
       "shot": "ops_room"
+     }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
      }
     ]
    ]
@@ -707,6 +1281,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ]
   },
@@ -735,6 +1319,16 @@
      },
      {
       "shot": "ops_room"
+     }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
      }
     ]
    ]
@@ -765,6 +1359,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ]
   },
@@ -793,6 +1397,16 @@
      },
      {
       "shot": "ops_room"
+     }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
      }
     ]
    ]
@@ -823,6 +1437,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ]
   },
@@ -851,6 +1475,16 @@
      },
      {
       "shot": "ops_room"
+     }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
      }
     ]
    ]
@@ -895,6 +1529,16 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
    ]
   },
@@ -938,7 +1582,2356 @@
      {
       "shot": "ops_room"
      }
+    ],
+    [
+     {
+      "shot": "adampur_end"
+     },
+     {
+      "line": "l17b",
+      "edge": "end",
+      "offset": 0.5
+     }
     ]
+   ]
+  },
+  {
+   "id": "ops_crew_0",
+   "character": "toon_ss_airman_a",
+   "at": {
+    "world": [
+     177.42,
+     0.0,
+     0.04
+    ]
+   },
+   "facing": {
+    "world": [
+     177.3,
+     0.0,
+     -1.16
+    ]
+   },
+   "action": "interact",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "golden_temple"
+     }
+    ],
+    [
+     {
+      "shot": "night_two"
+     },
+     {
+      "shot": "night_two_sky"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ops_crew_1",
+   "character": "toon_ss_airman_b",
+   "at": {
+    "world": [
+     182.68,
+     0.0,
+     0.07
+    ]
+   },
+   "facing": {
+    "world": [
+     182.56,
+     0.0,
+     -1.13
+    ]
+   },
+   "action": "idle_formal",
+   "phase": 0.21,
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "golden_temple"
+     }
+    ],
+    [
+     {
+      "shot": "night_two"
+     },
+     {
+      "shot": "night_two_sky"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ops_crew_2",
+   "character": "toon_ss_airman_c",
+   "at": {
+    "world": [
+     177.05,
+     0.0,
+     2.2
+    ]
+   },
+   "facing": {
+    "world": [
+     176.93,
+     0.0,
+     1.0000000000000002
+    ]
+   },
+   "action": "interact",
+   "phase": 0.42,
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "golden_temple"
+     }
+    ],
+    [
+     {
+      "shot": "night_two"
+     },
+     {
+      "shot": "night_two_sky"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ops_crew_3",
+   "character": "toon_ss_airman_d",
+   "at": {
+    "world": [
+     182.8,
+     0.0,
+     2.25
+    ]
+   },
+   "facing": {
+    "world": [
+     182.68,
+     0.0,
+     1.05
+    ]
+   },
+   "action": "idle_formal",
+   "phase": 0.63,
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "golden_temple"
+     }
+    ],
+    [
+     {
+      "shot": "night_two"
+     },
+     {
+      "shot": "night_two_sky"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ops_crew_4",
+   "character": "toon_ss_airman_a",
+   "at": {
+    "world": [
+     176.91,
+     0.0,
+     4.41
+    ]
+   },
+   "facing": {
+    "world": [
+     176.79,
+     0.0,
+     3.21
+    ]
+   },
+   "action": "interact",
+   "phase": 0.84,
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "golden_temple"
+     }
+    ],
+    [
+     {
+      "shot": "night_two"
+     },
+     {
+      "shot": "night_two_sky"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ops_crew_5",
+   "character": "toon_ss_airman_b",
+   "at": {
+    "world": [
+     183.22,
+     0.0,
+     4.4
+    ]
+   },
+   "facing": {
+    "world": [
+     183.1,
+     0.0,
+     3.2
+    ]
+   },
+   "action": "idle_formal",
+   "phase": 1.05,
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "golden_temple"
+     }
+    ],
+    [
+     {
+      "shot": "night_two"
+     },
+     {
+      "shot": "night_two_sky"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "student_1_0",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     357.1,
+     3.1,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     357.22,
+     3.1,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.1
+     },
+     "expression": "shocked",
+     "action": "look_up_shock"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.1
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "student_1_1",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     358.2,
+     3.1,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     358.32,
+     3.1,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.37,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.2
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.15000000000000002
+     },
+     "expression": "happy",
+     "action": "call_out"
+    }
+   ]
+  },
+  {
+   "id": "student_1_2",
+   "character": "toon_club_a",
+   "at": {
+    "world": [
+     359.38,
+     3.1,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     359.5,
+     3.1,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.74,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.30000000000000004
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.2
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "student_1_3",
+   "character": "toon_nerd",
+   "at": {
+    "world": [
+     360.53,
+     3.1,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     360.65,
+     3.1,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 1.1099999999999999,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race"
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.25
+     },
+     "expression": "happy",
+     "action": "call_out"
+    }
+   ]
+  },
+  {
+   "id": "student_1_4",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     361.63,
+     3.1,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     361.75,
+     3.1,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 1.48,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.1
+     },
+     "expression": "shocked",
+     "action": "look_up_shock"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.30000000000000004
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "student_2_0",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     357.1,
+     6.2,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     357.22,
+     6.2,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.2
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.1
+     },
+     "expression": "happy",
+     "action": "call_out"
+    }
+   ]
+  },
+  {
+   "id": "student_2_1",
+   "character": "toon_club_a",
+   "at": {
+    "world": [
+     358.2,
+     6.2,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     358.32,
+     6.2,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.37,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.30000000000000004
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.15000000000000002
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "student_2_2",
+   "character": "toon_nerd",
+   "at": {
+    "world": [
+     359.38,
+     6.2,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     359.5,
+     6.2,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.74,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race"
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.2
+     },
+     "expression": "happy",
+     "action": "call_out"
+    }
+   ]
+  },
+  {
+   "id": "student_2_3",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     360.53,
+     6.2,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     360.65,
+     6.2,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 1.1099999999999999,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.1
+     },
+     "expression": "shocked",
+     "action": "look_up_shock"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.25
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "student_2_4",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     361.63,
+     6.2,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     361.75,
+     6.2,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 1.48,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.2
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.30000000000000004
+     },
+     "expression": "happy",
+     "action": "call_out"
+    }
+   ]
+  },
+  {
+   "id": "student_3_0",
+   "character": "toon_club_a",
+   "at": {
+    "world": [
+     357.1,
+     9.3,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     357.22,
+     9.3,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.30000000000000004
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.1
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "student_3_1",
+   "character": "toon_nerd",
+   "at": {
+    "world": [
+     358.2,
+     9.3,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     358.32,
+     9.3,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.37,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race"
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.15000000000000002
+     },
+     "expression": "happy",
+     "action": "call_out"
+    }
+   ]
+  },
+  {
+   "id": "student_3_2",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     359.38,
+     9.3,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     359.5,
+     9.3,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 0.74,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.1
+     },
+     "expression": "shocked",
+     "action": "look_up_shock"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.2
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "student_3_3",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     360.53,
+     9.3,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     360.65,
+     9.3,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 1.1099999999999999,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.2
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.25
+     },
+     "expression": "happy",
+     "action": "call_out"
+    }
+   ]
+  },
+  {
+   "id": "student_3_4",
+   "character": "toon_club_a",
+   "at": {
+    "world": [
+     361.63,
+     9.3,
+     -2.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     361.75,
+     9.3,
+     2.38
+    ]
+   },
+   "action": "idle",
+   "phase": 1.48,
+   "shown": [
+    [
+     {
+      "shot": "lpu_watch"
+     },
+     {
+      "shot": "night_two"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l8",
+      "word": "race",
+      "offset": 0.30000000000000004
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "cheering",
+      "offset": 0.30000000000000004
+     },
+     "expression": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "sangat_0",
+   "character": "toon_ss_trucker_a",
+   "at": {
+    "world": [
+     541.25,
+     0.49,
+     17.0
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.25,
+       0.49,
+       4.0
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_1",
+   "character": "toon_ss_trucker_b",
+   "at": {
+    "world": [
+     538.54,
+     0.49,
+     19.1
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.54,
+       0.49,
+       40.1
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 0.31,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_2",
+   "character": "toon_monk",
+   "at": {
+    "world": [
+     541.67,
+     0.49,
+     21.2
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.67,
+       0.49,
+       8.2
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 0.62,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_3",
+   "character": "toon_ss_trucker_a",
+   "at": {
+    "world": [
+     538.75,
+     0.49,
+     23.3
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.75,
+       0.49,
+       44.3
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 0.9299999999999999,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_4",
+   "character": "toon_ss_trucker_b",
+   "at": {
+    "world": [
+     541.46,
+     0.49,
+     25.4
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.46,
+       0.49,
+       12.399999999999999
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 1.24,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_5",
+   "character": "toon_monk",
+   "at": {
+    "world": [
+     538.33,
+     0.49,
+     27.5
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.33,
+       0.49,
+       48.5
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 1.55,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_6",
+   "character": "toon_ss_trucker_a",
+   "at": {
+    "world": [
+     541.25,
+     0.49,
+     29.6
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.25,
+       0.49,
+       16.6
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 1.8599999999999999,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_7",
+   "character": "toon_ss_trucker_b",
+   "at": {
+    "world": [
+     538.54,
+     0.49,
+     31.700000000000003
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.54,
+       0.49,
+       52.7
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 2.17,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_8",
+   "character": "toon_monk",
+   "at": {
+    "world": [
+     541.67,
+     0.49,
+     33.8
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.67,
+       0.49,
+       20.799999999999997
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 2.48,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_9",
+   "character": "toon_ss_trucker_a",
+   "at": {
+    "world": [
+     538.75,
+     0.49,
+     35.900000000000006
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.75,
+       0.49,
+       56.900000000000006
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 2.79,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_10",
+   "character": "toon_ss_trucker_b",
+   "at": {
+    "world": [
+     541.46,
+     0.49,
+     38.0
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.46,
+       0.49,
+       25.0
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 3.1,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_11",
+   "character": "toon_monk",
+   "at": {
+    "world": [
+     538.33,
+     0.49,
+     40.1
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.33,
+       0.49,
+       61.1
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 3.41,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_12",
+   "character": "toon_ss_trucker_a",
+   "at": {
+    "world": [
+     541.25,
+     0.49,
+     42.2
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.25,
+       0.49,
+       29.200000000000003
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 3.7199999999999998,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_13",
+   "character": "toon_ss_trucker_b",
+   "at": {
+    "world": [
+     538.54,
+     0.49,
+     44.3
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.54,
+       0.49,
+       65.3
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 4.03,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_14",
+   "character": "toon_monk",
+   "at": {
+    "world": [
+     541.67,
+     0.49,
+     46.400000000000006
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       541.67,
+       0.49,
+       33.400000000000006
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 4.34,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sangat_15",
+   "character": "toon_ss_trucker_a",
+   "at": {
+    "world": [
+     538.75,
+     0.49,
+     48.5
+    ]
+   },
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       538.75,
+       0.49,
+       69.5
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "golden_temple"
+    }
+   },
+   "action": "walk",
+   "phase": 4.65,
+   "shown": [
+    [
+     {
+      "shot": "golden_temple"
+     },
+     {
+      "shot": "amritsar_fire"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "amritsar_fire_jawan_0",
+   "character": "toon_jawan_a",
+   "at": {
+    "world": [
+     720.7,
+     0.0,
+     -1.5
+    ]
+   },
+   "facing": {
+    "world": [
+     721.5,
+     0.0,
+     0.6000000000000001
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "amritsar_fire"
+     },
+     {
+      "shot": "lpu_watch"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "amritsar_fire_jawan_1",
+   "character": "toon_jawan_b",
+   "at": {
+    "world": [
+     722.45,
+     0.0,
+     -4.4
+    ]
+   },
+   "facing": {
+    "world": [
+     723.25,
+     0.0,
+     -2.3000000000000003
+    ]
+   },
+   "action": "idle_formal",
+   "phase": 0.3,
+   "shown": [
+    [
+     {
+      "shot": "amritsar_fire"
+     },
+     {
+      "shot": "lpu_watch"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "amritsar_fire_jawan_2",
+   "character": "toon_jawan_c",
+   "at": {
+    "world": [
+     715.57,
+     0.0,
+     0.8
+    ]
+   },
+   "facing": {
+    "world": [
+     716.37,
+     0.0,
+     2.9000000000000004
+    ]
+   },
+   "action": "idle",
+   "phase": 0.6,
+   "shown": [
+    [
+     {
+      "shot": "amritsar_fire"
+     },
+     {
+      "shot": "lpu_watch"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guns_jam_jawan_0",
+   "character": "toon_jawan_a",
+   "at": {
+    "world": [
+     1081.7,
+     0.0,
+     0.6
+    ]
+   },
+   "facing": {
+    "world": [
+     1082.5,
+     0.0,
+     2.7
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "guns_jam"
+     },
+     {
+      "shot": "night_three"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guns_jam_jawan_1",
+   "character": "toon_jawan_b",
+   "at": {
+    "world": [
+     1077.6,
+     0.0,
+     -2.2
+    ]
+   },
+   "facing": {
+    "world": [
+     1078.4,
+     0.0,
+     -0.10000000000000009
+    ]
+   },
+   "action": "idle_formal",
+   "phase": 0.3,
+   "shown": [
+    [
+     {
+      "shot": "guns_jam"
+     },
+     {
+      "shot": "night_three"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sirsa_jawan_0",
+   "character": "toon_jawan_a",
+   "at": {
+    "world": [
+     1435.4,
+     0.0,
+     1.3
+    ]
+   },
+   "facing": {
+    "world": [
+     1436.2,
+     0.0,
+     3.4000000000000004
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "sirsa"
+     },
+     {
+      "shot": "claim_tv"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sirsa_jawan_1",
+   "character": "toon_jawan_b",
+   "at": {
+    "world": [
+     1441.8,
+     0.0,
+     -0.6
+    ]
+   },
+   "facing": {
+    "world": [
+     1442.6,
+     0.0,
+     1.5
+    ]
+   },
+   "action": "idle_formal",
+   "phase": 0.3,
+   "shown": [
+    [
+     {
+      "shot": "sirsa"
+     },
+     {
+      "shot": "claim_tv"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ceasefire_jawan_0",
+   "character": "toon_jawan_a",
+   "at": {
+    "world": [
+     1622.0,
+     0.0,
+     -1.7
+    ]
+   },
+   "facing": {
+    "world": [
+     1622.8,
+     0.0,
+     0.40000000000000013
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "ceasefire"
+     },
+     {
+      "shot": "briefing"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ceasefire_jawan_1",
+   "character": "toon_jawan_b",
+   "at": {
+    "world": [
+     1617.7,
+     0.0,
+     -3.4
+    ]
+   },
+   "facing": {
+    "world": [
+     1618.5,
+     0.0,
+     -1.2999999999999998
+    ]
+   },
+   "action": "idle_formal",
+   "phase": 0.3,
+   "shown": [
+    [
+     {
+      "shot": "ceasefire"
+     },
+     {
+      "shot": "briefing"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ceasefire_jawan_2",
+   "character": "toon_jawan_c",
+   "at": {
+    "world": [
+     1624.3,
+     0.0,
+     -5.2
+    ]
+   },
+   "facing": {
+    "world": [
+     1625.1,
+     0.0,
+     -3.1
+    ]
+   },
+   "action": "idle",
+   "phase": 0.6,
+   "shown": [
+    [
+     {
+      "shot": "ceasefire"
+     },
+     {
+      "shot": "briefing"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "briefing_officer_0",
+   "character": "toon_official",
+   "at": {
+    "world": [
+     1797.225,
+     0.58,
+     -4.03
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     1797.225,
+     0.35,
+     0.8
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "briefing_officer_1",
+   "character": "toon_jawan_a",
+   "at": {
+    "world": [
+     1799.075,
+     0.58,
+     -4.03
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     1799.075,
+     0.35,
+     0.8
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "briefing_officer_2",
+   "character": "toon_ss_iaf_officer",
+   "at": {
+    "world": [
+     1800.925,
+     0.58,
+     -4.03
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     1800.925,
+     0.35,
+     0.8
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "briefing_officer_3",
+   "character": "toon_official",
+   "at": {
+    "world": [
+     1802.775,
+     0.58,
+     -4.03
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     1802.775,
+     0.35,
+     0.8
+    ]
+   },
+   "action": "idle_formal",
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_0",
+   "character": "toon_analyst",
+   "at": {
+    "world": [
+     1801.9,
+     0.0,
+     1.4
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 0.0,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_1",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1797.45,
+     0.0,
+     2.09
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 0.32,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_2",
+   "character": "toon_cynthia",
+   "at": {
+    "world": [
+     1803.2,
+     0.0,
+     2.78
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 0.64,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_3",
+   "character": "toon_analyst",
+   "at": {
+    "world": [
+     1798.1,
+     0.0,
+     3.4699999999999998
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 0.96,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_4",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1802.55,
+     0.0,
+     4.16
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 1.28,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_5",
+   "character": "toon_cynthia",
+   "at": {
+    "world": [
+     1796.8,
+     0.0,
+     4.85
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 1.6,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_6",
+   "character": "toon_analyst",
+   "at": {
+    "world": [
+     1801.9,
+     0.0,
+     5.539999999999999
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 1.92,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_guest_7",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1797.45,
+     0.0,
+     6.23
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     -3.4
+    ]
+   },
+   "action": "idle",
+   "phase": 2.24,
+   "shown": [
+    [
+     {
+      "shot": "briefing"
+     },
+     {
+      "shot": "adampur_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "duel_left",
+   "character": "toon_ss_opposing_soldier",
+   "at": {
+    "world": [
+     2059.27,
+     0.0,
+     0.0
+    ]
+   },
+   "facing": {
+    "world": [
+     2061.0,
+     0.0,
+     0.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "night_one"
+     }
+    ]
+   ],
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "line": "l3b",
+      "word": "firing"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "duel_right",
+   "character": "toon_jawan_c",
+   "at": {
+    "world": [
+     2060.73,
+     0.0,
+     0.0
+    ]
+   },
+   "facing": {
+    "world": [
+     2059.0,
+     0.0,
+     0.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "night_one"
+     }
+    ]
+   ],
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "line": "l3b",
+      "word": "firing"
+     },
+     "expression": "determined"
+    }
    ]
   }
  ],
@@ -975,6 +3968,1218 @@
      0.0,
      1.5,
      0.3
+    ]
+   }
+  },
+  {
+   "id": "operations",
+   "script": "gags/ops_room.gd",
+   "t": {
+    "shot": "ops_room"
+   },
+   "shown": [
+    [
+     {
+      "shot": "ops_room"
+     },
+     {
+      "shot": "golden_temple"
+     }
+    ],
+    [
+     {
+      "shot": "night_two"
+     },
+     {
+      "shot": "night_two_sky"
+     }
+    ]
+   ],
+   "at": {
+    "world": [
+     180.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "incoming": {
+     "line": "l3b",
+     "word": "firing"
+    },
+    "catch": {
+     "line": "l3c",
+     "word": "catching"
+    },
+    "stations": {
+     "line": "l4b",
+     "word": "fifteen"
+    },
+    "night_two": {
+     "line": "l10a"
+    },
+    "regions": {
+     "line": "l10b",
+     "word": "thirty-six"
+    },
+    "drones": {
+     "line": "l10b",
+     "word": "hundred"
+    }
+   }
+  },
+  {
+   "id": "hostel",
+   "script": "gags/hostel.gd",
+   "t": {
+    "shot": "lpu_watch"
+   },
+   "until": {
+    "shot": "night_two"
+   },
+   "at": {
+    "world": [
+     360.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "arrival": {
+     "line": "l8",
+     "word": "race",
+     "offset": -0.8
+    },
+    "hits": [
+     {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.035
+     },
+     {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.035,
+      "occurrence": 2
+     },
+     {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.024,
+      "occurrence": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarovar",
+   "script": "gags/sarovar.gd",
+   "t": {
+    "shot": "golden_temple"
+   },
+   "until": {
+    "shot": "amritsar_fire"
+   },
+   "at": {
+    "world": [
+     540.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "set_night_one",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "night_one"
+   },
+   "until": {
+    "shot": "night_one_map"
+   },
+   "at": {
+    "world": [
+     900.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "swarm",
+    "paths": [
+     {
+      "start": {
+       "line": "l4a",
+       "word": "Night"
+      },
+      "end": {
+       "line": "l4a",
+       "word": "one",
+       "offset": 0.29
+      },
+      "a": [
+       4.2,
+       11.0,
+       -36
+      ],
+      "b": [
+       -3.8,
+       15.0,
+       -11
+      ],
+      "size": 1.1,
+      "arc": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "id": "set_radar",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "radar"
+   },
+   "until": {
+    "shot": "akashteer"
+   },
+   "at": {
+    "world": [
+     1980.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "radar",
+    "paths": []
+   }
+  },
+  {
+   "id": "set_amritsar_fire",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "amritsar_fire"
+   },
+   "until": {
+    "shot": "lpu_watch"
+   },
+   "at": {
+    "world": [
+     720.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "amritsar",
+    "paths": [],
+    "stage_fire": {
+     "line": "l7b",
+     "word": "L-70"
+    }
+   }
+  },
+  {
+   "id": "burst_amritsar_fire",
+   "script": "library:impact_burst",
+   "t": {
+    "shot": "amritsar_fire"
+   },
+   "until": {
+    "shot": "lpu_watch"
+   },
+   "at": {
+    "world": [
+     719.35,
+     12.6,
+     -21.0
+    ]
+   },
+   "params": {
+    "hit": {
+     "line": "l7c",
+     "word": "down",
+     "offset": 0.026
+    },
+    "size": 2.95,
+    "cinematic": true
+   }
+  },
+  {
+   "id": "set_night_two_sky",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "night_two_sky"
+   },
+   "until": {
+    "shot": "guns_jam"
+   },
+   "at": {
+    "world": [
+     900.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "swarm",
+    "paths": []
+   }
+  },
+  {
+   "id": "set_guns_jam",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "guns_jam"
+   },
+   "until": {
+    "shot": "night_three"
+   },
+   "at": {
+    "world": [
+     1080.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "jammu",
+    "paths": [
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five"
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.31
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -3.6,
+       12.0,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.2
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.51
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -3.3600000000000003,
+       12.29,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.4
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.71
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -3.12,
+       12.58,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.6000000000000001
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.9100000000000001
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -2.88,
+       12.87,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 0.8
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 1.11
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -2.64,
+       13.16,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 1.0
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 1.31
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -2.4000000000000004,
+       13.45,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 1.2000000000000002
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 1.5100000000000002
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -2.16,
+       13.74,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 1.4000000000000001
+      },
+      "end": {
+       "line": "l11a",
+       "word": "five",
+       "offset": 1.7100000000000002
+      },
+      "a": [
+       -0.2,
+       2.0,
+       -2.2
+      ],
+      "b": [
+       -1.9200000000000002,
+       14.03,
+       -17.0
+      ],
+      "size": 0.29,
+      "arc": 0.8
+     },
+     {
+      "start": {
+       "line": "l11b",
+       "word": "jammed",
+       "offset": -0.28
+      },
+      "end": {
+       "line": "l11b",
+       "word": "fall",
+       "offset": 0.35
+      },
+      "a": [
+       3.3,
+       11.0,
+       -13.0
+      ],
+      "b": [
+       0.8,
+       2.0,
+       -6.1
+      ],
+      "size": 0.38,
+      "arc": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "set_night_three",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "night_three"
+   },
+   "until": {
+    "shot": "sirsa"
+   },
+   "at": {
+    "world": [
+     1260.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "desert",
+    "paths": [
+     {
+      "start": {
+       "line": "l12b",
+       "word": "missile",
+       "offset": -0.22
+      },
+      "end": {
+       "line": "l12b",
+       "word": "Delhi",
+       "offset": 0.48
+      },
+      "a": [
+       1.5,
+       0.6,
+       -9.2
+      ],
+      "b": [
+       -1.7,
+       21.8,
+       -22
+      ],
+      "size": 1.8,
+      "arc": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "set_sirsa",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "sirsa"
+   },
+   "until": {
+    "shot": "claim_tv"
+   },
+   "at": {
+    "world": [
+     1440.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "sirsa",
+    "paths": [
+     {
+      "start": {
+       "line": "l13b",
+       "word": "MRSAM"
+      },
+      "end": {
+       "line": "l13b",
+       "word": "MRSAM",
+       "offset": 1.37
+      },
+      "a": [
+       -4.2,
+       2.8,
+       -2.0
+      ],
+      "b": [
+       -3.7,
+       25.0,
+       -25
+      ],
+      "size": 1.32,
+      "arc": 3.2
+     },
+     {
+      "start": {
+       "line": "l13c",
+       "word": "missile",
+       "offset": -0.12
+      },
+      "end": {
+       "line": "l13c",
+       "word": "down",
+       "offset": 0.026
+      },
+      "a": [
+       9.5,
+       23.0,
+       -40
+      ],
+      "b": [
+       0.8,
+       16.0,
+       -24.0
+      ],
+      "size": 1.02,
+      "arc": 1.16
+     }
+    ]
+   }
+  },
+  {
+   "id": "burst_sirsa",
+   "script": "library:impact_burst",
+   "t": {
+    "shot": "sirsa"
+   },
+   "until": {
+    "shot": "claim_tv"
+   },
+   "at": {
+    "world": [
+     1440.8,
+     16.0,
+     -24.0
+    ]
+   },
+   "params": {
+    "hit": {
+     "line": "l13c",
+     "word": "down",
+     "offset": 0.026
+    },
+    "size": 2.8
+   }
+  },
+  {
+   "id": "set_ceasefire",
+   "script": "gags/field.gd",
+   "t": {
+    "shot": "ceasefire"
+   },
+   "until": {
+    "shot": "briefing"
+   },
+   "at": {
+    "world": [
+     1620.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "ceasefire",
+    "paths": [],
+    "settle": {
+     "line": "l15",
+     "word": "ceasefire"
+    }
+   }
+  },
+  {
+   "id": "press",
+   "script": "gags/briefing.gd",
+   "t": {
+    "shot": "briefing"
+   },
+   "until": {
+    "shot": "adampur_end"
+   },
+   "at": {
+    "world": [
+     1800.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "flash": {
+     "line": "l16a",
+     "word": "Force"
+    }
+   }
+  },
+  {
+   "id": "deflection_duel",
+   "script": "gags/duel.gd",
+   "t": {
+    "shot": "ops_room"
+   },
+   "until": {
+    "shot": "night_one"
+   },
+   "at": {
+    "world": [
+     2060.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "firing": {
+     "line": "l3b",
+     "word": "firing"
+    },
+    "catching": {
+     "line": "l3c",
+     "word": "catching"
+    },
+    "contacts": [
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": -0.13
+     },
+     {
+      "line": "l3b",
+      "word": "firing"
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.108
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.212
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.309
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.403
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.491
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.575
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.654
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.728
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.847
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.975
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 1.102
+     },
+     {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 1.218
+     },
+     {
+      "line": "l3c",
+      "word": "catching"
+     }
+    ]
+   }
+  },
+  {
+   "id": "first_wave",
+   "script": "gags/revision_sky.gd",
+   "t": {
+    "shot": "night_one_map"
+   },
+   "until": {
+    "shot": "radar"
+   },
+   "at": {
+    "world": [
+     2240.0,
+     84.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "rush",
+    "count": 7,
+    "pace": 33.0
+   }
+  },
+  {
+   "id": "tracked_wave",
+   "script": "gags/revision_sky.gd",
+   "t": {
+    "shot": "akashteer"
+   },
+   "until": {
+    "shot": "golden_temple"
+   },
+   "at": {
+    "world": [
+     2420.0,
+     84.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "screen",
+    "count": 7,
+    "pace": 33.0,
+    "mark": {
+     "line": "l5b",
+     "word": "Akashteer"
+    }
+   }
+  },
+  {
+   "id": "launch_close",
+   "script": "gags/launch_panel.gd",
+   "t": {
+    "shot": "amritsar_fire"
+   },
+   "until": {
+    "shot": "lpu_watch"
+   },
+   "at": {
+    "world": [
+     720.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "launch": {
+     "line": "l7a",
+     "word": "Akash"
+    },
+    "split": {
+     "line": "l7b",
+     "word": "L-70"
+    },
+    "payoff": {
+     "line": "l7c",
+     "word": "down"
+    }
+   }
+  },
+  {
+   "id": "eye_macro",
+   "script": "gags/eye_insert.gd",
+   "t": {
+    "line": "l8",
+    "word": "watch"
+   },
+   "until": {
+    "shot": "lpu_flash"
+   },
+   "at": {
+    "world": [
+     2600.0,
+     12.0,
+     0.0
+    ]
+   },
+   "params": {
+    "cut": {
+     "line": "l8",
+     "word": "watch"
+    },
+    "race": {
+     "line": "l8",
+     "word": "race"
+    }
+   }
+  },
+  {
+   "id": "watch_coverage",
+   "script": "gags/coverage.gd",
+   "t": {
+    "shot": "lpu_watch"
+   },
+   "until": {
+    "shot": "lpu_flash"
+   },
+   "at": {
+    "world": [
+     360.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "edit": [
+     {
+      "at": {
+       "shot": "lpu_watch"
+      },
+      "from": [
+       [
+        10.6,
+        13.0,
+        20.7
+       ],
+       [
+        -1,
+        7.3,
+        -3.7
+       ]
+      ],
+      "to": [
+       [
+        4.5,
+        9.5,
+        10.6
+       ],
+       [
+        -0.8,
+        10.7,
+        -3.7
+       ]
+      ]
+     },
+     {
+      "at": {
+       "line": "l8",
+       "word": "watch"
+      },
+      "anchor": "eye_macro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hostel_sky",
+   "script": "gags/revision_sky.gd",
+   "t": {
+    "shot": "lpu_flash"
+   },
+   "until": {
+    "line": "l9c",
+    "word": "students"
+   },
+   "at": {
+    "world": [
+     2785.0,
+     76.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "lpu",
+    "count": 3,
+    "hits": [
+     {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.036
+     },
+     {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.036,
+      "occurrence": 2
+     },
+     {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.026,
+      "occurrence": 3
+     }
+    ],
+    "wide": {
+     "line": "l9b",
+     "word": "one"
+    },
+    "blast_scale": 3.6
+   }
+  },
+  {
+   "id": "hostel_flash_coverage",
+   "script": "gags/coverage.gd",
+   "t": {
+    "shot": "lpu_flash"
+   },
+   "until": {
+    "shot": "night_two"
+   },
+   "at": {
+    "world": [
+     360.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "edit": [
+     {
+      "at": {
+       "shot": "lpu_flash"
+      },
+      "anchor": "hostel_sky"
+     },
+     {
+      "at": {
+       "line": "l9c",
+       "word": "students"
+      },
+      "from": [
+       [
+        3.0,
+        7.8,
+        6.9
+       ],
+       [
+        -0.6,
+        7.62,
+        -3.64
+       ]
+      ],
+      "to": [
+       [
+        2.0,
+        7.3,
+        5.8
+       ],
+       [
+        -0.45,
+        7.42,
+        -3.64
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "jam_sky",
+   "script": "gags/revision_sky.gd",
+   "t": {
+    "shot": "guns_jam"
+   },
+   "until": {
+    "shot": "night_three"
+   },
+   "at": {
+    "world": [
+     2960.0,
+     84.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "jam",
+    "count": 8,
+    "pace": 24.0,
+    "hits": [
+     {
+      "line": "l11a",
+      "word": "spit",
+      "offset": 0.034
+     },
+     {
+      "line": "l11a",
+      "word": "five",
+      "offset": 0.053
+     },
+     {
+      "line": "l11a",
+      "word": "shells",
+      "offset": 0.082
+     },
+     {
+      "line": "l11a",
+      "word": "second",
+      "offset": 0.019
+     }
+    ],
+    "drop": {
+     "line": "l11b",
+     "word": "jammed"
+    },
+    "wide": {
+     "line": "l11a",
+     "word": "five"
+    },
+    "blast_scale": 2.75
+   }
+  },
+  {
+   "id": "night_three_flight",
+   "script": "gags/revision_sky.gd",
+   "t": {
+    "shot": "night_three"
+   },
+   "until": {
+    "shot": "sirsa"
+   },
+   "at": {
+    "world": [
+     3140.0,
+     94.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "missile",
+    "count": 1,
+    "pace": 43.0
+   }
+  },
+  {
+   "id": "sirsa_flight",
+   "script": "gags/revision_sky.gd",
+   "t": {
+    "line": "l13b",
+    "word": "four"
+   },
+   "until": {
+    "shot": "claim_tv"
+   },
+   "at": {
+    "world": [
+     3140.0,
+     94.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "sirsa",
+    "count": 1,
+    "pace": 43.0,
+    "hits": [
+     {
+      "line": "l13c",
+      "word": "shot",
+      "offset": 0.028
+     }
+    ],
+    "blast_scale": 4.1
+   }
+  },
+  {
+   "id": "sirsa_edit",
+   "script": "gags/coverage.gd",
+   "t": {
+    "shot": "sirsa"
+   },
+   "until": {
+    "shot": "claim_tv"
+   },
+   "at": {
+    "world": [
+     1440.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "edit": [
+     {
+      "at": {
+       "shot": "sirsa"
+      },
+      "from": [
+       [
+        -8.2,
+        2.5,
+        13.6
+       ],
+       [
+        -0.7,
+        3.2,
+        -4.1
+       ]
+      ],
+      "to": [
+       [
+        -2.6,
+        2.65,
+        11.2
+       ],
+       [
+        0.0,
+        3.1,
+        -5.1
+       ]
+      ]
+     },
+     {
+      "at": {
+       "line": "l13b",
+       "word": "four"
+      },
+      "anchor": "sirsa_flight"
+     }
     ]
    }
   }
@@ -1151,316 +5356,1435 @@
   {
    "name": "ops_room",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:48",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#99b6f3",
+     "energy": 1.05,
+     "sky": 0.38
+    },
+    "fog": {
+     "begin": 18,
+     "end": 160,
+     "curve": 1.25,
+     "volumetric": 0.008,
+     "color": "#536b9a"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.72,
+     "bloom": 0.05,
+     "threshold": 1.02
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.14
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "at": "deflection_duel.camera",
+    "look_at": "deflection_duel.focus",
+    "lens_mm": 28
+   },
+   "impacts": [
+    {
+     "t": {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.403
+     },
+     "center": [
+      0.5,
+      0.49
+     ],
+     "frames": 2,
+     "invert": false,
+     "threshold": 0.3
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    {
+     "t": {
+      "line": "l3c",
+      "word": "catching"
+     },
+     "center": [
+      0.5,
+      0.49
+     ],
+     "frames": 2,
+     "invert": true,
+     "threshold": 0.3
+    }
+   ],
+   "shake": [
+    {
+     "t": {
+      "line": "l3b",
+      "word": "firing"
+     },
+     "amount": 0.23
     },
-    "lens_mm": 30
-   }
+    {
+     "t": {
+      "line": "l3b",
+      "word": "firing",
+      "offset": 0.403
+     },
+     "amount": 0.39
+    },
+    {
+     "t": {
+      "line": "l3c",
+      "word": "catching"
+     },
+     "amount": 0.7
+    }
+   ]
   },
   {
    "name": "night_one",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "20:50",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#93a9ef",
+     "energy": 0.6,
+     "sky": 0.28
+    },
+    "fog": {
+     "begin": 15,
+     "end": 180,
+     "curve": 1.35,
+     "volumetric": 0.006,
+     "color": "#526a9f"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.66,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       898.9,
+       1.6,
+       6.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.0,
+       9.0,
+       -17.0
+      ]
+     },
+     "lens_mm": 25
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       899.6,
+       2.2,
+       5.7
+      ]
+     },
+     "look_at": {
+      "world": [
+       899.2,
+       12.5,
+       -18.0
+      ]
+     },
+     "lens_mm": 27
     },
-    "lens_mm": 30
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "night_one_map",
+   "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:48",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#99b6f3",
+     "energy": 1.05,
+     "sky": 0.38
+    },
+    "fog": {
+     "begin": 18,
+     "end": 160,
+     "curve": 1.25,
+     "volumetric": 0.008,
+     "color": "#536b9a"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.72,
+     "bloom": 0.05,
+     "threshold": 1.02
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.14
+   },
+   "camera": {
+    "at": "first_wave.camera",
+    "look_at": "first_wave.focus",
+    "lens_mm": 36
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l4b",
+      "word": "Drones",
+      "offset": 0.09
+     },
+     "amount": 0.19
+    },
+    {
+     "t": {
+      "line": "l4b",
+      "word": "missiles"
+     },
+     "amount": 0.31
+    }
+   ]
+  },
+  {
+   "name": "radar",
+   "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "20:50",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#93a9ef",
+     "energy": 0.6,
+     "sky": 0.28
+    },
+    "fog": {
+     "begin": 15,
+     "end": 180,
+     "curve": 1.35,
+     "volumetric": 0.006,
+     "color": "#526a9f"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.66,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       1981.5,
+       2.65,
+       8.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       1980.1,
+       2.4,
+       -4.5
+      ]
+     },
+     "lens_mm": 28,
+     "dof": {
+      "strength": 0.1
+     }
+    },
+    "to": {
+     "at": {
+      "world": [
+       1976.8,
+       1.8,
+       3.1
+      ]
+     },
+     "look_at": {
+      "world": [
+       1980.05,
+       2.65,
+       -4.95
+      ]
+     },
+     "lens_mm": 29,
+     "dof": {
+      "strength": 0.06
+     }
+    },
+    "ease": "in_out"
    }
   },
   {
    "name": "akashteer",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:48",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#99b6f3",
+     "energy": 1.05,
+     "sky": 0.38
+    },
+    "fog": {
+     "begin": 18,
+     "end": 160,
+     "curve": 1.25,
+     "volumetric": 0.008,
+     "color": "#536b9a"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.72,
+     "bloom": 0.05,
+     "threshold": 1.02
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.14
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
+    "at": "tracked_wave.camera",
+    "look_at": "tracked_wave.focus",
+    "lens_mm": 44
    }
   },
   {
    "name": "golden_temple",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "20:50",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#93a9ef",
+     "energy": 0.6,
+     "sky": 0.28
+    },
+    "fog": {
+     "begin": 15,
+     "end": 180,
+     "curve": 1.35,
+     "volumetric": 0.006,
+     "color": "#526a9f"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.66,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
+   "dissolve_in": 0.26,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       561.0,
+       24.0,
+       49.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       540.0,
+       5.8,
+       6.0
+      ]
+     },
+     "lens_mm": 28
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       549.0,
+       4.4,
+       33.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       540.0,
+       6.3,
+       0.0
+      ]
+     },
+     "lens_mm": 25,
+     "dof": {
+      "strength": 0.12
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
    "name": "amritsar_fire",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:48",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#99b6f3",
+     "energy": 1.05,
+     "sky": 0.38
+    },
+    "fog": {
+     "begin": 18,
+     "end": 160,
+     "curve": 1.25,
+     "volumetric": 0.008,
+     "color": "#536b9a"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.72,
+     "bloom": 0.05,
+     "threshold": 1.02
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.14
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "at": "launch_close.camera",
+    "look_at": "launch_close.focus",
+    "lens_mm": 27
+   },
+   "impacts": [
+    {
+     "t": {
+      "line": "l7c",
+      "word": "down"
+     },
+     "frames": 3,
+     "center": [
+      0.5,
+      0.3
+     ],
+     "threshold": 0.29
+    }
+   ],
+   "slowmo": {
+    "from": {
+     "line": "l7c",
+     "word": "down"
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "line": "l7c",
+     "word": "down",
+     "offset": 0.11
     },
-    "lens_mm": 30
-   }
+    "rate": 0.24
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l7a",
+      "word": "Akash"
+     },
+     "amount": 0.86
+    },
+    {
+     "t": {
+      "line": "l7b",
+      "word": "guns"
+     },
+     "amount": 0.36
+    },
+    {
+     "t": {
+      "line": "l7c",
+      "word": "down",
+      "offset": 0.026
+     },
+     "amount": 0.7
+    }
+   ]
   },
   {
    "name": "lpu_watch",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "20:10",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#92a9e2",
+     "energy": 0.65,
+     "sky": 0.3
+    },
+    "fog": {
+     "begin": 15,
+     "end": 180,
+     "curve": 1.35,
+     "volumetric": 0.006,
+     "color": "#526a9f"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.66,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
+    "at": "watch_coverage.camera",
+    "look_at": "watch_coverage.focus",
+    "lens_mm": 29
    }
   },
   {
    "name": "lpu_flash",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:48",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#99b6f3",
+     "energy": 1.05,
+     "sky": 0.38
+    },
+    "fog": {
+     "begin": 18,
+     "end": 160,
+     "curve": 1.25,
+     "volumetric": 0.008,
+     "color": "#536b9a"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.72,
+     "bloom": 0.05,
+     "threshold": 1.02
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.14
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
+    "at": "hostel_flash_coverage.camera",
+    "look_at": "hostel_flash_coverage.focus",
     "lens_mm": 30
-   }
+   },
+   "impacts": [
+    {
+     "t": {
+      "line": "l9a",
+      "word": "Flash"
+     },
+     "center": [
+      0.45,
+      0.54
+     ],
+     "frames": 2,
+     "invert": false,
+     "threshold": 0.3
+    },
+    {
+     "t": {
+      "line": "l9a",
+      "word": "Flash",
+      "occurrence": 2
+     },
+     "center": [
+      0.59,
+      0.48
+     ],
+     "frames": 2,
+     "invert": false,
+     "threshold": 0.3
+    },
+    {
+     "t": {
+      "line": "l9a",
+      "word": "Flash",
+      "occurrence": 3
+     },
+     "center": [
+      0.72,
+      0.44
+     ],
+     "frames": 3,
+     "invert": true,
+     "threshold": 0.3
+    }
+   ],
+   "slowmo": {
+    "from": {
+     "line": "l9a",
+     "word": "Flash",
+     "occurrence": 3
+    },
+    "to": {
+     "line": "l9a",
+     "word": "Flash",
+     "offset": 0.12,
+     "occurrence": 3
+    },
+    "rate": 0.22
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.036
+     },
+     "amount": 0.53
+    },
+    {
+     "t": {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.036,
+      "occurrence": 2
+     },
+     "amount": 0.67
+    },
+    {
+     "t": {
+      "line": "l9a",
+      "word": "Flash",
+      "offset": 0.026,
+      "occurrence": 3
+     },
+     "amount": 0.86
+    }
+   ]
   },
   {
    "name": "night_two",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "20:00",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#94b8df",
+     "energy": 0.44,
+     "sky": 0.12
+    },
+    "fog": {
+     "begin": 4,
+     "end": 33,
+     "curve": 1.5,
+     "color": "#294a60",
+     "volumetric": 0.012
+    },
+    "grade": {
+     "contrast": 1.05,
+     "saturation": 1.16,
+     "vignette": 0.12
+    }
+   },
+   "whip_in": "in",
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       180.59,
+       2.84,
+       1.65
+      ]
+     },
+     "look_at": {
+      "world": [
+       180.19,
+       2.8,
+       -5.44
+      ]
+     },
+     "lens_mm": 27
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       179.48,
+       3.17,
+       2.67
+      ]
+     },
+     "look_at": {
+      "world": [
+       179.82,
+       2.73,
+       -5.44
+      ]
+     },
+     "lens_mm": 25,
+     "dof": {
+      "strength": 0.11
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
+  },
+  {
+   "name": "night_two_sky",
+   "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:35",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#adc2ff",
+     "energy": 1.28,
+     "sky": 0.43
+    },
+    "fog": {
+     "begin": 15,
+     "end": 180,
+     "curve": 1.35,
+     "volumetric": 0.006,
+     "color": "#526a9f"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.66,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "grade": {
+     "contrast": 1.03,
+     "saturation": 1.2,
+     "vignette": 0.1
+    },
+    "exposure": 1.24
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       899.35,
+       4.4,
+       9.8
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.0,
+       8.5,
+       -14.0
+      ]
+     },
+     "lens_mm": 29
+    },
+    "to": {
+     "at": {
+      "world": [
+       898.5,
+       6.3,
+       8.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.15,
+       9.1,
+       -9.0
+      ]
+     },
+     "lens_mm": 31
+    },
+    "ease": "in_out"
+   },
+   "whip_in": "in"
   },
   {
    "name": "guns_jam",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:48",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#99b6f3",
+     "energy": 1.05,
+     "sky": 0.38
+    },
+    "fog": {
+     "begin": 18,
+     "end": 160,
+     "curve": 1.25,
+     "volumetric": 0.008,
+     "color": "#536b9a"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.72,
+     "bloom": 0.05,
+     "threshold": 1.02
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.14
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
+    "at": "jam_sky.camera",
+    "look_at": "jam_sky.focus",
     "lens_mm": 30
-   }
+   },
+   "impacts": [
+    {
+     "t": {
+      "line": "l11a",
+      "word": "spit"
+     },
+     "center": [
+      0.5,
+      0.49
+     ],
+     "frames": 2,
+     "invert": true,
+     "threshold": 0.3
+    }
+   ],
+   "shake": [
+    {
+     "t": {
+      "line": "l11a",
+      "word": "spit",
+      "offset": 0.034
+     },
+     "amount": 0.59
+    },
+    {
+     "t": {
+      "line": "l11a",
+      "word": "five",
+      "offset": 0.053
+     },
+     "amount": 0.35
+    },
+    {
+     "t": {
+      "line": "l11a",
+      "word": "shells",
+      "offset": 0.082
+     },
+     "amount": 0.35
+    },
+    {
+     "t": {
+      "line": "l11a",
+      "word": "second",
+      "offset": 0.019
+     },
+     "amount": 0.35
+    }
+   ]
   },
   {
    "name": "night_three",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "19:48",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#99b6f3",
+     "energy": 1.05,
+     "sky": 0.38
+    },
+    "fog": {
+     "begin": 18,
+     "end": 160,
+     "curve": 1.25,
+     "volumetric": 0.008,
+     "color": "#536b9a"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.72,
+     "bloom": 0.05,
+     "threshold": 1.02
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.14
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
+    "at": "night_three_flight.camera",
+    "look_at": "night_three_flight.focus",
+    "lens_mm": 32
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l12b",
+      "word": "missile"
+     },
+     "amount": 0.18
+    }
+   ]
   },
   {
    "name": "sirsa",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "20:50",
+    "moon": {
+     "visible": false
+    },
+    "ambient": {
+     "color": "#93a9ef",
+     "energy": 0.6,
+     "sky": 0.28
+    },
+    "fog": {
+     "begin": 15,
+     "end": 180,
+     "curve": 1.35,
+     "volumetric": 0.006,
+     "color": "#526a9f"
+    },
+    "weather": {
+     "clouds": 0.18,
+     "wind": 0.16
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.66,
+     "bloom": 0.06,
+     "threshold": 1.05
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.17,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "at": "sirsa_edit.camera",
+    "look_at": "sirsa_edit.focus",
+    "lens_mm": 32
+   },
+   "impacts": [
+    {
+     "t": {
+      "line": "l13c",
+      "word": "shot"
+     },
+     "center": [
+      0.5,
+      0.51
+     ],
+     "frames": 3,
+     "invert": true,
+     "threshold": 0.3
+    }
+   ],
+   "slowmo": {
+    "from": {
+     "line": "l13c",
+     "word": "shot"
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "line": "l13c",
+     "word": "shot",
+     "offset": 0.14
     },
-    "lens_mm": 30
-   }
+    "rate": 0.23
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l13c",
+      "word": "shot",
+      "offset": 0.028
+     },
+     "amount": 0.88
+    }
+   ]
   },
   {
    "name": "claim_tv",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "22:40",
+    "ambient": {
+     "color": "#8fa4d8",
+     "energy": 0.42,
+     "sky": 0.15
+    },
+    "fog": {
+     "begin": 12,
+     "end": 70,
+     "curve": 1.1,
+     "volumetric": 0.02,
+     "color": "#6f7fa8"
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.7,
+     "bloom": 0.06,
+     "threshold": 1.0
+    },
+    "grade": {
+     "contrast": 1.06,
+     "saturation": 1.25,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.12
+   },
+   "whip_in": "in",
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       3000.62,
+       2.45,
+       1.41
+      ]
+     },
+     "look_at": {
+      "world": [
+       3000.6,
+       2.55,
+       -2.46
+      ]
+     },
+     "lens_mm": 29,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       3000.6,
+       2.43,
+       0.55
+      ]
+     },
+     "look_at": {
+      "world": [
+       3000.6,
+       2.55,
+       -2.46
+      ]
+     },
+     "lens_mm": 30,
+     "dof": {
+      "strength": 0.1
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
    "name": "ceasefire",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "17:00",
+    "sun": {
+     "elevation": 8,
+     "azimuth": 172,
+     "color": "#ffa767",
+     "energy": 1.38,
+     "visible": true
+    },
+    "ambient": {
+     "color": "#eec5ad",
+     "energy": 0.74,
+     "sky": 0.28
+    },
+    "fog": {
+     "begin": 13,
+     "end": 110,
+     "curve": 1.4,
+     "color": "#d5a48c",
+     "volumetric": 0.008
+    },
+    "grade": {
+     "saturation": 1.14,
+     "contrast": 1.07,
+     "vignette": 0.13
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1617.9,
+       1.3,
+       7.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       1620.0,
+       2.7,
+       -4.0
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1617.1,
+       2.1,
+       11.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       1620.0,
+       2.6,
+       -4.0
+      ]
+     },
+     "lens_mm": 29,
+     "dof": {
+      "strength": 0.09
+     }
     },
-    "lens_mm": 30
-   }
+    "ease": "in_out"
+   },
+   "dissolve_in": 0.35
   },
   {
    "name": "briefing",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:20",
+    "sun": {
+     "elevation": 30,
+     "azimuth": 195,
+     "color": "#ffe9c8",
+     "energy": 1.7,
+     "shadows": true,
+     "visible": true
+    },
+    "ambient": {
+     "color": "#ffe2c2",
+     "energy": 0.62,
+     "sky": 0.22
+    },
+    "weather": {
+     "clouds": 0.3,
+     "wind": 0.35
+    },
+    "fog": {
+     "begin": 40,
+     "end": 260,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#f3dcb6",
+     "anisotropy": 0.6,
+     "length": 40
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.25,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1800.8,
+       2.9,
+       10.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       1800.0,
+       2.85,
+       -3.4
+      ]
+     },
+     "lens_mm": 25
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1800.32,
+       2.89,
+       2.34
+      ]
+     },
+     "look_at": {
+      "world": [
+       1800.0,
+       1.27,
+       -0.64
+      ]
+     },
+     "lens_mm": 30,
+     "dof": {
+      "strength": 0.16
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out",
+    "start": {
+     "line": "l16a",
+     "word": "Force"
+    },
+    "end": {
+     "line": "l16b",
+     "word": "Chinese",
+     "offset": 0.25
+    }
    }
   },
   {
    "name": "adampur_end",
    "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:20",
+    "sun": {
+     "elevation": 30,
+     "azimuth": 195,
+     "color": "#ffe9c8",
+     "energy": 1.7,
+     "shadows": true,
+     "visible": true
+    },
+    "ambient": {
+     "color": "#ffe2c2",
+     "energy": 0.62,
+     "sky": 0.22
+    },
+    "weather": {
+     "clouds": 0.3,
+     "wind": 0.35
+    },
+    "fog": {
+     "begin": 40,
+     "end": 260,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#f3dcb6",
+     "anisotropy": 0.6,
+     "length": 40
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.25,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "flash_in": 0.13,
+   "hold": 0.35,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.35,
+       1.35,
+       7.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.0,
+       1.9,
+       0.0
+      ]
+     },
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.2
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.15,
+       0.66,
+       2.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.05,
+       4.0,
+       -6.0
+      ]
+     },
+     "lens_mm": 20,
+     "dof": {
+      "strength": 0.12
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   }
  ]
