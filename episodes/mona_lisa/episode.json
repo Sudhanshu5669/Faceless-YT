@@ -253,6 +253,55 @@
    "fade_in": 0.08,
    "fade_out": 0.22,
    "duck": 0.55
+  },
+  {
+   "file": "audio/lib/sfx/street_amb.wav",
+   "at": {
+    "shot": "i_arrival"
+   },
+   "until": {
+    "shot": "i_false_bottom"
+   },
+   "gain": -22.5,
+   "fade_in": 0.13,
+   "fade_out": 0.26,
+   "duck": 0.6
+  },
+  {
+   "file": "audio/lib/sfx/street_amb.wav",
+   "at": {
+    "shot": "i_false_bottom"
+   },
+   "until": {
+    "shot": "t_defence"
+   },
+   "gain": -32.0,
+   "fade_in": 0.25,
+   "fade_out": 0.24,
+   "duck": 0.55
+  },
+  {
+   "file": "audio/lib/sfx/gallery_amb.wav",
+   "at": {
+    "shot": "t_defence"
+   },
+   "until": {
+    "shot": "a_crossing"
+   },
+   "gain": -24.0,
+   "fade_in": 0.15,
+   "fade_out": 0.19,
+   "duck": 0.65
+  },
+  {
+   "file": "audio/lib/sfx/gallery_amb.wav",
+   "at": {
+    "shot": "h_return"
+   },
+   "gain": -17.0,
+   "fade_in": 0.24,
+   "fade_out": 0.68,
+   "duck": 0.6
   }
  ],
  "sfx": [
@@ -658,6 +707,378 @@
     "line": "l13c",
     "word": "file",
     "offset": -0.13
+   },
+   "gain": -21.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l14a",
+    "word": "question",
+    "offset": -0.13
+   },
+   "gain": -25.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l14a",
+    "word": "question",
+    "offset": 0.21
+   },
+   "gain": -23.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l14b",
+    "word": "there",
+    "offset": 0.07
+   },
+   "gain": -25.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l14c",
+    "word": "leave",
+    "offset": -0.24
+   },
+   "gain": -26.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l14c",
+    "word": "leave",
+    "offset": 0.21
+   },
+   "gain": -29.0
+  },
+  {
+   "file": "audio/lib/sfx/clock_tick.wav",
+   "at": {
+    "shot": "p_night",
+    "offset": 0.12
+   },
+   "gain": -28.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l15a",
+    "word": "sell",
+    "offset": -0.04
+   },
+   "gain": -25.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l15b",
+    "word": "two",
+    "offset": -0.04
+   },
+   "gain": -23.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l15b",
+    "word": "years",
+    "offset": -0.06
+   },
+   "gain": -20.0
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "line": "l15b",
+    "word": "trunk",
+    "offset": -0.27
+   },
+   "gain": -23.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l15b",
+    "word": "trunk",
+    "offset": 0.33
+   },
+   "gain": -18.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l16a",
+    "word": "write",
+    "offset": -0.05
+   },
+   "gain": -23.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l16b",
+    "word": "Leonard",
+    "offset": 0.14
+   },
+   "gain": -27.0
+  },
+  {
+   "file": "audio/lib/sfx/bell.wav",
+   "at": {
+    "line": "l17a",
+    "word": "Italy",
+    "offset": -0.07
+   },
+   "gain": -19.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l17b",
+    "word": "million",
+    "offset": -0.15
+   },
+   "gain": -17.0
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l17b",
+    "word": "lire",
+    "offset": 0.09
+   },
+   "gain": -26.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l18",
+    "word": "director",
+    "offset": -0.09
+   },
+   "gain": -22.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l18",
+    "word": "director",
+    "offset": 0.31
+   },
+   "gain": -25.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l18",
+    "word": "hotel",
+    "offset": 0.19
+   },
+   "gain": -24.0
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "line": "l19a",
+    "word": "lift",
+    "offset": 0.17
+   },
+   "gain": -24.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l19a",
+    "word": "bottom",
+    "offset": 0.44
+   },
+   "gain": -26.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l19b",
+    "word": "there",
+    "offset": -0.06
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l19b",
+    "word": "silk",
+    "offset": -0.14
+   },
+   "gain": -24.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l20a",
+    "word": "take",
+    "offset": 0.08
+   },
+   "gain": -16.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l20a",
+    "word": "examine",
+    "offset": -0.11
+   },
+   "gain": -24.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l20a",
+    "word": "examine",
+    "offset": 0.26
+   },
+   "gain": -26.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l20b",
+    "word": "knock",
+    "offset": -0.06
+   },
+   "gain": -11.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l20b",
+    "word": "knock",
+    "offset": 0.1
+   },
+   "gain": -14.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l20b",
+    "word": "police",
+    "offset": -0.29
+   },
+   "gain": -15.0
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "line": "l20b",
+    "word": "police",
+    "offset": -0.15
+   },
+   "gain": -22.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l21b",
+    "word": "Napoleon",
+    "offset": -0.13
+   },
+   "gain": -23.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l21c",
+    "word": "back"
+   },
+   "gain": -23.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "shot": "a_crossing"
+   },
+   "gain": -24.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l22",
+    "word": "Leonardo",
+    "offset": 0.06
+   },
+   "gain": -22.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l22",
+    "word": "France",
+    "offset": 0.05
+   },
+   "gain": -24.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l23",
+    "word": "seven",
+    "offset": -0.11
+   },
+   "gain": -18.0
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l23",
+    "word": "months",
+    "offset": -0.04
+   },
+   "gain": -21.0
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l24",
+    "word": "120,000",
+    "offset": -0.31
+   },
+   "gain": -20.0
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l24",
+    "word": "120,000"
+   },
+   "gain": -16.0
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l25",
+    "word": "famous",
+    "offset": -0.18
+   },
+   "gain": -28.0
+  },
+  {
+   "file": "audio/lib/sfx/glass_tink.wav",
+   "at": {
+    "line": "l26a",
+    "word": "glass"
+   },
+   "gain": -17.0
+  },
+  {
+   "file": "audio/lib/sfx/glass_tink.wav",
+   "at": {
+    "line": "l26b",
+    "word": "it",
+    "offset": 0.04
    },
    "gain": -21.0
   }
@@ -6336,7 +6757,7 @@
       "shot": "e_thumbprint"
      },
      {
-      "shot": "v_l14a"
+      "shot": "p_questioned"
      }
     ]
    ],
@@ -6381,7 +6802,7 @@
       "shot": "e_thumbprint"
      },
      {
-      "shot": "v_l14a"
+      "shot": "p_questioned"
      }
     ]
    ],
@@ -6411,7 +6832,7 @@
       "shot": "e_thumbprint"
      },
      {
-      "shot": "v_l14a"
+      "shot": "p_questioned"
      }
     ]
    ],
@@ -6430,6 +6851,6022 @@
      "shot": "e_thumbprint"
     },
     "speed": 1.09
+   }
+  },
+  {
+   "id": "room_peruggia",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -0.6,
+     0,
+     36000.21
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_questioned"
+     },
+     {
+      "shot": "p_night"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0.7,
+     0,
+     36000.25
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "p_questioned"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l14a",
+      "word": "question"
+     },
+     "expression": "side_eye"
+    },
+    {
+     "t": {
+      "line": "l14c",
+      "word": "leave"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "room_inspector",
+   "character": "toon_ml_inspector",
+   "at": {
+    "world": [
+     0.52,
+     0,
+     35999.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_questioned"
+     },
+     {
+      "shot": "p_night"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     -0.27,
+     0,
+     36000.87
+    ]
+   },
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.81,
+       0,
+       35997.32
+      ]
+     },
+     {
+      "world": [
+       0.83,
+       0,
+       35996.43
+      ]
+     }
+    ],
+    "start": {
+     "line": "l14c",
+     "word": "leave",
+     "offset": -0.49
+    },
+    "speed": 1.55
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "p_questioned"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l14a",
+      "word": "question"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "room_neighbor",
+   "character": "toon_ml_worker_b",
+   "at": {
+    "world": [
+     0.72,
+     0,
+     35996.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_questioned"
+     },
+     {
+      "shot": "p_night"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.72,
+       0,
+       35997.14
+      ]
+     },
+     {
+      "world": [
+       1.18,
+       0,
+       35997.22
+      ]
+     }
+    ],
+    "start": {
+     "shot": "p_questioned"
+    },
+    "speed": 0.94
+   }
+  },
+  {
+   "id": "room_keeper",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -0.68,
+     0.1,
+     35999.64
+    ]
+   },
+   "facing": {
+    "world": [
+     -0.32,
+     0,
+     36000.64
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_night"
+     },
+     {
+      "shot": "p_letter"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "sit",
+   "cues": [
+    {
+     "t": {
+      "shot": "p_night"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l15a",
+      "word": "sell"
+     },
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l15b",
+      "word": "trunk"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "room_writer",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     0.55,
+     0,
+     35999.62
+    ]
+   },
+   "facing": {
+    "world": [
+     0.39,
+     0,
+     36000.27
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_letter"
+     },
+     {
+      "shot": "f_florence"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "sit",
+   "cues": [
+    {
+     "t": {
+      "shot": "p_letter"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l16b",
+      "word": "Leonard"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "geri_counter",
+   "character": "toon_ml_geri",
+   "at": {
+    "world": [
+     0.23,
+     0,
+     47999.35
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "f_geri"
+     },
+     {
+      "shot": "i_arrival"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "sit",
+   "facing": {
+    "world": [
+     -0.29,
+     0,
+     48000.52
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "f_geri"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l17b",
+      "word": "million"
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "geri_peruggia",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -1.01,
+     0,
+     47999.74
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "f_geri"
+     },
+     {
+      "shot": "i_arrival"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0.24,
+     0,
+     47999.76
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "f_geri"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17b",
+      "word": "million"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "geri_assistant",
+   "character": "toon_ml_worker_b",
+   "at": {
+    "world": [
+     -1.45,
+     0,
+     47997.32
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "f_geri"
+     },
+     {
+      "shot": "i_arrival"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       1.84,
+       0,
+       47997.32
+      ]
+     }
+    ],
+    "start": {
+     "shot": "f_geri"
+    },
+    "speed": 0.87
+   }
+  },
+  {
+   "id": "geri_browser",
+   "character": "toon_ml_visitor_w3",
+   "at": {
+    "world": [
+     1.94,
+     0,
+     47996.92
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "f_geri"
+     },
+     {
+      "shot": "i_arrival"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     2.48,
+     0,
+     47996.32
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "f_geri"
+     },
+     "expression": "thinking"
+    }
+   ]
+  },
+  {
+   "id": "arrival_geri",
+   "character": "toon_ml_geri",
+   "at": {
+    "world": [
+     -0.47,
+     0,
+     53001.29
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_arrival"
+     },
+     {
+      "shot": "i_false_bottom"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       -0.47,
+       0,
+       52998.1
+      ]
+     },
+     {
+      "world": [
+       -0.47,
+       0.16,
+       52997.9
+      ]
+     },
+     {
+      "world": [
+       -0.47,
+       0.32,
+       52997.55
+      ]
+     },
+     {
+      "world": [
+       -0.47,
+       0.48,
+       52997.2
+      ]
+     },
+     {
+      "world": [
+       -0.47,
+       0.64,
+       52996.85
+      ]
+     }
+    ],
+    "start": {
+     "shot": "i_arrival"
+    },
+    "speed": 1.62
+   }
+  },
+  {
+   "id": "arrival_poggi",
+   "character": "toon_ml_poggi",
+   "at": {
+    "world": [
+     0.41,
+     0,
+     53001.89
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_arrival"
+     },
+     {
+      "shot": "i_false_bottom"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.41,
+       0,
+       52998.1
+      ]
+     },
+     {
+      "world": [
+       0.41,
+       0.16,
+       52997.9
+      ]
+     },
+     {
+      "world": [
+       0.41,
+       0.32,
+       52997.55
+      ]
+     },
+     {
+      "world": [
+       0.41,
+       0.48,
+       52997.2
+      ]
+     },
+     {
+      "world": [
+       0.41,
+       0.64,
+       52996.85
+      ]
+     }
+    ],
+    "start": {
+     "shot": "i_arrival"
+    },
+    "speed": 1.58
+   }
+  },
+  {
+   "id": "arrival_passer",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     1.57,
+     0,
+     53002.08
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_arrival"
+     },
+     {
+      "shot": "i_false_bottom"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "via": [
+     {
+      "world": [
+       4.13,
+       0,
+       53002.08
+      ]
+     }
+    ],
+    "start": {
+     "shot": "i_arrival"
+    },
+    "speed": 1.08
+   }
+  },
+  {
+   "id": "arrival_attendant",
+   "character": "toon_ml_worker_c",
+   "at": {
+    "world": [
+     0.79,
+     0.8,
+     52996.52
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_arrival"
+     },
+     {
+      "shot": "i_false_bottom"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.25,
+     0,
+     52998.92
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "hotel_peruggia",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -0.79,
+     0,
+     58499.92
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_false_bottom"
+     },
+     {
+      "shot": "i_knock"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0.28,
+     0,
+     58500.02
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "i_false_bottom"
+     },
+     "expression": "scheming"
+    },
+    {
+     "t": {
+      "line": "l19a",
+      "word": "bottom"
+     },
+     "expression": "effort"
+    },
+    {
+     "t": {
+      "shot": "i_silk"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l19b",
+      "word": "is"
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l20a",
+      "word": "take",
+      "offset": 0.15
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "hotel_geri",
+   "character": "toon_ml_geri",
+   "at": {
+    "world": [
+     0.19,
+     0,
+     58499.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_false_bottom"
+     },
+     {
+      "shot": "i_knock"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0.04,
+     0,
+     58500.16
+    ]
+   },
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.66,
+       0,
+       58498.38
+      ]
+     },
+     {
+      "world": [
+       0.67,
+       0,
+       58496.54
+      ]
+     },
+     {
+      "world": [
+       -0.82,
+       0,
+       58496.28
+      ]
+     }
+    ],
+    "start": {
+     "line": "l20a",
+     "word": "take",
+     "offset": -0.16
+    },
+    "speed": 1.65
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "i_false_bottom"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l19b",
+      "word": "is"
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "hotel_poggi",
+   "character": "toon_ml_poggi",
+   "at": {
+    "world": [
+     0.8,
+     0,
+     58499.75
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_false_bottom"
+     },
+     {
+      "shot": "i_knock"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0.12,
+     0,
+     58500.28
+    ]
+   },
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.77,
+       0,
+       58498.52
+      ]
+     },
+     {
+      "world": [
+       0.78,
+       0,
+       58496.46
+      ]
+     },
+     {
+      "world": [
+       -0.6,
+       0,
+       58496.29
+      ]
+     }
+    ],
+    "start": {
+     "line": "l20a",
+     "word": "take",
+     "offset": 0.34
+    },
+    "speed": 1.72
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "i_false_bottom"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l19b",
+      "word": "is"
+     },
+     "expression": "surprised"
+    },
+    {
+     "t": {
+      "line": "l20a",
+      "word": "take",
+      "offset": 0.15
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "hotel_arrested",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -0.12,
+     0,
+     58498.09
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_knock"
+     },
+     {
+      "shot": "t_defence"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0.55,
+     0,
+     58497.41
+    ]
+   },
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "shot": "i_knock"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l20b",
+      "word": "police"
+     },
+     "expression": "shocked",
+     "facing": {
+      "world": [
+       0.54,
+       0,
+       58498.7
+      ]
+     },
+     "turn": 0.28
+    }
+   ]
+  },
+  {
+   "id": "hotel_officer_lead",
+   "character": "toon_ml_carabiniere",
+   "at": {
+    "world": [
+     0.92,
+     0,
+     58496.88
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_knock"
+     },
+     {
+      "shot": "t_defence"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.12,
+     0,
+     58498.09
+    ]
+   },
+   "action": "idle_formal",
+   "route": {
+    "via": [
+     {
+      "world": [
+       0.92,
+       0,
+       58497.01
+      ]
+     }
+    ],
+    "start": {
+     "line": "l20b",
+     "word": "police",
+     "offset": 0.18
+    },
+    "speed": 0.79
+   }
+  },
+  {
+   "id": "hotel_officer_second",
+   "character": "toon_ml_carabiniere",
+   "at": {
+    "world": [
+     0.42,
+     0,
+     58496.61
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_knock"
+     },
+     {
+      "shot": "t_defence"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0.29,
+     0,
+     58497.9
+    ]
+   },
+   "action": "idle",
+   "cues": [
+    {
+     "t": {
+      "shot": "i_knock"
+     },
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "trial_peruggia",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -0.13,
+     0,
+     65000.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     1.03,
+     0,
+     65000.37
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "t_defence"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l21b",
+      "word": "Napoleon"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l21c",
+      "word": "back"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "trial_chair",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     0,
+     0.54,
+     64994.39
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "sit",
+   "facing": {
+    "world": [
+     -0.13,
+     0,
+     65000.0
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "t_defence"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "trial_guard",
+   "character": "toon_ml_carabiniere",
+   "at": {
+    "world": [
+     -1.35,
+     0,
+     64999.93
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle_formal",
+   "facing": {
+    "world": [
+     -0.74,
+     0,
+     65001.8
+    ]
+   }
+  },
+  {
+   "id": "leonardo",
+   "character": "toon_ml_leonardo",
+   "at": {
+    "world": [
+     -0.67,
+     0,
+     71001.22
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "a_crossing"
+     },
+     {
+      "shot": "t_cell"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "a_crossing"
+    },
+    "via": [
+     {
+      "world": [
+       5.0,
+       0,
+       71001.22
+      ]
+     }
+    ],
+    "speed": 1.32
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "a_crossing"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l22",
+      "word": "France"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "peruggia_cell",
+   "character": "toon_ml_peruggia_shirt",
+   "at": {
+    "world": [
+     -0.92,
+     0.08,
+     14999.73
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_cell"
+     },
+     {
+      "shot": "h_return"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "action": "sit",
+   "facing": {
+    "world": [
+     0.45,
+     0,
+     15001.26
+    ]
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "t_cell"
+     },
+     "expression": "deadpan"
+    },
+    {
+     "t": {
+      "line": "l23",
+      "word": "months"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "trial_gallery_0_0",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -5.13,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_0_1",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -4.1899999999999995,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_0_2",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -3.25,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_0_3",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -2.31,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_0_4",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     2.29,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_0_5",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     3.23,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_0_6",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     4.17,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_0_7",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     5.109999999999999,
+     0,
+     64999.72
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_0",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -5.13,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_1",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -4.1899999999999995,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_2",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -3.25,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_3",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -2.31,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_4",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     2.29,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_5",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     3.23,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_6",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     4.17,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_1_7",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     5.109999999999999,
+     0,
+     65001.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_0",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -5.13,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_1",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -4.1899999999999995,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_2",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -3.25,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_3",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -2.31,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_4",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     2.29,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_5",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     3.23,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_6",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     4.17,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_2_7",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     5.109999999999999,
+     0,
+     65002.54
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_0",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -5.13,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_1",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -4.1899999999999995,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_2",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -3.25,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_3",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -2.31,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_4",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     2.29,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_5",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     3.23,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_6",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     4.17,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "trial_gallery_3_7",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     5.109999999999999,
+     0,
+     65003.95
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.13,
+     1.25,
+     64998.32
+    ]
+   },
+   "action": "sit"
+  },
+  {
+   "id": "historic_louvre_0_0",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -5.174,
+     0,
+     -6.111000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -5.804,
+       0,
+       -6.501
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_1",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -3.792,
+     0,
+     -5.94
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       -4.422,
+       0,
+       -6.33
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_2",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -2.9139999999999997,
+     0,
+     -5.769
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       -3.5439999999999996,
+       0,
+       -6.159
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_3",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -2.036,
+     0,
+     -5.997000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -2.666,
+       0,
+       -6.3870000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_4",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -1.158,
+     0,
+     -5.8260000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.92
+    },
+    "via": [
+     {
+      "world": [
+       -1.7879999999999998,
+       0,
+       -6.216
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_5",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     0.224,
+     0,
+     -6.054
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.1500000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -0.406,
+       0,
+       -6.444
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_6",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     1.102,
+     0,
+     -5.883
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.3800000000000001
+    },
+    "via": [
+     {
+      "world": [
+       0.4720000000000001,
+       0,
+       -6.273
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_7",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     1.98,
+     0,
+     -6.111000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       1.35,
+       0,
+       -6.501
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_8",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     2.8579999999999997,
+     0,
+     -5.94
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       2.2279999999999998,
+       0,
+       -6.33
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_9",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     3.7359999999999998,
+     0,
+     -5.769
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       3.106,
+       0,
+       -6.159
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_0_10",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     5.118,
+     0,
+     -5.997000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       4.488,
+       0,
+       -6.3870000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_0",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -5.006,
+     0,
+     -4.8260000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -4.386,
+       0,
+       -5.216
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_1",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -4.128,
+     0,
+     -5.054
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       -3.508,
+       0,
+       -5.444
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_2",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -2.7459999999999996,
+     0,
+     -4.883
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       -2.1259999999999994,
+       0,
+       -5.273
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_3",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -1.8679999999999999,
+     0,
+     -5.111000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -1.2479999999999998,
+       0,
+       -5.501
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_4",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -0.99,
+     0,
+     -4.94
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.92
+    },
+    "via": [
+     {
+      "world": [
+       -0.37,
+       0,
+       -5.33
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_5",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -0.112,
+     0,
+     -4.769
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.1500000000000001
+    },
+    "via": [
+     {
+      "world": [
+       0.508,
+       0,
+       -5.159
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_6",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     0.766,
+     0,
+     -4.997000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.3800000000000001
+    },
+    "via": [
+     {
+      "world": [
+       1.3860000000000001,
+       0,
+       -5.3870000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_7",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     2.148,
+     0,
+     -4.8260000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       2.7680000000000002,
+       0,
+       -5.216
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_8",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     3.026,
+     0,
+     -5.054
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       3.646,
+       0,
+       -5.444
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_9",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     3.904,
+     0,
+     -4.883
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       4.524,
+       0,
+       -5.273
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_1_10",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     4.782,
+     0,
+     -5.111000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       5.402,
+       0,
+       -5.501
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_0",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -4.838,
+     0,
+     -3.9400000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -5.468,
+       0,
+       -4.33
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_1",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -3.96,
+     0,
+     -3.7690000000000006
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       -4.59,
+       0,
+       -4.159000000000001
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_2",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -3.082,
+     0,
+     -3.9970000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       -3.7119999999999997,
+       0,
+       -4.3870000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_3",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -2.204,
+     0,
+     -3.8260000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -2.834,
+       0,
+       -4.216
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_4",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -0.822,
+     0,
+     -4.054
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.92
+    },
+    "via": [
+     {
+      "world": [
+       -1.452,
+       0,
+       -4.444
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_5",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     0.056,
+     0,
+     -3.8830000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.1500000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -0.574,
+       0,
+       -4.273000000000001
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_6",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     0.9339999999999999,
+     0,
+     -4.111000000000001
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.3800000000000001
+    },
+    "via": [
+     {
+      "world": [
+       0.30399999999999994,
+       0,
+       -4.501
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_7",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     1.812,
+     0,
+     -3.9400000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       1.182,
+       0,
+       -4.33
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_8",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     3.194,
+     0,
+     -3.7690000000000006
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       2.564,
+       0,
+       -4.159000000000001
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_9",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     4.072,
+     0,
+     -3.9970000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       3.442,
+       0,
+       -4.3870000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_2_10",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     4.95,
+     0,
+     -3.8260000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       4.32,
+       0,
+       -4.216
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_0",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -5.174,
+     0,
+     -3.0540000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -4.554,
+       0,
+       -3.4440000000000004
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_1",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -3.792,
+     0,
+     -2.8830000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       -3.1719999999999997,
+       0,
+       -3.2730000000000006
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_2",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -2.9139999999999997,
+     0,
+     -3.111
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       -2.2939999999999996,
+       0,
+       -3.5010000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_3",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -2.036,
+     0,
+     -2.9400000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -1.416,
+       0,
+       -3.3300000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_4",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     -1.158,
+     0,
+     -2.7690000000000006
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.92
+    },
+    "via": [
+     {
+      "world": [
+       -0.5379999999999999,
+       0,
+       -3.1590000000000007
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_6",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     1.102,
+     0,
+     -2.8260000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.3800000000000001
+    },
+    "via": [
+     {
+      "world": [
+       1.722,
+       0,
+       -3.2160000000000006
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_7",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     1.98,
+     0,
+     -3.0540000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       2.6,
+       0,
+       -3.4440000000000004
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_8",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     2.8579999999999997,
+     0,
+     -2.8830000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       3.4779999999999998,
+       0,
+       -3.2730000000000006
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_9",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     3.7359999999999998,
+     0,
+     -3.111
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       4.356,
+       0,
+       -3.5010000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_3_10",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     5.118,
+     0,
+     -2.9400000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       5.738,
+       0,
+       -3.3300000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_0",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -5.006,
+     0,
+     -1.7690000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -5.636,
+       0,
+       -2.1590000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_1",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -4.128,
+     0,
+     -1.9970000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       -4.758,
+       0,
+       -2.3870000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_2",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -2.7459999999999996,
+     0,
+     -1.8260000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       -3.3759999999999994,
+       0,
+       -2.216
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_3",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     -1.8679999999999999,
+     0,
+     -2.0540000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -2.4979999999999998,
+       0,
+       -2.4440000000000004
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_4",
+   "character": "toon_ml_visitor_w1",
+   "at": {
+    "world": [
+     -0.99,
+     0,
+     -1.8830000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.92
+    },
+    "via": [
+     {
+      "world": [
+       -1.62,
+       0,
+       -2.2730000000000006
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_7",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     2.148,
+     0,
+     -1.7690000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       1.5180000000000002,
+       0,
+       -2.1590000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_8",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     3.026,
+     0,
+     -1.9970000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       2.396,
+       0,
+       -2.3870000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_9",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     3.904,
+     0,
+     -1.8260000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       3.274,
+       0,
+       -2.216
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_4_10",
+   "character": "toon_ml_visitor_m1",
+   "at": {
+    "world": [
+     4.782,
+     0,
+     -2.0540000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       4.152,
+       0,
+       -2.4440000000000004
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_0",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     -4.838,
+     0,
+     -0.8830000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -4.218,
+       0,
+       -1.2730000000000004
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_1",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     -3.96,
+     0,
+     -1.1110000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       -3.34,
+       0,
+       -1.5010000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_2",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     -3.082,
+     0,
+     -0.9400000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       -2.4619999999999997,
+       0,
+       -1.3300000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_3",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     -2.204,
+     0,
+     -0.7690000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       -1.584,
+       0,
+       -1.1590000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_6",
+   "character": "toon_ml_visitor_w4",
+   "at": {
+    "world": [
+     0.9339999999999999,
+     0,
+     -1.0540000000000005
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 1.3800000000000001
+    },
+    "via": [
+     {
+      "world": [
+       1.5539999999999998,
+       0,
+       -1.4440000000000004
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_7",
+   "character": "toon_ml_visitor_w2",
+   "at": {
+    "world": [
+     1.812,
+     0,
+     -0.8830000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       2.432,
+       0,
+       -1.2730000000000004
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_8",
+   "character": "toon_ml_child",
+   "at": {
+    "world": [
+     3.194,
+     0,
+     -1.1110000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.23
+    },
+    "via": [
+     {
+      "world": [
+       3.814,
+       0,
+       -1.5010000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_9",
+   "character": "toon_ml_visitor_m2",
+   "at": {
+    "world": [
+     4.072,
+     0,
+     -0.9400000000000004
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.46
+    },
+    "via": [
+     {
+      "world": [
+       4.692,
+       0,
+       -1.3300000000000005
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "historic_louvre_5_10",
+   "character": "toon_ml_visitor_m3",
+   "at": {
+    "world": [
+     4.95,
+     0,
+     -0.7690000000000003
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "route": {
+    "start": {
+     "shot": "h_return",
+     "offset": 0.6900000000000001
+    },
+    "via": [
+     {
+      "world": [
+       5.57,
+       0,
+       -1.1590000000000003
+      ]
+     }
+    ],
+    "speed": 0.63
+   },
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     -7.4
+    ]
+   },
+   "action": "idle"
+  },
+  {
+   "id": "return_guard_0",
+   "character": "toon_ml_guard",
+   "at": {
+    "world": [
+     -3.36,
+     0,
+     -6.11
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     0,
+     -4.42
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "return_guard_1",
+   "character": "toon_ml_guard",
+   "at": {
+    "world": [
+     3.36,
+     0,
+     -6.11
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     0,
+     -4.42
+    ]
+   },
+   "action": "idle_formal"
+  },
+  {
+   "id": "modern_phone_0",
+   "character": "toon_you",
+   "at": {
+    "world": [
+     -1.94,
+     0,
+     82993.66
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   }
+  },
+  {
+   "id": "modern_phone_1",
+   "character": "toon_redhead",
+   "at": {
+    "world": [
+     -1.01,
+     0,
+     82993.43
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   }
+  },
+  {
+   "id": "modern_phone_2",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     0.11,
+     0,
+     82993.58
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   }
+  },
+  {
+   "id": "modern_phone_3",
+   "character": "toon_boss",
+   "at": {
+    "world": [
+     1.14,
+     0,
+     82993.44
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   }
+  },
+  {
+   "id": "modern_phone_4",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     2.17,
+     0,
+     82993.68
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   }
+  },
+  {
+   "id": "modern_phone_5",
+   "character": "toon_scientist_b",
+   "at": {
+    "world": [
+     1.74,
+     0,
+     82995.03
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "action": "idle",
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   }
+  },
+  {
+   "id": "modern_louvre_0_0",
+   "character": "toon_redhead",
+   "at": {
+    "world": [
+     -4.08,
+     0,
+     82995.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -3.46,
+       0,
+       82994.51
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_0_1",
+   "character": "toon_you",
+   "at": {
+    "world": [
+     -2.44,
+     0,
+     82995.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.21
+    },
+    "via": [
+     {
+      "world": [
+       -1.8199999999999998,
+       0,
+       82994.51
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_0_2",
+   "character": "toon_scientist_b",
+   "at": {
+    "world": [
+     -1.4,
+     0,
+     82995.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.42
+    },
+    "via": [
+     {
+      "world": [
+       -0.7799999999999999,
+       0,
+       82994.51
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_0_3",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     0.24,
+     0,
+     82995.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.63
+    },
+    "via": [
+     {
+      "world": [
+       0.86,
+       0,
+       82994.51
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_0_6",
+   "character": "toon_redhead",
+   "at": {
+    "world": [
+     3.96,
+     0,
+     82995.1
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.42
+    },
+    "via": [
+     {
+      "world": [
+       4.58,
+       0,
+       82994.51
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_1_0",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     -3.96,
+     0,
+     82996.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -3.34,
+       0,
+       82995.87
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_1_1",
+   "character": "toon_redhead",
+   "at": {
+    "world": [
+     -2.3200000000000003,
+     0,
+     82996.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.21
+    },
+    "via": [
+     {
+      "world": [
+       -1.7000000000000002,
+       0,
+       82995.87
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_1_2",
+   "character": "toon_you",
+   "at": {
+    "world": [
+     -1.28,
+     0,
+     82996.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.42
+    },
+    "via": [
+     {
+      "world": [
+       -0.66,
+       0,
+       82995.87
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_1_3",
+   "character": "toon_scientist_b",
+   "at": {
+    "world": [
+     -0.24,
+     0,
+     82996.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.63
+    },
+    "via": [
+     {
+      "world": [
+       0.38,
+       0,
+       82995.87
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_1_4",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     1.4,
+     0,
+     82996.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       2.02,
+       0,
+       82995.87
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_1_5",
+   "character": "toon_boss",
+   "at": {
+    "world": [
+     2.44,
+     0,
+     82996.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.21
+    },
+    "via": [
+     {
+      "world": [
+       3.06,
+       0,
+       82995.87
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_1_6",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     4.08,
+     0,
+     82996.46
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.42
+    },
+    "via": [
+     {
+      "world": [
+       4.7,
+       0,
+       82995.87
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_2_0",
+   "character": "toon_boss",
+   "at": {
+    "world": [
+     -3.84,
+     0,
+     82997.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       -3.2199999999999998,
+       0,
+       82997.23
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_2_1",
+   "character": "toon_founder",
+   "at": {
+    "world": [
+     -2.8,
+     0,
+     82997.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.21
+    },
+    "via": [
+     {
+      "world": [
+       -2.1799999999999997,
+       0,
+       82997.23
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_2_2",
+   "character": "toon_redhead",
+   "at": {
+    "world": [
+     -1.1600000000000001,
+     0,
+     82997.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.42
+    },
+    "via": [
+     {
+      "world": [
+       -0.5400000000000001,
+       0,
+       82997.23
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_2_3",
+   "character": "toon_you",
+   "at": {
+    "world": [
+     -0.12,
+     0,
+     82997.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.63
+    },
+    "via": [
+     {
+      "world": [
+       0.5,
+       0,
+       82997.23
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_2_4",
+   "character": "toon_scientist_b",
+   "at": {
+    "world": [
+     1.52,
+     0,
+     82997.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.0
+    },
+    "via": [
+     {
+      "world": [
+       2.14,
+       0,
+       82997.23
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_2_5",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     2.56,
+     0,
+     82997.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.21
+    },
+    "via": [
+     {
+      "world": [
+       3.18,
+       0,
+       82997.23
+      ]
+     }
+    ],
+    "speed": 0.69
+   }
+  },
+  {
+   "id": "modern_louvre_2_6",
+   "character": "toon_boss",
+   "at": {
+    "world": [
+     3.5999999999999996,
+     0,
+     82997.82
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0,
+     1.95,
+     82989.85
+    ]
+   },
+   "route": {
+    "start": {
+     "shot": "m_glass",
+     "offset": 0.42
+    },
+    "via": [
+     {
+      "world": [
+       4.22,
+       0,
+       82997.23
+      ]
+     }
+    ],
+    "speed": 0.69
    }
   }
  ],
@@ -6820,7 +13257,7 @@
       "shot": "e_thumbprint"
      },
      {
-      "shot": "v_l14a"
+      "shot": "p_questioned"
      }
     ]
    ],
@@ -6836,6 +13273,496 @@
     "file": {
      "line": "l13c",
      "word": "file"
+    }
+   }
+  },
+  {
+   "id": "peruggia_lodging",
+   "script": "gags/room.gd",
+   "t": {
+    "shot": "p_questioned"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     36000.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_questioned"
+     },
+     {
+      "shot": "p_night"
+     }
+    ]
+   ],
+   "params": {
+    "question": {
+     "line": "l14a",
+     "word": "question"
+    },
+    "leave": {
+     "line": "l14c",
+     "word": "leave"
+    }
+   }
+  },
+  {
+   "id": "peruggia_lodging_night",
+   "script": "gags/room.gd",
+   "t": {
+    "shot": "p_night"
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_night"
+     },
+     {
+      "shot": "f_florence"
+     }
+    ]
+   ],
+   "at": {
+    "world": [
+     0,
+     0,
+     36000.0
+    ]
+   },
+   "params": {
+    "mode": "night",
+    "trunk": {
+     "line": "l15b",
+     "word": "trunk"
+    },
+    "letter": {
+     "shot": "p_letter"
+    },
+    "signature": {
+     "line": "l16b",
+     "word": "Leonard"
+    }
+   }
+  },
+  {
+   "id": "lodging_calendar",
+   "script": "library:display",
+   "t": {
+    "shot": "p_night"
+   },
+   "shown": [
+    [
+     {
+      "shot": "p_night"
+     },
+     {
+      "shot": "f_florence"
+     }
+    ]
+   ],
+   "at": {
+    "world": [
+     -1.378,
+     1.52,
+     35999.15
+    ]
+   },
+   "face": {
+    "world": [
+     0,
+     1.52,
+     35999.15
+    ]
+   },
+   "params": {
+    "kind": "calendar",
+    "size": 0.78,
+    "header": "PARIS",
+    "header_color": "#624033",
+    "pages": [
+     "1911",
+     "1912",
+     "1913"
+    ],
+    "flips": {
+     "from": {
+      "shot": "p_trunk"
+     },
+     "land": {
+      "line": "l15b",
+      "word": "years"
+     }
+    }
+   }
+  },
+  {
+   "id": "florence_skyline",
+   "script": "gags/florence.gd",
+   "t": {
+    "shot": "f_florence"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     42000.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "f_florence"
+     },
+     {
+      "shot": "f_geri"
+     }
+    ]
+   ],
+   "params": {
+    "italy": {
+     "line": "l17a",
+     "word": "Italy"
+    }
+   }
+  },
+  {
+   "id": "geri_dealer",
+   "script": "gags/geri_shop.gd",
+   "t": {
+    "shot": "f_geri"
+   },
+   "shown": [
+    [
+     {
+      "shot": "f_geri"
+     },
+     {
+      "shot": "i_arrival"
+     }
+    ]
+   ],
+   "at": {
+    "world": [
+     0,
+     0,
+     48000.0
+    ]
+   },
+   "params": {
+    "price": {
+     "line": "l17b",
+     "word": "million"
+    }
+   }
+  },
+  {
+   "id": "tripoli_entrance",
+   "script": "gags/tripoli_hotel.gd",
+   "t": {
+    "shot": "i_arrival"
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_arrival"
+     },
+     {
+      "shot": "i_false_bottom"
+     }
+    ]
+   ],
+   "at": {
+    "world": [
+     0,
+     0,
+     53000.0
+    ]
+   },
+   "params": {
+    "director": {
+     "line": "l18",
+     "word": "director"
+    }
+   }
+  },
+  {
+   "id": "tripoli_room_20",
+   "script": "gags/room_twenty.gd",
+   "t": {
+    "shot": "i_false_bottom"
+   },
+   "shown": [
+    [
+     {
+      "shot": "i_false_bottom"
+     },
+     {
+      "shot": "t_defence"
+     }
+    ]
+   ],
+   "at": {
+    "world": [
+     0,
+     0,
+     58500.0
+    ]
+   },
+   "params": {
+    "bottom": {
+     "line": "l19a",
+     "word": "bottom"
+    },
+    "silk": {
+     "line": "l19b",
+     "word": "is"
+    },
+    "take": {
+     "line": "l20a",
+     "word": "take",
+     "offset": 0.15
+    },
+    "arrest": {
+     "shot": "i_knock"
+    },
+    "knock": {
+     "line": "l20b",
+     "word": "knock"
+    },
+    "police": {
+     "line": "l20b",
+     "word": "police"
+    }
+   }
+  },
+  {
+   "id": "florence_assizes",
+   "script": "gags/florence_trial.gd",
+   "at": {
+    "world": [
+     0,
+     0,
+     65000.0
+    ]
+   },
+   "t": {
+    "shot": "t_defence"
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_defence"
+     },
+     {
+      "shot": "a_crossing"
+     }
+    ]
+   ],
+   "params": {
+    "mode": "court",
+    "defence": {
+     "line": "l21b",
+     "word": "Napoleon"
+    }
+   }
+  },
+  {
+   "id": "journey_alps",
+   "script": "gags/alpine_journey.gd",
+   "at": {
+    "world": [
+     0,
+     0,
+     71000.0
+    ]
+   },
+   "t": {
+    "shot": "a_crossing"
+   },
+   "shown": [
+    [
+     {
+      "shot": "a_crossing"
+     },
+     {
+      "shot": "t_cell"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "florence_cell",
+   "script": "gags/florence_trial.gd",
+   "at": {
+    "world": [
+     0,
+     0,
+     15000.0
+    ]
+   },
+   "t": {
+    "shot": "t_cell"
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_cell"
+     },
+     {
+      "shot": "h_return"
+     }
+    ]
+   ],
+   "params": {
+    "mode": "cell"
+   }
+  },
+  {
+   "id": "cell_calendar",
+   "script": "library:display",
+   "at": {
+    "world": [
+     0.51,
+     1.19,
+     14997.7
+    ]
+   },
+   "t": {
+    "shot": "t_cell"
+   },
+   "shown": [
+    [
+     {
+      "shot": "t_cell"
+     },
+     {
+      "shot": "h_return"
+     }
+    ]
+   ],
+   "params": {
+    "kind": "calendar",
+    "size": 0.94,
+    "header": "1913–1914",
+    "header_color": "#594f42",
+    "pages": [
+     "DIC.",
+     "GEN.",
+     "FEB.",
+     "MAR.",
+     "APR.",
+     "MAG.",
+     "GIU.",
+     "LUG."
+    ],
+    "flips": {
+     "from": {
+      "shot": "t_cell"
+     },
+     "land": {
+      "line": "l23",
+      "word": "months"
+     }
+    }
+   }
+  },
+  {
+   "id": "salon_1914",
+   "script": "gags/salon_carre.gd",
+   "t": {
+    "shot": "h_return"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "params": {
+    "mona": "back",
+    "sun": [
+     18,
+     56
+    ],
+    "shafts": 0.13
+   }
+  },
+  {
+   "id": "visitor_tally",
+   "script": "gags/louvre_coda.gd",
+   "t": {
+    "shot": "h_return"
+   },
+   "at": {
+    "world": [
+     0.0,
+     0,
+     2.13
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_return"
+     },
+     {
+      "shot": "m_glass"
+     }
+    ]
+   ],
+   "params": {
+    "mode": "tally",
+    "count": {
+     "line": "l24",
+     "word": "120,000"
+    }
+   }
+  },
+  {
+   "id": "salle_des_etats",
+   "script": "gags/louvre_coda.gd",
+   "t": {
+    "shot": "m_glass"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     83000.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "m_glass"
+     },
+     1000.0
+    ]
+   ],
+   "params": {
+    "mode": "modern",
+    "glass": {
+     "line": "l26a",
+     "word": "glass"
+    },
+    "wink": {
+     "line": "l26b",
+     "word": "it"
     }
    }
   }
@@ -7032,161 +13959,161 @@
   },
   {
    "id": "l14a",
-   "shot": "v_l14a",
+   "shot": "p_questioned",
    "at": 0.0,
    "text": "They even question you at home.",
    "style": "tense"
   },
   {
    "id": "l14b",
-   "shot": "v_l14b",
+   "shot": "p_questioned",
    "at": 0.0,
    "text": "She's right there.",
    "style": "whispers"
   },
   {
    "id": "l14c",
-   "shot": "v_l14c",
+   "shot": "p_questioned",
    "at": 0.0,
    "text": "They leave.",
    "style": ""
   },
   {
    "id": "l15a",
-   "shot": "v_l15a",
+   "shot": "p_night",
    "at": 0.0,
    "text": "But you can't sell her.",
    "style": "serious"
   },
   {
    "id": "l15b",
-   "shot": "v_l15b",
+   "shot": "p_trunk",
    "at": 0.0,
    "text": "So for two years, she lives in your trunk.",
    "style": "sighs"
   },
   {
    "id": "l16a",
-   "shot": "v_l16a",
+   "shot": "p_letter",
    "at": 0.0,
    "text": "Then you write to an art dealer in Florence,",
    "style": ""
   },
   {
    "id": "l16b",
-   "shot": "v_l16b",
+   "shot": "p_letter",
    "at": 0.0,
    "text": "and sign it \"Leonard V.\"",
    "style": "mischievously"
   },
   {
    "id": "l17a",
-   "shot": "v_l17a",
+   "shot": "f_florence",
    "at": 0.0,
    "text": "You'll bring her home to Italy.",
    "style": ""
   },
   {
    "id": "l17b",
-   "shot": "v_l17b",
+   "shot": "f_geri",
    "at": 0.0,
    "text": "For half a million lire.",
    "style": "excited"
   },
   {
    "id": "l18",
-   "shot": "v_l18",
+   "shot": "i_arrival",
    "at": 0.0,
    "text": "He brings the Uffizi's director to your hotel.",
    "style": ""
   },
   {
    "id": "l19a",
-   "shot": "v_l19a",
+   "shot": "i_false_bottom",
    "at": 0.0,
    "text": "You lift the trunk's false bottom,",
    "style": "tense"
   },
   {
    "id": "l19b",
-   "shot": "v_l19b",
+   "shot": "i_silk",
    "at": 0.0,
    "text": "and there she is, wrapped in red silk.",
    "style": "whispers"
   },
   {
    "id": "l20a",
-   "shot": "v_l20a",
+   "shot": "i_handoff",
    "at": 0.0,
    "text": "They take her \"to examine her.\"",
    "style": "mischievously"
   },
   {
    "id": "l20b",
-   "shot": "v_l20b",
+   "shot": "i_knock",
    "at": 0.0,
    "text": "The next knock is the police.",
    "style": "serious"
   },
   {
    "id": "l21a",
-   "shot": "v_l21a",
+   "shot": "t_defence",
    "at": 0.0,
    "text": "Your excuse?",
    "style": ""
   },
   {
    "id": "l21b",
-   "shot": "v_l21b",
+   "shot": "t_defence",
    "at": 0.0,
    "text": "Napoleon stole her from Italy.",
    "style": "proud"
   },
   {
    "id": "l21c",
-   "shot": "v_l21c",
+   "shot": "t_defence",
    "at": 0.0,
    "text": "You just brought her back.",
    "style": ""
   },
   {
    "id": "l22",
-   "shot": "v_l22",
+   "shot": "a_crossing",
    "at": 0.0,
    "text": "Except Leonardo carried her to France himself.",
    "style": "serious"
   },
   {
    "id": "l23",
-   "shot": "v_l23",
+   "shot": "t_cell",
    "at": 0.0,
    "text": "You serve about seven months.",
    "style": ""
   },
   {
    "id": "l24",
-   "shot": "v_l24",
+   "shot": "h_return",
    "at": 0.0,
    "text": "Back in the Louvre, 120,000 people come to see her in two days.",
    "style": "excited"
   },
   {
    "id": "l25",
-   "shot": "v_l25",
+   "shot": "h_fame",
    "at": 0.0,
    "text": "Your heist made her the most famous painting on Earth.",
    "style": ""
   },
   {
    "id": "l26a",
-   "shot": "v_l26a",
+   "shot": "m_glass",
    "at": 0.0,
    "text": "Today she sits behind bulletproof glass.",
    "style": "serious"
   },
   {
    "id": "l26b",
-   "shot": "v_l26b",
+   "shot": "m_loop",
    "at": 0.0,
    "text": "And this time, you didn't build it.",
    "style": "mischievously"
@@ -8876,486 +15803,1550 @@
    }
   },
   {
-   "name": "v_l14a",
+   "name": "p_questioned",
    "duration": "fit",
+   "hold": 0.75,
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f5e3c6",
+     "energy": 0.82,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.018,
+     "color": "#e9dbac",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.91,
+       1.98,
+       36002.33
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.08,
+       1.15,
+       35999.48
+      ]
+     },
+     "lens_mm": 22
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -0.93,
+       1.44,
+       35998.37
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.8,
+       1.16,
+       35996.33
+      ]
+     },
+     "lens_mm": 43,
+     "dof": {
+      "strength": 0.22
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out",
+    "start": {
+     "line": "l14a",
+     "word": "question",
+     "offset": -0.07
+    },
+    "end": {
+     "line": "l14c",
+     "word": "leave",
+     "offset": 0.39
+    }
    }
   },
   {
-   "name": "v_l14b",
+   "name": "p_night",
    "duration": "fit",
+   "look": {
+    "base": "toon_drama",
+    "time": "22:30",
+    "ambient": {
+     "color": "#9daed0",
+     "energy": 0.37,
+     "sky": 0.12
+    },
+    "fog": {
+     "begin": 18,
+     "end": 60,
+     "curve": 1.1,
+     "volumetric": 0.018,
+     "color": "#9ba5b8"
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.05,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.6,
+     "bloom": 0.045,
+     "threshold": 1.1
+    },
+    "exposure": 1.08
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.91,
+       1.42,
+       36001.97
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.5,
+       0.99,
+       35999.96
+      ]
+     },
+     "lens_mm": 33,
+     "dof": {
+      "strength": 0.18
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.73,
+       1.31,
+       36001.62
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.59,
+       0.99,
+       35999.85
+      ]
+     },
+     "lens_mm": 35,
+     "dof": {
+      "strength": 0.23
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l14c",
+   "name": "p_trunk",
    "duration": "fit",
+   "hold": 0.66,
+   "look": {
+    "base": "toon_drama",
+    "time": "22:30",
+    "ambient": {
+     "color": "#9daed0",
+     "energy": 0.37,
+     "sky": 0.12
+    },
+    "fog": {
+     "begin": 18,
+     "end": 60,
+     "curve": 1.1,
+     "volumetric": 0.018,
+     "color": "#9ba5b8"
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.05,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.6,
+     "bloom": 0.045,
+     "threshold": 1.1
+    },
+    "exposure": 1.08
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.27,
+       2.24,
+       36000.04
+      ]
+     },
+     "look_at": {
+      "world": [
+       -1.36,
+       1.84,
+       35999.15
+      ]
+     },
+     "lens_mm": 46,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.18,
+       2.04,
+       36001.61
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.61,
+       0.38,
+       36000.66
+      ]
+     },
+     "lens_mm": 34,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out",
+    "start": {
+     "line": "l15b",
+     "word": "years",
+     "offset": 0.15
+    },
+    "end": {
+     "line": "l15b",
+     "word": "trunk",
+     "offset": -0.22
+    }
    }
   },
   {
-   "name": "v_l15a",
+   "name": "p_letter",
    "duration": "fit",
+   "hold": 0.55,
+   "look": {
+    "base": "toon_drama",
+    "time": "22:30",
+    "ambient": {
+     "color": "#9daed0",
+     "energy": 0.37,
+     "sky": 0.12
+    },
+    "fog": {
+     "begin": 18,
+     "end": 60,
+     "curve": 1.1,
+     "volumetric": 0.018,
+     "color": "#9ba5b8"
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 1.05,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.6,
+     "bloom": 0.045,
+     "threshold": 1.1
+    },
+    "exposure": 1.08
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.05,
+       1.94,
+       36001.36
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.57,
+       0.99,
+       35999.9
+      ]
+     },
+     "lens_mm": 35,
+     "dof": {
+      "strength": 0.17
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.39,
+       1.41,
+       36000.62
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.54,
+       0.8,
+       35999.994
+      ]
+     },
+     "lens_mm": 53,
+     "dof": {
+      "strength": 0.22
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out",
+    "end": {
+     "line": "l16b",
+     "word": "Leonard",
+     "offset": 0.27
+    }
    }
   },
   {
-   "name": "v_l15b",
+   "name": "f_florence",
    "duration": "fit",
+   "hold": 0.37,
+   "dissolve_in": 0.24,
+   "look": {
+    "base": "toon_bright",
+    "time": "15:35",
+    "sun": {
+     "elevation": 31,
+     "azimuth": 34,
+     "color": "#ffe4b8",
+     "energy": 1.31,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#e4edec",
+     "energy": 0.81,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.05,
+     "saturation": 1.14,
+     "vignette": 0.1,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -0.24,
+       1.84,
+       42005.23
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.12,
+       2.2,
+       41966.0
+      ]
+     },
+     "lens_mm": 27
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.28,
+       2.83,
+       42004.69
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.18,
+       2.62,
+       41966.0
+      ]
+     },
+     "lens_mm": 27
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l16a",
+   "name": "f_geri",
    "duration": "fit",
+   "hold": 0.57,
+   "look": {
+    "base": "toon_bright",
+    "time": "15:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#fff0d4",
+     "energy": 0.87,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.017,
+     "color": "#e4cdae",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.18,
+       1.86,
+       48002.63
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.19,
+       1.09,
+       47999.7
+      ]
+     },
+     "lens_mm": 27
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.52,
+       1.75,
+       48002.06
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.26,
+       1.01,
+       47999.71
+      ]
+     },
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.15
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out",
+    "end": {
+     "line": "l17b",
+     "word": "lire",
+     "offset": 0.16
+    }
    }
   },
   {
-   "name": "v_l16b",
+   "name": "i_arrival",
    "duration": "fit",
+   "hold": 0.61,
+   "look": {
+    "base": "toon_bright",
+    "time": "15:15",
+    "sun": {
+     "elevation": 29,
+     "azimuth": 34,
+     "color": "#ffe7c6",
+     "energy": 1.18,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f5e6d1",
+     "energy": 0.87,
+     "sky": 0.26
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.014,
+     "color": "#eed6b4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -1.64,
+       4.11,
+       53006.7
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.08,
+       2.37,
+       52999.96
+      ]
+     },
+     "lens_mm": 24
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.46,
+       2.93,
+       53005.14
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.02,
+       2.25,
+       52999.38
+      ]
+     },
+     "lens_mm": 27,
+     "dof": {
+      "strength": 0.11
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l17a",
+   "name": "i_false_bottom",
    "duration": "fit",
+   "hold": 0.2,
+   "look": {
+    "base": "toon_bright",
+    "time": "15:15",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e6cd",
+     "energy": 0.87,
+     "sky": 0.24
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.016,
+     "color": "#ead5bd",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.21,
+       2.16,
+       58502.62
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.02,
+       1.13,
+       58499.79
+      ]
+     },
+     "lens_mm": 25,
+     "dof": {
+      "strength": 0.13
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.96,
+       1.97,
+       58501.82
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.06,
+       1.0,
+       58500.03
+      ]
+     },
+     "lens_mm": 28,
+     "dof": {
+      "strength": 0.17
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l17b",
+   "name": "i_silk",
    "duration": "fit",
+   "hold": 0.42,
+   "look": {
+    "base": "toon_bright",
+    "time": "15:15",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e6cd",
+     "energy": 0.87,
+     "sky": 0.24
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.016,
+     "color": "#ead5bd",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.17,
+       2.23,
+       58501.05
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.07,
+       0.79,
+       58500.18
+      ]
+     },
+     "lens_mm": 37,
+     "dof": {
+      "strength": 0.2
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.91,
+       2.0,
+       58500.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.07,
+       0.76,
+       58500.18
+      ]
+     },
+     "lens_mm": 40,
+     "dof": {
+      "strength": 0.24
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l18",
+   "name": "i_handoff",
    "duration": "fit",
+   "hold": 0.57,
+   "look": {
+    "base": "toon_bright",
+    "time": "15:15",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e6cd",
+     "energy": 0.87,
+     "sky": 0.24
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.016,
+     "color": "#ead5bd",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.89,
+       1.87,
+       58501.4
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.48,
+       1.06,
+       58499.56
+      ]
+     },
+     "lens_mm": 25,
+     "dof": {
+      "strength": 0.13
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1.66,
+       1.81,
+       58500.55
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.76,
+       1.14,
+       58498.0
+      ]
+     },
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.15
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l19a",
+   "name": "i_knock",
    "duration": "fit",
+   "hold": 0.64,
+   "look": {
+    "base": "toon_bright",
+    "time": "16:00",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#e8e5da",
+     "energy": 0.84,
+     "sky": 0.24
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.016,
+     "color": "#ead5bd",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -0.2,
+       1.67,
+       58500.07
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.54,
+       1.27,
+       58497.38
+      ]
+     },
+     "lens_mm": 28,
+     "dof": {
+      "strength": 0.14
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.14,
+       1.63,
+       58499.84
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.47,
+       1.22,
+       58497.17
+      ]
+     },
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.15
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l19b",
+   "name": "t_defence",
    "duration": "fit",
+   "hold": 0.45,
+   "look": {
+    "base": "toon_bright",
+    "time": "14:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f6e9d5",
+     "energy": 0.88,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.018,
+     "color": "#d9c3a8",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       2.95,
+       4.05,
+       65005.99
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.0,
+       1.32,
+       64998.95
+      ]
+     },
+     "lens_mm": 22,
+     "dof": {
+      "strength": 0.1
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1.49,
+       1.91,
+       65002.11
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.1,
+       1.3,
+       65000.07
+      ]
+     },
+     "lens_mm": 29,
+     "dof": {
+      "strength": 0.18
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l20a",
+   "name": "a_crossing",
    "duration": "fit",
+   "hold": 0.35,
+   "look": {
+    "base": "toon_bright",
+    "time": "08:40",
+    "sun": {
+     "elevation": 28,
+     "azimuth": 138,
+     "color": "#ffe6bd",
+     "energy": 1.7,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#e1ebee",
+     "energy": 1.0,
+     "sky": 0.58
+    },
+    "fog": {
+     "begin": 17,
+     "end": 245,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#d9e4ee",
+     "anisotropy": 0.55,
+     "length": 92
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.17,
+     "vignette": 0.11,
+     "grain": 0.0
+    }
+   },
+   "dissolve_in": 0.18,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.43,
+       5.12,
+       71010.68
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.32,
+       3.6,
+       70996.79
+      ]
+     },
+     "lens_mm": 20,
+     "dof": {
+      "strength": 0.0
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       3.29,
+       3.82,
+       71008.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       1.67,
+       2.68,
+       70998.4
+      ]
+     },
+     "lens_mm": 21,
+     "dof": {
+      "strength": 0.07
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l20b",
+   "name": "t_cell",
    "duration": "fit",
+   "hold": 0.49,
+   "look": {
+    "base": "toon_bright",
+    "time": "14:10",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#e2e7e1",
+     "energy": 0.62,
+     "sky": 0.24
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.018,
+     "color": "#d9c3a8",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.13,
+       1.82,
+       15002.37
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.31,
+       1.28,
+       14998.47
+      ]
+     },
+     "lens_mm": 24,
+     "dof": {
+      "strength": 0.0
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -0.21,
+       1.68,
+       15001.47
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.28,
+       1.3,
+       14998.09
+      ]
+     },
+     "lens_mm": 25,
+     "dof": {
+      "strength": 0.11
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l21a",
+   "name": "h_return",
    "duration": "fit",
+   "hold": 0.51,
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe6c8",
+     "energy": 0.95,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
+   "dissolve_in": 0.21,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       2.52,
+       4.36,
+       6.26
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.12,
+       1.94,
+       -5.61
+      ]
+     },
+     "lens_mm": 22
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.27,
+       1.73,
+       3.76
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.0,
+       1.41,
+       2.03
+      ]
+     },
+     "lens_mm": 34
     },
-    "lens_mm": 30
+    "ease": "in_out",
+    "end": {
+     "line": "l24",
+     "word": "120,000",
+     "offset": 0.11
+    }
    }
   },
   {
-   "name": "v_l21b",
+   "name": "h_fame",
    "duration": "fit",
+   "hold": 0.3,
+   "look": {
+    "base": "toon_bright",
+    "time": "10:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 1.35,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe6c8",
+     "energy": 0.95,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#f6dcb4",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.22,
+     "vignette": 0.14,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -0.44,
+       2.57,
+       -0.48
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.02,
+       1.93,
+       -6.74
+      ]
+     },
+     "lens_mm": 26
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       2.32,
+       7.43,
+       5.11
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.0,
+       2.09,
+       -5.48
+      ]
+     },
+     "lens_mm": 23
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l21c",
+   "name": "m_glass",
    "duration": "fit",
+   "hold": 0.25,
+   "look": {
+    "base": "toon_bright",
+    "time": "12:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 0.22,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#e1e8f1",
+     "energy": 0.88,
+     "sky": 0.26
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#deebf1",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.14,
+     "vignette": 0.11,
+     "grain": 0.0
+    }
+   },
+   "dissolve_in": 0.25,
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1.25,
+       3.16,
+       82997.09
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.04,
+       2.03,
+       82989.86
+      ]
+     },
+     "lens_mm": 23,
+     "dof": {
+      "strength": 0.12
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.46,
+       2.22,
+       82992.59
+      ]
+     },
+     "look_at": {
+      "world": [
+       0.0,
+       2.04,
+       82989.95
+      ]
+     },
+     "lens_mm": 30,
+     "dof": {
+      "strength": 0.13
+     }
     },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   },
   {
-   "name": "v_l22",
+   "name": "m_loop",
    "duration": "fit",
+   "hold": 0.45,
+   "look": {
+    "base": "toon_bright",
+    "time": "12:40",
+    "sun": {
+     "elevation": 56,
+     "azimuth": 18,
+     "color": "#fff0d8",
+     "energy": 0.22,
+     "shadows": true,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#e1e8f1",
+     "energy": 0.88,
+     "sky": 0.26
+    },
+    "fog": {
+     "begin": 30,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#deebf1",
+     "anisotropy": 0.55,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.14,
+     "vignette": 0.11,
+     "grain": 0.0
+    }
+   },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
+    "from": {
+     "at": {
+      "world": [
+       0.39,
+       2.08,
+       82992.54
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.19,
+       1.94,
+       82989.94
+      ]
+     },
+     "lens_mm": 29,
+     "dof": {
+      "strength": 0.17
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       0.2,
+       2.1,
+       82992.16
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.2,
+       1.98,
+       82989.94
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.17
+     }
     },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l23",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l24",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l25",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l26a",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
-   }
-  },
-  {
-   "name": "v_l26b",
-   "duration": "fit",
-   "camera": {
-    "at": {
-     "world": [
-      0,
-      1.6,
-      6
-     ]
-    },
-    "look_at": {
-     "world": [
-      0,
-      1.4,
-      0
-     ]
-    },
-    "lens_mm": 30
+    "ease": "in_out"
    }
   }
  ]

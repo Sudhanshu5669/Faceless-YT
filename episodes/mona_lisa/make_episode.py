@@ -604,7 +604,7 @@ def magistrate():
 
 def evidence_room():
     start = {"shot": "e_thumbprint"}
-    shown = [[start, {"shot": "v_l14a"}]]
+    shown = [[start, {"shot": "p_questioned"}]]
 
     def ep(x, y, z):
         return P(x, y, 30000.0 + z)
@@ -630,6 +630,417 @@ def evidence_room():
     return shot, gag, actors
 
 
+def peruggia_room():
+    start = {"shot": "p_questioned"}
+    shown = [[start, {"shot": "p_night"}]]
+    question = W("l14a", "question")
+    leave = W("l14c", "leave")
+
+    def pp(x, y, z):
+        return P(x, y, 36000.0 + z)
+
+    look = {**SALON, "ambient": {"color": "#f5e3c6", "energy": 0.82, "sky": 0.25},
+            "fog": {**SALON["fog"], "volumetric": 0.018, "color": "#e9dbac"}}
+    shot = {
+        "name": "p_questioned", "duration": "fit", "hold": 0.75, "look": look,
+        "camera": {
+            "from": {"at": pp(0.91, 1.98, 2.33), "look_at": pp(-0.08, 1.15, -0.52), "lens_mm": 22},
+            "to": {"at": pp(-0.93, 1.44, -1.63), "look_at": pp(-0.80, 1.16, -3.67), "lens_mm": 43,
+                   "dof": {"strength": 0.22}},
+            "ease": "in_out", "start": W("l14a", "question", -0.07), "end": W("l14c", "leave", 0.39),
+        },
+    }
+    gag = {"id": "peruggia_lodging", "script": "gags/room.gd", "t": start, "at": pp(0, 0, 0), "shown": shown,
+           "params": {"question": question, "leave": leave}}
+    actors = [
+        {"id": "room_peruggia", "character": "toon_ml_peruggia_shirt", "at": pp(-0.60, 0, 0.21),
+         "shown": shown, "keep_y": True, "action": "idle", "facing": pp(0.70, 0, 0.25),
+         "cues": [{"t": start, "expression": "nervous"}, {"t": question, "expression": "side_eye"},
+                  {"t": leave, "expression": "neutral"}]},
+        {"id": "room_inspector", "character": "toon_ml_inspector", "at": pp(0.52, 0, -0.54),
+         "shown": shown, "keep_y": True, "action": "idle", "facing": pp(-0.27, 0, 0.87),
+         "route": {"via": [pp(0.81, 0, -2.68), pp(0.83, 0, -3.57)], "start": W("l14c", "leave", -0.49),
+                   "speed": 1.55},
+         "cues": [{"t": start, "expression": "thinking"}, {"t": question, "expression": "deadpan"}]},
+        {"id": "room_neighbor", "character": "toon_ml_worker_b", "at": pp(0.72, 0, -3.90),
+         "shown": shown, "keep_y": True,
+         "route": {"via": [pp(0.72, 0, -2.86), pp(1.18, 0, -2.78)], "start": start, "speed": 0.94}},
+    ]
+    return shot, gag, actors
+
+
+def peruggia_room_night():
+    start = {"shot": "p_night"}
+    letter = {"shot": "p_letter"}
+    shown = [[start, {"shot": "f_florence"}]]
+    trunk = W("l15b", "trunk")
+    signature = W("l16b", "Leonard")
+
+    def pp(x, y, z):
+        return P(x, y, 36000.0 + z)
+
+    def frame(at, aim, lens, dof):
+        return {"at": pp(*at), "look_at": pp(*aim), "lens_mm": lens, "dof": {"strength": dof}}
+
+    look = {
+        "base": "toon_drama", "time": "22:30",
+        "ambient": {"color": "#9daed0", "energy": 0.37, "sky": 0.12},
+        "fog": {"begin": 18, "end": 60, "curve": 1.1, "volumetric": 0.018, "color": "#9ba5b8"},
+        "grade": {"contrast": 1.04, "saturation": 1.05, "vignette": 0.16, "grain": 0.0},
+        "glow": {"enabled": True, "intensity": 0.60, "bloom": 0.045, "threshold": 1.1},
+        "exposure": 1.08,
+    }
+    shots = [
+        {"name": "p_night", "duration": "fit", "look": look,
+         "camera": {"from": frame((0.91, 1.42, 1.97), (-0.50, 0.99, -0.04), 33, 0.18),
+                    "to": frame((0.73, 1.31, 1.62), (-0.59, 0.99, -0.15), 35, 0.23), "ease": "in_out"}},
+        {"name": "p_trunk", "duration": "fit", "hold": 0.66, "look": look,
+         "camera": {"from": frame((0.27, 2.24, 0.04), (-1.36, 1.84, -0.85), 46, 0.14),
+                    "to": frame((0.18, 2.04, 1.61), (-0.61, 0.38, 0.66), 34, 0.14),
+                    "ease": "in_out", "start": W("l15b", "years", 0.15),
+                    "end": W("l15b", "trunk", -0.22)}},
+        {"name": "p_letter", "duration": "fit", "hold": 0.55, "look": look,
+         "camera": {"from": frame((0.05, 1.94, 1.36), (0.57, 0.99, -0.10), 35, 0.17),
+                    "to": frame((0.39, 1.41, 0.62), (0.54, 0.80, -0.006), 53, 0.22),
+                    "ease": "in_out", "end": W("l16b", "Leonard", 0.27)}},
+    ]
+    gags = [
+        {"id": "peruggia_lodging_night", "script": "gags/room.gd", "t": start, "shown": shown, "at": pp(0, 0, 0),
+         "params": {"mode": "night", "trunk": trunk, "letter": letter, "signature": signature}},
+        {"id": "lodging_calendar", "script": "library:display", "t": start, "shown": shown,
+         "at": pp(-1.378, 1.52, -0.85), "face": pp(0, 1.52, -0.85),
+         "params": {"kind": "calendar", "size": 0.78, "header": "PARIS", "header_color": "#624033",
+                    "pages": ["1911", "1912", "1913"],
+                    "flips": {"from": {"shot": "p_trunk"}, "land": W("l15b", "years")}}},
+    ]
+    actors = [
+        {"id": "room_keeper", "character": "toon_ml_peruggia_shirt", "at": pp(-0.68, 0.10, -0.36),
+         "facing": pp(-0.32, 0, 0.64), "shown": [[start, letter]], "keep_y": True, "action": "sit",
+         "cues": [{"t": start, "expression": "thinking"}, {"t": W("l15a", "sell"), "expression": "sad"},
+                  {"t": trunk, "expression": "deadpan"}]},
+        {"id": "room_writer", "character": "toon_ml_peruggia_shirt", "at": pp(0.55, 0, -0.38),
+         "facing": pp(0.39, 0, 0.27), "shown": [[letter, {"shot": "f_florence"}]], "keep_y": True, "action": "sit",
+         "cues": [{"t": letter, "expression": "thinking"}, {"t": signature, "expression": "determined"}]},
+    ]
+    return shots, gags, actors
+
+
+def florence_skyline():
+    start = {"shot": "f_florence"}
+
+    def fp(x, y, z):
+        return P(x, y, 42000.0 + z)
+
+    look = {
+        **SALON, "time": "15:35",
+        "sun": {"elevation": 31, "azimuth": 34, "color": "#ffe4b8", "energy": 1.31,
+                "shadows": True, "visible": False},
+        "ambient": {"color": "#e4edec", "energy": 0.81, "sky": 0.25},
+        "grade": {"contrast": 1.05, "saturation": 1.14, "vignette": 0.10, "grain": 0.0},
+    }
+    shot = {"name": "f_florence", "duration": "fit", "hold": 0.37, "dissolve_in": 0.24, "look": look,
+            "camera": {"from": {"at": fp(-0.24, 1.84, 5.23), "look_at": fp(-0.12, 2.20, -34.0), "lens_mm": 27},
+                       "to": {"at": fp(0.28, 2.83, 4.69), "look_at": fp(0.18, 2.62, -34.0), "lens_mm": 27},
+                       "ease": "in_out"}}
+    gag = {"id": "florence_skyline", "script": "gags/florence.gd", "t": start, "at": fp(0, 0, 0),
+           "shown": [[start, {"shot": "f_geri"}]], "params": {"italy": W("l17a", "Italy")}}
+    return shot, gag
+
+
+def geri_shop():
+    start = {"shot": "f_geri"}
+    shown = [[start, {"shot": "i_arrival"}]]
+    price = W("l17b", "million")
+
+    def shop(x, y, z):
+        return P(x, y, 48000.0 + z)
+
+    look = {
+        **SALON, "time": "15:10",
+        "ambient": {"color": "#fff0d4", "energy": 0.87, "sky": 0.25},
+        "fog": {**SALON["fog"], "volumetric": 0.017, "color": "#e4cdae"},
+    }
+    shot = {"name": "f_geri", "duration": "fit", "hold": 0.57, "look": look,
+            "camera": {
+                "from": {"at": shop(1.18, 1.86, 2.63), "look_at": shop(-0.19, 1.09, -0.30), "lens_mm": 27},
+                "to": {"at": shop(0.52, 1.75, 2.06), "look_at": shop(-0.26, 1.01, -0.29), "lens_mm": 26,
+                       "dof": {"strength": 0.15}},
+                "ease": "in_out", "end": W("l17b", "lire", 0.16),
+            }}
+    gag = {"id": "geri_dealer", "script": "gags/geri_shop.gd", "t": start, "shown": shown,
+           "at": shop(0, 0, 0), "params": {"price": price}}
+    actors = [
+        {"id": "geri_counter", "character": "toon_ml_geri", "at": shop(0.23, 0, -0.65), "shown": shown,
+         "keep_y": True, "action": "sit", "facing": shop(-0.29, 0, 0.52),
+         "cues": [{"t": start, "expression": "thinking"}, {"t": price, "expression": "surprised"}]},
+        {"id": "geri_peruggia", "character": "toon_ml_peruggia_shirt", "at": shop(-1.01, 0, -0.26), "shown": shown,
+         "keep_y": True, "action": "idle", "facing": shop(0.24, 0, -0.24),
+         "cues": [{"t": start, "expression": "neutral"}, {"t": price, "expression": "determined"}]},
+        {"id": "geri_assistant", "character": "toon_ml_worker_b", "at": shop(-1.45, 0, -2.68), "shown": shown,
+         "keep_y": True, "route": {"via": [shop(1.84, 0, -2.68)], "start": start, "speed": 0.87}},
+        {"id": "geri_browser", "character": "toon_ml_visitor_w3", "at": shop(1.94, 0, -3.08), "shown": shown,
+         "keep_y": True, "action": "idle", "facing": shop(2.48, 0, -3.68),
+         "cues": [{"t": start, "expression": "thinking"}]},
+    ]
+    return shot, gag, actors
+
+
+def tripoli_arrival():
+    start = {"shot": "i_arrival"}
+    shown = [[start, {"shot": "i_false_bottom"}]]
+
+    def hotel(x, y, z):
+        return P(x, y, 53000.0 + z)
+
+    def route(x, speed):
+        return {"via": [hotel(x, 0, -1.90), hotel(x, 0.16, -2.10), hotel(x, 0.32, -2.45),
+                        hotel(x, 0.48, -2.80), hotel(x, 0.64, -3.15)],
+                "start": start, "speed": speed}
+
+    look = {
+        **SALON, "time": "15:15",
+        "sun": {"elevation": 29, "azimuth": 34, "color": "#ffe7c6", "energy": 1.18,
+                "shadows": True, "visible": False},
+        "ambient": {"color": "#f5e6d1", "energy": 0.87, "sky": 0.26},
+        "fog": {**SALON["fog"], "volumetric": 0.014, "color": "#eed6b4"},
+    }
+    shot = {"name": "i_arrival", "duration": "fit", "hold": 0.61, "look": look,
+            "camera": {"from": {"at": hotel(-1.64, 4.11, 6.70), "look_at": hotel(0.08, 2.37, -0.04), "lens_mm": 24},
+                       "to": {"at": hotel(0.46, 2.93, 5.14), "look_at": hotel(0.02, 2.25, -0.62), "lens_mm": 27,
+                              "dof": {"strength": 0.11}},
+                       "ease": "in_out"}}
+    gag = {"id": "tripoli_entrance", "script": "gags/tripoli_hotel.gd", "t": start, "shown": shown,
+           "at": hotel(0, 0, 0), "params": {"director": W("l18", "director")}}
+    actors = [
+        {"id": "arrival_geri", "character": "toon_ml_geri", "at": hotel(-0.47, 0, 1.29), "shown": shown,
+         "keep_y": True, "route": route(-0.47, 1.62)},
+        {"id": "arrival_poggi", "character": "toon_ml_poggi", "at": hotel(0.41, 0, 1.89), "shown": shown,
+         "keep_y": True, "route": route(0.41, 1.58)},
+        {"id": "arrival_passer", "character": "toon_ml_visitor_w1", "at": hotel(1.57, 0, 2.08), "shown": shown,
+         "keep_y": True, "route": {"via": [hotel(4.13, 0, 2.08)], "start": start, "speed": 1.08}},
+        {"id": "arrival_attendant", "character": "toon_ml_worker_c", "at": hotel(0.79, 0.80, -3.48), "shown": shown,
+         "keep_y": True, "facing": hotel(-0.25, 0, -1.08), "action": "idle_formal"},
+    ]
+    return shot, gag, actors
+
+
+def room_twenty():
+    start = {"shot": "i_false_bottom"}
+    reveal = {"shot": "i_silk"}
+    arrest = {"shot": "i_knock"}
+    end = {"shot": "t_defence"}
+    guests = [[start, arrest]]
+    bottom = W("l19a", "bottom")
+    silk = W("l19b", "is")
+    take = W("l20a", "take", 0.15)
+    knock = W("l20b", "knock")
+    police = W("l20b", "police")
+
+    def room(x, y, z):
+        return P(x, y, 58500.0 + z)
+
+    def frame(at, aim, lens, dof):
+        return {"at": room(*at), "look_at": room(*aim), "lens_mm": lens, "dof": {"strength": dof}}
+
+    look = {**SALON, "time": "15:15",
+            "ambient": {"color": "#f6e6cd", "energy": 0.87, "sky": 0.24},
+            "fog": {**SALON["fog"], "volumetric": 0.016, "color": "#ead5bd"}}
+    next_day = {**look, "time": "16:00", "ambient": {"color": "#e8e5da", "energy": 0.84, "sky": 0.24}}
+    shots = [
+        {"name": "i_false_bottom", "duration": "fit", "hold": 0.20, "look": look,
+         "camera": {"from": frame((1.21, 2.16, 2.62), (0.02, 1.13, -0.21), 25, 0.13),
+                    "to": frame((0.96, 1.97, 1.82), (0.06, 1.00, 0.03), 28, 0.17),
+                    "ease": "in_out"}},
+        {"name": "i_silk", "duration": "fit", "hold": 0.42, "look": look,
+         "camera": {"from": frame((1.17, 2.23, 1.05), (0.07, 0.79, 0.18), 37, 0.20),
+                    "to": frame((0.91, 2.00, 0.90), (0.07, 0.76, 0.18), 40, 0.24),
+                    "ease": "in_out"}},
+        {"name": "i_handoff", "duration": "fit", "hold": 0.57, "look": look,
+         "camera": {"from": frame((1.89, 1.87, 1.40), (0.48, 1.06, -0.44), 25, 0.13),
+                    "to": frame((1.66, 1.81, 0.55), (0.76, 1.14, -2.00), 26, 0.15),
+                    "ease": "in_out"}},
+        {"name": "i_knock", "duration": "fit", "hold": 0.64, "look": next_day,
+         "camera": {"from": frame((-0.20, 1.67, 0.07), (0.54, 1.27, -2.62), 28, 0.14),
+                    "to": frame((0.14, 1.63, -0.16), (0.47, 1.22, -2.83), 26, 0.15),
+                    "ease": "in_out"}},
+    ]
+    gag = {"id": "tripoli_room_20", "script": "gags/room_twenty.gd", "t": start, "shown": [[start, end]],
+           "at": room(0, 0, 0), "params": {"bottom": bottom, "silk": silk, "take": take,
+                                         "arrest": arrest, "knock": knock, "police": police}}
+    actors = [
+        {"id": "hotel_peruggia", "character": "toon_ml_peruggia_shirt", "at": room(-0.79, 0, -0.08),
+         "shown": guests, "keep_y": True, "action": "idle", "facing": room(0.28, 0, 0.02),
+         "cues": [{"t": start, "expression": "scheming"}, {"t": bottom, "expression": "effort"},
+                  {"t": reveal, "expression": "thinking"}, {"t": silk, "expression": "smug"},
+                  {"t": take, "expression": "neutral"}]},
+        {"id": "hotel_geri", "character": "toon_ml_geri", "at": room(0.19, 0, -0.90), "shown": guests,
+         "keep_y": True, "action": "idle", "facing": room(0.04, 0, 0.16),
+         "route": {"via": [room(0.66, 0, -1.62), room(0.67, 0, -3.46), room(-0.82, 0, -3.72)],
+                   "start": W("l20a", "take", -0.16), "speed": 1.65},
+         "cues": [{"t": start, "expression": "thinking"}, {"t": silk, "expression": "surprised"}]},
+        {"id": "hotel_poggi", "character": "toon_ml_poggi", "at": room(0.80, 0, -0.25), "shown": guests,
+         "keep_y": True, "action": "idle", "facing": room(0.12, 0, 0.28),
+         "route": {"via": [room(0.77, 0, -1.48), room(0.78, 0, -3.54), room(-0.60, 0, -3.71)],
+                   "start": W("l20a", "take", 0.34), "speed": 1.72},
+         "cues": [{"t": start, "expression": "thinking"}, {"t": silk, "expression": "surprised"},
+                  {"t": take, "expression": "deadpan"}]},
+        {"id": "hotel_arrested", "character": "toon_ml_peruggia_shirt", "at": room(-0.12, 0, -1.91),
+         "shown": [[arrest, end]], "keep_y": True, "facing": room(0.55, 0, -2.59), "action": "idle",
+         "cues": [{"t": arrest, "expression": "neutral"},
+                  {"t": police, "expression": "shocked", "facing": room(0.54, 0, -1.30), "turn": 0.28}]},
+        {"id": "hotel_officer_lead", "character": "toon_ml_carabiniere", "at": room(0.92, 0, -3.12),
+         "shown": [[arrest, end]], "keep_y": True, "facing": room(-0.12, 0, -1.91), "action": "idle_formal",
+         "route": {"via": [room(0.92, 0, -2.99)], "start": W("l20b", "police", 0.18), "speed": 0.79}},
+        {"id": "hotel_officer_second", "character": "toon_ml_carabiniere", "at": room(0.42, 0, -3.39),
+         "shown": [[arrest, end]], "keep_y": True, "facing": room(0.29, 0, -2.10), "action": "idle",
+         "cues": [{"t": arrest, "expression": "side_eye"}]},
+    ]
+    return shots, gag, actors
+
+
+def coda():
+    defence, crossing, cell = ({"shot": name} for name in ("t_defence", "a_crossing", "t_cell"))
+    returned, famous, today, loop = ({"shot": name} for name in ("h_return", "h_fame", "m_glass", "m_loop"))
+    count = W("l24", "120,000")
+    glass = W("l26a", "glass")
+    wink = W("l26b", "it")
+
+    def bp(bay, x, y, z):
+        return P(x, y, bay + z)
+
+    def frame(bay, at, aim, lens, dof=0.0):
+        return {"at": bp(bay, *at), "look_at": bp(bay, *aim), "lens_mm": lens, "dof": {"strength": dof}}
+
+    trial_z, alps_z, cell_z, modern_z = 65000.0, 71000.0, 15000.0, 83000.0
+    trial_look = {**SALON, "time": "14:10",
+                  "fog": {**SALON["fog"], "volumetric": 0.018, "color": "#d9c3a8"},
+                  "ambient": {"color": "#f6e9d5", "energy": 0.88, "sky": 0.25}}
+    alps_look = {**SALON, "time": "08:40",
+                 "sun": {"elevation": 28, "azimuth": 138, "color": "#ffe6bd", "energy": 1.7,
+                         "shadows": True, "visible": False},
+                 "ambient": {"color": "#e1ebee", "energy": 1.0, "sky": 0.58},
+                 "fog": {**SALON["fog"], "begin": 17, "end": 245, "volumetric": 0.006, "color": "#d9e4ee",
+                         "length": 92},
+                 "grade": {"contrast": 1.08, "saturation": 1.17, "vignette": 0.11, "grain": 0.0}}
+    cell_look = {**trial_look, "ambient": {"color": "#e2e7e1", "energy": 0.62, "sky": 0.24}}
+    modern_look = {**SALON, "time": "12:40",
+                   "sun": {**SALON["sun"], "energy": 0.22},
+                   "ambient": {"color": "#e1e8f1", "energy": 0.88, "sky": 0.26},
+                   "fog": {**SALON["fog"], "volumetric": 0.004, "color": "#deebf1"},
+                   "grade": {"contrast": 1.08, "saturation": 1.14, "vignette": 0.11, "grain": 0.0}}
+    shots = [
+        {"name": "t_defence", "duration": "fit", "hold": 0.45, "look": trial_look,
+         "camera": {"from": frame(trial_z, (2.95, 4.05, 5.99), (0.00, 1.32, -1.05), 22, 0.10),
+                    "to": frame(trial_z, (1.49, 1.91, 2.11), (-0.10, 1.30, 0.07), 29, 0.18),
+                    "ease": "in_out"}},
+        {"name": "a_crossing", "duration": "fit", "hold": 0.35, "look": alps_look, "dissolve_in": 0.18,
+         "camera": {"from": frame(alps_z, (1.43, 5.12, 10.68), (0.32, 3.60, -3.21), 20),
+                    "to": frame(alps_z, (3.29, 3.82, 8.20), (1.67, 2.68, -1.60), 21, 0.07),
+                    "ease": "in_out"}},
+        {"name": "t_cell", "duration": "fit", "hold": 0.49, "look": cell_look,
+         "camera": {"from": frame(cell_z, (0.13, 1.82, 2.37), (-0.31, 1.28, -1.53), 24),
+                    "to": frame(cell_z, (-0.21, 1.68, 1.47), (-0.28, 1.30, -1.91), 25, 0.11),
+                    "ease": "in_out"}},
+        {"name": "h_return", "duration": "fit", "hold": 0.51, "look": SALON, "dissolve_in": 0.21,
+         "camera": {"from": cam((2.52, 4.36, 6.26), (0.12, 1.94, -5.61), 22),
+                    "to": cam((0.27, 1.73, 3.76), (0.0, 1.41, 2.03), 34),
+                    "ease": "in_out", "end": W("l24", "120,000", 0.11)}},
+        {"name": "h_fame", "duration": "fit", "hold": 0.30, "look": SALON,
+         "camera": {"from": cam((-0.44, 2.57, -0.48), (0.02, 1.93, -6.74), 26),
+                    "to": cam((2.32, 7.43, 5.11), (0.0, 2.09, -5.48), 23), "ease": "in_out"}},
+        {"name": "m_glass", "duration": "fit", "hold": 0.25, "look": modern_look, "dissolve_in": 0.25,
+         "camera": {"from": frame(modern_z, (1.25, 3.16, -2.91), (0.04, 2.03, -10.14), 23, 0.12),
+                    "to": frame(modern_z, (0.46, 2.22, -7.41), (0.0, 2.04, -10.05), 30, 0.13),
+                    "ease": "in_out"}},
+        {"name": "m_loop", "duration": "fit", "hold": 0.45, "look": modern_look,
+         "camera": {"from": frame(modern_z, (0.39, 2.08, -7.46), (-0.19, 1.94, -10.06), 29, 0.17),
+                    "to": frame(modern_z, (0.20, 2.10, -7.84), (-0.20, 1.98, -10.06), 31, 0.17),
+                    "ease": "in_out"}},
+    ]
+    gags = [
+        {"id": "florence_assizes", "script": "gags/florence_trial.gd", "at": bp(trial_z, 0, 0, 0),
+         "t": defence, "shown": [[defence, crossing]], "params": {"mode": "court", "defence": W("l21b", "Napoleon")}},
+        {"id": "journey_alps", "script": "gags/alpine_journey.gd", "at": bp(alps_z, 0, 0, 0),
+         "t": crossing, "shown": [[crossing, cell]]},
+        {"id": "florence_cell", "script": "gags/florence_trial.gd", "at": bp(cell_z, 0, 0, 0),
+         "t": cell, "shown": [[cell, returned]], "params": {"mode": "cell"}},
+        {"id": "cell_calendar", "script": "library:display", "at": bp(cell_z, 0.51, 1.19, -2.30),
+         "t": cell, "shown": [[cell, returned]],
+         "params": {"kind": "calendar", "size": 0.94, "header": "1913–1914", "header_color": "#594f42",
+                    "pages": ["DIC.", "GEN.", "FEB.", "MAR.", "APR.", "MAG.", "GIU.", "LUG."],
+                    "flips": {"from": cell, "land": W("l23", "months")}}},
+        {"id": "salon_1914", "script": "gags/salon_carre.gd", "t": returned, "at": P(0, 0, 0),
+         "shown": [[returned, today]], "params": {"mona": "back", "sun": [18, 56], "shafts": 0.13}},
+        {"id": "visitor_tally", "script": "gags/louvre_coda.gd", "t": returned, "at": P(0.0, 0, 2.13),
+         "shown": [[returned, today]], "params": {"mode": "tally", "count": count}},
+        {"id": "salle_des_etats", "script": "gags/louvre_coda.gd", "t": today, "at": bp(modern_z, 0, 0, 0),
+         "shown": [[today, 1000.0]], "params": {"mode": "modern", "glass": glass, "wink": wink}},
+    ]
+    actors = [
+        {"id": "trial_peruggia", "character": "toon_ml_peruggia_shirt", "at": bp(trial_z, -0.13, 0, 0.10),
+         "shown": [[defence, crossing]], "keep_y": True, "action": "idle", "facing": bp(trial_z, 1.03, 0, 0.37),
+         "cues": [{"t": defence, "expression": "thinking"}, {"t": W("l21b", "Napoleon"), "expression": "determined"},
+                  {"t": W("l21c", "back"), "expression": "smug"}]},
+        {"id": "trial_chair", "character": "toon_ml_visitor_m3", "at": bp(trial_z, 0, 0.54, -5.61),
+         "shown": [[defence, crossing]], "keep_y": True, "action": "sit",
+         "facing": bp(trial_z, -0.13, 0, 0), "cues": [{"t": defence, "expression": "deadpan"}]},
+        {"id": "trial_guard", "character": "toon_ml_carabiniere", "at": bp(trial_z, -1.35, 0, -0.07),
+         "shown": [[defence, crossing]], "keep_y": True, "action": "idle_formal",
+         "facing": bp(trial_z, -0.74, 0, 1.8)},
+        {"id": "leonardo", "character": "toon_ml_leonardo", "at": bp(alps_z, -0.67, 0, 1.22),
+         "shown": [[crossing, cell]], "keep_y": True,
+         "route": {"start": crossing, "via": [bp(alps_z, 5.0, 0, 1.22)], "speed": 1.32},
+         "cues": [{"t": crossing, "expression": "thinking"}, {"t": W("l22", "France"), "expression": "determined"}]},
+        {"id": "peruggia_cell", "character": "toon_ml_peruggia_shirt", "at": bp(cell_z, -0.92, 0.08, -0.27),
+         "shown": [[cell, returned]], "keep_y": True, "action": "sit", "facing": bp(cell_z, 0.45, 0, 1.26),
+         "cues": [{"t": cell, "expression": "deadpan"}, {"t": W("l23", "months"), "expression": "sad"}]},
+    ]
+    period = ("toon_ml_visitor_w1", "toon_ml_visitor_m2", "toon_ml_visitor_w4", "toon_ml_visitor_m3",
+              "toon_ml_visitor_w2", "toon_ml_visitor_m1", "toon_ml_child")
+    for row in range(4):
+        for i in range(8):
+            x = (-5.13 + 0.94 * i) if i < 4 else (2.29 + 0.94 * (i - 4))
+            z = -0.28 + row * 1.41
+            actors.append({"id": f"trial_gallery_{row}_{i}", "character": period[(row * 3 + i) % len(period)],
+                           "at": bp(trial_z, x, 0, z), "shown": [[defence, crossing]], "keep_y": True,
+                           "facing": bp(trial_z, -0.13, 1.25, -1.68), "action": "sit"})
+    for row in range(6):
+        for i in range(11):
+            x = (i - 5) * 0.99 + ((row * 3 + i * 7) % 9 - 4) * 0.056
+            z = -5.94 + row * 1.00 + ((i * 3 + row * 5) % 7 - 3) * 0.057
+            if abs(x) < 0.90 and z > -3.0:
+                continue
+            actors.append({"id": f"historic_louvre_{row}_{i}", "character": period[(i * 2 + row * 5) % len(period)],
+                           "at": P(x, 0, z), "shown": [[returned, today]], "keep_y": True,
+                           "route": {"start": {"shot": "h_return", "offset": (i % 7) * 0.23},
+                                     "via": [P(x + (0.62 if row % 2 else -0.63), 0, z - 0.39)], "speed": 0.63},
+                           "facing": P(0, 1.95, -7.4), "action": "idle"})
+    for i, x in enumerate([-3.36, 3.36]):
+        actors.append({"id": f"return_guard_{i}", "character": "toon_ml_guard", "at": P(x, 0, -6.11),
+                       "shown": [[returned, today]], "keep_y": True,
+                       "facing": P(0, 0, -4.42), "action": "idle_formal"})
+    modern = ("toon_you", "toon_redhead", "toon_founder", "toon_boss", "toon_market_woman_b", "toon_scientist_b")
+    for i, (x, z) in enumerate([(-1.94, -6.34), (-1.01, -6.57), (0.11, -6.42), (1.14, -6.56),
+                                 (2.17, -6.32), (1.74, -4.97)]):
+        actors.append({"id": f"modern_phone_{i}", "character": modern[i], "at": bp(modern_z, x, 0, z),
+                       "shown": [[today, 1000.0]], "keep_y": True, "action": "idle",
+                       "facing": bp(modern_z, 0, 1.95, -10.15)})
+    for row in range(3):
+        for i in range(7):
+            x = (i - 3) * 1.28 + ((i * 3 + row) % 5 - 2) * 0.12
+            z = -4.90 + row * 1.36
+            if abs(x - 1.74) < 0.62 and row == 0:
+                continue
+            actors.append({"id": f"modern_louvre_{row}_{i}", "character": modern[(i * 5 + row + 1) % len(modern)],
+                           "at": bp(modern_z, x, 0, z), "shown": [[today, 1000.0]], "keep_y": True,
+                           "facing": bp(modern_z, 0, 1.95, -10.15),
+                           "route": {"start": {"shot": "m_glass", "offset": (i % 4) * 0.21},
+                                     "via": [bp(modern_z, x + 0.62, 0, z - 0.59)], "speed": 0.69}})
+    lines = {"l21a": "t_defence", "l21b": "t_defence", "l21c": "t_defence", "l22": "a_crossing", "l23": "t_cell",
+             "l24": "h_return", "l25": "h_fame", "l26a": "m_glass", "l26b": "m_loop"}
+    return shots, gags, actors, lines
+
+
 # --- sound ----------------------------------------------------------------------------------------------------------
 # Built by make_audio.py into audio/lib/ (git-ignored). The music bed runs under everything; ambiences follow the places.
 LIB = "audio/lib/"
@@ -652,6 +1063,14 @@ MUSIC = [
      "fade_in": 0.16, "fade_out": 0.20, "duck": 0.54},
     {"file": LIB + "sfx/street_amb.wav", "at": {"shot": "r_arrest"}, "until": {"shot": "m_picasso"}, "gain": -23.0,
      "fade_in": 0.08, "fade_out": 0.22, "duck": 0.55},
+    {"file": LIB + "sfx/street_amb.wav", "at": {"shot": "i_arrival"}, "until": {"shot": "i_false_bottom"}, "gain": -22.5,
+     "fade_in": 0.13, "fade_out": 0.26, "duck": 0.60},
+    {"file": LIB + "sfx/street_amb.wav", "at": {"shot": "i_false_bottom"}, "until": {"shot": "t_defence"}, "gain": -32.0,
+     "fade_in": 0.25, "fade_out": 0.24, "duck": 0.55},
+    {"file": LIB + "sfx/gallery_amb.wav", "at": {"shot": "t_defence"}, "until": {"shot": "a_crossing"}, "gain": -24.0,
+     "fade_in": 0.15, "fade_out": 0.19, "duck": 0.65},
+    {"file": LIB + "sfx/gallery_amb.wav", "at": {"shot": "h_return"}, "gain": -17.0,
+     "fade_in": 0.24, "fade_out": 0.68, "duck": 0.60},
 ]
 SFX = [
     {"file": LIB + "sfx/cloth.wav", "at": W("l01a", "helped"), "gain": -16.0},
@@ -701,6 +1120,48 @@ SFX = [
     {"file": LIB + "sfx/glass_tink.wav", "at": W("l13a", "glass", -0.04), "gain": -24.0},
     {"file": LIB + "sfx/paper.wav", "at": W("l13b", "left", -0.16), "gain": -19.0},
     {"file": LIB + "sfx/paper.wav", "at": W("l13c", "file", -0.13), "gain": -21.0},
+    {"file": LIB + "sfx/cloth.wav", "at": W("l14a", "question", -0.13), "gain": -25.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l14a", "question", 0.21), "gain": -23.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l14b", "there", 0.07), "gain": -25.0},
+    {"sound": "thud", "at": W("l14c", "leave", -0.24), "gain": -26.0},
+    {"sound": "thud", "at": W("l14c", "leave", 0.21), "gain": -29.0},
+    {"file": LIB + "sfx/clock_tick.wav", "at": {"shot": "p_night", "offset": 0.12}, "gain": -28.0},
+    {"file": LIB + "sfx/cloth.wav", "at": W("l15a", "sell", -0.04), "gain": -25.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l15b", "two", -0.04), "gain": -23.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l15b", "years", -0.06), "gain": -20.0},
+    {"sound": "creak", "at": W("l15b", "trunk", -0.27), "gain": -23.0},
+    {"file": LIB + "sfx/latch.wav", "at": W("l15b", "trunk", 0.33), "gain": -18.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l16a", "write", -0.05), "gain": -23.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l16b", "Leonard", 0.14), "gain": -27.0},
+    {"file": LIB + "sfx/bell.wav", "at": W("l17a", "Italy", -0.07), "gain": -19.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l17b", "million", -0.15), "gain": -17.0},
+    {"sound": "click", "at": W("l17b", "lire", 0.09), "gain": -26.0},
+    {"sound": "thud", "at": W("l18", "director", -0.09), "gain": -22.0},
+    {"sound": "thud", "at": W("l18", "director", 0.31), "gain": -25.0},
+    {"sound": "thud", "at": W("l18", "hotel", 0.19), "gain": -24.0},
+    {"sound": "creak", "at": W("l19a", "lift", 0.17), "gain": -24.0},
+    {"sound": "thud", "at": W("l19a", "bottom", 0.44), "gain": -26.0},
+    {"file": LIB + "sfx/cloth.wav", "at": W("l19b", "there", -0.06), "gain": -14.0},
+    {"file": LIB + "sfx/cloth.wav", "at": W("l19b", "silk", -0.14), "gain": -24.0},
+    {"file": LIB + "sfx/cloth.wav", "at": W("l20a", "take", 0.08), "gain": -16.0},
+    {"sound": "thud", "at": W("l20a", "examine", -0.11), "gain": -24.0},
+    {"sound": "thud", "at": W("l20a", "examine", 0.26), "gain": -26.0},
+    {"sound": "thud", "at": W("l20b", "knock", -0.06), "gain": -11.0},
+    {"sound": "thud", "at": W("l20b", "knock", 0.10), "gain": -14.0},
+    {"file": LIB + "sfx/latch.wav", "at": W("l20b", "police", -0.29), "gain": -15.0},
+    {"sound": "creak", "at": W("l20b", "police", -0.15), "gain": -22.0},
+    {"file": LIB + "sfx/cloth.wav", "at": W("l21b", "Napoleon", -0.13), "gain": -23.0},
+    {"sound": "thud", "at": W("l21c", "back"), "gain": -23.0},
+    {"file": LIB + "sfx/whoosh.wav", "at": {"shot": "a_crossing"}, "gain": -24.0},
+    {"sound": "thud", "at": W("l22", "Leonardo", 0.06), "gain": -22.0},
+    {"sound": "thud", "at": W("l22", "France", 0.05), "gain": -24.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l23", "seven", -0.11), "gain": -18.0},
+    {"file": LIB + "sfx/paper.wav", "at": W("l23", "months", -0.04), "gain": -21.0},
+    {"sound": "click", "at": W("l24", "120,000", -0.31), "gain": -20.0},
+    {"sound": "click", "at": W("l24", "120,000"), "gain": -16.0},
+    {"sound": "thud", "at": W("l25", "famous", -0.18), "gain": -28.0},
+    {"file": LIB + "sfx/glass_tink.wav", "at": W("l26a", "glass"), "gain": -17.0},
+    {"file": LIB + "sfx/glass_tink.wav", "at": W("l26b", "it", 0.04), "gain": -21.0},
 ]
 
 
@@ -715,7 +1176,16 @@ def build():
     arrest, address, arrest_actors = rue_gros()
     questioning, office, magistrate_actors = magistrate()
     thumbprint, evidence, evidence_actors = evidence_room()
-    gags = gags + q_gags + [stair_gag, parcel, address, office, evidence]
+    home_visit, lodging, lodging_actors = peruggia_room()
+    night_shots, night_gags, night_actors = peruggia_room_night()
+    skyline, florence = florence_skyline()
+    price, antiques, shop_actors = geri_shop()
+    arrival, tripoli, hotel_actors = tripoli_arrival()
+    room_shots, hotel_room, room_actors = room_twenty()
+    coda_shots, coda_gags, coda_actors, coda_lines = coda()
+    gags = gags + q_gags + [stair_gag, parcel, address, office, evidence, lodging] + night_gags
+    gags.extend([florence, antiques, tripoli, hotel_room])
+    gags.extend(coda_gags)
     assigned = {**assigned, **q_lines, "l04": "h_lift", "l04_pegs": "h_pegs"}
     assigned.update(stair_lines)
     assigned["l08b"] = "q_escape"
@@ -724,6 +1194,13 @@ def build():
     assigned["l12a"] = "r_arrest"
     assigned["l12b"] = "m_picasso"
     assigned.update({line: "e_thumbprint" for line in ("l13a", "l13b", "l13c")})
+    assigned.update({line: "p_questioned" for line in ("l14a", "l14b", "l14c")})
+    assigned.update({"l15a": "p_night", "l15b": "p_trunk", "l16a": "p_letter", "l16b": "p_letter"})
+    assigned["l17a"] = "f_florence"
+    assigned["l17b"] = "f_geri"
+    assigned["l18"] = "i_arrival"
+    assigned.update({"l19a": "i_false_bottom", "l19b": "i_silk", "l20a": "i_handoff", "l20b": "i_knock"})
+    assigned.update(coda_lines)
     shots, lines = [], []
     shots.extend(hook_shots)
     shots.extend(q_shots)
@@ -735,6 +1212,12 @@ def build():
     shots.append(arrest)
     shots.append(questioning)
     shots.append(thumbprint)
+    shots.append(home_visit)
+    shots.extend(night_shots)
+    shots.append(skyline)
+    shots.extend([price, arrival])
+    shots.extend(room_shots)
+    shots.extend(coda_shots)
     edit_lines = [
         (f"{lid}_{i}" if lid in LINE_CUTS else lid, piece, style if i == 1 else "")
         for lid, text, style in LINES
@@ -763,7 +1246,8 @@ def build():
         "sfx": SFX,
         "actors": (gallery_actors({"shot": "q_walk"}) + q_actors + [lift_actor]
                    + stair_actors + escape_actors + discovery_actors + reopen_actors
-                   + arrest_actors + magistrate_actors + evidence_actors),
+                   + arrest_actors + magistrate_actors + evidence_actors + lodging_actors + night_actors
+                   + shop_actors + hotel_actors + room_actors + coda_actors),
         "gags": gags,
         "lines": lines, "shots": shots,
     }

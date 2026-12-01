@@ -1,0 +1,18 @@
+{
+  "id": "toon_ml_leonardo",
+  "description": "Leonardo late in life, in a dark cap and a travel coat.",
+  "tags": ["toon", "human", "mona_lisa"],
+  "height": 1.74,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "mop", "color": "#c0b5a4"},
+    "hat": {"style": "beret", "color": "#433635"},
+    "beard": "#d4c8b5",
+    "mustache": "#c9bcac",
+    "outfit": {"style": "smock", "color": "#774835"},
+    "shoes": "#312a26",
+    "face": "thinking",
+    "girth": 1.12
+  }
+}

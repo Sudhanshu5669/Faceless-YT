@@ -172,5 +172,89 @@
         "fingerprint": "7ac8c5a25252"
       }
     ]
+  },
+  "e_thumbprint": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 09:48:11",
+    "fingerprint": "a9952208acad",
+    "history": []
+  },
+  "p_questioned": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 19:07:58",
+    "fingerprint": "cceeaa2f2fc0",
+    "history": []
+  },
+  "p_night": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 19:28:17",
+    "fingerprint": "44d5dfb77c55",
+    "history": []
+  },
+  "p_trunk": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 19:28:19",
+    "fingerprint": "c6e804f2c27c",
+    "history": []
+  },
+  "p_letter": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 19:28:20",
+    "fingerprint": "2d395d340c59",
+    "history": []
+  },
+  "f_florence": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 19:28:24",
+    "fingerprint": "f629c165357d",
+    "history": []
+  },
+  "f_geri": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 20:49:55",
+    "fingerprint": "c2fe938e248c",
+    "history": []
+  },
+  "i_arrival": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 20:49:59",
+    "fingerprint": "a07d5519d0a1",
+    "history": []
+  },
+  "i_false_bottom": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 20:50:02",
+    "fingerprint": "f7004c261958",
+    "history": []
+  },
+  "i_silk": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 20:50:06",
+    "fingerprint": "05959b1d8dde",
+    "history": []
+  },
+  "i_handoff": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 20:50:10",
+    "fingerprint": "19a7557865f2",
+    "history": []
+  },
+  "i_knock": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-11-30 20:50:12",
+    "fingerprint": "b86d4cd0bf6f",
+    "history": []
   }
 }

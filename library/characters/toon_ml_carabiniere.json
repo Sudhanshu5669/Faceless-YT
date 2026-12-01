@@ -1,0 +1,17 @@
+{
+  "id": "toon_ml_carabiniere",
+  "description": "A Royal Carabinieri officer in Florence in a dark tunic and lucerna.",
+  "tags": ["toon", "human", "mona_lisa"],
+  "height": 1.78,
+  "idle": "idle_formal",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "side", "color": "#3b302a"},
+    "hat": {"style": "bicorne", "color": "#24262a"},
+    "mustache": "#42342c",
+    "outfit": {"style": "uniform", "color": "#343b47", "accent": "#953b40"},
+    "shoes": "#201e20",
+    "face": "deadpan",
+    "girth": 1.12
+  }
+}

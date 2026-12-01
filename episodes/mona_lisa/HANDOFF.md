@@ -44,6 +44,11 @@ down the frame, the pane catches the window light, and the same take holds throu
 
 ## 2. State
 
+**Final rendered 2026-11-30.** [Complete Short](renders/mona_lisa.mp4), 38 shots at 1080×1920 and 60 fps with
+two motion-blur subframes, stereo audio at −14.2 LUFS, and burned-in word captions. The exported MP4 is 97.11 s.
+The user asked for the completed video after the room 20 sequence. The finale was self-reviewed and the shot board
+retains the user's recorded verdicts.
+
 | Lines | Shots | Status |
 |---|---|---|
 | l01a-l01b (hook) | `h_crane`, `h_glass` | **Approved** by the user ("the two shots are amazing"), with sound |
@@ -56,12 +61,20 @@ down the frame, the pane catches the window light, and the same take holds throu
 | l09a-l11 | `h_discovery`, `h_assumption`, `q_shutdown`, `q_queue`, `h_empty_wall` | **Approved.** Béroud and the guard, gates closing, the queue outside and the empty wall inside. |
 | l12a | `r_arrest` | **Approved.** The two Sûreté officers lead Apollinaire past the concierge at 37 rue Gros. |
 | l12b | `m_picasso` | **Approved.** Drioux slides a dossier across the desk and Picasso looks up. |
-| l13a-l13c | `e_thumbprint` | [Rendered for review](review/shot_loop/19_e_thumbprint.mp4). A push from the recovered pane to the left-thumb mark and the right-thumb index card. |
-| l14a-l26b | `v_l14a` ... `v_l26b` | Placeholders. Next is the detectives' visit to Peruggia's room. |
+| l13a-l13c | `e_thumbprint` | **Approved.** A push from the recovered pane to the left-thumb mark and the right-thumb index card. |
+| l14a-l14c | `p_questioned` | **Approved.** A single move from the inspector's interview to the panel in the adjoining wood cupboard. |
+| l15a-l15b | `p_night`, `p_trunk` | **Approved.** Candlelight, the 1911–1913 calendar, and the trunk closing on the painting. |
+| l16a-l16b | `p_letter` | **Approved.** Peruggia signs “Leonard V.” at the same table. |
+| l17a | `f_florence` | **Approved.** A rise over the parapet into the period Photochrom skyline. |
+| l17b | `f_geri` | [Rendered for review](review/shot_loop/25_f_geri.mp4). Geri slides the 500,000-lire shop slip forward at 12 Borgo Ognissanti. |
+| l18 | `i_arrival` | [Rendered for review](review/shot_loop/26_i_arrival.mp4). Geri and Poggi climb into the Tripoli-Italia at 2 Via Panzani. |
+| l19a-l19b | `i_false_bottom`, `i_silk` | **Rendered for review.** The wooden false bottom lifts, exposing the red silk before the portrait is uncovered. |
+| l20a-l20b | `i_handoff`, `i_knock` | **Rendered for review.** Poggi carries the rewrapped panel out after Geri. The next visit brings the Carabinieri. |
+| l21a-l23 | `t_defence`, `a_crossing`, `t_cell` | Peruggia in the Florence dock, a dramatized journey with Leonardo, and the prison calendar. |
+| l24-l26b | `h_return`, `h_fame`, `m_glass`, `m_loop` | The packed Salon Carré in 1914, the present-day Salle des États, and the reflection on the glass. |
 
-**Review starts at `e_thumbprint` (45.63 s in the current edit).** All 19 earlier verdicts are recorded in
-`review/shot_decisions.json`. Start the browser board with `python pipeline/tf.py shot mona_lisa --serve`.
-Resume at `v_l14a`, “They even question you at home,” after the first-look review.
+The board records 25 user approvals in `review/shot_decisions.json`. Geri's shop starts at 63.17 s, room 20 at
+67.81 s, and the trial at 76.85 s.
 
 ## 3. How this episode is built (read before editing)
 
@@ -160,20 +173,38 @@ notifications: tell the user in your reply that shots are waiting at `tf shot mo
    `e_thumbprint` follows the recovered glass into the Paris police evidence room. The camera closes on the left-thumb
    mark as a clerk sets a card from the right-thumb index beside it. The enlarged ridge pattern and archival cards
    are dramatized. [Contemporary report on the filing system](https://paperspast.natlib.govt.nz/newspapers/PGAMA19150521.2.18)
-   **Next is Peruggia's room (the hub, `gags/room.gd`).** Iron bed, an oilcloth table, the trunk, a window over
-   zinc roofs, a wall calendar and a map. A detective in a bowler writes his notes leaning on the table; the camera
-   sinks under it to a gilded corner peeking from the cloth ("right there"); they leave; Peruggia slides down the door.
-8. **l15, the turn: the only dark part.** The same room at night by one candle, winter at the window, the calendar
-   shedding 1912 and 1913. He opens the trunk and she smiles up at him.
-9. **l16-l20, Florence** (new places): the map line Paris → Florence; the Duomo with the Italian tricolour; Alfredo
-   Geri's gallery (the letter signed "Leonard V.", 500.000 lire on the page); the HOTEL TRIPOLI-ITALIA stairs; the trunk's
-   false bottom, the red silk, her face; the knock, two carabinieri (`hat: bicorne`).
-10. **l21-l23, the courtroom and the Alps cutaway:** Peruggia proud in the dock; old Leonardo (long white beard) with a
-    mule cart crossing an Alpine pass, the panel strapped on; the judge's eyebrow; seven calendar pages in a cell.
-11. **l24-l26b, the payoff and the loop:** the Salon Carré packed in January 1914 (`mona: "back"`, gendarmes holding a
-    line, a turnstile counter landing on 120,000 on "120,000"); a crane up over the sea of heads ("most famous"); a whip
-    to today's Salle des États (bulletproof glass, phones up, Veronese's *Wedding at Cana* opposite); push into the
-    glass until Peruggia's toon reflection appears over her and winks. That loops to the first shot.
+   In `p_questioned`, daylight falls across Peruggia's rented room at 5 rue de l'Hôpital-Saint-Louis
+   (`gags/room.gd`, origin z 36000). The inspector writes at the table and takes his notebook into the hallway.
+   The camera slides past the half shutter above the iron bed and finds the bare panel on a firewood pile.
+   The wood cupboard and opening follow Peruggia's account and the police floor plan discussed in the documentary.
+   The notebook and furnishings are dramatized. [Florence State Archives](https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/vincenzo-peruggia-1)
+   · [Mona Lisa Is Missing](https://www.pbs.org/video/mona-lisa-is-missing-inbule/)
+8. **Built: l15-l16, the turn.** Blue window light and a candle in the same room. The physical calendar turns from
+   1911 to 1913, the camera finds the panel in the crate and the lid closes. Peruggia writes at the table, signing
+   “Leonard V.” as recorded in [the Florence State Archives](https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/vincenzo-peruggia).
+9. **l17-l20, Florence.** `f_florence` dissolves from the signature to the Duomo over a reconstructed Palazzo Vecchio
+   parapet. The skyline uses Photochrom Zürich's circa 1890–1900 panorama, approved for download by the user under
+   `incoming/florence_monalisa/`. The foreground flag uses the Kingdom of Italy's Savoy arms. In `f_geri`, the amount
+   appears on a dramatized shop slip during Peruggia's visit to Geri at 12 Borgo Ognissanti. `i_arrival` follows
+   Geri and Uffizi director Giovanni Poggi up the stairs at 2 Via Panzani. The arched frontage follows the documented
+   building. The shop interior, sign design, and staircase are period reconstructions. Room 20 is a separate
+   reconstructed upper-floor bay (`gags/room_twenty.gd`, z 58500). The same silk and bare panel carry from the
+   false-bottom reveal to Poggi's exit. The knock begins a separate visit in the same room. The recovered box
+   with a false bottom is documented in the [Florence State Archives](https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/le-indagini).
+   The red wrapping appears in the [December 1913 press account](https://www.theguardian.com/theguardian/2011/dec/15/archive-leonardo-da-vinci-mona-lisa-1913).
+   [Panorama source and rights](https://commons.wikimedia.org/wiki/File:The_Cathedral_panoramic_view_from_Vecchio_Palace_Florence_Italy.jpg)
+   · [Flag history](https://www.quirinale.it/it/pagine/italian-tricolour-flag)
+   · [Geri's shop](https://archiviodistatofirenze.cultura.gov.it/asfi/alfredo-geri)
+   · [Tripoli-Italia building](https://www.palazzospinelli.org/architetture/stampa.asp?ID=1085)
+10. **Built: l21-l23, the defence and sentence.** Peruggia addresses the Florence court from the dock.
+    Leonardo's Alpine journey is a visual reconstruction of the move to France. The prison calendar goes from
+    December to July, covering the time served after appeal. [Florence State Archives](https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/il-processo)
+    · [The Louvre on Leonardo and François I](https://musee.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana)
+11. **Built: l24-l26b, the return and the loop.** The January 1914 crowd fills the Salon Carré, and a dramatized
+    admissions tally lands on the script's 120,000. The 1914 climb dissolves to the blue Salle des États, with
+    Veronese's *Wedding Feast at Cana* mounted opposite. Peruggia's reflection and the wink echo the hook.
+    [Attendance account](https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous)
+    · [The Louvre's Salle des États reopening](https://presse.louvre.fr/reopening-of-the-newly-renovated-salle-des-etatsbr-the-emmona-lisa-em-back-in-its-rightful-place/?lang=en)
 
 ## 5. Lessons and pitfalls from building the first two places
 

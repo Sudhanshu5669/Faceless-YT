@@ -1,0 +1,17 @@
+{
+  "id": "toon_ml_poggi",
+  "description": "Giovanni Poggi, director of the Uffizi, in a dark overcoat and bowler.",
+  "tags": ["toon", "human", "mona_lisa"],
+  "height": 1.79,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "side", "color": "#514739"},
+    "hat": {"style": "bowler", "color": "#252a29", "tilt": -8},
+    "mustache": "#473c32",
+    "outfit": {"style": "suit", "color": "#344746", "tie": "#233837"},
+    "shoes": "#2a231e",
+    "face": "thinking",
+    "girth": 1.05
+  }
+}

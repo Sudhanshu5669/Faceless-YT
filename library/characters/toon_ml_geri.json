@@ -1,0 +1,16 @@
+{
+  "id": "toon_ml_geri",
+  "description": "Florentine antiquarian Alfredo Geri in 1913.",
+  "tags": ["toon", "human", "mona_lisa"],
+  "height": 1.73,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "slick", "color": "#403126"},
+    "mustache": "#37271e",
+    "outfit": {"style": "suit", "color": "#69503e", "tie": "#542c34"},
+    "shoes": "#29221d",
+    "face": "thinking",
+    "girth": 1.13
+  }
+}
