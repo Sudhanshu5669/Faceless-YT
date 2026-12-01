@@ -4,9 +4,34 @@
 Sindoor (7-10 May 2025). Ping-pong structure (each Pakistani attempt, then the Indian layer that caught it), the
 Adampur S-400 paradox as hook and loop. Phonk bed: NCS "Montagem Toma" (licensed, see SOURCES.md).
 
+## The user's brief for this video (exact words, 2026-12-01; read before every shot)
+
+> "this video must be full of aura, epic and grand animation, cinematic shots, highly detailed sets, creative camera
+> placing, impact frames, etc. everything."
+
+How we apply it, every shot:
+- **Aura:** heroes framed low and backlit (the jawan at the L-70 against the tracer-lit sky, Modi against the S-400),
+  slow-motion holds on the hero moment, haze with visible light beams, the phonk drop landing on the hero action.
+- **Epic, grand animation:** full-scale launches (Akash and MRSAM motors lighting the field, smoke columns), sky-filling
+  swarms, tracer streams, interceptions that bloom into fireballs and debris rain; motion by docs/MOTION_SPEC.md
+  (anticipation → action → contact → settle), camera shake by impact tier.
+- **Cinematic shots:** an establishing high wide for every place, then in; cut on action; continuity of light.
+- **Highly detailed sets:** every place dressed to the real place (the temple's sarovar and parikrama with the
+  sangat, the Adampur shelters and apron, the Punjab fields, the hostel blocks), alive in every layer (rule 13).
+- **Creative camera placing:** POV from inside the L-70 housing, through the radar dish, from the drone's nose as it
+  dives, under the launcher rails, a reflection in the sarovar, the barrel tracking past the lens, a top-down on
+  the map.
+- **Impact frames:** on every interception and every big hit, 2-3 frames of an anime-style impact frame (the
+  silhouette inverted to black on white / white on black, radial speed lines), then the fireball, then shake.
+
 ## The user's verdicts
 - 2026-12-01: angle C+A; "make it go back and forth between pakistan's attempts and how india saved us"; add the LPU
-  students (lines 8-9, **unverified**: waiting for the clip link). Script v2 **approved**.
+  students. Script v2 **approved**.
+- 2026-12-01, LPU (lines 8-9): "you dont need the LPU video, the story as i read it is fine. i just want to see the
+  shot where the the missiles are coming towards college students and suddenly our defence systems intercept them."
+  The user's call: lines 8-9 stay as written, no clip. Stage it: students on the hostel balconies, threats streaking
+  in over the campus toward them, then the interceptions overhead. The narration stays as written (it does not claim
+  the college was the target).
 - Music: the user picked NCS "Montagem Toma" (https://youtu.be/eBaGlo1b3ZY); licence checked, approved.
 - Assets: the Sketchfab list in ASSETS.md **approved**; the user is downloading them into
   `incoming/sindoor_shield/sketchfab/`. The L-70 built in Blender (user's call).
