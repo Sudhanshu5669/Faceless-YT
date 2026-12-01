@@ -30,13 +30,28 @@ All eight downloaded and sorted into `incoming/sindoor_shield/sketchfab/<name>/`
   rubber / glass / metal with the weathering (deep olive, AO grime, low dust, edge wear, streaks) baked into the
   vertex colours (COLOR_0; a UV atlas of 400k faces made microscopic islands). In Godot add a fine triplanar paint
   grain on `paint`.
-- **Barak-8: rejected** (a crude box of tubes on a stand). Build the Indian MRSAM launcher in Blender (Tatra-type
-  8x8 with two vertical packs of four canisters).
+- **Barak-8: rejected** (a crude box of tubes on a stand); the MRSAM launcher is built in Blender (`mrsam.py`).
 - **MiG-29:** Soviet red stars and "72" in its textures: repaint as an IAF jet (roundel, grey, serial) before use.
 - **RAM UAV:** "RAMUAV" lettering on the wing texture: paint it out.
 - Golden Temple (the Harmandir Sahib building only, one texture), Akash (camo truck, three white missiles), FPV
   drone, P-15 radar: usable as they are.
-- Tools: `blender/inspect.py` (size, materials, preview still), `blender/views.py` (ortho views).
+- Tools: `blender/model_inspect.py` (size, materials, preview still), `blender/views.py` (ortho views).
+
+## Ready for Godot (2026-12-01): `incoming/sindoor_shield/blender/`
+
+| File | Made by | Notes |
+|---|---|---|
+| `s400.glb` | `s400_texture.py` | textured, 14.6 m, node `erector` (hinge, -Y rotation raises) |
+| `mrsam.glb` | `mrsam.py` | built: 8x8 truck, 8 canisters 2x4, node `erector`, jacks down |
+| `l70.glb` | `l70.py` | built: nodes `traverse` (Y) / `elevate` (barrel), weathered |
+| `akash.glb` | `decimate.py` 0.2, x5 | 388k faces, 9.5 m |
+| `golden_temple.glb` | `decimate.py` 0.4, x25 | 382k faces, 25 x 14.6 x 13 m (the Harmandir Sahib building) |
+| `mig29_iaf/scene.gltf` | `mig_repaint.py` | IAF roundels on wings + intakes, fin star removed, 899k faces (decimate if slow) |
+| `ram_uav_clean/scene.gltf` | `drone_repaint.py` | no lettering (wing, body, cover; colour + normal + roughness) |
+| sketchfab `fpv_drone`, `p15_radar` | as downloaded | |
+
+The S-400, MRSAM and L-70 share one weathering (s400_texture.py: densify, Cycles AO bake into a blurred "ao" layer,
+procedural olive / grime / dust / edge wear / streaks baked into COLOR_0).
 
 ## Open
 

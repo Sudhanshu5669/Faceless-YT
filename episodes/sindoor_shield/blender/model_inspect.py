@@ -1,6 +1,6 @@
 """Inspect a downloaded glTF: print size, mesh/material names, then render a lit preview still.
 
-    "E:/Program Files/Blender/blender.exe" -b --factory-startup --python episodes/sindoor_shield/blender/inspect.py -- IN.gltf OUT.png [--names]
+    "E:/Program Files/Blender/blender.exe" -b --factory-startup --python episodes/sindoor_shield/blender/model_inspect.py -- IN.gltf OUT.png [--names]
 """
 import math
 import sys

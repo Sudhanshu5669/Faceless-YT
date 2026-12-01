@@ -41,9 +41,8 @@ How we apply it, every shot:
   ASSETS.md, blender/l70.py (-> incoming/sindoor_shield/blender/l70.glb).
 
 ## Next
-1. Downloads are in and sorted (ASSETS.md "After download"); the S-400 is textured (s400.glb). Still to do: build the
-   MRSAM launcher (Barak-8 rejected), repaint the MiG-29 as IAF, paint out "RAMUAV", decimate Akash (1.94M) and
-   the Golden Temple (956k), then import all into Godot (docs/ASSET_PIPELINE.md).
+1. All hero models are ready (ASSETS.md "Ready for Godot"); gags load them at runtime with
+   `Kit.model("incoming/sindoor_shield/blender/<file>")` like pokhran. Check in Godot that COLOR_0 shows.
 2. `tf voice sindoor_shield` (Gemini TTS, ~190 wpm, energetic but factual), then set the music offsets so drops land on
    "Akashteer", "Night two" and the last line.
 3. First shot for approval: the hook (lines 1-2: dhaba TV → Adampur, Modi in front of the S-400).
