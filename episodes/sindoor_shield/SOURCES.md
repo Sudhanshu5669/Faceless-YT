@@ -18,6 +18,20 @@ Watch: http://ncs.lnk.to/MontagemTomaAT/youtube
 Free Download / Stream: http://ncs.io/MontagemToma
 ```
 
+## 3D models (CC BY 4.0, Sketchfab; credit in the video description)
+
+Downloaded 2026-12-01 into `incoming/sindoor_shield/sketchfab/<name>/` (each keeps its license.txt).
+```
+"Golden Temple Amritsar" by Mrxxx (sketchfab.com/sanjaysinghfazilka), CC BY 4.0
+"s-400" by sami1230 (sketchfab.com/sami1230), CC BY 4.0 (textured by us)
+"Akash Air defence" by UttamChejara (sketchfab.com/UttamChejara), CC BY 4.0
+"Mig 29 (9-13)" by Rifeor (sketchfab.com/Rifeor), CC BY 4.0 (repainted by us)
+"RAM UAV" by SpinoCactus (sketchfab.com/SpinoCactus), CC BY 4.0
+"Realistic FPV Kamikaze Drone" by loundzzz (sketchfab.com/loundzzz), CC BY 4.0
+"ZIL157 P-15 Flat Face radar" by Labus (sketchfab.com/JLabus), CC BY 4.0
+```
+Not used: "Barak 8 air defence system" (ANIMATIONRO): too crude; the MRSAM launcher is built in Blender instead.
+
 ## Facts
 
 See `script.md` (one source per line). Key documents:

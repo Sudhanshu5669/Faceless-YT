@@ -22,6 +22,22 @@ Download target: `incoming/sindoor_shield/sketchfab/` (glTF/GLB). All CC BY 4.0:
 - 42manako radars ("Not my model", "generated with Tripo AI"); ammar_ssr Bofors ("not mine").
 - noe-3d Bofors L/70 photogrammetry (CC BY-NC: no monetised use). bohmerang MiG-29 (CC BY-NC).
 
+## After download (2026-12-01)
+
+All eight downloaded and sorted into `incoming/sindoor_shield/sketchfab/<name>/` (zip + license.txt kept).
+- **S-400: textured** by `blender/s400_texture.py` -> `incoming/sindoor_shield/blender/s400.glb`: real size (14.6 m),
+  cab to +X, the canister erector on its own hinge node `erector` (rotate about Y, negative raises), materials paint /
+  rubber / glass / metal with the weathering (deep olive, AO grime, low dust, edge wear, streaks) baked into the
+  vertex colours (COLOR_0; a UV atlas of 400k faces made microscopic islands). In Godot add a fine triplanar paint
+  grain on `paint`.
+- **Barak-8: rejected** (a crude box of tubes on a stand). Build the Indian MRSAM launcher in Blender (Tatra-type
+  8x8 with two vertical packs of four canisters).
+- **MiG-29:** Soviet red stars and "72" in its textures: repaint as an IAF jet (roundel, grey, serial) before use.
+- **RAM UAV:** "RAMUAV" lettering on the wing texture: paint it out.
+- Golden Temple (the Harmandir Sahib building only, one texture), Akash (camo truck, three white missiles), FPV
+  drone, P-15 radar: usable as they are.
+- Tools: `blender/inspect.py` (size, materials, preview still), `blender/views.py` (ortho views).
+
 ## Open
 
 - **L-70 gun (7, 11): BUILT** (user, 2026-12-01: "build the L-70 in blender"): `blender/l70.py` ->
