@@ -1,0 +1,15 @@
+{
+ "id": "toon_reg_john",
+ "description": "John McSorley in 1964: Reg's mate and carpenter, chestnut tuft hair, brown work shirt.",
+ "tags": ["toon", "human", "reg_spiers"],
+ "height": 1.52,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "tuft", "color": "#5c3a22"},
+  "outfit": {"style": "shirt", "color": "#6b5038"},
+  "shoes": "#241912",
+  "face": "determined",
+  "girth": 1.06
+ }
+}

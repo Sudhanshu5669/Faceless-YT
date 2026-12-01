@@ -1,0 +1,16 @@
+{
+ "id": "toon_reg_french",
+ "description": "1964 Paris Orly baggage handler: navy beret/beanie, blue coveralls, dark moustache.",
+ "tags": ["toon", "human", "reg_spiers"],
+ "height": 1.5,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "beanie", "color": "#1a2030"},
+  "outfit": {"style": "coverall", "color": "#284470"},
+  "shoes": "#191512",
+  "face": "side_eye",
+  "girth": 1.05,
+  "mustache": "#1c1512"
+ }
+}

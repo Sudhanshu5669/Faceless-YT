@@ -1,0 +1,14 @@
+{
+  "id": "toon_reg_daughter",
+  "description": "Reg Spiers's young daughter in the Adelaide homecoming scene.",
+  "tags": ["toon", "human", "reg_spiers"],
+  "height": 1.02,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "bob", "color": "#a57d4d"},
+    "outfit": {"style": "dress", "color": "#d99b3f"},
+    "shoes": "#835d39",
+    "face": "happy"
+  }
+}

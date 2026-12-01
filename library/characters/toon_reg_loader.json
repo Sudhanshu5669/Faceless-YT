@@ -1,0 +1,15 @@
+{
+ "id": "toon_reg_loader",
+ "description": "1964 airport cargo loader: khaki work coveralls and cap.",
+ "tags": ["toon", "human", "reg_spiers"],
+ "height": 1.5,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "cap", "color": "#3d4856"},
+  "outfit": {"style": "coverall", "color": "#8b7854"},
+  "shoes": "#1e1712",
+  "face": "neutral",
+  "girth": 1.08
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "toon_reg_beggar",
+ "description": "1964 London: a man down on his luck on a doorstep, grey beanie, patched brown coat, grey beard.",
+ "tags": ["toon", "human", "reg_spiers"],
+ "height": 1.48,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "beanie", "color": "#5b5f66"},
+  "outfit": {"style": "coverall", "color": "#6e5a44"},
+  "shoes": "#2a2018",
+  "beard": "#8d8a84",
+  "mustache": "#8d8a84",
+  "face": "sad",
+  "girth": 1.02
+ }
+}

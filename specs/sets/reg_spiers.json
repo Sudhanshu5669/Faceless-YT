@@ -1,0 +1,208 @@
+{
+  "schema_version": "0.1",
+  "look": "toon_drama",
+  "set": {
+    "id": "reg_spiers",
+    "generator": "stage",
+    "seed": 1964,
+    "params": {
+      "bays": [
+        {
+          "id": "terminal",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "shed",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "london",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "workshop",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "hold",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "paris",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "bombay",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "crate_in",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "perth",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "adelaide",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "insert",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "lodging",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        },
+        {
+          "id": "road",
+          "size": [
+            12,
+            12
+          ],
+          "wall": "none",
+          "floor": "none",
+          "neon": [],
+          "light": "#000000",
+          "neon_colors": [
+            "#000000",
+            "#000000"
+          ]
+        }
+      ]
+    }
+  }
+}

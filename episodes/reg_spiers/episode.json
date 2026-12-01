@@ -1,0 +1,9684 @@
+{
+ "schema_version": "0.1",
+ "id": "reg_spiers",
+ "title": "He Mailed Himself to Australia in a Box",
+ "description": "In October 1964, Australian athlete Reg Spiers shipped himself C.O.D. from London to Perth in a wooden crate.",
+ "set": "specs/sets/reg_spiers.json",
+ "look": "toon_drama",
+ "format": {
+  "resolution": [
+   1080,
+   1920
+  ],
+  "fps": 60,
+  "motion_blur": 2
+ },
+ "narration": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Charon",
+  "single_take": true,
+  "inline_tags": true,
+  "max_pause": 0.25,
+  "speed": 1.08,
+  "style": ""
+ },
+ "captions": {
+  "enabled": true,
+  "max_words": 2,
+  "style": "toon"
+ },
+ "ambience": [
+  {
+   "sound": "room_tone",
+   "gain": -30,
+   "duck": 0.5
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/lib/music/unraveling.wav",
+   "at": {
+    "line": "l1a"
+   },
+   "offset": 32.0,
+   "gain": -18.0,
+   "fade_in": 0.6,
+   "fade_out": 1.2,
+   "duck": 0.55
+  },
+  {
+   "file": "audio/lib/sfx/walla.wav",
+   "at": {
+    "shot": "h_stamp"
+   },
+   "until": {
+    "shot": "h_shut"
+   },
+   "gain": -26.0,
+   "fade_in": 0.25,
+   "fade_out": 0.25,
+   "duck": 0.58
+  },
+  {
+   "file": "audio/lib/sfx/rain_ext.wav",
+   "at": {
+    "shot": "h_shut"
+   },
+   "until": {
+    "shot": "rain_pockets"
+   },
+   "gain": -18.0,
+   "fade_in": 0.25,
+   "fade_out": 0.25,
+   "duck": 0.58
+  },
+  {
+   "file": "audio/lib/sfx/rain_ext.wav",
+   "at": {
+    "shot": "rain_pockets"
+   },
+   "until": {
+    "shot": "photo_cal"
+   },
+   "gain": -19.0,
+   "fade_in": 0.25,
+   "fade_out": 0.25,
+   "duck": 0.58
+  },
+  {
+   "file": "audio/lib/sfx/rain_int.wav",
+   "at": {
+    "shot": "cargo_heave"
+   },
+   "until": {
+    "shot": "john_build"
+   },
+   "gain": -25.0,
+   "fade_in": 0.35,
+   "fade_out": 0.35,
+   "duck": 0.58
+  },
+  {
+   "file": "audio/lib/sfx/plane_cabin.wav",
+   "at": {
+    "shot": "hold_open"
+   },
+   "until": {
+    "shot": "paris_find"
+   },
+   "gain": -17.0,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "duck": 0.58
+  },
+  {
+   "file": "audio/lib/sfx/wind_heat.wav",
+   "at": {
+    "shot": "b_flip"
+   },
+   "until": {
+    "shot": "perth_dump"
+   },
+   "gain": -24.0,
+   "fade_in": 0.35,
+   "fade_out": 0.35,
+   "duck": 0.58
+  },
+  {
+   "file": "audio/lib/sfx/walla.wav",
+   "at": {
+    "shot": "mum_press"
+   },
+   "until": {
+    "shot": "loop_crate"
+   },
+   "gain": -20.0,
+   "fade_in": 0.3,
+   "fade_out": 0.3,
+   "duck": 0.58
+  }
+ ],
+ "sfx": [
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l2a",
+    "word": "broke,"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l2b",
+    "word": "birthday"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l3a",
+    "word": "cargo,"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l3b",
+    "word": "paid"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l4",
+    "word": "builds"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l5a",
+    "word": "one."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l5b",
+    "word": "five"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l6a",
+    "word": "food,"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l6b",
+    "word": "water."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l6c",
+    "word": "afterwards."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l7a",
+    "word": "paint,"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l7b",
+    "word": "exist."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/metal_slam.wav",
+   "at": {
+    "line": "l8",
+    "word": "delayed"
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l9a",
+    "word": "climbs"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/water.wav",
+   "at": {
+    "line": "l9b",
+    "word": "can,"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l9c",
+    "word": "crate."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/boom_far.wav",
+   "at": {
+    "line": "l10a",
+    "word": "land."
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/lib/sfx/wood_hit.wav",
+   "at": {
+    "line": "l10b",
+    "word": "in."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/metal_slam.wav",
+   "at": {
+    "line": "l10c",
+    "word": "doesn't."
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l11a",
+    "word": "find"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l11b",
+    "word": "English."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l12a",
+    "word": "safe."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/metal_slam.wav",
+   "at": {
+    "line": "l12b",
+    "word": "Bombay."
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l15a",
+    "word": "shout."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l15b",
+    "word": "strip"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l16",
+    "word": "dumped"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/metal_slam.wav",
+   "at": {
+    "line": "l17a",
+    "word": "stop,"
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l17b",
+    "word": "out"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l17c",
+    "word": "ride."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l18a",
+    "word": "home"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/paper.wav",
+   "at": {
+    "line": "l18b",
+    "word": "pays"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/clock_tick.wav",
+   "at": {
+    "line": "l19",
+    "word": "nothing."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l20a",
+    "word": "killed"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/phone.wav",
+   "at": {
+    "line": "l20b",
+    "word": "calls"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/walla.wav",
+   "at": {
+    "line": "l21",
+    "word": "reporters."
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l22a",
+    "word": "mailed"
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l22b",
+    "word": "word."
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l1a",
+    "word": "afford"
+   },
+   "gain": -5.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l1b",
+    "word": "mailed",
+    "offset": -0.06
+   },
+   "gain": -6.0
+  },
+  {
+   "file": "audio/lib/sfx/metal_slam.wav",
+   "at": {
+    "line": "l1b",
+    "word": "mailed",
+    "offset": 0.02
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/whoosh.wav",
+   "at": {
+    "line": "l1b",
+    "word": "there.",
+    "offset": -0.15
+   },
+   "gain": -7.0
+  },
+  {
+   "file": "audio/lib/sfx/latch.wav",
+   "at": {
+    "line": "l6a",
+    "word": "torch,"
+   },
+   "gain": -16.0
+  },
+  {
+   "file": "audio/lib/sfx/cloth.wav",
+   "at": {
+    "line": "l6a",
+    "word": "blanket"
+   },
+   "gain": -12.0
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l6a",
+    "word": "bottles."
+   },
+   "gain": -20.0
+  },
+  {
+   "file": "audio/lib/sfx/clock_tick.wav",
+   "at": {
+    "line": "l8",
+    "word": "day."
+   },
+   "gain": -19.0
+  },
+  {
+   "file": "audio/lib/sfx/thud.wav",
+   "at": {
+    "line": "l13a",
+    "word": "sun",
+    "offset": -0.05
+   },
+   "gain": -6.0
+  },
+  {
+   "file": "audio/lib/sfx/boom_mid.wav",
+   "at": {
+    "line": "l13b",
+    "word": "Upside",
+    "offset": -0.05
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/drop.wav",
+   "at": {
+    "line": "l14",
+    "word": "noon?"
+   },
+   "gain": -8.0
+  },
+  {
+   "file": "audio/lib/sfx/phone.wav",
+   "at": {
+    "line": "l22b",
+    "word": "word."
+   },
+   "gain": -12.0
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1a",
+   "shot": "h_stamp",
+   "at": 0.0,
+   "text": "He couldn't afford a flight to Australia,",
+   "style": "tense"
+  },
+  {
+   "id": "l1b",
+   "shot": "h_shut",
+   "at": 0.0,
+   "text": "so he mailed himself there.",
+   "style": "excited"
+  },
+  {
+   "id": "l2a",
+   "shot": "rain_pockets",
+   "at": 0.0,
+   "text": "Reg Spiers is stuck in London, broke,",
+   "style": "serious"
+  },
+  {
+   "id": "l2b",
+   "shot": "photo_cal",
+   "at": 0.0,
+   "text": "and his daughter's birthday is coming.",
+   "style": "sighs"
+  },
+  {
+   "id": "l3a",
+   "shot": "cargo_heave",
+   "at": 0.0,
+   "text": "But he works in airport cargo,",
+   "style": "tense"
+  },
+  {
+   "id": "l3b",
+   "shot": "cod_stamp",
+   "at": 0.0,
+   "text": "where a crate can fly now and be paid for later.",
+   "style": "mischievously"
+  },
+  {
+   "id": "l4",
+   "shot": "john_build",
+   "at": 0.0,
+   "text": "So his friend John builds him one.",
+   "style": "excited"
+  },
+  {
+   "id": "l5a",
+   "shot": "height_comp",
+   "at": 0.0,
+   "text": "Reg is six foot one.",
+   "style": "serious"
+  },
+  {
+   "id": "l5b",
+   "shot": "fold_in",
+   "at": 0.0,
+   "text": "The box is five feet long."
+  },
+  {
+   "id": "l6a",
+   "shot": "pack_items",
+   "at": 0.0,
+   "text": "In go tinned food, a torch, a blanket and two bottles.",
+   "style": "tense"
+  },
+  {
+   "id": "l6b",
+   "shot": "bottle_water",
+   "at": 0.0,
+   "text": "One for water."
+  },
+  {
+   "id": "l6c",
+   "shot": "bottle_empty",
+   "at": 0.0,
+   "text": "One for afterwards.",
+   "style": "whispers"
+  },
+  {
+   "id": "l7a",
+   "shot": "paint_label",
+   "at": 0.0,
+   "text": "The label says paint,",
+   "style": "serious"
+  },
+  {
+   "id": "l7b",
+   "shot": "fake_map",
+   "at": 0.0,
+   "text": "for a shoe company that doesn't exist.",
+   "style": "mischievously"
+  },
+  {
+   "id": "l8",
+   "shot": "delay_board",
+   "at": 0.0,
+   "text": "Then his flight is delayed a whole day. He just lies there.",
+   "style": "sighs"
+  },
+  {
+   "id": "l9a",
+   "shot": "hold_open",
+   "at": 0.0,
+   "text": "In the air, he climbs out,",
+   "style": "tense"
+  },
+  {
+   "id": "l9b",
+   "shot": "hold_pee",
+   "at": 0.0,
+   "text": "pees into a can,",
+   "style": "whispers"
+  },
+  {
+   "id": "l9c",
+   "shot": "hold_can",
+   "at": 0.0,
+   "text": "and leaves it on the crate."
+  },
+  {
+   "id": "l10a",
+   "shot": "hold_tilt",
+   "at": 0.0,
+   "text": "The plane starts to land.",
+   "style": "tense"
+  },
+  {
+   "id": "l10b",
+   "shot": "hold_dive",
+   "at": 0.0,
+   "text": "He dives back in.",
+   "style": "excited"
+  },
+  {
+   "id": "l10c",
+   "shot": "hold_orphan_can",
+   "at": 0.0,
+   "text": "The can doesn't.",
+   "style": "whispers"
+  },
+  {
+   "id": "l11a",
+   "shot": "paris_find",
+   "at": 0.0,
+   "text": "In Paris, the baggage handlers find it,",
+   "style": "serious"
+  },
+  {
+   "id": "l11b",
+   "shot": "paris_fist",
+   "at": 0.0,
+   "text": "and blame the English.",
+   "style": "shouting"
+  },
+  {
+   "id": "l12a",
+   "shot": "bombay_calm",
+   "at": 0.0,
+   "text": "He's safe.",
+   "style": "whispers"
+  },
+  {
+   "id": "l12b",
+   "shot": "bombay_flash",
+   "at": 0.0,
+   "text": "Until Bombay.",
+   "style": "tense"
+  },
+  {
+   "id": "l13a",
+   "shot": "b_flip",
+   "at": 0.0,
+   "text": "There, his crate sits in the sun",
+   "style": "serious"
+  },
+  {
+   "id": "l13b",
+   "shot": "b_sun",
+   "at": 0.0,
+   "text": "for four hours. Upside down.",
+   "style": "tense"
+  },
+  {
+   "id": "l14",
+   "shot": "inside_upside",
+   "at": 0.0,
+   "text": "Ever sat in a parked car at noon? Now try it upside down.",
+   "style": "serious"
+  },
+  {
+   "id": "l15a",
+   "shot": "shush_lips",
+   "at": 0.0,
+   "text": "He can't shout.",
+   "style": "whispers"
+  },
+  {
+   "id": "l15b",
+   "shot": "strip_clothes",
+   "at": 0.0,
+   "text": "All he can do is strip naked and wait.",
+   "style": "sighs"
+  },
+  {
+   "id": "l16",
+   "shot": "perth_dump",
+   "at": 0.0,
+   "text": "Almost three days later, he's dumped in a cargo shed in Perth.",
+   "style": "serious"
+  },
+  {
+   "id": "l17a",
+   "shot": "perth_voices",
+   "at": 0.0,
+   "text": "When the voices stop,",
+   "style": "whispers"
+  },
+  {
+   "id": "l17b",
+   "shot": "perth_cut",
+   "at": 0.0,
+   "text": "he cuts his way out",
+   "style": "tense"
+  },
+  {
+   "id": "l17c",
+   "shot": "perth_hitch",
+   "at": 0.0,
+   "text": "and hitches a ride.",
+   "style": "excited"
+  },
+  {
+   "id": "l18a",
+   "shot": "adelaide_hug",
+   "at": 0.0,
+   "text": "He makes it home to Adelaide.",
+   "style": "excited"
+  },
+  {
+   "id": "l18b",
+   "shot": "unpaid_bill",
+   "at": 0.0,
+   "text": "He never pays for the shipping.",
+   "style": "mischievously"
+  },
+  {
+   "id": "l19",
+   "shot": "john_phone",
+   "at": 0.0,
+   "text": "But back in London, John has heard nothing.",
+   "style": "serious"
+  },
+  {
+   "id": "l20a",
+   "shot": "john_cal",
+   "at": 0.0,
+   "text": "Sure he's killed his mate,",
+   "style": "tense"
+  },
+  {
+   "id": "l20b",
+   "shot": "john_call",
+   "at": 0.0,
+   "text": "John calls a newspaper.",
+   "style": "excited"
+  },
+  {
+   "id": "l21",
+   "shot": "mum_press",
+   "at": 0.0,
+   "text": "And that's how Reg's mum finds a street full of reporters.",
+   "style": "tense"
+  },
+  {
+   "id": "l22a",
+   "shot": "reg_wince",
+   "at": 0.0,
+   "text": "Her son had mailed himself across the world,",
+   "style": "serious"
+  },
+  {
+   "id": "l22b",
+   "shot": "loop_crate",
+   "at": 0.0,
+   "text": "and never sent John a word.",
+   "style": "whispers"
+  }
+ ],
+ "actors": [
+  {
+   "id": "reg_fare",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "terminal",
+    "offset": [
+     0,
+     0,
+     -0.36
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "terminal",
+    "offset": [
+     0,
+     0,
+     2.0
+    ]
+   },
+   "action": "idle",
+   "cues": [
+    {
+     "t": 0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l1a",
+      "word": "afford"
+     },
+     "expression": "sad"
+    }
+   ],
+   "shown": [
+    [
+     {
+      "shot": "h_stamp"
+     },
+     {
+      "shot": "h_shut"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "reg_h2",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     -0.0,
+     0.16,
+     0.25
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "shed",
+    "offset": [
+     -0.0,
+     0.0,
+     2.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "h_shut"
+     },
+     {
+      "shot": "rain_pockets"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l1b",
+      "word": "so",
+      "offset": 0.1
+     },
+     "expression": "wink"
+    }
+   ]
+  },
+  {
+   "id": "bombay_a",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "bombay",
+    "offset": [
+     0.5,
+     0,
+     -0.56
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "bombay",
+    "offset": [
+     -0.12,
+     0,
+     0.42
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "b_flip"
+     },
+     {
+      "shot": "b_sun"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "b_flip"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l13a",
+      "word": "sun"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "bombay_b",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "bombay",
+    "offset": [
+     -0.52,
+     0,
+     -0.46
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "bombay",
+    "offset": [
+     -0.12,
+     0,
+     0.42
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "b_flip"
+     },
+     {
+      "shot": "b_sun"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "b_flip"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l13a",
+      "word": "sun"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "reg_in",
+   "character": "toon_reg_spiers_hot",
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     -0.0,
+     0.02,
+     -0.15
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "crate_in",
+    "offset": [
+     -0.0,
+     0.0,
+     2.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "inside_upside"
+     },
+     {
+      "shot": "shush_lips"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "panic"
+    },
+    {
+     "t": {
+      "line": "l14",
+      "word": "upside"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "rain_pockets_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "london",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "london",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "rain_pockets"
+     },
+     {
+      "shot": "photo_cal"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "rain_pockets"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l2a",
+      "word": "broke,"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "photo_cal_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "lodging",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "lodging",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "photo_cal"
+     },
+     {
+      "shot": "cargo_heave"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "photo_cal"
+     },
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l2b",
+      "word": "birthday"
+     },
+     "expression": "love"
+    }
+   ]
+  },
+  {
+   "id": "cargo_heave_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "shed",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cargo_heave"
+     },
+     {
+      "shot": "cod_stamp"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "cargo_heave"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l3a",
+      "word": "cargo,"
+     },
+     "expression": "thinking"
+    }
+   ]
+  },
+  {
+   "id": "cargo_heave_other",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     -0.57,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "shed",
+    "offset": [
+     -0.47,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cargo_heave"
+     },
+     {
+      "shot": "cod_stamp"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "cargo_heave"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l3a",
+      "word": "cargo,"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "cod_stamp_lead",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "shed",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "cod_stamp"
+     },
+     {
+      "shot": "john_build"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "cod_stamp"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l3b",
+      "word": "paid"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "john_build_lead",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0.13,
+     0,
+     -0.18
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.23,
+     0,
+     1.82
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "john_build"
+     },
+     {
+      "shot": "height_comp"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "john_build"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l4",
+      "word": "builds"
+     },
+     "expression": "grin"
+    }
+   ]
+  },
+  {
+   "id": "john_build_other",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     -0.52,
+     0,
+     -0.26
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     -0.42,
+     0,
+     1.74
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "john_build"
+     },
+     {
+      "shot": "height_comp"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "john_build"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l4",
+      "word": "builds"
+     },
+     "expression": "thinking"
+    }
+   ]
+  },
+  {
+   "id": "height_comp_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "height_comp"
+     },
+     {
+      "shot": "fold_in"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "height_comp"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l5a",
+      "word": "one."
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "height_comp_other",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     -0.55,
+     0,
+     -0.42
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     -0.45,
+     0,
+     1.58
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "height_comp"
+     },
+     {
+      "shot": "fold_in"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "height_comp"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l5a",
+      "word": "one."
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "fold_in_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "fold_in"
+     },
+     {
+      "shot": "pack_items"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "fold_in"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l5b",
+      "word": "five"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "fold_in_other",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     -0.58,
+     0,
+     -0.38
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     -0.48,
+     0,
+     1.62
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "fold_in"
+     },
+     {
+      "shot": "pack_items"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "fold_in"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l5b",
+      "word": "five"
+     },
+     "expression": "thinking"
+    }
+   ]
+  },
+  {
+   "id": "pack_items_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "pack_items"
+     },
+     {
+      "shot": "bottle_water"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "pack_items"
+     },
+     "expression": "surprised"
+    },
+    {
+     "t": {
+      "line": "l6a",
+      "word": "food,"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "pack_items_other",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     -0.6,
+     0,
+     -0.31
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     -0.5,
+     0,
+     1.69
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "pack_items"
+     },
+     {
+      "shot": "bottle_water"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "pack_items"
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l6a",
+      "word": "food,"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "bottle_water_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "bottle_water"
+     },
+     {
+      "shot": "bottle_empty"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "bottle_water"
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l6b",
+      "word": "water."
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "bottle_empty_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "bottle_empty"
+     },
+     {
+      "shot": "paint_label"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "bottle_empty"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l6c",
+      "word": "afterwards."
+     },
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "paint_label_lead",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "paint_label"
+     },
+     {
+      "shot": "fake_map"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "paint_label"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l7a",
+      "word": "paint,"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "fake_map_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "fake_map"
+     },
+     {
+      "shot": "delay_board"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "fake_map"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l7b",
+      "word": "exist."
+     },
+     "expression": "scheming"
+    }
+   ]
+  },
+  {
+   "id": "delay_board_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "shed",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "delay_board"
+     },
+     {
+      "shot": "hold_open"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "delay_board"
+     },
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l8",
+      "word": "delayed"
+     },
+     "expression": "sleepy"
+    }
+   ]
+  },
+  {
+   "id": "hold_open_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "hold",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hold_open"
+     },
+     {
+      "shot": "hold_pee"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hold_open"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l9a",
+      "word": "climbs"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "hold_pee_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "hold",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hold_pee"
+     },
+     {
+      "shot": "hold_can"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hold_pee"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l9b",
+      "word": "can,"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "hold_can_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "hold",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hold_can"
+     },
+     {
+      "shot": "hold_tilt"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hold_can"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l9c",
+      "word": "crate."
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "hold_tilt_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "hold",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hold_tilt"
+     },
+     {
+      "shot": "hold_dive"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hold_tilt"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l10a",
+      "word": "land."
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "hold_dive_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "hold",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hold_dive"
+     },
+     {
+      "shot": "hold_orphan_can"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hold_dive"
+     },
+     "expression": "panic"
+    },
+    {
+     "t": {
+      "line": "l10b",
+      "word": "in."
+     },
+     "expression": "panic"
+    }
+   ]
+  },
+  {
+   "id": "paris_find_lead",
+   "character": "toon_reg_french",
+   "at": {
+    "anchor": "paris",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "paris",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "paris_find"
+     },
+     {
+      "shot": "paris_fist"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "paris_find"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l11a",
+      "word": "find"
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "paris_find_other",
+   "character": "toon_reg_french",
+   "at": {
+    "anchor": "paris",
+    "offset": [
+     -0.55,
+     0,
+     -0.2
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "paris",
+    "offset": [
+     -0.45,
+     0,
+     1.8
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "paris_find"
+     },
+     {
+      "shot": "paris_fist"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "paris_find"
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l11a",
+      "word": "find"
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "paris_fist_lead",
+   "character": "toon_reg_french",
+   "at": {
+    "anchor": "paris",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "paris",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "paris_fist"
+     },
+     {
+      "shot": "bombay_calm"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "paris_fist"
+     },
+     "expression": "side_eye"
+    },
+    {
+     "t": {
+      "line": "l11b",
+      "word": "English."
+     },
+     "expression": "angry"
+    }
+   ]
+  },
+  {
+   "id": "paris_fist_other",
+   "character": "toon_reg_french",
+   "at": {
+    "anchor": "paris",
+    "offset": [
+     -0.55,
+     0,
+     -0.23
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "paris",
+    "offset": [
+     -0.45,
+     0,
+     1.77
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "paris_fist"
+     },
+     {
+      "shot": "bombay_calm"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "paris_fist"
+     },
+     "expression": "side_eye"
+    },
+    {
+     "t": {
+      "line": "l11b",
+      "word": "English."
+     },
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "bombay_calm_lead",
+   "character": "toon_reg_spiers_hot",
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "crate_in",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "bombay_calm"
+     },
+     {
+      "shot": "bombay_flash"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "bombay_calm"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l12a",
+      "word": "safe."
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "bombay_flash_lead",
+   "character": "toon_reg_spiers_hot",
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "crate_in",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "bombay_flash"
+     },
+     {
+      "shot": "b_flip"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "bombay_flash"
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l12b",
+      "word": "Bombay."
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "shush_lips_lead",
+   "character": "toon_reg_spiers_hot",
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "crate_in",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "shush_lips"
+     },
+     {
+      "shot": "strip_clothes"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "shush_lips"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l15a",
+      "word": "shout."
+     },
+     "expression": "panic"
+    }
+   ]
+  },
+  {
+   "id": "strip_clothes_lead",
+   "character": "toon_reg_spiers_hot",
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "crate_in",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "strip_clothes"
+     },
+     {
+      "shot": "perth_dump"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "strip_clothes"
+     },
+     "expression": "deadpan"
+    },
+    {
+     "t": {
+      "line": "l15b",
+      "word": "strip"
+     },
+     "expression": "sleepy"
+    }
+   ]
+  },
+  {
+   "id": "perth_dump_lead",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "perth",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "perth_dump"
+     },
+     {
+      "shot": "perth_voices"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "perth_dump"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l16",
+      "word": "dumped"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "perth_voices_walk0",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     0.43,
+     0,
+     -1.45
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "perth",
+    "offset": [
+     0.43,
+     0,
+     -6.0
+    ]
+   },
+   "action": "walk",
+   "shown": [
+    [
+     {
+      "shot": "perth_voices"
+     },
+     {
+      "shot": "perth_cut"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "perth_voices"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17a",
+      "word": "stop,"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "perth_voices_walk1",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     -0.47,
+     0,
+     -1.77
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "perth",
+    "offset": [
+     -0.47,
+     0,
+     -6.0
+    ]
+   },
+   "action": "walk",
+   "shown": [
+    [
+     {
+      "shot": "perth_voices"
+     },
+     {
+      "shot": "perth_cut"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "perth_voices"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17a",
+      "word": "stop,"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "perth_cut_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     0,
+     0.09,
+     0.08
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "perth",
+    "offset": [
+     0.1,
+     0.09,
+     2.08
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "perth_cut"
+     },
+     {
+      "shot": "perth_hitch"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "perth_cut"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l17b",
+      "word": "out"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "perth_hitch_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "road",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "road",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "perth_hitch"
+     },
+     {
+      "shot": "adelaide_hug"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "perth_hitch"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "ride."
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "adelaide_hug_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "adelaide_hug"
+     },
+     {
+      "shot": "unpaid_bill"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "adelaide_hug"
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l18a",
+      "word": "home"
+     },
+     "expression": "love"
+    }
+   ]
+  },
+  {
+   "id": "adelaide_hug_other",
+   "character": "toon_reg_daughter",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     -0.49,
+     0,
+     -0.02
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     -0.39,
+     0,
+     1.98
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "adelaide_hug"
+     },
+     {
+      "shot": "unpaid_bill"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "adelaide_hug"
+     },
+     "expression": "love"
+    },
+    {
+     "t": {
+      "line": "l18a",
+      "word": "home"
+     },
+     "expression": "love"
+    }
+   ]
+  },
+  {
+   "id": "unpaid_bill_lead",
+   "character": "toon_reg_loader",
+   "at": {
+    "anchor": "insert",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "insert",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "unpaid_bill"
+     },
+     {
+      "shot": "john_phone"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "unpaid_bill"
+     },
+     "expression": "thinking"
+    },
+    {
+     "t": {
+      "line": "l18b",
+      "word": "pays"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "john_phone_lead",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "john_phone"
+     },
+     {
+      "shot": "john_cal"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "john_phone"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l19",
+      "word": "nothing."
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "john_cal_lead",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "john_cal"
+     },
+     {
+      "shot": "john_call"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "john_cal"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l20a",
+      "word": "killed"
+     },
+     "expression": "panic"
+    }
+   ]
+  },
+  {
+   "id": "john_call_lead",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "john_call"
+     },
+     {
+      "shot": "mum_press"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "john_call"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l20b",
+      "word": "calls"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "mum_press_lead",
+   "character": "toon_reg_mum",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.43
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0.1,
+     0,
+     1.57
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "mum_press"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l21",
+      "word": "reporters."
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "mum_press_press0",
+   "character": "toon_agent",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0.58,
+     0,
+     0.66
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "mum_press"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l21",
+      "word": "reporters."
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "mum_press_press1",
+   "character": "toon_agent",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     -0.61,
+     0,
+     0.84
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "mum_press"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l21",
+      "word": "reporters."
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "mum_press_press2",
+   "character": "toon_agent",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     -0.1,
+     0,
+     1.18
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "mum_press"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l21",
+      "word": "reporters."
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "mum_press_press3",
+   "character": "toon_agent",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     1.06,
+     0,
+     1.52
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "mum_press"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l21",
+      "word": "reporters."
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "mum_press_press4",
+   "character": "toon_agent",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     -0.98,
+     0,
+     1.78
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "mum_press"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l21",
+      "word": "reporters."
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "mum_press_press5",
+   "character": "toon_agent",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0.18,
+     0,
+     2.14
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "mum_press"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l21",
+      "word": "reporters."
+     },
+     "expression": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "reg_wince_lead",
+   "character": "toon_reg_spiers",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "reg_wince"
+     },
+     {
+      "shot": "loop_crate"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "reg_wince"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l22a",
+      "word": "mailed"
+     },
+     "expression": "side_eye"
+    }
+   ]
+  },
+  {
+   "id": "reg_wince_other",
+   "character": "toon_reg_mum",
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0.27,
+     0,
+     -0.02
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "adelaide",
+    "offset": [
+     0.37,
+     0,
+     1.98
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "reg_wince"
+     },
+     {
+      "shot": "loop_crate"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "reg_wince"
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l22a",
+      "word": "mailed"
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "loop_crate_lead",
+   "character": "toon_reg_john",
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     -0.34
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "anchor": "workshop",
+    "offset": [
+     0.1,
+     0,
+     1.66
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "loop_crate"
+     },
+     {
+      "line": "l22b",
+      "edge": "end",
+      "offset": 30.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "loop_crate"
+     },
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l22b",
+      "word": "word."
+     },
+     "expression": "deadpan"
+    }
+   ]
+  }
+ ],
+ "gags": [
+  {
+   "id": "ticket_counter",
+   "script": "gags/terminal.gd",
+   "t": 0,
+   "at": {
+    "anchor": "terminal",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "actor": "reg_fare",
+    "coin_lands": {
+     "line": "l1a",
+     "word": "afford"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_stamp"
+     },
+     {
+      "shot": "h_shut"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "shed_set",
+   "script": "gags/shed.gd",
+   "t": 0,
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "reg2": "reg_h2",
+    "hook_end": {
+     "shot": "rain_pockets"
+    },
+    "lid_open": {
+     "line": "l1b"
+    },
+    "lid_shut": {
+     "line": "l1b",
+     "word": "mailed",
+     "offset": 0.02
+    },
+    "roll_start": {
+     "line": "l1b",
+     "word": "mailed",
+     "offset": 0.08
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "h_shut"
+     },
+     {
+      "shot": "rain_pockets"
+     }
+    ],
+    [
+     {
+      "shot": "cargo_heave"
+     },
+     {
+      "shot": "john_build"
+     }
+    ],
+    [
+     {
+      "shot": "delay_board"
+     },
+     {
+      "shot": "hold_open"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bombay_set",
+   "script": "gags/bombay.gd",
+   "t": 0,
+   "at": {
+    "anchor": "bombay",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "rattle": {
+     "line": "l13b",
+     "word": "Upside"
+    },
+    "flip": {
+     "line": "l13a",
+     "word": "sun"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "b_flip"
+     },
+     {
+      "shot": "inside_upside"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crate_in_set",
+   "script": "gags/crate_in.gd",
+   "t": 0,
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "reg": "reg_in",
+    "flash": {
+     "line": "l12b",
+     "word": "Bombay."
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "bombay_calm"
+     },
+     {
+      "shot": "b_flip"
+     }
+    ],
+    [
+     {
+      "shot": "inside_upside"
+     },
+     {
+      "shot": "perth_dump"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "london_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "london",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "london"
+   },
+   "shown": [
+    [
+     {
+      "shot": "rain_pockets"
+     },
+     {
+      "shot": "photo_cal"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "lodging_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "lodging",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "lodging"
+   },
+   "shown": [
+    [
+     {
+      "shot": "photo_cal"
+     },
+     {
+      "shot": "cargo_heave"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "workshop_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "workshop"
+   },
+   "shown": [
+    [
+     {
+      "shot": "john_build"
+     },
+     {
+      "shot": "delay_board"
+     }
+    ],
+    [
+     {
+      "shot": "john_phone"
+     },
+     {
+      "shot": "mum_press"
+     }
+    ],
+    [
+     {
+      "shot": "loop_crate"
+     },
+     {
+      "line": "l22b",
+      "edge": "end",
+      "offset": 30.0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "hold_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "hold"
+   },
+   "shown": [
+    [
+     {
+      "shot": "hold_open"
+     },
+     {
+      "shot": "paris_find"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "paris_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "paris",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "paris"
+   },
+   "shown": [
+    [
+     {
+      "shot": "paris_find"
+     },
+     {
+      "shot": "bombay_calm"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "perth_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "perth"
+   },
+   "shown": [
+    [
+     {
+      "shot": "perth_dump"
+     },
+     {
+      "shot": "perth_hitch"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "road_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "road",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "road"
+   },
+   "shown": [
+    [
+     {
+      "shot": "perth_hitch"
+     },
+     {
+      "shot": "adelaide_hug"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "adelaide_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "adelaide"
+   },
+   "shown": [
+    [
+     {
+      "shot": "adelaide_hug"
+     },
+     {
+      "shot": "unpaid_bill"
+     }
+    ],
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "loop_crate"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "insert_scenery",
+   "script": "gags/scenery.gd",
+   "t": 0,
+   "at": {
+    "anchor": "insert",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "place": "insert"
+   },
+   "shown": [
+    [
+     {
+      "shot": "unpaid_bill"
+     },
+     {
+      "shot": "john_phone"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_rain_pockets",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "london",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "rain_pockets",
+    "hit": {
+     "line": "l2a",
+     "word": "broke,"
+    },
+    "start": {
+     "line": "l2a"
+    },
+    "end": {
+     "line": "l2a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "rain_pockets"
+     },
+     {
+      "shot": "photo_cal"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_photo_cal",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "lodging",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "photo_cal",
+    "hit": {
+     "line": "l2b",
+     "word": "birthday"
+    },
+    "start": {
+     "line": "l2b"
+    },
+    "end": {
+     "line": "l2b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "photo_cal"
+     },
+     {
+      "shot": "cargo_heave"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_cargo_heave",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "cargo_heave",
+    "hit": {
+     "line": "l3a",
+     "word": "cargo,"
+    },
+    "start": {
+     "line": "l3a"
+    },
+    "end": {
+     "line": "l3a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "cargo_heave"
+     },
+     {
+      "shot": "cod_stamp"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_cod_stamp",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "cod_stamp",
+    "hit": {
+     "line": "l3b",
+     "word": "paid"
+    },
+    "start": {
+     "line": "l3b"
+    },
+    "end": {
+     "line": "l3b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "cod_stamp"
+     },
+     {
+      "shot": "john_build"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_john_build",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "john_build",
+    "hit": {
+     "line": "l4",
+     "word": "builds"
+    },
+    "start": {
+     "line": "l4"
+    },
+    "end": {
+     "line": "l4",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "john_build"
+     },
+     {
+      "shot": "height_comp"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_height_comp",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "height_comp",
+    "hit": {
+     "line": "l5a",
+     "word": "one."
+    },
+    "start": {
+     "line": "l5a"
+    },
+    "end": {
+     "line": "l5a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "height_comp"
+     },
+     {
+      "shot": "fold_in"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_fold_in",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "fold_in",
+    "hit": {
+     "line": "l5b",
+     "word": "five"
+    },
+    "start": {
+     "line": "l5b"
+    },
+    "end": {
+     "line": "l5b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "fold_in"
+     },
+     {
+      "shot": "pack_items"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_pack_items",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "pack_items",
+    "hit": {
+     "line": "l6a",
+     "word": "food,"
+    },
+    "start": {
+     "line": "l6a"
+    },
+    "end": {
+     "line": "l6a",
+     "edge": "end"
+    },
+    "items": [
+     {
+      "line": "l6a",
+      "word": "food,"
+     },
+     {
+      "line": "l6a",
+      "word": "torch,"
+     },
+     {
+      "line": "l6a",
+      "word": "blanket"
+     },
+     {
+      "line": "l6a",
+      "word": "bottles."
+     }
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "pack_items"
+     },
+     {
+      "shot": "bottle_water"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_bottle_water",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "bottle_water",
+    "hit": {
+     "line": "l6b",
+     "word": "water."
+    },
+    "start": {
+     "line": "l6b"
+    },
+    "end": {
+     "line": "l6b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "bottle_water"
+     },
+     {
+      "shot": "bottle_empty"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_bottle_empty",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "bottle_empty",
+    "hit": {
+     "line": "l6c",
+     "word": "afterwards."
+    },
+    "start": {
+     "line": "l6c"
+    },
+    "end": {
+     "line": "l6c",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "bottle_empty"
+     },
+     {
+      "shot": "paint_label"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_paint_label",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "paint_label",
+    "hit": {
+     "line": "l7a",
+     "word": "paint,"
+    },
+    "start": {
+     "line": "l7a"
+    },
+    "end": {
+     "line": "l7a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "paint_label"
+     },
+     {
+      "shot": "fake_map"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_fake_map",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "fake_map",
+    "hit": {
+     "line": "l7b",
+     "word": "exist."
+    },
+    "start": {
+     "line": "l7b"
+    },
+    "end": {
+     "line": "l7b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "fake_map"
+     },
+     {
+      "shot": "delay_board"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_delay_board",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "shed",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "delay_board",
+    "hit": {
+     "line": "l8",
+     "word": "delayed"
+    },
+    "start": {
+     "line": "l8"
+    },
+    "end": {
+     "line": "l8",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "delay_board"
+     },
+     {
+      "shot": "hold_open"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_hold_open",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "hold_open",
+    "hit": {
+     "line": "l9a",
+     "word": "climbs"
+    },
+    "start": {
+     "line": "l9a"
+    },
+    "end": {
+     "line": "l9a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "hold_open"
+     },
+     {
+      "shot": "hold_pee"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_hold_pee",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "hold_pee",
+    "hit": {
+     "line": "l9b",
+     "word": "can,"
+    },
+    "start": {
+     "line": "l9b"
+    },
+    "end": {
+     "line": "l9b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "hold_pee"
+     },
+     {
+      "shot": "hold_can"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_hold_can",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "hold_can",
+    "hit": {
+     "line": "l9c",
+     "word": "crate."
+    },
+    "start": {
+     "line": "l9c"
+    },
+    "end": {
+     "line": "l9c",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "hold_can"
+     },
+     {
+      "shot": "hold_tilt"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_hold_tilt",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "hold_tilt",
+    "hit": {
+     "line": "l10a",
+     "word": "land."
+    },
+    "start": {
+     "line": "l10a"
+    },
+    "end": {
+     "line": "l10a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "hold_tilt"
+     },
+     {
+      "shot": "hold_dive"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_hold_dive",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "hold_dive",
+    "hit": {
+     "line": "l10b",
+     "word": "in."
+    },
+    "start": {
+     "line": "l10b"
+    },
+    "end": {
+     "line": "l10b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "hold_dive"
+     },
+     {
+      "shot": "hold_orphan_can"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_hold_orphan_can",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "hold",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "hold_orphan_can",
+    "hit": {
+     "line": "l10c",
+     "word": "doesn't."
+    },
+    "start": {
+     "line": "l10c"
+    },
+    "end": {
+     "line": "l10c",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "hold_orphan_can"
+     },
+     {
+      "shot": "paris_find"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_paris_find",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "paris",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "paris_find",
+    "hit": {
+     "line": "l11a",
+     "word": "find"
+    },
+    "start": {
+     "line": "l11a"
+    },
+    "end": {
+     "line": "l11a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "paris_find"
+     },
+     {
+      "shot": "paris_fist"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_paris_fist",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "paris",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "paris_fist",
+    "hit": {
+     "line": "l11b",
+     "word": "English."
+    },
+    "start": {
+     "line": "l11b"
+    },
+    "end": {
+     "line": "l11b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "paris_fist"
+     },
+     {
+      "shot": "bombay_calm"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_bombay_calm",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "bombay_calm",
+    "hit": {
+     "line": "l12a",
+     "word": "safe."
+    },
+    "start": {
+     "line": "l12a"
+    },
+    "end": {
+     "line": "l12a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "bombay_calm"
+     },
+     {
+      "shot": "bombay_flash"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_bombay_flash",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "bombay_flash",
+    "hit": {
+     "line": "l12b",
+     "word": "Bombay."
+    },
+    "start": {
+     "line": "l12b"
+    },
+    "end": {
+     "line": "l12b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "bombay_flash"
+     },
+     {
+      "shot": "b_flip"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_shush_lips",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "shush_lips",
+    "hit": {
+     "line": "l15a",
+     "word": "shout."
+    },
+    "start": {
+     "line": "l15a"
+    },
+    "end": {
+     "line": "l15a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "shush_lips"
+     },
+     {
+      "shot": "strip_clothes"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_strip_clothes",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "crate_in",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "strip_clothes",
+    "hit": {
+     "line": "l15b",
+     "word": "strip"
+    },
+    "start": {
+     "line": "l15b"
+    },
+    "end": {
+     "line": "l15b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "strip_clothes"
+     },
+     {
+      "shot": "perth_dump"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_perth_dump",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "perth_dump",
+    "hit": {
+     "line": "l16",
+     "word": "dumped"
+    },
+    "start": {
+     "line": "l16"
+    },
+    "end": {
+     "line": "l16",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "perth_dump"
+     },
+     {
+      "shot": "perth_voices"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_perth_voices",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "perth_voices",
+    "hit": {
+     "line": "l17a",
+     "word": "stop,"
+    },
+    "start": {
+     "line": "l17a"
+    },
+    "end": {
+     "line": "l17a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "perth_voices"
+     },
+     {
+      "shot": "perth_cut"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_perth_cut",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "perth",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "perth_cut",
+    "hit": {
+     "line": "l17b",
+     "word": "out"
+    },
+    "start": {
+     "line": "l17b"
+    },
+    "end": {
+     "line": "l17b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "perth_cut"
+     },
+     {
+      "shot": "perth_hitch"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_perth_hitch",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "road",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "perth_hitch",
+    "hit": {
+     "line": "l17c",
+     "word": "ride."
+    },
+    "start": {
+     "line": "l17c"
+    },
+    "end": {
+     "line": "l17c",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "perth_hitch"
+     },
+     {
+      "shot": "adelaide_hug"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_adelaide_hug",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "adelaide_hug",
+    "hit": {
+     "line": "l18a",
+     "word": "home"
+    },
+    "start": {
+     "line": "l18a"
+    },
+    "end": {
+     "line": "l18a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "adelaide_hug"
+     },
+     {
+      "shot": "unpaid_bill"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_unpaid_bill",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "insert",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "unpaid_bill",
+    "hit": {
+     "line": "l18b",
+     "word": "pays"
+    },
+    "start": {
+     "line": "l18b"
+    },
+    "end": {
+     "line": "l18b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "unpaid_bill"
+     },
+     {
+      "shot": "john_phone"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_john_phone",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "john_phone",
+    "hit": {
+     "line": "l19",
+     "word": "nothing."
+    },
+    "start": {
+     "line": "l19"
+    },
+    "end": {
+     "line": "l19",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "john_phone"
+     },
+     {
+      "shot": "john_cal"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_john_cal",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "john_cal",
+    "hit": {
+     "line": "l20a",
+     "word": "killed"
+    },
+    "start": {
+     "line": "l20a"
+    },
+    "end": {
+     "line": "l20a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "john_cal"
+     },
+     {
+      "shot": "john_call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_john_call",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "john_call",
+    "hit": {
+     "line": "l20b",
+     "word": "calls"
+    },
+    "start": {
+     "line": "l20b"
+    },
+    "end": {
+     "line": "l20b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "john_call"
+     },
+     {
+      "shot": "mum_press"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_mum_press",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "mum_press",
+    "hit": {
+     "line": "l21",
+     "word": "reporters."
+    },
+    "start": {
+     "line": "l21"
+    },
+    "end": {
+     "line": "l21",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "mum_press"
+     },
+     {
+      "shot": "reg_wince"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_reg_wince",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "adelaide",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "reg_wince",
+    "hit": {
+     "line": "l22a",
+     "word": "mailed"
+    },
+    "start": {
+     "line": "l22a"
+    },
+    "end": {
+     "line": "l22a",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "reg_wince"
+     },
+     {
+      "shot": "loop_crate"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "beat_loop_crate",
+   "script": "gags/coverage.gd",
+   "t": 0,
+   "at": {
+    "anchor": "workshop",
+    "offset": [
+     0,
+     0,
+     0.0
+    ]
+   },
+   "params": {
+    "beat": "loop_crate",
+    "hit": {
+     "line": "l22b",
+     "word": "word."
+    },
+    "start": {
+     "line": "l22b"
+    },
+    "end": {
+     "line": "l22b",
+     "edge": "end"
+    }
+   },
+   "shown": [
+    [
+     {
+      "shot": "loop_crate"
+     },
+     {
+      "line": "l22b",
+      "edge": "end",
+      "offset": 30.0
+     }
+    ]
+   ]
+  }
+ ],
+ "reveals": [],
+ "shots": [
+  {
+   "name": "h_stamp",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "22:30",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#80889d",
+     "energy": 0.42,
+     "sky": 0.18
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 0.92,
+     "vignette": 0.24,
+     "grain": 0.018
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "terminal",
+      "offset": [
+       -0.43,
+       1.74,
+       2.19
+      ]
+     },
+     "look_at": {
+      "anchor": "terminal",
+      "offset": [
+       0,
+       1.15,
+       -0.1
+      ]
+     },
+     "lens_mm": 40
+    },
+    "to": {
+     "at": {
+      "anchor": "terminal",
+      "offset": [
+       -0.2,
+       1.83,
+       1.99
+      ]
+     },
+     "look_at": {
+      "anchor": "terminal",
+      "offset": [
+       0,
+       1.16,
+       0.03
+      ]
+     },
+     "lens_mm": 40
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "h_shut",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "22:30",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#2c3648",
+     "energy": 0.34,
+     "sky": 0.22
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.5,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       -0.28,
+       1.82,
+       1.32
+      ]
+     },
+     "look_at": {
+      "anchor": "shed",
+      "offset": [
+       -0.0,
+       0.88,
+       0.22
+      ]
+     },
+     "lens_mm": 34,
+     "dof": {
+      "strength": 0.25
+     }
+    },
+    "to": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       -1.55,
+       1.72,
+       -0.2
+      ]
+     },
+     "look_at": "shed_set.crate",
+     "lens_mm": 26,
+     "dof": {
+      "strength": 0.14
+     }
+    },
+    "ease": "in_out",
+    "start": {
+     "line": "l1b",
+     "word": "mailed"
+    },
+    "end": {
+     "line": "l1b",
+     "word": "there.",
+     "offset": 0.15
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l1b",
+      "word": "mailed",
+      "offset": 0.02
+     },
+     "amount": 0.45
+    }
+   ]
+  },
+  {
+   "name": "rain_pockets",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "22:30",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#697485",
+     "energy": 0.5,
+     "sky": 0.14
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 0.91,
+     "vignette": 0.25,
+     "grain": 0.017
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "london",
+      "offset": [
+       -0.68,
+       1.48,
+       2.54
+      ]
+     },
+     "look_at": {
+      "anchor": "london",
+      "offset": [
+       0,
+       0.98,
+       0.0
+      ]
+     },
+     "lens_mm": 39
+    },
+    "to": {
+     "at": {
+      "anchor": "london",
+      "offset": [
+       -0.403,
+       1.44,
+       2.29
+      ]
+     },
+     "look_at": {
+      "anchor": "london",
+      "offset": [
+       0,
+       1.0,
+       0.0
+      ]
+     },
+     "lens_mm": 39
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "photo_cal",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "lodging",
+      "offset": [
+       -0.41,
+       1.77,
+       1.46
+      ]
+     },
+     "look_at": {
+      "anchor": "lodging",
+      "offset": [
+       0,
+       0.84,
+       0.12
+      ]
+     },
+     "lens_mm": 40
+    },
+    "to": {
+     "at": {
+      "anchor": "lodging",
+      "offset": [
+       -0.203,
+       1.73,
+       1.21
+      ]
+     },
+     "look_at": {
+      "anchor": "lodging",
+      "offset": [
+       0,
+       0.86,
+       0.12
+      ]
+     },
+     "lens_mm": 40
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "cargo_heave",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "22:30",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#2c3648",
+     "energy": 0.34,
+     "sky": 0.22
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.5,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       -0.9,
+       1.38,
+       2.92
+      ]
+     },
+     "look_at": {
+      "anchor": "shed",
+      "offset": [
+       0,
+       0.87,
+       -0.06
+      ]
+     },
+     "lens_mm": 38
+    },
+    "to": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       -0.566,
+       1.34,
+       2.67
+      ]
+     },
+     "look_at": {
+      "anchor": "shed",
+      "offset": [
+       0,
+       0.89,
+       -0.06
+      ]
+     },
+     "lens_mm": 38
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "cod_stamp",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "22:30",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#2c3648",
+     "energy": 0.34,
+     "sky": 0.22
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.5,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       0.49,
+       1.74,
+       1.47
+      ]
+     },
+     "look_at": {
+      "anchor": "shed",
+      "offset": [
+       0,
+       0.85,
+       0.16
+      ]
+     },
+     "lens_mm": 46
+    },
+    "to": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       0.463,
+       1.7,
+       1.22
+      ]
+     },
+     "look_at": {
+      "anchor": "shed",
+      "offset": [
+       0,
+       0.87,
+       0.16
+      ]
+     },
+     "lens_mm": 46
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "john_build",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.07,
+       1.8,
+       2.73
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.04,
+       1.04,
+       0.09
+      ]
+     },
+     "lens_mm": 34
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.152,
+       1.76,
+       2.48
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.04,
+       1.06,
+       0.09
+      ]
+     },
+     "lens_mm": 34
+    },
+    "ease": "in_out"
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l4",
+      "word": "builds"
+     },
+     "amount": 0.16
+    }
+   ]
+  },
+  {
+   "name": "height_comp",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.27,
+       1.39,
+       2.74
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.28,
+       1.14,
+       -0.2
+      ]
+     },
+     "lens_mm": 38
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.1,
+       1.35,
+       2.49
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.28,
+       1.16,
+       -0.2
+      ]
+     },
+     "lens_mm": 38
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "fold_in",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.98,
+       1.96,
+       2.55
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.23,
+       0.83,
+       0.01
+      ]
+     },
+     "lens_mm": 33
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.625,
+       1.92,
+       2.3
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.23,
+       0.85,
+       0.01
+      ]
+     },
+     "lens_mm": 33
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "pack_items",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.43,
+       2.34,
+       2.16
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.12,
+       0.66,
+       0.1
+      ]
+     },
+     "lens_mm": 33
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.218,
+       2.3,
+       1.91
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.12,
+       0.68,
+       0.1
+      ]
+     },
+     "lens_mm": 33
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "bottle_water",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.18,
+       1.4,
+       1.8
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.91,
+       0.0
+      ]
+     },
+     "lens_mm": 39
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.033,
+       1.36,
+       1.55
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.93,
+       0.0
+      ]
+     },
+     "lens_mm": 39
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "bottle_empty",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.35,
+       1.39,
+       1.66
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.86,
+       0.0
+      ]
+     },
+     "lens_mm": 40
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.359,
+       1.35,
+       1.41
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.88,
+       0.0
+      ]
+     },
+     "lens_mm": 40
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "paint_label",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.88,
+       1.24,
+       1.67
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.62,
+       0.25
+      ]
+     },
+     "lens_mm": 41
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.751,
+       1.2,
+       1.42
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.64,
+       0.25
+      ]
+     },
+     "lens_mm": 41
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "fake_map",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.67,
+       1.97,
+       1.73
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.86,
+       0.19
+      ]
+     },
+     "lens_mm": 45
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.396,
+       1.93,
+       1.48
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.88,
+       0.19
+      ]
+     },
+     "lens_mm": 45
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "delay_board",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "22:30",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#2c3648",
+     "energy": 0.34,
+     "sky": 0.22
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.5,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       -0.43,
+       1.83,
+       2.4
+      ]
+     },
+     "look_at": {
+      "anchor": "shed",
+      "offset": [
+       0,
+       0.88,
+       0.16
+      ]
+     },
+     "lens_mm": 39
+    },
+    "to": {
+     "at": {
+      "anchor": "shed",
+      "offset": [
+       -0.218,
+       1.79,
+       2.15
+      ]
+     },
+     "look_at": {
+      "anchor": "shed",
+      "offset": [
+       0,
+       0.9,
+       0.16
+      ]
+     },
+     "lens_mm": 39
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "hold_open",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#585875",
+     "energy": 0.42,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.012,
+     "color": "#9b7c78",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.86,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       -0.6,
+       1.58,
+       2.81
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       -0.19,
+       0.89,
+       0.0
+      ]
+     },
+     "lens_mm": 32
+    },
+    "to": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       -0.344,
+       1.54,
+       2.56
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       -0.19,
+       0.91,
+       0.0
+      ]
+     },
+     "lens_mm": 32
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "hold_pee",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#585875",
+     "energy": 0.42,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.012,
+     "color": "#9b7c78",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.86,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       0.69,
+       1.4,
+       2.09
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       0,
+       0.95,
+       0.0
+      ]
+     },
+     "lens_mm": 39
+    },
+    "to": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       0.611,
+       1.36,
+       1.84
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       0,
+       0.97,
+       0.0
+      ]
+     },
+     "lens_mm": 39
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "hold_can",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#585875",
+     "energy": 0.42,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.012,
+     "color": "#9b7c78",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.86,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       -0.49,
+       1.53,
+       1.93
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       -0.1,
+       0.95,
+       0.08
+      ]
+     },
+     "lens_mm": 43
+    },
+    "to": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       -0.263,
+       1.49,
+       1.68
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       -0.1,
+       0.97,
+       0.08
+      ]
+     },
+     "lens_mm": 43
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "hold_tilt",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#585875",
+     "energy": 0.42,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.012,
+     "color": "#9b7c78",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.86,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       -0.94,
+       1.6,
+       2.93
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       0,
+       0.99,
+       -0.12
+      ]
+     },
+     "lens_mm": 34
+    },
+    "to": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       -0.596,
+       1.56,
+       2.68
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       0,
+       1.01,
+       -0.12
+      ]
+     },
+     "lens_mm": 34,
+     "roll": -8
+    },
+    "ease": "in_out"
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l10a",
+      "word": "land."
+     },
+     "amount": 0.24
+    }
+   ]
+  },
+  {
+   "name": "hold_dive",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#585875",
+     "energy": 0.42,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.012,
+     "color": "#9b7c78",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.86,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       0.56,
+       1.84,
+       2.64
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       -0.22,
+       0.83,
+       0.04
+      ]
+     },
+     "lens_mm": 34
+    },
+    "to": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       0.514,
+       1.8,
+       2.39
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       -0.22,
+       0.85,
+       0.04
+      ]
+     },
+     "lens_mm": 34
+    },
+    "ease": "in_out"
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l10b",
+      "word": "in."
+     },
+     "amount": 0.27
+    }
+   ]
+  },
+  {
+   "name": "hold_orphan_can",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#585875",
+     "energy": 0.42,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.012,
+     "color": "#9b7c78",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.86,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       -0.03,
+       1.13,
+       1.62
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       0.05,
+       0.9,
+       0.2
+      ]
+     },
+     "lens_mm": 46
+    },
+    "to": {
+     "at": {
+      "anchor": "hold",
+      "offset": [
+       0.078,
+       1.09,
+       1.37
+      ]
+     },
+     "look_at": {
+      "anchor": "hold",
+      "offset": [
+       0.05,
+       0.92,
+       0.2
+      ]
+     },
+     "lens_mm": 46
+    },
+    "ease": "in_out"
+   },
+   "hold": 0.19
+  },
+  {
+   "name": "paris_find",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "06:15",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#2c3648",
+     "energy": 0.34,
+     "sky": 0.22
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.5,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "paris",
+      "offset": [
+       -0.38,
+       1.48,
+       2.95
+      ]
+     },
+     "look_at": {
+      "anchor": "paris",
+      "offset": [
+       -0.27,
+       0.99,
+       -0.09
+      ]
+     },
+     "lens_mm": 35
+    },
+    "to": {
+     "at": {
+      "anchor": "paris",
+      "offset": [
+       -0.181,
+       1.44,
+       2.7
+      ]
+     },
+     "look_at": {
+      "anchor": "paris",
+      "offset": [
+       -0.27,
+       1.01,
+       -0.09
+      ]
+     },
+     "lens_mm": 35
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "paris_fist",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "storm_night",
+    "time": "06:15",
+    "weather": {
+     "fog": 0.25,
+     "rain": 0.0,
+     "clouds": 0.45,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": 28,
+     "azimuth": 140,
+     "color": "#7c98d8",
+     "energy": 0.55,
+     "visible": true,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#090f1e",
+     "horizon": "#1c283e",
+     "clouds": 0.5,
+     "stars": 0.15
+    },
+    "ambient": {
+     "color": "#2c3648",
+     "energy": 0.34,
+     "sky": 0.22
+    },
+    "fog": {
+     "begin": 18,
+     "end": 280,
+     "curve": 1.35,
+     "volumetric": 0.018,
+     "color": "#28344a",
+     "anisotropy": 0.65,
+     "length": 55
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.18,
+     "saturation": 1.04,
+     "vignette": 0.5,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "paris",
+      "offset": [
+       0.44,
+       1.63,
+       2.95
+      ]
+     },
+     "look_at": {
+      "anchor": "paris",
+      "offset": [
+       -0.23,
+       1.02,
+       -0.1
+      ]
+     },
+     "lens_mm": 36
+    },
+    "to": {
+     "at": {
+      "anchor": "paris",
+      "offset": [
+       0.426,
+       1.59,
+       2.7
+      ]
+     },
+     "look_at": {
+      "anchor": "paris",
+      "offset": [
+       -0.23,
+       1.04,
+       -0.1
+      ]
+     },
+     "lens_mm": 36
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "bombay_calm",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#835944",
+     "energy": 0.43,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.016,
+     "color": "#d7a37a",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.95,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.18,
+       0.79,
+       1.52
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.62,
+       -0.12
+      ]
+     },
+     "lens_mm": 32
+    },
+    "to": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.033,
+       0.75,
+       1.27
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.64,
+       -0.12
+      ]
+     },
+     "lens_mm": 32
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "bombay_flash",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#835944",
+     "energy": 0.43,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.016,
+     "color": "#d7a37a",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.95,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.17,
+       0.79,
+       1.53
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.62,
+       -0.11
+      ]
+     },
+     "lens_mm": 32
+    },
+    "to": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.026,
+       0.75,
+       1.28
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.64,
+       -0.11
+      ]
+     },
+     "lens_mm": 32
+    },
+    "ease": "in_out"
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l12b",
+      "word": "Bombay."
+     },
+     "amount": 0.25
+    }
+   ]
+  },
+  {
+   "name": "b_flip",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "13:15",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.06,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": 36,
+     "azimuth": 190,
+     "color": "#fff4d8",
+     "energy": 3.4,
+     "softness": 0.25,
+     "visible": true,
+     "size": 4.2,
+     "glow": 2.6,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#3566a8",
+     "horizon": "#f2dab0",
+     "clouds": 0.12
+    },
+    "ambient": {
+     "color": "#a88d68",
+     "energy": 0.52,
+     "sky": 0.45
+    },
+    "fog": {
+     "begin": 45,
+     "end": 520,
+     "curve": 1.4,
+     "volumetric": 0.008,
+     "color": "#f4dcac",
+     "anisotropy": 0.72,
+     "length": 110
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.95,
+     "bloom": 0.09,
+     "threshold": 1.0
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.22,
+     "saturation": 1.14,
+     "vignette": 0.44,
+     "grain": 0.04
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "bombay",
+      "offset": [
+       -1.1,
+       1.43,
+       3.3
+      ]
+     },
+     "look_at": {
+      "anchor": "bombay",
+      "offset": [
+       -0.0,
+       0.92,
+       -0.06
+      ]
+     },
+     "lens_mm": 37
+    },
+    "to": {
+     "at": {
+      "anchor": "bombay",
+      "offset": [
+       -0.72,
+       1.27,
+       3.02
+      ]
+     },
+     "look_at": {
+      "anchor": "bombay",
+      "offset": [
+       -0.0,
+       0.86,
+       -0.05
+      ]
+     },
+     "lens_mm": 37
+    },
+    "ease": "in_out"
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l13a",
+      "word": "sun"
+     },
+     "amount": 0.25
+    }
+   ]
+  },
+  {
+   "name": "b_sun",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "13:15",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.06,
+     "wind": 0.35
+    },
+    "sun": {
+     "elevation": 36,
+     "azimuth": 190,
+     "color": "#fff4d8",
+     "energy": 3.4,
+     "softness": 0.25,
+     "visible": true,
+     "size": 4.2,
+     "glow": 2.6,
+     "shadows": true
+    },
+    "sky": {
+     "top": "#3566a8",
+     "horizon": "#f2dab0",
+     "clouds": 0.12
+    },
+    "ambient": {
+     "color": "#a88d68",
+     "energy": 0.52,
+     "sky": 0.45
+    },
+    "fog": {
+     "begin": 45,
+     "end": 520,
+     "curve": 1.4,
+     "volumetric": 0.008,
+     "color": "#f4dcac",
+     "anisotropy": 0.72,
+     "length": 110
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.95,
+     "bloom": 0.09,
+     "threshold": 1.0
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.22,
+     "saturation": 1.14,
+     "vignette": 0.44,
+     "grain": 0.04
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "bombay",
+      "offset": [
+       -0.73,
+       0.68,
+       2.81
+      ]
+     },
+     "look_at": {
+      "anchor": "bombay",
+      "offset": [
+       -0.0,
+       0.61,
+       -0.1
+      ]
+     },
+     "lens_mm": 36
+    },
+    "to": {
+     "at": {
+      "anchor": "bombay",
+      "offset": [
+       -1.5,
+       2.95,
+       5.1
+      ]
+     },
+     "look_at": {
+      "anchor": "bombay",
+      "offset": [
+       -0.0,
+       0.89,
+       -1.1
+      ]
+     },
+     "lens_mm": 31
+    },
+    "ease": "in_out"
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l13b",
+      "word": "Upside"
+     },
+     "amount": 0.25
+    }
+   ]
+  },
+  {
+   "name": "inside_upside",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#66361e",
+     "energy": 0.36,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.04,
+     "color": "#f2c482",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 1.18,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.08,
+       0.56,
+       1.24
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.0,
+       0.56,
+       -0.15
+      ]
+     },
+     "lens_mm": 29,
+     "dof": {
+      "strength": 0.22
+     },
+     "roll": 174
+    },
+    "to": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       0.04,
+       0.58,
+       1.12
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.0,
+       0.58,
+       -0.15
+      ]
+     },
+     "lens_mm": 32,
+     "dof": {
+      "strength": 0.26
+     },
+     "roll": 180
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "shush_lips",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#835944",
+     "energy": 0.43,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.016,
+     "color": "#d7a37a",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.95,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       -0.1,
+       0.77,
+       1.51
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.63,
+       -0.12
+      ]
+     },
+     "lens_mm": 33
+    },
+    "to": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       0.026,
+       0.73,
+       1.26
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.65,
+       -0.12
+      ]
+     },
+     "lens_mm": 33
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "strip_clothes",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#835944",
+     "energy": 0.43,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.016,
+     "color": "#d7a37a",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.95,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       0.14,
+       0.91,
+       1.59
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.51,
+       -0.08
+      ]
+     },
+     "lens_mm": 31
+    },
+    "to": {
+     "at": {
+      "anchor": "crate_in",
+      "offset": [
+       0.204,
+       0.87,
+       1.34
+      ]
+     },
+     "look_at": {
+      "anchor": "crate_in",
+      "offset": [
+       0,
+       0.53,
+       -0.08
+      ]
+     },
+     "lens_mm": 31
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "perth_dump",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "perth",
+      "offset": [
+       -0.83,
+       1.05,
+       3.11
+      ]
+     },
+     "look_at": {
+      "anchor": "perth",
+      "offset": [
+       0,
+       0.58,
+       0.01
+      ]
+     },
+     "lens_mm": 32
+    },
+    "to": {
+     "at": {
+      "anchor": "perth",
+      "offset": [
+       -0.514,
+       1.01,
+       2.86
+      ]
+     },
+     "look_at": {
+      "anchor": "perth",
+      "offset": [
+       0,
+       0.6,
+       0.01
+      ]
+     },
+     "lens_mm": 32
+    },
+    "ease": "in_out"
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l16",
+      "word": "dumped"
+     },
+     "amount": 0.34
+    }
+   ]
+  },
+  {
+   "name": "perth_voices",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "perth",
+      "offset": [
+       0.5,
+       1.28,
+       3.25
+      ]
+     },
+     "look_at": {
+      "anchor": "perth",
+      "offset": [
+       0,
+       0.9,
+       -0.83
+      ]
+     },
+     "lens_mm": 33
+    },
+    "to": {
+     "at": {
+      "anchor": "perth",
+      "offset": [
+       0.47,
+       1.24,
+       3.0
+      ]
+     },
+     "look_at": {
+      "anchor": "perth",
+      "offset": [
+       0,
+       0.92,
+       -0.83
+      ]
+     },
+     "lens_mm": 33
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "perth_cut",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "perth",
+      "offset": [
+       -0.31,
+       1.42,
+       2.0
+      ]
+     },
+     "look_at": {
+      "anchor": "perth",
+      "offset": [
+       0,
+       0.76,
+       0.15
+      ]
+     },
+     "lens_mm": 38
+    },
+    "to": {
+     "at": {
+      "anchor": "perth",
+      "offset": [
+       -0.129,
+       1.38,
+       1.75
+      ]
+     },
+     "look_at": {
+      "anchor": "perth",
+      "offset": [
+       0,
+       0.78,
+       0.15
+      ]
+     },
+     "lens_mm": 38
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "perth_hitch",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "15:40",
+    "sun": {
+     "elevation": 30,
+     "azimuth": 160,
+     "energy": 1.8,
+     "color": "#ffdfb4"
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 0.92,
+     "vignette": 0.21,
+     "grain": 0.016
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "road",
+      "offset": [
+       0.51,
+       1.39,
+       3.32
+      ]
+     },
+     "look_at": {
+      "anchor": "road",
+      "offset": [
+       0,
+       0.88,
+       -0.35
+      ]
+     },
+     "lens_mm": 34
+    },
+    "to": {
+     "at": {
+      "anchor": "road",
+      "offset": [
+       0.477,
+       1.35,
+       3.07
+      ]
+     },
+     "look_at": {
+      "anchor": "road",
+      "offset": [
+       0,
+       0.9,
+       -0.35
+      ]
+     },
+     "lens_mm": 34
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "adelaide_hug",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "15:40",
+    "sun": {
+     "elevation": 30,
+     "azimuth": 160,
+     "energy": 1.8,
+     "color": "#ffdfb4"
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 0.92,
+     "vignette": 0.21,
+     "grain": 0.016
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "adelaide",
+      "offset": [
+       -0.27,
+       1.47,
+       3.04
+      ]
+     },
+     "look_at": {
+      "anchor": "adelaide",
+      "offset": [
+       0,
+       0.94,
+       -0.03
+      ]
+     },
+     "lens_mm": 37
+    },
+    "to": {
+     "at": {
+      "anchor": "adelaide",
+      "offset": [
+       -0.1,
+       1.43,
+       2.79
+      ]
+     },
+     "look_at": {
+      "anchor": "adelaide",
+      "offset": [
+       0,
+       0.96,
+       -0.03
+      ]
+     },
+     "lens_mm": 37
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "unpaid_bill",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -0.41,
+       1.9,
+       1.55
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       0,
+       0.85,
+       0.14
+      ]
+     },
+     "lens_mm": 44
+    },
+    "to": {
+     "at": {
+      "anchor": "insert",
+      "offset": [
+       -0.203,
+       1.86,
+       1.3
+      ]
+     },
+     "look_at": {
+      "anchor": "insert",
+      "offset": [
+       0,
+       0.87,
+       0.14
+      ]
+     },
+     "lens_mm": 44
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "john_phone",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.69,
+       1.64,
+       2.38
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.96,
+       0.04
+      ]
+     },
+     "lens_mm": 41
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.411,
+       1.6,
+       2.13
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.98,
+       0.04
+      ]
+     },
+     "lens_mm": 41
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "john_cal",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.38,
+       1.93,
+       1.52
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.86,
+       0.14
+      ]
+     },
+     "lens_mm": 47
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.381,
+       1.89,
+       1.27
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.88,
+       0.14
+      ]
+     },
+     "lens_mm": 47
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "john_call",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.44,
+       1.43,
+       2.2
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       1.05,
+       -0.02
+      ]
+     },
+     "lens_mm": 42
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       0.426,
+       1.39,
+       1.95
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       1.07,
+       -0.02
+      ]
+     },
+     "lens_mm": 42
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "mum_press",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "15:40",
+    "sun": {
+     "elevation": 30,
+     "azimuth": 160,
+     "energy": 1.8,
+     "color": "#ffdfb4"
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 0.92,
+     "vignette": 0.21,
+     "grain": 0.016
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "adelaide",
+      "offset": [
+       -0.58,
+       1.73,
+       -2.26
+      ]
+     },
+     "look_at": {
+      "anchor": "adelaide",
+      "offset": [
+       0,
+       1.19,
+       1.17
+      ]
+     },
+     "lens_mm": 29
+    },
+    "to": {
+     "at": {
+      "anchor": "adelaide",
+      "offset": [
+       -0.329,
+       1.69,
+       -2.01
+      ]
+     },
+     "look_at": {
+      "anchor": "adelaide",
+      "offset": [
+       0,
+       1.21,
+       1.17
+      ]
+     },
+     "lens_mm": 29
+    },
+    "ease": "in_out"
+   },
+   "hold": 0.4
+  },
+  {
+   "name": "reg_wince",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "day",
+    "time": "15:40",
+    "sun": {
+     "elevation": 30,
+     "azimuth": 160,
+     "energy": 1.8,
+     "color": "#ffdfb4"
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 0.92,
+     "vignette": 0.21,
+     "grain": 0.016
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "adelaide",
+      "offset": [
+       0.22,
+       1.44,
+       2.45
+      ]
+     },
+     "look_at": {
+      "anchor": "adelaide",
+      "offset": [
+       -0.05,
+       1.06,
+       -0.13
+      ]
+     },
+     "lens_mm": 37
+    },
+    "to": {
+     "at": {
+      "anchor": "adelaide",
+      "offset": [
+       0.263,
+       1.4,
+       2.2
+      ]
+     },
+     "look_at": {
+      "anchor": "adelaide",
+      "offset": [
+       -0.05,
+       1.08,
+       -0.13
+      ]
+     },
+     "lens_mm": 37
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "loop_crate",
+   "duration": {
+    "fit": true,
+    "min": 0.9,
+    "tail": 0.1
+   },
+   "look": {
+    "base": "night_fog",
+    "time": "22:00",
+    "weather": {
+     "fog": 0.0,
+     "rain": 0.0,
+     "clouds": 0.0,
+     "wind": 0.0
+    },
+    "sun": {
+     "elevation": -20,
+     "azimuth": 0,
+     "color": "#000000",
+     "energy": 0.0,
+     "visible": false,
+     "shadows": false
+    },
+    "moon": {
+     "elevation": -20,
+     "visible": false,
+     "energy": 0.0
+    },
+    "sky": {
+     "top": "#040508",
+     "horizon": "#090b10",
+     "clouds": 0.0,
+     "stars": 0.0
+    },
+    "ambient": {
+     "color": "#7b6658",
+     "energy": 0.44,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 260,
+     "end": 800,
+     "curve": 1.5,
+     "volumetric": 0.014,
+     "color": "#c8a17b",
+     "anisotropy": 0.65,
+     "length": 22
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.9,
+     "bloom": 0.08,
+     "threshold": 0.95
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.2,
+     "saturation": 0.88,
+     "vignette": 0.52,
+     "grain": 0.045
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.51,
+       1.75,
+       1.71
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.86,
+       0.14
+      ]
+     },
+     "lens_mm": 43
+    },
+    "to": {
+     "at": {
+      "anchor": "workshop",
+      "offset": [
+       -0.277,
+       1.71,
+       1.46
+      ]
+     },
+     "look_at": {
+      "anchor": "workshop",
+      "offset": [
+       0,
+       0.88,
+       0.14
+      ]
+     },
+     "lens_mm": 43
+    },
+    "ease": "in_out"
+   }
+  }
+ ]
+}

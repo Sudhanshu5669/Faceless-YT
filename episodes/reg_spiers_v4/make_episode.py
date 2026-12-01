@@ -11,14 +11,14 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ORIGINAL = HERE.parent / "reg_spiers"
-V3 = HERE.parent / "reg_spiers_v3"
 sys.path.insert(0, str(ORIGINAL))
-sys.path.insert(0, str(V3))
 
 from places.common import W, frame                                   # noqa: E402
 from places.looks import BOMBAY_NOON                                 # noqa: E402
 from sequences import EVENTS, ACTORS, EFFECTS, SYNTHS, IMPACTS        # noqa: E402
 from freight_audio import make_whistle                               # noqa: E402
+sys.path.insert(0, str(HERE))
+from fly_audio import make_buzz                                      # noqa: E402
 
 OTHER = 16.0   # OTHER_ROOM offset (x) used by the sequences gag
 
@@ -56,6 +56,12 @@ BOMBAY = {**BOMBAY_NOON,
           "ambient": {"color": "#ffd9a0", "energy": 0.85, "sky": 0.5},
           "glow": {"enabled": True, "intensity": 0.5, "bloom": 0.04, "threshold": 1.25},
           "grade": {"contrast": 1.08, "saturation": 1.32, "vignette": 0.12, "grain": 0.0}}
+LONDON = {"base": "toon_bright", "time": "14:20", "weather": {"clouds": 0.3, "wind": 0.15},
+          "sun": {"elevation": 38, "azimuth": 200, "color": "#fff1dc", "energy": 1.35},
+          "fog": {"begin": 60, "end": 420, "curve": 1.2, "volumetric": 0.0, "color": "#c9d6e4"}}
+AIRPORT = {"base": "toon_bright", "time": "13:40", "weather": {"clouds": 0.35, "wind": 0.2},
+           "sun": {"elevation": 40, "azimuth": 160, "color": "#fff1dc", "energy": 1.4},
+           "fog": {"begin": 80, "end": 600, "curve": 1.2, "volumetric": 0.0, "color": "#cfdbe6"}}
 HOOK_LOOK = {
     "base": "day", "time": "16:50",
     "sun": {"energy": 0.95, "azimuth": 157, "color": "#ffe2bd", "visible": False, "shadows": True},
@@ -159,21 +165,20 @@ def M(a, b, ease="in_out"):
 # extras: whip_in / whip_out / dissolve_in / flash_in / roll / hold / dof
 O = OTHER
 SETUPS = [
-    ("birthday", "lodging", LODGING, [
-        ("birthday_1", ["l2a_1"], M(C((-1.30, 1.70, 2.90), (-0.07, 1.02, -0.07), 30), C((-1.06, 1.57, 2.48), (-0.07, 1.02, -0.07), 32)), {"whip_in": "right"}),
-        ("birthday_2", ["l2a_2"], C((-0.70, 1.25, 1.55), (-0.18, 0.92, 0.05), 42), {}),
-        ("birthday_3", ["l2b_1"], M(C((0.15, 1.80, 1.55), (0.02, 0.95, 0.20), 45), C((0.12, 1.66, 1.40), (0.02, 0.95, 0.22), 48)), {"dof": 0.45}),
-        ("birthday_4", ["l2b_2"], M(C((0.55, 1.40, 1.60), "birthday_reg.head", 42), C((0.45, 1.38, 1.40), "birthday_reg.head", 45)), {"whip_out": "left"}),
+    ("birthday", "london", LONDON, [
+        ("birthday_1", ["l2a_1"], M(C((3.30, 1.35, 4.20), (4.00, 2.60, -3.00), 24), C((3.40, 1.30, 3.40), (4.00, 2.50, -3.00), 24)), {"whip_in": "right"}),
+        ("birthday_2", ["l2a_2"], C((1.90, 1.25, -0.90), (4.55, 0.85, -0.90), 26), {}),
+        ("birthday_3", ["l2b_1", "l2b_2"], M(C((3.00, 1.20, 0.35), (3.80, 1.02, -0.18), 48), C((3.12, 1.18, 0.27), (3.80, 1.04, -0.18), 52)), {"dof": 0.4, "whip_out": "left"}),
     ]),
-    ("freight", "shed", FREIGHT, [
-        ("freight_1", ["l3a"], M(C((-1.86, 2.53, 3.12), (0.0, 1.18, -3.55), 24), C((-2.40, 1.60, 1.60), (-0.05, 1.06, -0.48), 28)), {"whip_in": "left"}),
-        ("freight_2", ["l3b_1"], M(C((-1.50, 1.05, 2.40), (0.10, 1.75, -0.45), 22), C((-1.35, 1.10, 2.30), (0.10, 1.85, -0.45), 22)), {}),
-        ("freight_3", ["l3b_2"], M(C((-0.42, 2.41, 1.88), (-0.05, 1.15, 0.37), 38), C((-0.25, 2.30, 1.65), (-0.03, 1.15, 0.40), 42)), {"dof": 0.4}),
+    ("freight", "shed", AIRPORT, [
+        ("freight_1", ["l3a"], M(C((-2.40, 2.30, 3.80), (1.00, 0.90, -7.00), 24), C((-2.10, 2.10, 3.40), (1.00, 0.90, -7.00), 24)), {"whip_in": "left"}),
+        ("freight_2", ["l3b_1"], M(C((1.70, 1.00, 1.10), (-1.10, 1.70, -5.0), 24), C((1.60, 0.95, 0.90), (-1.10, 1.80, -5.0), 24)), {}),
+        ("freight_3", ["l3b_2"], M(C((-0.15, 1.95, 0.90), (-0.05, 0.95, -0.15), 38), C((-0.10, 1.85, 0.70), (-0.05, 0.95, -0.15), 42)), {"dof": 0.4}),
     ]),
     ("build_box", "workshop", WORKSHOP, [
-        ("build_1", ["l4"], M(C((-0.95, 1.55, 2.30), (-0.25, 0.90, 0.08), 32), C((-0.76, 1.60, 2.05), (-0.25, 0.90, 0.08), 34)), {"whip_in": "right"}),
-        ("build_2", ["l5a"], M(C((0.85, 0.75, 1.90), (0.40, 1.40, -0.18), 26), C((0.78, 0.85, 2.00), (0.40, 1.55, -0.18), 26)), {}),
-        ("build_3", ["l5b"], M(C((0.40, 2.40, 1.90), (0.02, 0.78, 0.08), 34), C((0.30, 2.20, 1.75), (0.02, 0.78, 0.10), 36)), {}),
+        ("build_1", ["l4"], M(C((2.30, 1.55, 0.70), (-1.50, 1.00, -0.60), 24), C((2.10, 1.50, 0.60), (-1.50, 1.00, -0.60), 24)), {"whip_in": "right"}),
+        ("build_2", ["l5a"], M(C((1.50, 1.15, -1.10), (3.60, 1.20, -1.55), 24), C((1.65, 1.15, -1.15), (3.60, 1.20, -1.55), 24)), {}),
+        ("build_3", ["l5b"], M(C((-0.60, 1.90, 2.30), (0.25, 0.85, 0.20), 26), C((-0.50, 1.85, 2.10), (0.25, 0.85, 0.20), 28)), {}),
     ]),
     ("packing", "workshop", WORKSHOP, [
         ("packing_1", ["l6a_1"], M(C((-0.31, 2.34, 2.55), (-0.06, 0.81, 0.03), 34), C((0.10, 2.30, 2.35), (0.0, 0.80, 0.08), 34)), {}),
@@ -246,12 +251,41 @@ SETUPS = [
     ]),
 ]
 
+# The setups re-staged from the user's notes run on gags/redo.gd, with their own cast, events and sounds.
+SCRIPTS = {"birthday": "gags/redo.gd", "freight": "gags/redo.gd", "build_box": "gags/redo.gd"}
+EVENTS = {**EVENTS,
+          "birthday": {"stop": W("l2a", "stuck"), "ask": W("l2a", "stuck", 0.1), "wallet": W("l2a", "London,"),
+                       "fly": W("l2a", "broke,"), "photo": W("l2b", "daughter's"), "birthday": W("l2b", "birthday")},
+          "build_box": {"hammer": W("l4", "builds"), "tall": W("l5a"), "measure": W("l5a", "one."),
+                        "tape": W("l5b"), "fold": W("l5b", "five")}}
+_JOBS = [("load0", (3.6, 0, -12.6), "shove_load"), ("load1", (4.9, 0, -13.4), "pick_up"), ("marshal", (-1.5, 0, -20.5), "call_out"),
+         ("cart0", (-6.8, 0, -4.6), "pick_up"), ("cart1", (-4.0, 0, -9.0), "shove_load"), ("fixer", (8.5, 0, -13.0), "fix"),
+         ("mech", (1.0, 0, -16.0), "push"), ("stack", (-8.6, 0, -11.5), "pick_up")]
+ACTORS = {**ACTORS,
+          "birthday": [("reg", "toon_reg_spiers", (4.10, 0, -3.9), "walk", "sad",
+                        {"stop": "action:idle", "fly": "nervous", "photo": "happy", "birthday": "love"}),
+                       ("beggar", "toon_reg_beggar", (5.10, 0, -1.45), "sit", "sad", {"ask": "happy", "fly": "sad"}),
+                       ("walker0", "toon_reg_mum", (-4.1, 0, -9.0), "walk", "neutral", {}),
+                       ("walker1", "toon_agent", (-3.7, 0, -15.0), "walk", "neutral", {})],
+          "freight": [("reg", "toon_reg_spiers_cargo", (0, 0, -4.0), "walk", "happy", {"fly": "surprised", "stamp": "scheming"}),
+                      *[(f"crew{i}", "toon_reg_loader", (0, 0, -6.0 - i), "walk_carry" if i % 2 else "walk", "neutral", {})
+                        for i in range(6)],
+                      *[(job, "toon_agent" if job == "marshal" else "toon_reg_loader", pos, act, "neutral", {})
+                        for job, pos, act in _JOBS]],
+          "build_box": [("john", "toon_reg_john", (-0.44, 0, -0.41), "idle", "determined",
+                         {"hammer": "grin", "tape": "thinking", "fold": "smug"}),
+                        ("reg", "toon_reg_spiers", (0.32, 0, -0.43), "idle", "thinking", {"measure": "smug"})]}
+EFFECTS = {**EFFECTS,
+           "birthday": [("cloth", "wallet", -12), ("fly", "fly", -15), ("paper", "photo", -13)],
+           "build_box": [("wood_hit", "hammer", -7), ("ding", "measure", -12), ("click", "tape", -12), ("ding", "fold", -12)]}
+SYNTHS = set(SYNTHS) | {"ding", "pop", "whoosh", "tick"}
+
 # Emotes: (setup, role, kind, from, until, side)
 EMOTES = [
     ("birthday", "reg", "sweat", ws("l2a", "broke,"), ws("l2b", "daughter's"), 1),
     ("freight", "reg", "exclaim", ws("l3b", "fly", -0.05), ws("l3b", "paid"), 0),
     ("freight", "reg", "sparkle", ws("l3b", "paid", 0.1), ws("l3b", edge="end", offset=0.2), 1),
-    ("build_box", "folded", "sweat", ws("l5b", "five"), ws("l5b", edge="end", offset=0.2), 1),
+    ("build_box", "reg", "sparkle", ws("l5a", "one."), ws("l5a", edge="end", offset=0.2), 1),
     ("packing", "reg", "sweat", ws("l6c", "afterwards.", -0.1), ws("l6c", edge="end", offset=0.3), 1),
     ("waybill", "john", "sparkle", ws("l7b", "doesn't"), ws("l7b", edge="end", offset=0.2), 1),
     ("cargo_hold", "reg", "notes", ws("l9b", "pees", -0.1), ws("l9c", "crate."), -1),
@@ -365,7 +399,7 @@ def build():
                 shot["shake"] = impacts
             shots.append(shot)
             cam_of[name] = _cam_pos(loc, camera)
-        gags.append({"id": f"{setup}_scene", "script": "gags/sequences.gd", "t": 0, "at": loc(0, 0, 0),
+        gags.append({"id": f"{setup}_scene", "script": SCRIPTS.get(setup, "gags/sequences.gd"), "t": 0, "at": loc(0, 0, 0),
                      "shown": span, "params": {"sequence": setup, "place": place, "start": {"shot": first},
                                                "end": end_ref, **tones}})
         for role, character, position, action, face, changes in ACTORS.get(setup, []):
@@ -373,7 +407,8 @@ def build():
             actors.append({"id": f"{setup}_{role}", "character": character, "at": loc(*position),
                            "facing": loc(x, y, z + 2.4), "keep_y": True, "action": action, "shown": span,
                            "cues": [{"t": {"shot": first}, "expression": face},
-                                    *({"t": tones[ev], "expression": ex} for ev, ex in changes.items())]})
+                                    *({"t": tones[ev], "action": ex[7:]} if ex.startswith("action:")
+                                      else {"t": tones[ev], "expression": ex} for ev, ex in changes.items())]})
         for effect, ev, gain in EFFECTS.get(setup, []):
             src = {"sound": effect} if effect in SYNTHS else {"file": f"audio/lib/sfx/{effect}.wav"}
             sfx.append({**src, "at": tones[ev], "gain": gain})
@@ -430,5 +465,6 @@ def _displays():
 
 if __name__ == "__main__":
     make_whistle(HERE / "audio/lib/sfx/whistle.wav")
+    make_buzz(HERE / "audio/lib/sfx/fly.wav")
     (HERE / "episode.json").write_text(json.dumps(build(), indent=2) + "\n", encoding="utf-8")
     print("wrote", HERE / "episode.json")

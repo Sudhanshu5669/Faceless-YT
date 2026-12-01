@@ -1,0 +1,52 @@
+# Reg Spiers — shot redesign
+
+42 shots in 9:16, timed to the existing narration. Rows describe the intended redesign. In the first pass, render only the opener for approval.
+
+The opening turns on a single coin. Reg tries to pay a passenger fare, then the second shot makes him the freight. Carry the same crate, corner braces, lid and freight papers through London, Paris, Bombay and Perth. Move from cool terminal glass and amber hangar lamps to the red aircraft hold, white Bombay concrete and soft Adelaide daylight. End on the unpaid human debt to John.
+
+The London Airport counter is a dramatization of the documented money problem. Use generic period ticket stock without a fabricated fare or airline. Period references: [Historic England's terminal photograph](https://historicengland.org.uk/images-books/photos/item/MF001399/13) and [Heathrow's airport archive](https://www.heathrow.com/company/about-heathrow/our-history/heathrow-historians). Story reference: [Reg Spiers interviewed by Criminal](https://thisiscriminal.com/wp-content/uploads/2023/03/Episode-210-Out-of-the-Box.pdf).
+
+| # | Shot | Place | Action on the word | Camera and sound |
+|---|---|---|---|---|
+| 1 | `h_stamp` | London Airport ticket hall | Reg sets his last coin against an Australian ticket on “afford.” He looks up from the money to the flight he can't take. | Dolly across the counter with Reg above the coin, apron beyond the terminal windows. Coin rings against the counter. |
+| 2 | `h_shut` | Heathrow export shed | Match the coin's ring to a crate latch. Reg drags the lid shut on “mailed.” At “there,” the crate advances under the long drop of light from the hangar doors. | Look down just enough to read Reg's face and fingers on the lid, then follow the crate at rail height. |
+| 3 | `rain_pockets` | London street | Reg turns one pocket inside out on “broke.” Rain drips from the cloth into his palm. | Start with wet street reflections. Track under the awning into a face-and-hand frame. |
+| 4 | `photo_cal` | John’s London lodging | Reg straightens a tilted picture of his daughter and marks the birthday on a paper calendar. The pencil lands on “birthday.” | Focus travels from his daughter's face to the date. Pencil scratch. |
+| 5 | `cargo_heave` | Heathrow weighing bay | At “cargo,” a worker lowers a crate onto the scale. Reg steadies its rocking edge and watches the needle jump. | Low move alongside the freight, ending on the bouncing scale and Reg. |
+| 6 | `cod_stamp` | Export desk | A freight clerk secures the papers and stamps the form on “paid.” Reg leans into the edge of frame to read it. | Tabletop angle across the routing papers to the stamp. The stamp racket cuts through the room tone. |
+| 7 | `john_build` | John’s workshop | John drives the final nail on “builds.” Reg steadies the board with his weight. | Dolly past shavings and the vise to the business end of the hammer. |
+| 8 | `height_comp` | Workshop doorway | John holds a rule against a pencil mark over Reg’s head. On “one,” Reg stretches for the last fraction and John taps the mark. | Rise from Reg’s planted heels to the mark. Hold the face and the graduation together. |
+| 9 | `fold_in` | Workshop bench | John brings the lid down toward Reg’s knees. On “five,” Reg has to tuck them under his chin before the lid can clear. | Side-on from the open end, with the crate rim and knees against the same background. |
+| 10 | `pack_items` | Workshop bench | Reg catches the tin, torch and blanket from John on their words. John sets both bottles into Reg’s hands. | Over the rim with the crate divided into narrow pockets. Each item has its own contact sound. |
+| 11 | `bottle_water` | Workshop bench | Reg tilts the full bottle and lets the water catch the lamp on “water.” | Tight from the rim to Reg’s hand, with the moving waterline in focus. |
+| 12 | `bottle_empty` | Workshop bench | Reg starts to put the second bottle aside, then tightens its cap on “afterwards” and gives John a look. | Match the previous bottle’s position. End on Reg’s eyes and the dry glass. |
+| 13 | `paint_label` | Workshop bench | John smooths a period-style paint label onto the crate by hand on “paint.” | Follow his palm along the grain. Leave the label legible after his hand passes. |
+| 14 | `fake_map` | Workshop desk | Reg writes the fictitious consignee on the waybill. He folds the paper shut on “exist.” | Follow the pen nib into the fold. Keep the company name unspecified unless verified. |
+| 15 | `delay_board` | Heathrow holding shed | A handler wheels the waiting freight away from the fogged apron on “delayed.” Cut the light across Reg’s eyes down to a slit as the shed door closes. | Move from the stalled freight lane to the crate seam. Let the wheel squeak yield to the sound of his breathing. |
+| 16 | `hold_open` | Aircraft hold | On “climbs,” Reg shoulders the lid up, palms the side rail and swings one leg over. | Low across the floor, with a red practical drawing his outline as he clears the rim. |
+| 17 | `hold_pee` | Aircraft hold | Reg settles his shoulders on “can.” The tin rim and his hands carry the implication in silhouette. | Waist-up from behind, with the aircraft vibration in the light and sound. |
+| 18 | `hold_can` | Aircraft hold | Reg sets the can down on “crate.” Its rim rattles once as the aircraft vibrates. | Tight on the base and his fingers for a clean handoff to the next shot. |
+| 19 | `hold_tilt` | Aircraft hold | Reg grabs a rib on “land” as a hanging strap and the can swing against the pitch of the cargo deck. | Wider along the ribs and floor lines so the pitch reads. Engine note drops. |
+| 20 | `hold_dive` | Aircraft hold | Reg folds fast into the opening and pulls the lid down on “in.” | Over the side, track his head down into the opening. Let the wood slam fill the cut. |
+| 21 | `hold_orphan_can` | Aircraft hold | The can scoots, tips, then catches against a lid brace on “doesn’t.” | Low macro at rim level. A tin scrape follows the wood slam. |
+| 22 | `paris_find` | Orly cargo ramp | One handler lifts the can on “find.” His partner recoils as it comes near. | Follow the can into the narrow two-shot. Give the recoil space above the crate. |
+| 23 | `paris_fist` | Orly cargo ramp | The handler jabs toward the inbound routing on the waybill on “English.” | Rack focus from the accusatory finger to his partner’s reaction. |
+| 24 | `bombay_calm` | Inside the crate | Reg lets his grip on the strap loosen on “safe.” | Warm light from the torch. Hold the little release of his fingers. |
+| 25 | `bombay_flash` | Inside the crate | Reg catches the strap again on “Bombay” as the slats jump and harsh daylight cuts across his face. | Match the same hand and light direction at the cut. Interrupt the quiet with a freight jolt. |
+| 26 | `b_flip` | Bombay apron | Loaders get the crate over its top edge. The lid lands on the concrete on “sun,” pulling the freight tag around after it. | Side three-quarter at the pivot, hands planted on the wood. Heat tremor behind the crew. |
+| 27 | `b_sun` | Bombay apron | Follow the loaders’ shadow off the crate. On “upside down,” catch the inverted handling arrows in sunlight as the camera climbs. | Keep the crate large enough to read before revealing the empty apron stretching out to the terminal. |
+| 28 | `inside_upside` | Inside the crate | A bead of sweat falls past Reg’s eyebrow. On “upside down,” pull back to show his head resting on what was the lid and the straps hanging the wrong way. | Camera aligned to the crate interior. The direction of gravity tells the joke. |
+| 29 | `shush_lips` | Inside the crate | Reg draws breath to shout. At “shout,” moving shadows cross the slats and he clamps his mouth. | Close on his face and the slit. Outside footfalls vanish again. |
+| 30 | `strip_clothes` | Inside the crate | His shirt drops into frame on “strip.” Reg’s bare shoulder sags against the slats on “wait.” | Keep him framed from the shoulders up. Hold on his breathing. |
+| 31 | `perth_dump` | Perth bond shed | The crate drops on “dumped.” The Perth freight slip flaps after the contact. | Low by the dock, cutting from bright doors to the dusty floor. |
+| 32 | `perth_voices` | Perth bond shed | Light recedes across the lid as the loaders leave. The track door clicks shut on “stop.” | Frame the crate in the foreground and watch the silhouettes recede. |
+| 33 | `perth_cut` | Perth bond shed | A tool parts the last restraint on “out.” The panel moves just enough for his eyes and hand to appear. | Stay close to the failing seam, then let the slab of light catch his face. |
+| 34 | `perth_hitch` | Road outside the airport | Reg raises his thumb on “hitches.” A driver brakes on “ride,” and the reflection moves over Reg’s face. | Track along the verge to the stopped vehicle. Leave room above the bonnet for the reaction. |
+| 35 | `adelaide_hug` | Adelaide front porch | Reg crouches on “home” as his daughter runs into his arms. | Start at child height. Move in behind the opening porch door as a birthday ribbon sways. |
+| 36 | `unpaid_bill` | Perth freight office | The clerk tries the consignee paperwork, then files the unsigned collection copy on “pays.” | Return to the opening counter angle. Match the paper flick to London. |
+| 37 | `john_phone` | John’s workshop | John puts his hammer down to listen at “nothing.” The black rotary phone stays silent. | Approach across the hammer to John watching the receiver. Keep room tone bare. |
+| 38 | `john_cal` | John’s workshop | John crosses another day with a heavy pencil line. On “killed,” the pencil point snaps. | Close on the last line and cut from the sound into his hand reaching for the phone. |
+| 39 | `john_call` | John’s workshop | John pulls the receiver up on “calls.” The dial returns in little steps as he waits. | Move past the dial toward his face. He leans into the receiver. |
+| 40 | `mum_press` | Adelaide front door | Mum opens the door into a wave of flashbulbs on “reporters.” | Start behind her, then move through the doorway just enough to see the press stretch down the street. |
+| 41 | `reg_wince` | Adelaide front door | Reg steps up behind Mum on “mailed.” A flash catches his guilty wince. | Stay tight on Reg and the door edge, with the flashes bouncing off the glass. |
+| 42 | `loop_crate` | John’s workshop | John lowers the silent receiver on “word.” It hits its cradle with the same sharp ring as the opener’s coin. | Frame the phone where the ticket sat in shot one. End on John’s hand resting beside it and cut straight back to the ticket. |

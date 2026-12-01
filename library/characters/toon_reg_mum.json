@@ -1,0 +1,14 @@
+{
+  "id": "toon_reg_mum",
+  "description": "Reg Spiers's mother in the Adelaide doorstep scene.",
+  "tags": ["toon", "human", "reg_spiers"],
+  "height": 1.47,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "bob", "color": "#a69a8d"},
+    "outfit": {"style": "dress", "color": "#784b5d"},
+    "shoes": "#382a2a",
+    "face": "neutral"
+  }
+}

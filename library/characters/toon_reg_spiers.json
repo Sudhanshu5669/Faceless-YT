@@ -1,0 +1,15 @@
+{
+ "id": "toon_reg_spiers",
+ "description": "Reg Spiers in 1964: 22-year-old Australian javelin thrower, sandy side-parted hair, navy collared work shirt.",
+ "tags": ["toon", "human", "reg_spiers"],
+ "height": 1.58,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {"style": "side", "color": "#8c6239"},
+  "outfit": {"style": "shirt", "color": "#273b54"},
+  "shoes": "#1e1712",
+  "face": "scheming",
+  "girth": 0.96
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "toon_reg_spiers_hot",
+ "description": "Reg Spiers overheating in Bombay: beet-red flushed skin, sandy side-parted hair, navy work shirt.",
+ "tags": ["toon", "human", "reg_spiers"],
+ "height": 1.58,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "skin": "#ff9e8e",
+  "hair": {"style": "side", "color": "#8c6239"},
+  "outfit": {"style": "shirt", "color": "#273b54"},
+  "shoes": "#1e1712",
+  "face": "panic",
+  "girth": 0.96
+ }
+}

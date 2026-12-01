@@ -1,0 +1,15 @@
+{
+  "id": "toon_reg_spiers_cargo",
+  "description": "Reg Spiers wearing the reflective airport workwear specified for the freight sequence.",
+  "tags": ["toon", "human", "reg_spiers"],
+  "height": 1.58,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "side", "color": "#8c6239"},
+    "outfit": {"style": "hivis", "color": "#b58c31"},
+    "shoes": "#1e1712",
+    "face": "happy",
+    "girth": 0.96
+  }
+}
