@@ -301,12 +301,54 @@ def l70():
     for s in (-1, 1):
         gun.append(cyl(f"buffer{s}", 0.045, 0.7, (px - 0.1, s * 0.2, pz - 0.08), metal, "X", 16))
     parent_all(gun, elev)
+    weather({"carriage": (root, carriage), "housing": (trav, tv), "gun": (elev, gun)})
     export("l70")
+
+
+def weather(groups):
+    """Join each node's parts into one mesh, then bake the S-400's weathering into vertex colours."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("s400_texture", Path(__file__).resolve().parent / "s400_texture.py")
+    S4 = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(S4)
+    joined = []
+    for name, (node, parts) in groups.items():
+        for o in parts:
+            for md in list(o.modifiers):
+                bpy.context.view_layer.objects.active = o
+                bpy.ops.object.modifier_apply(modifier=md.name)
+        bpy.ops.object.select_all(action="DESELECT")
+        for o in parts:
+            o.select_set(True)
+        bpy.context.view_layer.objects.active = parts[0]
+        bpy.ops.object.join()
+        ob = bpy.context.view_layer.objects.active
+        ob.name = name
+        S4.densify(ob, 0.15)
+        joined.append(ob)
+    finishes = {
+        "paint": dict(),
+        "paint_dark": dict(lo=(0.06, 0.07, 0.035), hi=(0.085, 0.095, 0.045)),
+        "metal": dict(lo=(0.12, 0.12, 0.115), hi=(0.17, 0.17, 0.16)),
+        "rubber": dict(lo=(0.026, 0.025, 0.023), hi=(0.04, 0.038, 0.034), wear_on=False),
+        "brass": dict(lo=(0.62, 0.45, 0.18), hi=(0.75, 0.56, 0.24), wear_on=False),
+        "glass": dict(lo=(0.02, 0.028, 0.034), hi=(0.03, 0.038, 0.045), wear_on=False),
+        "dark": dict(lo=(0.03, 0.03, 0.03), hi=(0.045, 0.045, 0.045), wear_on=False),
+    }
+    for k, kw in finishes.items():
+        S4.paint_nodes(MATS[k], **kw)
+    S4.gpu_cycles()
+    S4.bake_vertex(joined, {k: MATS[k] for k in finishes})
+    for k, (rough, metal) in {"brass": (0.3, 1.0), "metal": (0.38, 0.85), "dark": (0.6, 0.0),
+                              "paint_dark": (0.7, 0.0)}.items():
+        b = next(n for n in MATS[k].node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+        b.inputs["Roughness"].default_value = rough
+        b.inputs["Metallic"].default_value = metal
 
 
 def export(name):
     path = str(OUT / f"{name}.glb")
-    bpy.ops.export_scene.gltf(filepath=path, export_format="GLB", export_apply=True)
+    bpy.ops.export_scene.gltf(filepath=path, export_format="GLB", export_apply=True, export_vertex_color="ACTIVE")
     print("wrote", path)
 
 

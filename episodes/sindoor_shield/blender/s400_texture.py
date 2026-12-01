@@ -182,14 +182,16 @@ def paint_nodes(m, lo=(0.085, 0.1, 0.045), hi=(0.12, 0.135, 0.065), wear_on=True
     # Base olive with a large mottling and a fine speckle.
     big = noise(0.35, 4, 0.5, 1.0)
     base = ramp(big.outputs["Fac"], [(0.3, lo), (0.7, hi)])
-    fine = noise(18.0, 8, 0.7, 2.0)
+    fine = noise(5.0, 3, 0.5, 2.0)
     fine_r = ramp(fine.outputs["Fac"], [(0.35, (0.0, 0.0, 0.0)), (0.65, (1.0, 1.0, 1.0))])
     col = mix(base.outputs[0], fine_r.outputs[0], _val(nodes, 0.06), "OVERLAY")
     # Grime in crevices (ambient occlusion).
-    ao = nodes.new("ShaderNodeAmbientOcclusion")
-    ao.samples = 16
-    ao.inputs["Distance"].default_value = 0.35
-    grime_f = ramp(ao.outputs["AO"], [(0.35, (1, 1, 1)), (0.95, (0, 0, 0))])
+    # Grime in crevices: the AO baked beforehand into the "ao" colour attribute (bake_vertex), smoothed.
+    ao = nodes.new("ShaderNodeVertexColor")
+    ao.layer_name = "ao"
+    ao_bw = nodes.new("ShaderNodeRGBToBW")
+    links.new(ao.outputs["Color"], ao_bw.inputs[0])
+    grime_f = ramp(ao_bw.outputs[0], [(0.35, (1, 1, 1)), (0.95, (0, 0, 0))])
     col = mix(col, _rgb(nodes, (0.025, 0.025, 0.018)).outputs[0], _bw(nodes, links, grime_f.outputs[0], 0.9))
     # Dust and dried mud: strongest low on the body, broken up by noise.
     height = nodes.new("ShaderNodeMapRange")
@@ -216,7 +218,7 @@ def paint_nodes(m, lo=(0.085, 0.1, 0.045), hi=(0.12, 0.135, 0.065), wear_on=True
     col = mix(col, _rgb(nodes, (0.4, 0.36, 0.27)).outputs[0], _bw(nodes, links, upr.outputs[0], 1.0))
     # Worn paint on sharp convex edges (pointiness), showing a lighter primer and a little steel.
     pt = ramp(geo.outputs["Pointiness"], [(0.56, (0, 0, 0)), (0.64, (1, 1, 1))])
-    wn = noise(9.0, 4, 0.6, 4.0)
+    wn = noise(4.0, 3, 0.5, 4.0)
     wear = nodes.new("ShaderNodeMath")
     wear.operation = "MULTIPLY"
     links.new(_bw(nodes, links, pt.outputs[0], 1.0), wear.inputs[0])
@@ -230,11 +232,11 @@ def paint_nodes(m, lo=(0.085, 0.1, 0.045), hi=(0.12, 0.135, 0.065), wear_on=True
     sn.inputs["Scale"].default_value = 6.0
     sn.inputs["Detail"].default_value = 3.0
     mp = nodes.new("ShaderNodeMapping")
-    mp.inputs["Scale"].default_value = (14.0, 14.0, 0.6)
+    mp.inputs["Scale"].default_value = (4.0, 4.0, 0.45)
     links.new(tex.outputs["Object"], mp.inputs["Vector"])
     links.new(mp.outputs[0], sn.inputs["Vector"])
     snr = ramp(sn.outputs["Fac"], [(0.55, (0, 0, 0)), (0.75, (1, 1, 1))])
-    col = mix(col, _rgb(nodes, (0.11, 0.12, 0.07)).outputs[0], _bw(nodes, links, snr.outputs[0], 0.35))
+    col = mix(col, _rgb(nodes, (0.11, 0.12, 0.07)).outputs[0], _bw(nodes, links, snr.outputs[0], 0.25))
     # Roughness: paint 0.62, dust rougher, worn edges smoother.
     rough = nodes.new("ShaderNodeMath")
     rough.operation = "ADD"
@@ -269,6 +271,43 @@ def _bw(nodes, links, color_out, scale):
     return m.outputs[0]
 
 
+def densify(ob, max_len=0.2, passes=6):
+    """Split long edges so a vertex-colour bake has enough vertices to hold grime and dust on big flat panels."""
+    bm = bmesh.new()
+    bm.from_mesh(ob.data)
+    bmesh.ops.triangulate(bm, faces=bm.faces[:])
+    for _ in range(passes):
+        edges = [e for e in bm.edges if e.calc_length() > max_len]
+        if not edges:
+            break
+        bmesh.ops.subdivide_edges(bm, edges=edges, cuts=1, use_grid_fill=True)
+    # Subdividing can flip triangles; flipped ones bake dark (AO looks inward). Make every shell face outward.
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+    bm.to_mesh(ob.data)
+    bm.free()
+    ob.data.update()
+
+
+def _blur_points(me, name, passes):
+    """Average a point-domain colour attribute with its edge neighbours (removes single-vertex specks)."""
+    import numpy as np
+    attr = me.color_attributes[name]
+    n = len(me.vertices)
+    col = np.empty(n * 4, dtype=np.float32)
+    attr.data.foreach_get("color", col)
+    col = col.reshape(n, 4)
+    ev = np.empty(len(me.edges) * 2, dtype=np.int32)
+    me.edges.foreach_get("vertices", ev)
+    ev = ev.reshape(-1, 2)
+    deg = np.bincount(ev.ravel(), minlength=n).astype(np.float32)[:, None] + 1.0
+    for _ in range(passes):
+        acc = col.copy()
+        np.add.at(acc, ev[:, 0], col[ev[:, 1]])
+        np.add.at(acc, ev[:, 1], col[ev[:, 0]])
+        col = acc / deg
+    attr.data.foreach_set("color", col.ravel())
+
+
 def bake_vertex(obs, mats):
     """Bake each material's procedural finish into a colour attribute (no UVs needed), then rewire every material
     as Principled with Base Color = that attribute (glTF COLOR_0; Godot multiplies it into the albedo)."""
@@ -279,12 +318,31 @@ def bake_vertex(obs, mats):
         "metal": dict(lo=(0.22, 0.22, 0.21), hi=(0.3, 0.3, 0.28)),
     }
     for k, kw in finishes.items():
-        paint_nodes(mats[k], **kw)
+        if k in mats:
+            paint_nodes(mats[k], **kw)
+    sc = bpy.context.scene
+    # 1) Ambient occlusion into a per-vertex "ao" layer (Cycles' AO bake offsets its rays properly), then blurred over
+    #    the mesh so no single vertex reads as a dark speck.
+    if sc.world is None:
+        sc.world = bpy.data.worlds.new("bake_world")
+    sc.world.light_settings.distance = 0.35
+    for o in obs:
+        ca = o.data.color_attributes.new("ao", "FLOAT_COLOR", "POINT")
+        o.data.color_attributes.active_color = ca
+    sc.cycles.samples = 128
+    sc.render.bake.target = "VERTEX_COLORS"
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in obs:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = obs[0]
+    bpy.ops.object.bake(type="AO")
+    for o in obs:
+        _blur_points(o.data, "ao", 3)
+    # 2) The finish (EMIT of the procedural material, which reads "ao") into "finish".
     for o in obs:
         ca = o.data.color_attributes.new("finish", "BYTE_COLOR", "CORNER")
         o.data.color_attributes.active_color = ca
-    sc = bpy.context.scene
-    sc.cycles.samples = 32
+    sc.cycles.samples = 128
     sc.render.bake.target = "VERTEX_COLORS"
     bpy.ops.object.select_all(action="DESELECT")
     for o in obs:
@@ -302,8 +360,8 @@ def bake_vertex(obs, mats):
         attr = nt.nodes.new("ShaderNodeVertexColor")
         attr.layer_name = "finish"
         nt.links.new(attr.outputs["Color"], bsdf.inputs["Base Color"])
-        bsdf.inputs["Roughness"].default_value = rough[k]
-        bsdf.inputs["Metallic"].default_value = metal[k]
+        bsdf.inputs["Roughness"].default_value = rough.get(k, 0.5)
+        bsdf.inputs["Metallic"].default_value = metal.get(k, 0.0)
         nt.links.new(bsdf.outputs[0], next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL").inputs["Surface"])
 
 
