@@ -72,26 +72,31 @@ VibeStick's "What If a Zombie Outbreak Started in Ancient Sparta?" is our premis
 - **Invented melodrama:** two brothers, a scar, a boy inventor drawing levers in the sand, a 1,000-ft bridge.
 - **185 wpm**, a still-image look.
 
-The lesson: the premise isn't the draw; the angle is. Ours is the one nobody has made: **the real 900 BC** (no
-armour, no phalanx, no walls, no writing, the dead buried among the houses), real survival logic under fixed rules,
-and a 3D world you watch happen.
+The lesson: the premise isn't the draw; the angle is. Ours is the one nobody has made: **the real Spartan, told
+accurately** (the flop used the same era but only its clichés). The soldier is as good as the films say, and the twist
+is what the films leave out: he never works, the helots he holds down feed him, and when they leave he starts to
+starve. Real survival logic under fixed rules, real sources, and a 3D world you watch happen.
 
-## How our script applies this
+(The first draft, `script_v1_900bc.md`, used 900 BC; the user's date was a guess and they asked for the real Spartan
+soldier, so v2 is set in 480 BC.)
+
+## How our script applies this (v2, 480 BC)
 
 | Pattern | In `script.md` |
 |---|---|
-| Line one sounds wrong | "A Spartan in a zombie apocalypse sounds like an easy win... But this is 900 BC. And that Spartan doesn't exist yet." |
-| Title question asked out loud | line 9 (about 0:35) |
-| Rules early | Day 0, lines 36-41 |
-| Numbered problems | "Problem one: no walls" ... "Problem five: noise" |
-| Real survival facts as fixes | thorn hedge + river; reach of the spear vs the arm; wrapped forearms; spring water, burning, latrine; silence |
-| Ledger on a real display | notches in the doorpost (no writing yet), pebbles in a clay pot for the living |
-| Day counter spine | chapters Day 0, Days 1-9, 12-40, 41-69, Day 70, Day 100 |
-| Recurring figure | your father: sits up at his funeral, seen at the barley, met in the river |
-| Plant and payoff | the dog staring at the reeds (day 9) → "Alone, you'd have gone to the reeds" |
-| The living as the answer | the line of shields, the shared meal, the boys |
-| Ending snaps back | "no walls" (line 6) → Plutarch's walls of men → "Sparta won't build a wall for another six hundred years" |
-| Pace | ~1,680 words ≈ 10:00 at Charon's ~168 wpm (Doctor Doom's measured pace) |
+| Line one sounds wrong | "A Spartan in a zombie apocalypse sounds like an easy win... But there's one thing a Spartan has never done in his life. He's never grown his own food. He isn't allowed to." |
+| Title question asked out loud | line 8 (about 0:30) |
+| Rules early | Day 0, lines 38-41 |
+| Numbered problems | "Problem one: no walls" ... "Problem four: the living" ... "Problem five: the barley" |
+| Real survival facts as fixes | spear reach vs the arm; silence instead of flutes; helmet pushed up to hear; rotating out of the heat; sowing before the cranes |
+| Ledger on a real display | the fifteen cups in the mess (15 → 12 → 9 → the five who follow you); the barley jars |
+| Day counter spine | chapters Day 0, Days 1-11, 12-40, 41-80, Day 90, Day 100 |
+| Recurring figure | the man who farms your land: walked past (23), gone (77-78), asked his name (99-100) |
+| Plant and payoff | the flutes (20) → silence (53) → the lure that saves the field (108); the Trembler (64) → you leave the line (92) |
+| The living as the answer | the helots, "Problem four: the living", become the answer: "Your spear. His plough." |
+| Ending snaps back | "He's never grown his own food" (5) → the green barley (109) → "He never said who would grow the bread" (121) |
+| Real-history coda | 464 BC: the earthquake, the helots rise, the trumpet, ten years of war (the niche's hits end on the story; ours adds one true turn) |
+| Pace | 1,706 words ≈ 10:10 at Charon's ~168 wpm (Doctor Doom's measured pace) |
 
 What we add that none of them have: every number and claim is real and sourced (`research.md`), and the world is a 3D
 film set, not doodles or still images.
