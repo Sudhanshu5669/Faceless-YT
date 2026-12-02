@@ -10,8 +10,10 @@
 ~168 wpm (Doctor Doom: 1,282 words in 458 s) ≈ 10:10; at the niche's slower 155 wpm ≈ 11:00. Chapters in the
 description = the headings below.
 
-**Title options:** (A, recommended) *Would a Spartan Survive a Zombie Apocalypse?*: the user's question, and the search
-phrase that game footage owns today. (B) *Zombie Outbreak: 100 Days in Sparta, 480 BC*: the niche's day format.
+**Title options** (changed after `demand_scan.md`): (A, recommended) *Zombie Outbreak: 100 Days as a Spartan Soldier
+(480 BC)*: the format wave's naming, with the Spartan in the first words. Three "What If Zombies Attacked Ancient Sparta?" videos
+flopped in Oct-Nov 2026. (B) *Would a Spartan Survive a Zombie Apocalypse?*: the user's question; stays as the spoken
+line at 0:30 and in the description.
 Thumbnail idea: a Spartan in full bronze and red cloak, holding a farmer's sickle instead of a spear, the dead behind
 him; "480 BC" huge.
 
