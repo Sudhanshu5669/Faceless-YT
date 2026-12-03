@@ -41,7 +41,7 @@ front of each.]*
 6. See, right after time travel, you cracked one more secret: living forever.
 7. So you just kept going. Kept uploading. Kept giving away cars.
 8. You'd already run a game show with a thousand contestants and a five million dollar prize. [N1]
-9. But somewhere in those fifteen hundred years, the dead got up.
+9. But somewhere in the next fifteen hundred years, the dead got up.
 10. Nobody agrees on how it started. Everybody agrees on how it ended: humanity packed up and left.
 11. By the year 3600, nobody lives on Earth anymore. Everyone's out in the colonies and the stations.
 12. So Earth went up for sale. And you bought it.
@@ -79,7 +79,7 @@ in orbit, screens everywhere.]*
 ### Contestant two: the Viking
 
 33. Stamford Bridge, England. 1066. The battle that ends the Viking Age. [N4]
-34. The English king has marched north so fast that nobody saw him coming. [N5]
+34. A Norwegian army has invaded England, and the English king has marched north so fast that nobody saw him coming. [N5]
 35. It's a hot day. And the saga says the Norwegians had left their mail shirts back on the ships. [N6]
 36. So you grab a Viking in his tunic. A helmet with no horns, because Vikings never wore them. [N7]
 37. A round wooden shield, and a long Dane axe. Against the dead, that's the best weapon on the planet: one swing, one head.
@@ -89,7 +89,7 @@ in orbit, screens everywhere.]*
 ### Contestant three: the Samurai
 
 40. Nagashino, Japan. 1575. [N8]
-41. Today they charge into Oda Nobunaga's guns: lines of matchlock gunners behind a wooden fence.
+41. The Takeda clan charges into Oda Nobunaga's guns: lines of matchlock gunners behind a wooden fence.
 42. You grab a samurai the moment his horse goes down.
 43. He's the smallest of the three. [N9]
 44. Armour of plates, laced together with silk cord. A katana at his hip.
