@@ -4,7 +4,7 @@
 
 **What:** "Imagine you're MrBeast and you invent time travel": MrBeast (you, immortal, year 3600, owner of an empty
 Earth) drops a Spartan (Thermopylae, 480 BC), a Viking (Stamford Bridge, 1066) and a samurai (Nagashino, 1575) into an
-unnamed overgrown city for a battle royale. Grew out of the warrior-crossover idea of 2026-12-02 ("zombie outbreak spartan
+unnamed overgrown city full of the dead for a zombie battle royale. Grew out of the warrior-crossover idea of 2026-12-02 ("zombie outbreak spartan
 vikings and samurai survive together"). The Spartan character and facts are shared with `spartan_480bc`.
 
 ## The user's brief, word for word (2026-12-03)
@@ -25,10 +25,14 @@ vikings and samurai survive together"). The Spartan character and facts are shar
 - "no you dont need to do mumbai, we just need to do a general location." / "no name for the location": the arena is an
   unnamed overgrown city; the bridge and the seaside arch are unnamed too.
 
+- "we need to make it a zombie video bro": the crossover was always a zombie idea; v2 had dropped the zombies. v3
+  puts them back: Earth is empty in 3600 because of the outbreak, and the channel's zombie rules
+  (`episodes/spartan_480bc/research.md` section 7) apply.
+
 ## State
 
-- Script v2 (`script.md`, 132 lines, 1,947 words ≈ 11:35), waiting for the user's verdict and its 2 open questions
-  (zombies, winner). Facts N10 (heights) and N17 (armour lacing) need checking before recording.
+- Script v3 (`script.md`, 157 lines, 2415 words ≈ 14.4 min at 168 wpm), waiting for the user's verdict and the
+  winner question. Facts N11 (heights) and N18 (armour lacing) need checking before recording.
 
 ## Next steps
 
