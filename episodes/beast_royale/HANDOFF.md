@@ -31,8 +31,8 @@ vikings and samurai survive together"). The Spartan character and facts are shar
 
 ## State
 
-- Script v3 (`script.md`, 157 lines, 2415 words ≈ 14.4 min at 168 wpm), waiting for the user's verdict and the
-  winner question. Facts N11 (heights) and N18 (armour lacing) need checking before recording.
+- Script v3 (`script.md`, 141 lines, 2,027 words ≈ 12:00 at 168 wpm), waiting for the user's verdict and the
+  winner question. Facts N9 (heights) and N15 (armour lacing) need checking before recording.
 
 ## Next steps
 
