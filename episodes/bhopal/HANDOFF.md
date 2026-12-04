@@ -67,6 +67,12 @@ made on tragedies like these have written their scripts, so we can write ours in
   (`h_wide`, `h_tiles`, `h_stop`, `h_night`, `h_dark`), tank = 4 (`t_plate`, `t_counter`, `t_section`, `t_gas`), 1.1-2.1 s
   each. All 9 render in ~70 s (`tf shot bhopal h_wide,...`). The approved Blender hook is re-filmed in Godot to match.
 
+- **Verdicts (2026-12-05):** approved `h_wide`, `h_tiles`, `h_stop`, `h_night`, `h_dark`, `t_section`, `t_gas`. Changes,
+  word for word: `t_plate` "in start of shot show tank E610 and then show cross section of it" (now: the plate, then the
+  block over E610 sinks into the ground, gag param `open`); `t_counter` "Fill the cross section of previous shot in this
+  with number 42 showing" (now: section and counter in one frame, the MIC rises as the counter rolls to 42, `fill`).
+  Both re-rendered, waiting for the user.
+
 ## Next
 
 1. ~~Script approval~~ done.
