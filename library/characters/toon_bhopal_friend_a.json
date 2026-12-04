@@ -1,0 +1,26 @@
+{
+ "id": "toon_bhopal_friend_a",
+ "description": "Keswani's friend at the chai stall, 1982: short-sleeved check-blue shirt, side parting, moustache.",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.42,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#211d1b"
+  },
+  "outfit": {
+   "style": "shirt",
+   "color": "#6f93b8"
+  },
+  "shoes": "#2b211b",
+  "face": "neutral",
+  "girth": 1.12,
+  "mustache": "#211d1b"
+ }
+}

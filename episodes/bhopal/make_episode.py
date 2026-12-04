@@ -49,6 +49,10 @@ LINE_CUTS = {
     "l1": ("The Bhopal pesticide plant", "had four safety systems", "to stop a poison gas leak."),
     "l2": ("The night it leaked,", "not one of them worked."),
     "l3": ("Inside tank 610", "sit forty-two tonnes", "of methyl isocyanate,", "a gas twice as heavy as air."),
+    "l4": ("If it ever leaks, it won't rise.", "It will roll through the streets."),
+    "l5": ("In 1982,", "a local reporter, Rajkumar Keswani,", "warns the city in print. Three times."),
+    "l6": ("\"Bhopal is sitting", "at the mouth of a volcano.\""),
+    "l7": ("Nobody listens.", "His own friends", "call him crazy."),
     "l8": ("The second of December, 1984:", "water gets into tank 610."),
     "l10": ("Safety system one was meant to keep it cold.", "To save money, it's been switched off."),
     "l11": ("At eleven,", "the pressure gauge reads five times normal."),
@@ -192,8 +196,8 @@ def night():
                         cam((GAUGE[0] + 0.66, 1.91, GAUGE[2] + 0.24), (GAUGE[0], 1.78, GAUGE[2]), 42))},
         {"name": "g_op", "duration": "fit", "look": N, "hold": 0.3,
          # he faces the camera (-z), the board on his left: taps the gauge with his left hand, deadpan
-         "camera": move(cam((FX + 1.0, 1.5, PZ - 2.5), (FX + 0.3, 1.32, PZ - 0.5), 28),
-                        cam((FX + 0.95, 1.5, PZ - 2.3), (FX + 0.3, 1.32, PZ - 0.5), 30))},
+         "camera": move(cam((FX + 1.25, 1.5, PZ - 2.5), (FX + 0.5, 1.32, PZ - 0.5), 28),
+                        cam((FX + 1.2, 1.5, PZ - 2.3), (FX + 0.5, 1.32, PZ - 0.5), 30))},
         {"name": "b_clock", "duration": "fit", "look": N,
          "camera": move(cam((CLK[0] + 0.8, 2.48, PZ - 0.3), CLK, 42), cam((CLK[0] + 0.7, 2.5, PZ - 0.25), CLK, 44))},
         {"name": "b_valve", "duration": "fit", "look": N, "shake": [{"t": W("l13_2", "bursts."), "amount": 0.8}],
@@ -246,9 +250,7 @@ def night():
              "sprays": [{"shot": "p_sprays"}, {"shot": "x_panel"}],
              "siren": [W("l17_2", "siren"), W("l17_3", "off.", 0.15)],
              "switch_off": W("l17_3", "switches", 0.12),
-             "hands": [{"actor": "op_b", "target": "gauge", "side": "l", "from": W("l12", "decide"), "to": W("l12", "broken.", 0.5),
-                        "taps": 2},
-                       {"actor": "op_a", "target": "lever", "side": "r", "from": {"shot": "x_switch"}, "to": W("l17_3", "off.", 0.3)}],
+             "hands": [                       {"actor": "op_a", "target": "lever", "side": "r", "from": {"shot": "x_switch"}, "to": W("l17_3", "off.", 0.3)}],
          }},
         {"id": "calendar_1984", "script": "library:display", "t": night_on, "at": P(-12.9, 1.72, 26.3),
          "face": P(-12.9, 1.72, 20), "shown": [[night_on, {"shot": "w_hose"}]],
@@ -257,9 +259,14 @@ def night():
                     "flips": {"from": W("l8_1", "second"), "land": W("l8_1", "December,")}}},
     ]
     actors = [
-        {"id": "op_b", "character": "toon_bhopal_op_b", "at": P(FX + 0.5, 0, PZ - 0.42), "facing": P(FX + 0.6, 0, PZ - 3.0),
+        # clear of the console (it reaches 0.5 m out from the board; user: "he is clipping into it"): he looks up at
+        # the gauge, then shakes his head
+        {"id": "op_b", "character": "toon_bhopal_op_b", "at": P(FX + 0.85, 0, PZ - 0.45), "facing": P(FX + 0.95, 0, PZ - 3.0),
          "action": "idle", "shown": [[{"shot": "g_gauge"}, {"shot": "b_clock"}]],
-         "cues": [{"t": {"shot": "g_op"}, "expression": "neutral"}, {"t": W("l12", "broken."), "expression": "deadpan"}]},
+         "cues": [{"t": {"shot": "g_op"}, "expression": "neutral", "head": [-25, 55, 0], "head_turn": 0.35},
+                  {"t": W("l12", "gauge", -0.1), "expression": "thinking"},
+                  {"t": W("l12", "broken.", -0.2), "action": "shake_head", "expression": "deadpan", "head": [0, 0, 0],
+                   "head_turn": 0.3}]},
         {"id": "op_a", "character": "toon_bhopal_op_a", "at": P(SWITCH[0] - 0.45, 0, SWITCH[2] - 0.1),
          "facing": P(SWITCH[0], 0, SWITCH[2] + 0.05), "action": "idle",
          "shown": [[{"shot": "x_switch"}, {"shot": "cloud"}]], "cues": [{"t": {"shot": "x_switch"}, "expression": "neutral"}]},
@@ -275,8 +282,101 @@ def night():
     return shots, lines, gags, actors
 
 
+# --- 1982: Keswani's warning, lines 4-7 (bright, old Bhopal) ----------------------------------------------------------
+DAY82 = dict(DAY, time="10:30", sun={"elevation": 38, "azimuth": 20, "color": "#fff0d6", "energy": 1.5, "shadows": True})
+DR = (300.0, 0.0, 300.0)            # Keswani's room (gags/desk.gd), away from the plant
+CH = (-6.0, 0.0, 76.0)              # the chai stall (gags/chai.gd), in front of the basti across the road from the gate
+
+
+def R(x, y, z):
+    return (DR[0] + x, DR[1] + y, DR[2] + z)
+
+
+def C(x, y, z):
+    return (CH[0] + x, CH[1] + y, CH[2] + z)
+
+
+def warn():
+    D = DAY82
+    shots = [
+        {"name": "k_pen1", "duration": "fit", "look": D,     # top-down macro: the pen draws the lane, the plant, a plume that hooks down
+         "camera": move(cam(R(-0.12, 1.16, -0.72), R(-0.12, 0.76, -0.86), 50), cam(R(-0.12, 1.12, -0.73), R(-0.12, 0.76, -0.86), 52))},
+        {"name": "k_pen2", "duration": "fit", "look": D,     # the cloud rolls down the sketched lane; rise to the whole page
+         "camera": move(cam(R(-0.12, 1.12, -0.74), R(-0.12, 0.76, -0.88), 52), cam(R(-0.12, 1.22, -0.66), R(-0.12, 0.76, -0.86), 46))},
+        {"name": "k_cal", "duration": "fit", "look": D,      # the wall calendar flips 1981 -> 1982
+         "camera": move(cam(R(0.85, 1.6, -0.75), R(1.45, 1.72, -1.83), 38), cam(R(0.95, 1.65, -0.95), R(1.45, 1.74, -1.83), 42))},
+        {"name": "k_man", "duration": "fit", "look": D,      # the reporter at his desk, the sunlit lane behind; he looks up
+         "camera": move(cam(R(0.9, 1.2, 1.3), R(-0.05, 0.98, -1.1), 30), cam(R(0.7, 1.18, 0.95), R(-0.05, 1.0, -1.15), 32))},
+        {"name": "k_issues", "duration": "fit", "look": D,   # three issues of Rapat slap down, one per beat
+         "camera": move(cam(R(0.12, 1.5, 0.3), R(0.1, 0.62, -0.5), 34), cam(R(0.1, 1.42, 0.22), R(0.1, 0.62, -0.52), 36))},
+        {"name": "v_head", "duration": "fit", "look": D,     # over the reader's left shoulder, down onto the headline
+         "camera": move(cam(C(0.7, 1.12, 0.8), C(1.12, 0.89, 0.38), 38, dof={"strength": 0.2}),
+                        cam(C(0.76, 1.08, 0.74), C(1.12, 0.9, 0.38), 42, dof={"strength": 0.2}))},
+        {"name": "v_plant", "duration": "fit", "look": D,    # crane up off the paper, over the wall: the plant beyond
+         "camera": move(cam(C(0.8, 1.1, 0.76), C(1.18, 0.92, 0.3), 36), cam(C(0.9, 4.6, 1.6), (-8.0, 14.0, 18.0), 28, far=3000))},
+        {"name": "v_toss", "duration": "fit", "look": D,     # he tosses it onto the bench and reaches for his tea
+         "camera": move(cam(C(1.7, 1.0, -1.55), C(1.95, 0.78, 0.55), 30), cam(C(1.75, 1.0, -1.4), C(1.95, 0.78, 0.55), 31))},
+        {"name": "v_laugh", "duration": "fit", "look": D,    # his friends laugh at him; Keswani in three-quarter, left
+         "camera": move(cam(C(2.6, 1.35, -2.2), C(1.55, 0.95, 0.15), 22), cam(C(2.55, 1.32, -2.0), C(1.55, 0.95, 0.15), 23))},
+        {"name": "v_hurt", "duration": "fit", "look": D,     # the reverse: Keswani takes it, then sets his jaw
+         "camera": move(cam(C(2.0, 1.15, 0.2), C(1.0, 0.92, -0.2), 30, dof={"strength": 0.2}),
+                        cam(C(1.92, 1.14, 0.15), C(1.0, 0.93, -0.2), 32, dof={"strength": 0.2}))},
+    ]
+    lines = {"l4_1": "k_pen1", "l4_2": "k_pen2", "l5_1": "k_cal", "l5_2": "k_man", "l5_3": "k_issues",
+             "l6_1": "v_head", "l6_2": "v_plant", "l7_1": "v_toss", "l7_2": "v_laugh", "l7_3": "v_hurt"}
+    room = [[{"shot": "k_pen1"}, {"shot": "v_head"}]]
+    stall = [[{"shot": "v_head"}, {"shot": "w_cal"}]]
+    gags = [
+        {"id": "desk", "script": "gags/desk.gd", "t": 0, "at": P(*DR), "shown": room,
+         "params": {"writer": "keswani",
+                    "draw": {"lane": [{"shot": "k_pen1"}, W("l4_1", "leaks,", 0.1)],
+                             "plant": [W("l4_1", "it", 0.0), W("l4_1", "won't")],
+                             "plume": [W("l4_1", "won't"), W("l4_1", "rise.", 0.3)],
+                             "cloud": [W("l4_2", "roll", -0.15), W("l4_2", "streets.", 0.35)]},
+                    "write_until": {"shot": "k_cal"},
+                    "issues": [W("l5_3", "print."), W("l5_3", "Three"), W("l5_3", "times.")]}},
+        {"id": "calendar_1982", "script": "library:display", "t": 0, "at": P(*R(1.45, 1.74, -1.82)),
+         "face": P(*R(1.45, 1.74, 0)), "shown": room,
+         "params": {"kind": "calendar", "size": 0.5,
+                    "pages": [{"top": "DECEMBER", "big": "1981"}, {"top": "SEPTEMBER", "big": "1982"}],
+                    "flips": {"from": W("l5_1", "In", -0.1), "land": W("l5_1", "1982,", 0.1)}}},
+        {"id": "chai", "script": "gags/chai.gd", "t": 0, "at": P(*CH), "shown": stall,
+         "params": {"reader": "friend_a", "toss": {"from": W("l7_1", "Nobody", -0.05), "to": W("l7_1", "listens.", 0.2)}}},
+    ]
+    actors = [
+        {"id": "keswani", "character": "toon_keswani", "at": P(*R(-0.05, 0, -1.27)), "facing": P(*R(-0.05, 0, 2)),
+         "action": "sit", "shown": room,
+         "cues": [{"t": {"shot": "k_pen1"}, "expression": "thinking", "head": [22, 0, 0], "head_turn": 0.2},
+                  {"t": W("l5_2", "Keswani,", -0.2), "expression": "determined", "head": [-6, 8, 0], "head_turn": 0.35}]},
+        {"id": "keswani_82", "character": "toon_keswani", "at": P(*C(1.0, 0, -0.2)), "facing": P(*C(1.9, 0, 0.6)),
+         "action": "idle", "shown": stall,
+         "cues": [{"t": {"shot": "v_head"}, "expression": "determined"},
+                  {"t": W("l7_3", "call", -0.1), "expression": "sad"},
+                  {"t": W("l7_3", "crazy.", 0.2), "expression": "determined"}]},
+        {"id": "friend_a", "character": "toon_bhopal_friend_a", "at": P(*C(1.55, 0, 0.62)), "facing": P(*C(1.55, 0, -3)),
+         "action": "sit", "shown": stall,
+         "cues": [{"t": {"shot": "v_head"}, "expression": "neutral", "head": [18, 0, 0], "head_turn": 0.2},
+                  {"t": W("l7_1", "Nobody", -0.1), "expression": "deadpan", "head": [0, 0, 0], "head_turn": 0.3},
+                  {"t": W("l7_2", "friends"), "expression": "laugh", "head": [-8, -30, 0], "head_turn": 0.25}]},
+        {"id": "friend_b", "character": "toon_bhopal_friend_b", "at": P(*C(2.2, 0, 0.62)), "facing": P(*C(2.2, 0, -3)),
+         "action": "sit", "shown": stall,
+         "cues": [{"t": {"shot": "v_head"}, "expression": "smug"},
+                  {"t": W("l7_2", "His"), "expression": "laugh", "head": [-10, -35, 0], "head_turn": 0.25}]},
+        {"id": "chaiwala", "character": "toon_bhopal_chaiwala", "at": P(*C(-0.15, 0, 1.05)), "facing": P(*C(-0.15, 0, -2)),
+         "action": "interact", "shown": stall},
+    ]
+    # the road between the basti and the plant wall is alive: people walking past both ways
+    walkers = [("walk_a", "toon_market_man", -14.0, 10.0, 73.6, 0.0), ("walk_b", "toon_market_woman", 12.0, -14.0, 74.4, 1.0),
+               ("walk_c", "toon_market_elder", -18.0, 6.0, 74.9, 0.0), ("walk_d", "toon_market_kid", 9.0, -16.0, 73.9, 2.0)]
+    for wid, ch, x0, x1, z, st in walkers:
+        actors.append({"id": wid, "character": ch, "at": P(x0, 0, z), "shown": stall,
+                       "route": {"via": [P(x1, 0, z)], "start": st}})
+    return shots, lines, gags, actors
+
+
 def plant_gag():
     return {"id": "plant", "script": "gags/plant.gd", "t": 0, "at": P(0, 0, 0),
+            "shown": [[0, {"shot": "k_pen1"}], [{"shot": "v_head"}, 999]],     # not while we are in Keswani's room
             "params": {
                 "night": [[{"shot": "h_night"}, {"shot": "t_plate"}], [{"shot": "w_cal"}, {"shot": "cloud"}]],
                 "tile_spans": [
@@ -292,7 +392,7 @@ def plant_gag():
                 "fill": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2)},
                 "counter": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2), "value": 42},
                 "gas": {"from": W("l3_4", "a", -0.9), "to": W("l3_4", "air.", -0.1)},
-                "hide": {"store_shade": [[{"shot": "t_plate"}, {"shot": "sketch"}], [{"shot": "w_cal"}, {"shot": "cloud"}]]},
+                "hide": {"store_shade": [[{"shot": "t_plate"}, {"shot": "k_pen1"}], [{"shot": "w_cal"}, {"shot": "cloud"}]]},
             }}
 
 
@@ -300,8 +400,9 @@ def build() -> dict:
     hook_shots, hook_lines = hook()
     tank_shots, tank_lines = tank()
     night_shots, night_lines, night_gags, night_actors = night()
-    assigned = {**hook_lines, **tank_lines, **night_lines}
-    built = {x["name"]: x for x in hook_shots + tank_shots + night_shots}
+    warn_shots, warn_lines, warn_gags, warn_actors = warn()
+    assigned = {**hook_lines, **tank_lines, **warn_lines, **night_lines}
+    built = {x["name"]: x for x in hook_shots + tank_shots + warn_shots + night_shots}
     edit_lines = [
         (f"{lid}_{i}" if lid in LINE_CUTS else lid, piece, style if i == 1 else "", shot)
         for lid, text, style, shot in SCRIPT
@@ -328,8 +429,8 @@ def build() -> dict:
         "format": {"resolution": [1080, 1920], "fps": 60, "motion_blur": 2},
         "narration": narration,
         "captions": {"enabled": True, "max_words": 2, "style": "toon"},
-        "gags": [plant_gag()] + night_gags,
-        "actors": night_actors,
+        "gags": [plant_gag()] + warn_gags + night_gags,
+        "actors": warn_actors + night_actors,
         "lines": lines, "shots": shots,
     }
 

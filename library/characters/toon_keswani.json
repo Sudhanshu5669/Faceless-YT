@@ -1,0 +1,26 @@
+{
+ "id": "toon_keswani",
+ "description": "Rajkumar Keswani (1950-2021), Bhopal reporter, as in 1982-85 (from the 1985 B.D. Goenka award photo): bald crown with thick dark hair at the sides and back, full moustache, open-collar cream shirt. Caricature (user: \"caricature ok\").",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.46,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "horseshoe",
+   "color": "#1c1917"
+  },
+  "outfit": {
+   "style": "shirt",
+   "color": "#ece3cf"
+  },
+  "shoes": "#2b211b",
+  "face": "neutral",
+  "girth": 1.08,
+  "mustache": "#1c1917"
+ }
+}

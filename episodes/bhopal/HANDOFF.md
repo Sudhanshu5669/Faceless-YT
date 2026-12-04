@@ -90,6 +90,20 @@ made on tragedies like these have written their scripts, so we can write ours in
   Known weak spots: `w_hose` water reads as beads; `x_siren` horn is small against the sky; the operators stand rather
   than act (g_op taps the gauge with the far hand, barely visible).
 
+- **Verdicts on the night (2026-12-05):** all 22 approved except `g_op` ("he is clipping into it": he stood on the
+  console, which reaches 0.5 m out from the board). Now he stands clear, looks up at the gauge, shakes his head.
+- **1982, lines 4-7, built (2026-12-05): 10 shots.** `gags/desk.gd` (new): Keswani's room in old Bhopal (limewashed
+  green walls, red-oxide floor, a barred window on a sunlit lane behind him, desk lamp, files in red tape, ceiling fan);
+  the pen sketch draws itself (`draw`: lane, plant, plume hooking down, cloud loops rolling down the lane) and three
+  *Rapat* issues slap down on "print." "Three" "times." with the three real headlines (research K4). Calendar 1981 →
+  1982. `gags/chai.gd` (new): a chai stall in front of the basti across the road from the plant gate (awning with
+  "चाय", kerosene stove and kettle with steam, glasses, rusk jars, bench); the reader holds the Rapat ("ज्वालामुखी के
+  मुहाने बैठा भोपाल") and tosses it onto the bench on "Nobody listens."; the camera cranes up over the wall to the
+  plant on "volcano"; friends laugh, then the reverse on Keswani (sad → set jaw). People walk past on the road.
+  Characters: `toon_keswani` (from his 1985 award photo: bald crown, dark side hair, moustache, cream shirt),
+  `toon_bhopal_friend_a/b`, `toon_bhopal_chaiwala`. The plant gag is hidden while we are in his room (`shown`).
+  Engine fix: the `horseshoe` hair band no longer draws a line across the face.
+
 ## Next
 
 1. ~~Script approval~~ done.
@@ -98,9 +112,8 @@ made on tragedies like these have written their scripts, so we can write ours in
    1982 old Bhopal, dark from line 8).
 3. ~~Download and import~~ done. Next: look at photos of the plant and E610 (check "half-buried"), then
    build the plant in Blender and the cast (`toon_keswani` from his photos).
-4. ~~Voice~~ done (97 s). ~~Hook + tank~~ approved. Night (l8-l17, 22 shots): user's verdict. Then `sketch`/`volcano`
-   (l4-l7, Keswani 1982: the first toon actor, `toon_keswani` from his photos), then cloud, escape, dawn, award,
-   verdict (l18-l25).
+4. ~~Voice~~ done (97 s). ~~Hook + tank~~ approved. ~~Night (l8-l17)~~ approved (g_op fixed). 1982 (l4-l7, 10 shots):
+   user's verdict. Then cloud, escape, dawn, award, verdict (l18-l25).
 5. Life in the plant (rule 13): workers, a truck at the gate, operators in the control room (an operator looks up as
    the lamps die); the room should drop darker at night so the dead tiles read.
 

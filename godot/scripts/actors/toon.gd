@@ -1355,8 +1355,17 @@ static func _horseshoe(r: float) -> ArrayMesh:
 			var n := Vector3(sin(th) * sin(phi), cos(th), sin(th) * cos(phi))
 			st.set_normal(n)
 			st.add_vertex(n * r * (1.0 + 0.04 * w * sin(float(i) / nth * PI)))
+	# no geometry where the band has thinned to nothing at the front: its outline drew a line across the face
+	var keep: Array[bool] = []
+	for j in nphi:
+		var f0 := absf(wrapf(float(j) / nphi * TAU, -PI, PI))
+		var f1 := absf(wrapf(float(j + 1) / nphi * TAU, -PI, PI))
+		keep.append(maxf(smoothstep(deg_to_rad(62.0), deg_to_rad(100.0), f0),
+			smoothstep(deg_to_rad(62.0), deg_to_rad(100.0), f1)) > 0.04)
 	for i in nth:
 		for j in nphi:
+			if not keep[j]:
+				continue
 			var a := i * (nphi + 1) + j
 			var b := a + 1
 			var c := a + nphi + 1

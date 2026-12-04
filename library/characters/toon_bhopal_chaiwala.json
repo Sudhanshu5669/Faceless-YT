@@ -1,0 +1,26 @@
+{
+ "id": "toon_bhopal_chaiwala",
+ "description": "Chai-stall owner in Jayaprakash Nagar, 1982: vest-and-check-lungi look approximated as a grey tee, grey stubble moustache.",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.38,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bowl",
+   "color": "#2d2926"
+  },
+  "outfit": {
+   "style": "tee",
+   "color": "#d8d4c8"
+  },
+  "shoes": "#3a2c22",
+  "face": "neutral",
+  "girth": 1.05,
+  "mustache": "#5b5650"
+ }
+}
