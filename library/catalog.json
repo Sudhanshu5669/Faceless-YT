@@ -1,5 +1,5 @@
 {
-  "count": 989,
+  "count": 1210,
   "models": [
     {
       "animations": [],
@@ -7721,6 +7721,1156 @@
     {
       "animations": [],
       "category": "prop",
+      "id": "kenney_commercial/building-a",
+      "min": [
+        -0.442,
+        0.0,
+        -0.47
+      ],
+      "name": "building-a",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-a.glb",
+      "rigged": false,
+      "size": [
+        0.884,
+        1.293,
+        0.94
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "a"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-a.png",
+      "tris": 1252
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-b",
+      "min": [
+        -0.485,
+        0.0,
+        -0.47
+      ],
+      "name": "building-b",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-b.glb",
+      "rigged": false,
+      "size": [
+        0.97,
+        1.293,
+        0.94
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "b"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-b.png",
+      "tris": 1276
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-c",
+      "min": [
+        -0.442,
+        0.0,
+        -0.545
+      ],
+      "name": "building-c",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-c.glb",
+      "rigged": false,
+      "size": [
+        0.884,
+        0.893,
+        1.09
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "c"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-c.png",
+      "tris": 1195
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-d",
+      "min": [
+        -0.42,
+        0.0,
+        -0.45
+      ],
+      "name": "building-d",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-d.glb",
+      "rigged": false,
+      "size": [
+        0.84,
+        1.293,
+        0.9
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "d"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-d.png",
+      "tris": 1100
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-e",
+      "min": [
+        -0.82,
+        0.0,
+        -0.504
+      ],
+      "name": "building-e",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-e.glb",
+      "rigged": false,
+      "size": [
+        1.64,
+        0.893,
+        1.008
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "e"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-e.png",
+      "tris": 1509
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-f",
+      "min": [
+        -0.42,
+        0.0,
+        -0.515
+      ],
+      "name": "building-f",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-f.glb",
+      "rigged": false,
+      "size": [
+        0.84,
+        1.693,
+        1.03
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "f"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-f.png",
+      "tris": 1794
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-g",
+      "min": [
+        -0.485,
+        0.0,
+        -0.461
+      ],
+      "name": "building-g",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-g.glb",
+      "rigged": false,
+      "size": [
+        0.97,
+        1.693,
+        0.922
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "g"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-g.png",
+      "tris": 2006
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-h",
+      "min": [
+        -0.442,
+        0.0,
+        -0.504
+      ],
+      "name": "building-h",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-h.glb",
+      "rigged": false,
+      "size": [
+        0.884,
+        1.293,
+        1.008
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "h"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-h.png",
+      "tris": 1512
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-i",
+      "min": [
+        -0.62,
+        0.0,
+        -0.651
+      ],
+      "name": "building-i",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-i.glb",
+      "rigged": false,
+      "size": [
+        1.24,
+        1.68,
+        1.302
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "i"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-i.png",
+      "tris": 2544
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-j",
+      "min": [
+        -1.042,
+        0.0,
+        -0.67
+      ],
+      "name": "building-j",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-j.glb",
+      "rigged": false,
+      "size": [
+        2.084,
+        1.693,
+        1.34
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "j"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-j.png",
+      "tris": 5246
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-k",
+      "min": [
+        -1.042,
+        0.0,
+        -0.471
+      ],
+      "name": "building-k",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-k.glb",
+      "rigged": false,
+      "size": [
+        2.084,
+        1.47,
+        0.942
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "k"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-k.png",
+      "tris": 2960
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-l",
+      "min": [
+        -0.685,
+        0.0,
+        -0.701
+      ],
+      "name": "building-l",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-l.glb",
+      "rigged": false,
+      "size": [
+        1.37,
+        2.27,
+        1.402
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "l"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-l.png",
+      "tris": 3512
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-m",
+      "min": [
+        -0.62,
+        0.0,
+        -0.621
+      ],
+      "name": "building-m",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-m.glb",
+      "rigged": false,
+      "size": [
+        1.24,
+        3.15,
+        1.242
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "m"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-m.png",
+      "tris": 3740
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-n",
+      "min": [
+        -1.16,
+        0.0,
+        -0.91
+      ],
+      "name": "building-n",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-n.glb",
+      "rigged": false,
+      "size": [
+        2.32,
+        2.48,
+        1.82
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "n"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-n.png",
+      "tris": 4350
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-skyscraper-a",
+      "min": [
+        -0.68,
+        0.0,
+        -0.68
+      ],
+      "name": "building-skyscraper-a",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-skyscraper-a.glb",
+      "rigged": false,
+      "size": [
+        1.36,
+        2.88,
+        1.36
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "skyscraper",
+        "a"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-skyscraper-a.png",
+      "tris": 1292
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-skyscraper-b",
+      "min": [
+        -0.68,
+        0.0,
+        -0.68
+      ],
+      "name": "building-skyscraper-b",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-skyscraper-b.glb",
+      "rigged": false,
+      "size": [
+        1.36,
+        4.48,
+        1.36
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "skyscraper",
+        "b"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-skyscraper-b.png",
+      "tris": 1592
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-skyscraper-c",
+      "min": [
+        -0.64,
+        0.0,
+        -0.694
+      ],
+      "name": "building-skyscraper-c",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-skyscraper-c.glb",
+      "rigged": false,
+      "size": [
+        1.28,
+        4.08,
+        1.388
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "skyscraper",
+        "c"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-skyscraper-c.png",
+      "tris": 1704
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-skyscraper-d",
+      "min": [
+        -0.64,
+        0.0,
+        -0.694
+      ],
+      "name": "building-skyscraper-d",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-skyscraper-d.glb",
+      "rigged": false,
+      "size": [
+        1.28,
+        5.47,
+        1.388
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "skyscraper",
+        "d"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-skyscraper-d.png",
+      "tris": 1892
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/building-skyscraper-e",
+      "min": [
+        -0.647,
+        0.0,
+        -0.621
+      ],
+      "name": "building-skyscraper-e",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/building-skyscraper-e.glb",
+      "rigged": false,
+      "size": [
+        1.295,
+        4.08,
+        1.242
+      ],
+      "tags": [
+        "prop",
+        "building",
+        "skyscraper",
+        "e"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/building-skyscraper-e.png",
+      "tris": 1156
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/detail-awning",
+      "min": [
+        -0.2,
+        0.0,
+        0.1
+      ],
+      "name": "detail-awning",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/detail-awning.glb",
+      "rigged": false,
+      "size": [
+        0.4,
+        0.4,
+        0.148
+      ],
+      "tags": [
+        "prop",
+        "detail",
+        "awning"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/detail-awning.png",
+      "tris": 40
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/detail-awning-wide",
+      "min": [
+        -0.4,
+        0.0,
+        0.1
+      ],
+      "name": "detail-awning-wide",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/detail-awning-wide.glb",
+      "rigged": false,
+      "size": [
+        0.8,
+        0.4,
+        0.148
+      ],
+      "tags": [
+        "prop",
+        "detail",
+        "awning",
+        "wide"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/detail-awning-wide.png",
+      "tris": 40
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/detail-overhang",
+      "min": [
+        -0.25,
+        0.0,
+        0.05
+      ],
+      "name": "detail-overhang",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/detail-overhang.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        0.4,
+        0.2
+      ],
+      "tags": [
+        "prop",
+        "detail",
+        "overhang"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/detail-overhang.png",
+      "tris": 64
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/detail-overhang-wide",
+      "min": [
+        -0.5,
+        0.0,
+        0.05
+      ],
+      "name": "detail-overhang-wide",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/detail-overhang-wide.glb",
+      "rigged": false,
+      "size": [
+        1.0,
+        0.4,
+        0.2
+      ],
+      "tags": [
+        "prop",
+        "detail",
+        "overhang",
+        "wide"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/detail-overhang-wide.png",
+      "tris": 64
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/detail-parasol-a",
+      "min": [
+        -0.173,
+        0.0,
+        -0.2
+      ],
+      "name": "detail-parasol-a",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/detail-parasol-a.glb",
+      "rigged": false,
+      "size": [
+        0.346,
+        0.45,
+        0.4
+      ],
+      "tags": [
+        "prop",
+        "detail",
+        "parasol",
+        "a"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/detail-parasol-a.png",
+      "tris": 96
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/detail-parasol-b",
+      "min": [
+        -0.173,
+        0.0,
+        -0.2
+      ],
+      "name": "detail-parasol-b",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/detail-parasol-b.glb",
+      "rigged": false,
+      "size": [
+        0.346,
+        0.45,
+        0.4
+      ],
+      "tags": [
+        "prop",
+        "detail",
+        "parasol",
+        "b"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/detail-parasol-b.png",
+      "tris": 120
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-a",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-a",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-a.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        2.0,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "a"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-a.png",
+      "tris": 188
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-b",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-b",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-b.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        2.225,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "b"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-b.png",
+      "tris": 200
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-c",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-c",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-c.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        2.25,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "c"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-c.png",
+      "tris": 142
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-d",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-d",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-d.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        1.75,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "d"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-d.png",
+      "tris": 106
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-e",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-e",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-e.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        1.8,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "e"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-e.png",
+      "tris": 96
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-f",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-f",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-f.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        2.0,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "f"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-f.png",
+      "tris": 88
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-g",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-g",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-g.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        2.0,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "g"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-g.png",
+      "tris": 200
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-h",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-h",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-h.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        2.1,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "h"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-h.png",
+      "tris": 378
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-i",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-i",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-i.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        1.775,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "i"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-i.png",
+      "tris": 152
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-j",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-j",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-j.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        1.75,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "j"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-j.png",
+      "tris": 188
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-k",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-k",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-k.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        1.55,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "k"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-k.png",
+      "tris": 86
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-l",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-l",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-l.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        1.85,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "l"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-l.png",
+      "tris": 150
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-m",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-m",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-m.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        1.975,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "m"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-m.png",
+      "tris": 188
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-n",
+      "min": [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-n",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-n.glb",
+      "rigged": false,
+      "size": [
+        0.5,
+        0.7,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "n"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-n.png",
+      "tris": 62
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-wide-a",
+      "min": [
+        -0.5,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-wide-a",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-wide-a.glb",
+      "rigged": false,
+      "size": [
+        1.0,
+        1.1,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "wide",
+        "a"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-wide-a.png",
+      "tris": 156
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_commercial/low-detail-building-wide-b",
+      "min": [
+        -0.5,
+        0.0,
+        -0.25
+      ],
+      "name": "low-detail-building-wide-b",
+      "node": "",
+      "pack": "kenney_commercial",
+      "path": "res://assets/kenney_commercial/low-detail-building-wide-b.glb",
+      "rigged": false,
+      "size": [
+        1.0,
+        1.15,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "low",
+        "detail",
+        "building",
+        "wide",
+        "b"
+      ],
+      "thumb": "library/thumbs/kenney_commercial/low-detail-building-wide-b.png",
+      "tris": 246
+    },
+    {
+      "animations": [],
+      "category": "prop",
       "id": "kenney_fantasy_town/balcony-wall",
       "min": [
         0.4,
@@ -12339,6 +13489,3126 @@
     },
     {
       "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bathroomCabinet",
+      "min": [
+        -52.674,
+        0.014,
+        -14.508
+      ],
+      "name": "bathroomCabinet",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bathroomCabinet.fbx",
+      "rigged": false,
+      "size": [
+        2.3,
+        3.9,
+        1.3
+      ],
+      "tags": [
+        "prop",
+        "bathroomcabinet"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bathroomCabinet.png",
+      "tris": 64
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bathroomMirror",
+      "min": [
+        -57.074,
+        0.014,
+        -14.652
+      ],
+      "name": "bathroomMirror",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bathroomMirror.fbx",
+      "rigged": false,
+      "size": [
+        3.013,
+        4.346,
+        1.444
+      ],
+      "tags": [
+        "prop",
+        "bathroommirror"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bathroomMirror.png",
+      "tris": 72
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bathroomSink",
+      "min": [
+        -47.984,
+        0.0,
+        -14.456
+      ],
+      "name": "bathroomSink",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bathroomSink.fbx",
+      "rigged": false,
+      "size": [
+        3.4,
+        5.6,
+        2.9
+      ],
+      "tags": [
+        "prop",
+        "bathroomsink"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bathroomSink.png",
+      "tris": 316
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bathtub",
+      "min": [
+        -44.721,
+        0.0,
+        -6.446
+      ],
+      "name": "bathtub",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bathtub.fbx",
+      "rigged": false,
+      "size": [
+        11.9,
+        4.2,
+        5.6
+      ],
+      "tags": [
+        "prop",
+        "bathtub"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bathtub.png",
+      "tris": 602
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bear",
+      "min": [
+        -41.837,
+        0.0,
+        3.257
+      ],
+      "name": "bear",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bear.fbx",
+      "rigged": false,
+      "size": [
+        3.897,
+        4.5,
+        2.475
+      ],
+      "tags": [
+        "prop",
+        "bear"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bear.png",
+      "tris": 134
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bedBunk",
+      "min": [
+        -24.551,
+        0.0,
+        -15.046
+      ],
+      "name": "bedBunk",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bedBunk.fbx",
+      "rigged": false,
+      "size": [
+        5.71,
+        8.5,
+        10.95
+      ],
+      "tags": [
+        "prop",
+        "bedbunk"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bedBunk.png",
+      "tris": 580
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bedDouble",
+      "min": [
+        -5.976,
+        0.0,
+        -15.346
+      ],
+      "name": "bedDouble",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bedDouble.fbx",
+      "rigged": false,
+      "size": [
+        9.56,
+        3.75,
+        11.25
+      ],
+      "tags": [
+        "prop",
+        "beddouble"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bedDouble.png",
+      "tris": 264
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bedSingle",
+      "min": [
+        -15.076,
+        0.0,
+        -15.346
+      ],
+      "name": "bedSingle",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bedSingle.fbx",
+      "rigged": false,
+      "size": [
+        5.71,
+        3.75,
+        11.25
+      ],
+      "tags": [
+        "prop",
+        "bedsingle"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bedSingle.png",
+      "tris": 214
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bench",
+      "min": [
+        17.8,
+        0.0,
+        -36.8
+      ],
+      "name": "bench",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bench.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        4.7,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "bench"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bench.png",
+      "tris": 168
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/benchCushion",
+      "min": [
+        17.8,
+        0.0,
+        -40.8
+      ],
+      "name": "benchCushion",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/benchCushion.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        4.6,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "benchcushion"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/benchCushion.png",
+      "tris": 196
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/benchCushionLow",
+      "min": [
+        17.7,
+        0.0,
+        -44.9
+      ],
+      "name": "benchCushionLow",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/benchCushionLow.fbx",
+      "rigged": false,
+      "size": [
+        4.2,
+        2.0,
+        2.2
+      ],
+      "tags": [
+        "prop",
+        "benchcushionlow"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/benchCushionLow.png",
+      "tris": 138
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bookcaseClosed",
+      "min": [
+        62.63,
+        0.0,
+        5.648
+      ],
+      "name": "bookcaseClosed",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bookcaseClosed.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        8.5,
+        2.5
+      ],
+      "tags": [
+        "prop",
+        "bookcaseclosed"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bookcaseClosed.png",
+      "tris": 372
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bookcaseClosedDoors",
+      "min": [
+        56.63,
+        0.0,
+        5.648
+      ],
+      "name": "bookcaseClosedDoors",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bookcaseClosedDoors.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        8.5,
+        2.5
+      ],
+      "tags": [
+        "prop",
+        "bookcasecloseddoors"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bookcaseClosedDoors.png",
+      "tris": 296
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bookcaseClosedWide",
+      "min": [
+        46.63,
+        0.0,
+        5.648
+      ],
+      "name": "bookcaseClosedWide",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bookcaseClosedWide.fbx",
+      "rigged": false,
+      "size": [
+        8.0,
+        7.9,
+        2.5
+      ],
+      "tags": [
+        "prop",
+        "bookcaseclosedwide"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bookcaseClosedWide.png",
+      "tris": 372
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bookcaseOpen",
+      "min": [
+        68.63,
+        0.0,
+        5.648
+      ],
+      "name": "bookcaseOpen",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bookcaseOpen.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        8.8,
+        2.5
+      ],
+      "tags": [
+        "prop",
+        "bookcaseopen"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bookcaseOpen.png",
+      "tris": 320
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/bookcaseOpenLow",
+      "min": [
+        68.63,
+        0.0,
+        -1.452
+      ],
+      "name": "bookcaseOpenLow",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/bookcaseOpenLow.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        4.0,
+        2.5
+      ],
+      "tags": [
+        "prop",
+        "bookcaseopenlow"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/bookcaseOpenLow.png",
+      "tris": 184
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/books",
+      "min": [
+        63.117,
+        6.1,
+        6.095
+      ],
+      "name": "books",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/books.fbx",
+      "rigged": false,
+      "size": [
+        1.504,
+        1.039,
+        0.945
+      ],
+      "tags": [
+        "prop",
+        "books"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/books.png",
+      "tris": 62
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/cabinetBed",
+      "min": [
+        16.882,
+        0.0,
+        -11.872
+      ],
+      "name": "cabinetBed",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/cabinetBed.fbx",
+      "rigged": false,
+      "size": [
+        2.66,
+        2.332,
+        2.15
+      ],
+      "tags": [
+        "prop",
+        "cabinetbed"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/cabinetBed.png",
+      "tris": 72
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/cabinetBedDrawer",
+      "min": [
+        20.872,
+        0.0,
+        -11.894
+      ],
+      "name": "cabinetBedDrawer",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/cabinetBedDrawer.fbx",
+      "rigged": false,
+      "size": [
+        2.66,
+        2.632,
+        2.173
+      ],
+      "tags": [
+        "prop",
+        "cabinetbeddrawer"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/cabinetBedDrawer.png",
+      "tris": 182
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/cabinetBedDrawerTable",
+      "min": [
+        24.862,
+        0.0,
+        -11.894
+      ],
+      "name": "cabinetBedDrawerTable",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/cabinetBedDrawerTable.fbx",
+      "rigged": false,
+      "size": [
+        2.66,
+        2.632,
+        2.173
+      ],
+      "tags": [
+        "prop",
+        "cabinetbeddrawertable"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/cabinetBedDrawerTable.png",
+      "tris": 140
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/cabinetTelevision",
+      "min": [
+        -19.028,
+        0.0,
+        -40.216
+      ],
+      "name": "cabinetTelevision",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/cabinetTelevision.fbx",
+      "rigged": false,
+      "size": [
+        8.0,
+        3.1,
+        2.5
+      ],
+      "tags": [
+        "prop",
+        "cabinettelevision"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/cabinetTelevision.png",
+      "tris": 154
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/cabinetTelevisionDoors",
+      "min": [
+        -31.028,
+        0.0,
+        -40.316
+      ],
+      "name": "cabinetTelevisionDoors",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/cabinetTelevisionDoors.fbx",
+      "rigged": false,
+      "size": [
+        8.0,
+        3.1,
+        2.6
+      ],
+      "tags": [
+        "prop",
+        "cabinettelevisiondoors"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/cabinetTelevisionDoors.png",
+      "tris": 210
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/cardboardBoxClosed",
+      "min": [
+        16.011,
+        0.0,
+        -17.082
+      ],
+      "name": "cardboardBoxClosed",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/cardboardBoxClosed.fbx",
+      "rigged": false,
+      "size": [
+        2.125,
+        2.81,
+        2.125
+      ],
+      "tags": [
+        "prop",
+        "cardboardboxclosed"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/cardboardBoxClosed.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/cardboardBoxOpen",
+      "min": [
+        10.964,
+        0.0,
+        -17.082
+      ],
+      "name": "cardboardBoxOpen",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/cardboardBoxOpen.fbx",
+      "rigged": false,
+      "size": [
+        3.719,
+        2.81,
+        2.125
+      ],
+      "tags": [
+        "prop",
+        "cardboardboxopen"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/cardboardBoxOpen.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/ceilingFan",
+      "min": [
+        -31.637,
+        0.0,
+        16.935
+      ],
+      "name": "ceilingFan",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/ceilingFan.fbx",
+      "rigged": false,
+      "size": [
+        4.547,
+        1.337,
+        5.251
+      ],
+      "tags": [
+        "prop",
+        "ceilingfan"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/ceilingFan.png",
+      "tris": 214
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/chair",
+      "min": [
+        25.8,
+        0.0,
+        -36.8
+      ],
+      "name": "chair",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/chair.fbx",
+      "rigged": false,
+      "size": [
+        2.0,
+        4.7,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "chair"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/chair.png",
+      "tris": 168
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/chairCushion",
+      "min": [
+        25.8,
+        0.0,
+        -40.8
+      ],
+      "name": "chairCushion",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/chairCushion.fbx",
+      "rigged": false,
+      "size": [
+        2.0,
+        4.6,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "chaircushion"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/chairCushion.png",
+      "tris": 196
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/chairDesk",
+      "min": [
+        29.221,
+        0.0,
+        -25.663
+      ],
+      "name": "chairDesk",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/chairDesk.fbx",
+      "rigged": false,
+      "size": [
+        3.349,
+        6.076,
+        3.143
+      ],
+      "tags": [
+        "prop",
+        "chairdesk"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/chairDesk.png",
+      "tris": 588
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/chairRounded",
+      "min": [
+        25.8,
+        0.0,
+        -44.8
+      ],
+      "name": "chairRounded",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/chairRounded.fbx",
+      "rigged": false,
+      "size": [
+        2.0,
+        4.55,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "chairrounded"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/chairRounded.png",
+      "tris": 260
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/coatRack",
+      "min": [
+        10.262,
+        0.0,
+        -11.066
+      ],
+      "name": "coatRack",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/coatRack.fbx",
+      "rigged": false,
+      "size": [
+        4.48,
+        2.8,
+        1.344
+      ],
+      "tags": [
+        "prop",
+        "coatrack"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/coatRack.png",
+      "tris": 132
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/coatRackStanding",
+      "min": [
+        -29.967,
+        0.0,
+        13.527
+      ],
+      "name": "coatRackStanding",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/coatRackStanding.fbx",
+      "rigged": false,
+      "size": [
+        2.728,
+        7.7,
+        2.728
+      ],
+      "tags": [
+        "prop",
+        "coatrackstanding"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/coatRackStanding.png",
+      "tris": 190
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/computerKeyboard",
+      "min": [
+        -38.25,
+        0.0,
+        -26.92
+      ],
+      "name": "computerKeyboard",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/computerKeyboard.fbx",
+      "rigged": false,
+      "size": [
+        2.822,
+        0.276,
+        1.182
+      ],
+      "tags": [
+        "prop",
+        "computerkeyboard"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/computerKeyboard.png",
+      "tris": 32
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/computerMouse",
+      "min": [
+        -40.108,
+        0.0,
+        -26.595
+      ],
+      "name": "computerMouse",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/computerMouse.fbx",
+      "rigged": false,
+      "size": [
+        0.497,
+        0.236,
+        0.851
+      ],
+      "tags": [
+        "prop",
+        "computermouse"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/computerMouse.png",
+      "tris": 71
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/computerScreen",
+      "min": [
+        -37.996,
+        0.0,
+        -23.92
+      ],
+      "name": "computerScreen",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/computerScreen.fbx",
+      "rigged": false,
+      "size": [
+        3.927,
+        2.943,
+        1.04
+      ],
+      "tags": [
+        "prop",
+        "computerscreen"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/computerScreen.png",
+      "tris": 72
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/desk",
+      "min": [
+        -30.273,
+        0.0,
+        -47.739
+      ],
+      "name": "desk",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/desk.fbx",
+      "rigged": false,
+      "size": [
+        7.345,
+        3.844,
+        3.923
+      ],
+      "tags": [
+        "prop",
+        "desk"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/desk.png",
+      "tris": 198
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/deskCorner",
+      "min": [
+        -32.673,
+        0.0,
+        -60.545
+      ],
+      "name": "deskCorner",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/deskCorner.fbx",
+      "rigged": false,
+      "size": [
+        9.745,
+        3.844,
+        9.745
+      ],
+      "tags": [
+        "prop",
+        "deskcorner"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/deskCorner.png",
+      "tris": 250
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/doorway",
+      "min": [
+        15.65,
+        0.0,
+        -5.943
+      ],
+      "name": "doorway",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/doorway.fbx",
+      "rigged": false,
+      "size": [
+        4.86,
+        10.095,
+        1.134
+      ],
+      "tags": [
+        "prop",
+        "doorway"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/doorway.png",
+      "tris": 188
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/doorwayFront",
+      "min": [
+        22.94,
+        0.0,
+        -5.943
+      ],
+      "name": "doorwayFront",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/doorwayFront.fbx",
+      "rigged": false,
+      "size": [
+        4.86,
+        10.095,
+        1.134
+      ],
+      "tags": [
+        "prop",
+        "doorwayfront"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/doorwayFront.png",
+      "tris": 156
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/doorwayOpen",
+      "min": [
+        8.36,
+        0.0,
+        -5.821
+      ],
+      "name": "doorwayOpen",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/doorwayOpen.fbx",
+      "rigged": false,
+      "size": [
+        4.86,
+        10.095,
+        0.891
+      ],
+      "tags": [
+        "prop",
+        "doorwayopen"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/doorwayOpen.png",
+      "tris": 28
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/dryer",
+      "min": [
+        8.36,
+        0.0,
+        1.569
+      ],
+      "name": "dryer",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/dryer.fbx",
+      "rigged": false,
+      "size": [
+        3.9,
+        4.7,
+        3.8
+      ],
+      "tags": [
+        "prop",
+        "dryer"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/dryer.png",
+      "tris": 262
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/floorCorner",
+      "min": [
+        35.68,
+        0.0,
+        16.148
+      ],
+      "name": "floorCorner",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/floorCorner.fbx",
+      "rigged": false,
+      "size": [
+        5.5,
+        0.5,
+        5.5
+      ],
+      "tags": [
+        "prop",
+        "floorcorner"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/floorCorner.png",
+      "tris": 16
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/floorCornerRound",
+      "min": [
+        25.18,
+        0.0,
+        16.148
+      ],
+      "name": "floorCornerRound",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/floorCornerRound.fbx",
+      "rigged": false,
+      "size": [
+        5.5,
+        0.5,
+        5.5
+      ],
+      "tags": [
+        "prop",
+        "floorcornerround"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/floorCornerRound.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/floorFull",
+      "min": [
+        56.18,
+        0.0,
+        16.148
+      ],
+      "name": "floorFull",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/floorFull.fbx",
+      "rigged": false,
+      "size": [
+        10.0,
+        0.5,
+        10.0
+      ],
+      "tags": [
+        "prop",
+        "floorfull"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/floorFull.png",
+      "tris": 12
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/floorHalf",
+      "min": [
+        46.18,
+        0.0,
+        16.148
+      ],
+      "name": "floorHalf",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/floorHalf.fbx",
+      "rigged": false,
+      "size": [
+        5.0,
+        0.5,
+        10.0
+      ],
+      "tags": [
+        "prop",
+        "floorhalf"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/floorHalf.png",
+      "tris": 12
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenBar",
+      "min": [
+        57.98,
+        0.0,
+        -20.052
+      ],
+      "name": "kitchenBar",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenBar.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        4.2,
+        2.1
+      ],
+      "tags": [
+        "prop",
+        "kitchenbar"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenBar.png",
+      "tris": 76
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenBarEnd",
+      "min": [
+        63.295,
+        0.0,
+        -20.052
+      ],
+      "name": "kitchenBarEnd",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenBarEnd.fbx",
+      "rigged": false,
+      "size": [
+        1.016,
+        4.2,
+        2.1
+      ],
+      "tags": [
+        "prop",
+        "kitchenbarend"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenBarEnd.png",
+      "tris": 152
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenBlender",
+      "min": [
+        41.129,
+        0.0,
+        -23.835
+      ],
+      "name": "kitchenBlender",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenBlender.fbx",
+      "rigged": false,
+      "size": [
+        1.358,
+        2.275,
+        1.091
+      ],
+      "tags": [
+        "prop",
+        "kitchenblender"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenBlender.png",
+      "tris": 248
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinet",
+      "min": [
+        31.78,
+        0.0,
+        -20.052
+      ],
+      "name": "kitchenCabinet",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinet.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        4.5,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinet"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinet.png",
+      "tris": 114
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetCornerInner",
+      "min": [
+        44.68,
+        0.0,
+        -20.152
+      ],
+      "name": "kitchenCabinetCornerInner",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetCornerInner.fbx",
+      "rigged": false,
+      "size": [
+        4.6,
+        4.5,
+        4.6
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetcornerinner"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetCornerInner.png",
+      "tris": 54
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetCornerRound",
+      "min": [
+        51.33,
+        0.0,
+        -20.052
+      ],
+      "name": "kitchenCabinetCornerRound",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetCornerRound.fbx",
+      "rigged": false,
+      "size": [
+        4.5,
+        4.5,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetcornerround"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetCornerRound.png",
+      "tris": 194
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetDrawer",
+      "min": [
+        -42.674,
+        0.014,
+        -14.708
+      ],
+      "name": "kitchenCabinetDrawer",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetDrawer.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        4.718,
+        3.2
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetdrawer"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetDrawer.png",
+      "tris": 508
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetDrawer 1",
+      "min": [
+        38.23,
+        0.0,
+        -20.052
+      ],
+      "name": "kitchenCabinetDrawer 1",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetDrawer 1.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        4.5,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetdrawer 1"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetDrawer 1.png",
+      "tris": 174
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetUpper",
+      "min": [
+        51.13,
+        0.0,
+        -8.752
+      ],
+      "name": "kitchenCabinetUpper",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetUpper.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        3.9,
+        2.2
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetupper"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetUpper.png",
+      "tris": 80
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetUpperCorner",
+      "min": [
+        70.48,
+        0.0,
+        -8.652
+      ],
+      "name": "kitchenCabinetUpperCorner",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetUpperCorner.fbx",
+      "rigged": false,
+      "size": [
+        2.15,
+        3.9,
+        2.1
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetuppercorner"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetUpperCorner.png",
+      "tris": 204
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetUpperDouble",
+      "min": [
+        57.58,
+        0.0,
+        -8.752
+      ],
+      "name": "kitchenCabinetUpperDouble",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetUpperDouble.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        3.9,
+        2.2
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetupperdouble"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetUpperDouble.png",
+      "tris": 234
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCabinetUpperLow",
+      "min": [
+        64.03,
+        0.0,
+        -8.752
+      ],
+      "name": "kitchenCabinetUpperLow",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCabinetUpperLow.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        1.95,
+        2.2
+      ],
+      "tags": [
+        "prop",
+        "kitchencabinetupperlow"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCabinetUpperLow.png",
+      "tris": 64
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenCoffeeMachine",
+      "min": [
+        37.556,
+        0.0,
+        -25.028
+      ],
+      "name": "kitchenCoffeeMachine",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenCoffeeMachine.fbx",
+      "rigged": false,
+      "size": [
+        1.895,
+        1.775,
+        2.402
+      ],
+      "tags": [
+        "prop",
+        "kitchencoffeemachine"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenCoffeeMachine.png",
+      "tris": 166
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenFridge",
+      "min": [
+        44.68,
+        0.0,
+        -2.281
+      ],
+      "name": "kitchenFridge",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenFridge.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        9.2,
+        2.919
+      ],
+      "tags": [
+        "prop",
+        "kitchenfridge"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenFridge.png",
+      "tris": 250
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenFridgeBuiltIn",
+      "min": [
+        32.299,
+        0.0,
+        -2.181
+      ],
+      "name": "kitchenFridgeBuiltIn",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenFridgeBuiltIn.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        8.687,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "kitchenfridgebuiltin"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenFridgeBuiltIn.png",
+      "tris": 268
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenFridgeSmall",
+      "min": [
+        38.23,
+        0.0,
+        -2.281
+      ],
+      "name": "kitchenFridgeSmall",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenFridgeSmall.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        6.002,
+        2.919
+      ],
+      "tags": [
+        "prop",
+        "kitchenfridgesmall"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenFridgeSmall.png",
+      "tris": 152
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenMicrowave",
+      "min": [
+        24.9,
+        0.0,
+        3.27
+      ],
+      "name": "kitchenMicrowave",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenMicrowave.fbx",
+      "rigged": false,
+      "size": [
+        2.9,
+        1.8,
+        2.3
+      ],
+      "tags": [
+        "prop",
+        "kitchenmicrowave"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenMicrowave.png",
+      "tris": 152
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenSink",
+      "min": [
+        31.78,
+        0.0,
+        -11.052
+      ],
+      "name": "kitchenSink",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenSink.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        4.9,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "kitchensink"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenSink.png",
+      "tris": 318
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenStove",
+      "min": [
+        38.23,
+        0.0,
+        -11.052
+      ],
+      "name": "kitchenStove",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenStove.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        4.5,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "kitchenstove"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenStove.png",
+      "tris": 830
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/kitchenStoveElectric",
+      "min": [
+        44.68,
+        0.0,
+        -11.052
+      ],
+      "name": "kitchenStoveElectric",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/kitchenStoveElectric.fbx",
+      "rigged": false,
+      "size": [
+        4.3,
+        4.5,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "kitchenstoveelectric"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/kitchenStoveElectric.png",
+      "tris": 338
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/lampRoundFloor",
+      "min": [
+        -28.6,
+        0.0,
+        9.527
+      ],
+      "name": "lampRoundFloor",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/lampRoundFloor.fbx",
+      "rigged": false,
+      "size": [
+        1.52,
+        8.6,
+        1.756
+      ],
+      "tags": [
+        "prop",
+        "lamproundfloor"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/lampRoundFloor.png",
+      "tris": 76
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/lampRoundTable",
+      "min": [
+        -28.6,
+        0.0,
+        7.127
+      ],
+      "name": "lampRoundTable",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/lampRoundTable.fbx",
+      "rigged": false,
+      "size": [
+        1.52,
+        3.142,
+        1.756
+      ],
+      "tags": [
+        "prop",
+        "lamproundtable"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/lampRoundTable.png",
+      "tris": 76
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/lampSquareCeiling",
+      "min": [
+        -30.839,
+        0.0,
+        5.005
+      ],
+      "name": "lampSquareCeiling",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/lampSquareCeiling.fbx",
+      "rigged": false,
+      "size": [
+        1.2,
+        2.3,
+        1.2
+      ],
+      "tags": [
+        "prop",
+        "lampsquareceiling"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/lampSquareCeiling.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/lampSquareFloor",
+      "min": [
+        -30.839,
+        0.0,
+        9.805
+      ],
+      "name": "lampSquareFloor",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/lampSquareFloor.fbx",
+      "rigged": false,
+      "size": [
+        1.2,
+        8.6,
+        1.2
+      ],
+      "tags": [
+        "prop",
+        "lampsquarefloor"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/lampSquareFloor.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/lampSquareTable",
+      "min": [
+        -30.839,
+        0.0,
+        7.405
+      ],
+      "name": "lampSquareTable",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/lampSquareTable.fbx",
+      "rigged": false,
+      "size": [
+        1.2,
+        2.9,
+        1.2
+      ],
+      "tags": [
+        "prop",
+        "lampsquaretable"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/lampSquareTable.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/laptop",
+      "min": [
+        -28.135,
+        0.0,
+        -29.164
+      ],
+      "name": "laptop",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/laptop.fbx",
+      "rigged": false,
+      "size": [
+        2.64,
+        1.618,
+        2.401
+      ],
+      "tags": [
+        "prop",
+        "laptop"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/laptop.png",
+      "tris": 68
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/loungeChair",
+      "min": [
+        16.501,
+        0.0,
+        -26.7
+      ],
+      "name": "loungeChair",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/loungeChair.fbx",
+      "rigged": false,
+      "size": [
+        4.9,
+        4.6,
+        4.1
+      ],
+      "tags": [
+        "prop",
+        "loungechair"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/loungeChair.png",
+      "tris": 128
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/loungeChairRelax",
+      "min": [
+        22.9,
+        0.0,
+        -28.747
+      ],
+      "name": "loungeChairRelax",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/loungeChairRelax.fbx",
+      "rigged": false,
+      "size": [
+        4.9,
+        6.3,
+        6.747
+      ],
+      "tags": [
+        "prop",
+        "loungechairrelax"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/loungeChairRelax.png",
+      "tris": 188
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/loungeSofa",
+      "min": [
+        4.201,
+        0.0,
+        -26.7
+      ],
+      "name": "loungeSofa",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/loungeSofa.fbx",
+      "rigged": false,
+      "size": [
+        9.8,
+        4.6,
+        4.1
+      ],
+      "tags": [
+        "prop",
+        "loungesofa"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/loungeSofa.png",
+      "tris": 128
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/loungeSofaCorner",
+      "min": [
+        -20.399,
+        0.0,
+        -32.4
+      ],
+      "name": "loungeSofaCorner",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/loungeSofaCorner.fbx",
+      "rigged": false,
+      "size": [
+        9.8,
+        4.6,
+        9.8
+      ],
+      "tags": [
+        "prop",
+        "loungesofacorner"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/loungeSofaCorner.png",
+      "tris": 190
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/loungeSofaLong",
+      "min": [
+        -8.099,
+        0.0,
+        -30.8
+      ],
+      "name": "loungeSofaLong",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/loungeSofaLong.fbx",
+      "rigged": false,
+      "size": [
+        9.8,
+        4.6,
+        8.2
+      ],
+      "tags": [
+        "prop",
+        "loungesofalong"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/loungeSofaLong.png",
+      "tris": 186
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/loungeSofaOttoman",
+      "min": [
+        0.17,
+        0.0,
+        -33.54
+      ],
+      "name": "loungeSofaOttoman",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/loungeSofaOttoman.fbx",
+      "rigged": false,
+      "size": [
+        4.398,
+        2.3,
+        4.5
+      ],
+      "tags": [
+        "prop",
+        "loungesofaottoman"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/loungeSofaOttoman.png",
+      "tris": 84
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/paneling",
+      "min": [
+        61.18,
+        0.0,
+        30.348
+      ],
+      "name": "paneling",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/paneling.fbx",
+      "rigged": false,
+      "size": [
+        5.0,
+        5.948,
+        0.3
+      ],
+      "tags": [
+        "prop",
+        "paneling"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/paneling.png",
+      "tris": 40
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/pillow",
+      "min": [
+        6.142,
+        2.3,
+        -24.529
+      ],
+      "name": "pillow",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/pillow.fbx",
+      "rigged": false,
+      "size": [
+        2.3,
+        2.222,
+        0.885
+      ],
+      "tags": [
+        "prop",
+        "pillow"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/pillow.png",
+      "tris": 50
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/pillowLong",
+      "min": [
+        9.176,
+        2.3,
+        -24.529
+      ],
+      "name": "pillowLong",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/pillowLong.fbx",
+      "rigged": false,
+      "size": [
+        3.866,
+        2.222,
+        0.885
+      ],
+      "tags": [
+        "prop",
+        "pillowlong"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/pillowLong.png",
+      "tris": 50
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/plantSmall1",
+      "min": [
+        7.967,
+        3.474,
+        -40.426
+      ],
+      "name": "plantSmall1",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/plantSmall1.fbx",
+      "rigged": false,
+      "size": [
+        0.947,
+        1.4,
+        0.947
+      ],
+      "tags": [
+        "prop",
+        "plantsmall1"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/plantSmall1.png",
+      "tris": 102
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/plantSmall2",
+      "min": [
+        9.617,
+        3.474,
+        -40.426
+      ],
+      "name": "plantSmall2",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/plantSmall2.fbx",
+      "rigged": false,
+      "size": [
+        0.947,
+        1.4,
+        0.947
+      ],
+      "tags": [
+        "prop",
+        "plantsmall2"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/plantSmall2.png",
+      "tris": 158
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/plantSmall3",
+      "min": [
+        11.3,
+        3.474,
+        -40.377
+      ],
+      "name": "plantSmall3",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/plantSmall3.fbx",
+      "rigged": false,
+      "size": [
+        0.98,
+        1.45,
+        0.849
+      ],
+      "tags": [
+        "prop",
+        "plantsmall3"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/plantSmall3.png",
+      "tris": 98
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/pottedPlant",
+      "min": [
+        -35.7,
+        0.0,
+        4.578
+      ],
+      "name": "pottedPlant",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/pottedPlant.fbx",
+      "rigged": false,
+      "size": [
+        2.121,
+        6.54,
+        2.415
+      ],
+      "tags": [
+        "prop",
+        "pottedplant"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/pottedPlant.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/radio",
+      "min": [
+        -50.603,
+        0.0,
+        -23.129
+      ],
+      "name": "radio",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/radio.fbx",
+      "rigged": false,
+      "size": [
+        3.15,
+        2.282,
+        0.975
+      ],
+      "tags": [
+        "prop",
+        "radio"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/radio.png",
+      "tris": 432
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/rugRectangle",
+      "min": [
+        -12.346,
+        0.0,
+        3.983
+      ],
+      "name": "rugRectangle",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/rugRectangle.fbx",
+      "rigged": false,
+      "size": [
+        15.7,
+        0.1,
+        9.2
+      ],
+      "tags": [
+        "prop",
+        "rugrectangle"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/rugRectangle.png",
+      "tris": 28
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/rugRound",
+      "min": [
+        -23.346,
+        0.0,
+        14.783
+      ],
+      "name": "rugRound",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/rugRound.fbx",
+      "rigged": false,
+      "size": [
+        9.2,
+        0.1,
+        9.2
+      ],
+      "tags": [
+        "prop",
+        "ruground"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/rugRound.png",
+      "tris": 188
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/rugRounded",
+      "min": [
+        -12.346,
+        0.0,
+        14.783
+      ],
+      "name": "rugRounded",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/rugRounded.fbx",
+      "rigged": false,
+      "size": [
+        15.7,
+        0.1,
+        9.2
+      ],
+      "tags": [
+        "prop",
+        "rugrounded"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/rugRounded.png",
+      "tris": 204
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/rugSquare",
+      "min": [
+        -23.19,
+        0.0,
+        3.983
+      ],
+      "name": "rugSquare",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/rugSquare.fbx",
+      "rigged": false,
+      "size": [
+        9.043,
+        0.1,
+        9.2
+      ],
+      "tags": [
+        "prop",
+        "rugsquare"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/rugSquare.png",
+      "tris": 28
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/shower",
+      "min": [
+        -54.739,
+        0.0,
+        -6.646
+      ],
+      "name": "shower",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/shower.fbx",
+      "rigged": false,
+      "size": [
+        5.618,
+        10.94,
+        5.818
+      ],
+      "tags": [
+        "prop",
+        "shower"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/shower.png",
+      "tris": 810
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/sideTable",
+      "min": [
+        61.385,
+        0.0,
+        -1.552
+      ],
+      "name": "sideTable",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/sideTable.fbx",
+      "rigged": false,
+      "size": [
+        5.345,
+        3.844,
+        2.2
+      ],
+      "tags": [
+        "prop",
+        "sidetable"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/sideTable.png",
+      "tris": 118
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/sideTableDrawers",
+      "min": [
+        53.368,
+        0.0,
+        -1.575
+      ],
+      "name": "sideTableDrawers",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/sideTableDrawers.fbx",
+      "rigged": false,
+      "size": [
+        5.345,
+        3.844,
+        2.223
+      ],
+      "tags": [
+        "prop",
+        "sidetabledrawers"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/sideTableDrawers.png",
+      "tris": 238
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/speaker",
+      "min": [
+        -53.549,
+        0.0,
+        -23.4
+      ],
+      "name": "speaker",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/speaker.fbx",
+      "rigged": false,
+      "size": [
+        1.48,
+        6.364,
+        1.48
+      ],
+      "tags": [
+        "prop",
+        "speaker"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/speaker.png",
+      "tris": 228
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/speakerSmall",
+      "min": [
+        -56.509,
+        0.0,
+        -23.4
+      ],
+      "name": "speakerSmall",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/speakerSmall.fbx",
+      "rigged": false,
+      "size": [
+        1.48,
+        2.98,
+        1.332
+      ],
+      "tags": [
+        "prop",
+        "speakersmall"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/speakerSmall.png",
+      "tris": 220
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/stoolBar",
+      "min": [
+        30.34,
+        0.0,
+        -37.311
+      ],
+      "name": "stoolBar",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/stoolBar.fbx",
+      "rigged": false,
+      "size": [
+        2.654,
+        4.35,
+        2.299
+      ],
+      "tags": [
+        "prop",
+        "stoolbar"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/stoolBar.png",
+      "tris": 176
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/stoolBarSquare",
+      "min": [
+        30.9,
+        0.0,
+        -40.376
+      ],
+      "name": "stoolBarSquare",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/stoolBarSquare.fbx",
+      "rigged": false,
+      "size": [
+        1.535,
+        4.05,
+        1.476
+      ],
+      "tags": [
+        "prop",
+        "stoolbarsquare"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/stoolBarSquare.png",
+      "tris": 142
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/table",
+      "min": [
+        -6.82,
+        0.0,
+        -48.9
+      ],
+      "name": "table",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/table.fbx",
+      "rigged": false,
+      "size": [
+        8.415,
+        3.267,
+        4.474
+      ],
+      "tags": [
+        "prop",
+        "table"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/table.png",
+      "tris": 120
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableCloth",
+      "min": [
+        -6.82,
+        0.0,
+        -42.189
+      ],
+      "name": "tableCloth",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableCloth.fbx",
+      "rigged": false,
+      "size": [
+        8.415,
+        3.267,
+        4.474
+      ],
+      "tags": [
+        "prop",
+        "tablecloth"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableCloth.png",
+      "tris": 144
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableCoffee",
+      "min": [
+        -5.015,
+        0.0,
+        -54.9
+      ],
+      "name": "tableCoffee",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableCoffee.fbx",
+      "rigged": false,
+      "size": [
+        6.61,
+        2.3,
+        4.0
+      ],
+      "tags": [
+        "prop",
+        "tablecoffee"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableCoffee.png",
+      "tris": 124
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableCoffeeGlass",
+      "min": [
+        -17.638,
+        0.0,
+        -54.9
+      ],
+      "name": "tableCoffeeGlass",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableCoffeeGlass.fbx",
+      "rigged": false,
+      "size": [
+        6.61,
+        2.3,
+        4.0
+      ],
+      "tags": [
+        "prop",
+        "tablecoffeeglass"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableCoffeeGlass.png",
+      "tris": 140
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableCoffeeGlassSquare",
+      "min": [
+        -15.028,
+        0.0,
+        -60.9
+      ],
+      "name": "tableCoffeeGlassSquare",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableCoffeeGlassSquare.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        2.3,
+        4.0
+      ],
+      "tags": [
+        "prop",
+        "tablecoffeeglasssquare"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableCoffeeGlassSquare.png",
+      "tris": 140
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableCoffeeSquare",
+      "min": [
+        -2.405,
+        0.0,
+        -60.9
+      ],
+      "name": "tableCoffeeSquare",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableCoffeeSquare.fbx",
+      "rigged": false,
+      "size": [
+        4.0,
+        2.3,
+        4.0
+      ],
+      "tags": [
+        "prop",
+        "tablecoffeesquare"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableCoffeeSquare.png",
+      "tris": 124
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableCross",
+      "min": [
+        5.824,
+        0.0,
+        -48.9
+      ],
+      "name": "tableCross",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableCross.fbx",
+      "rigged": false,
+      "size": [
+        8.521,
+        3.474,
+        4.474
+      ],
+      "tags": [
+        "prop",
+        "tablecross"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableCross.png",
+      "tris": 178
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableCrossCloth",
+      "min": [
+        5.824,
+        0.0,
+        -42.189
+      ],
+      "name": "tableCrossCloth",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableCrossCloth.fbx",
+      "rigged": false,
+      "size": [
+        8.521,
+        3.474,
+        4.474
+      ],
+      "tags": [
+        "prop",
+        "tablecrosscloth"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableCrossCloth.png",
+      "tris": 202
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableGlass",
+      "min": [
+        -19.443,
+        0.0,
+        -48.9
+      ],
+      "name": "tableGlass",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableGlass.fbx",
+      "rigged": false,
+      "size": [
+        8.415,
+        3.267,
+        4.474
+      ],
+      "tags": [
+        "prop",
+        "tableglass"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableGlass.png",
+      "tris": 144
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/tableRound",
+      "min": [
+        8.066,
+        0.0,
+        -61.9
+      ],
+      "name": "tableRound",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/tableRound.fbx",
+      "rigged": false,
+      "size": [
+        6.928,
+        3.667,
+        8.0
+      ],
+      "tags": [
+        "prop",
+        "tableround"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/tableRound.png",
+      "tris": 80
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/televisionAntenna",
+      "min": [
+        -44.266,
+        2.7,
+        -23.32
+      ],
+      "name": "televisionAntenna",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/televisionAntenna.fbx",
+      "rigged": false,
+      "size": [
+        2.645,
+        1.027,
+        0.8
+      ],
+      "tags": [
+        "prop",
+        "televisionantenna"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/televisionAntenna.png",
+      "tris": 44
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/televisionModern",
+      "min": [
+        -31.927,
+        0.0,
+        -23.92
+      ],
+      "name": "televisionModern",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/televisionModern.fbx",
+      "rigged": false,
+      "size": [
+        6.848,
+        4.548,
+        1.284
+      ],
+      "tags": [
+        "prop",
+        "televisionmodern"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/televisionModern.png",
+      "tris": 72
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/televisionVintage",
+      "min": [
+        -45.169,
+        0.0,
+        -23.92
+      ],
+      "name": "televisionVintage",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/televisionVintage.fbx",
+      "rigged": false,
+      "size": [
+        4.1,
+        2.7,
+        2.7
+      ],
+      "tags": [
+        "prop",
+        "televisionvintage"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/televisionVintage.png",
+      "tris": 280
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/toilet",
+      "min": [
+        -35.947,
+        0.0,
+        -15.242
+      ],
+      "name": "toilet",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/toilet.fbx",
+      "rigged": false,
+      "size": [
+        3.125,
+        4.51,
+        4.772
+      ],
+      "tags": [
+        "prop",
+        "toilet"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/toilet.png",
+      "tris": 232
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/trashcan",
+      "min": [
+        25.723,
+        0.0,
+        -19.652
+      ],
+      "name": "trashcan",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/trashcan.fbx",
+      "rigged": false,
+      "size": [
+        2.077,
+        4.279,
+        2.341
+      ],
+      "tags": [
+        "prop",
+        "trashcan"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/trashcan.png",
+      "tris": 68
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wall",
+      "min": [
+        56.18,
+        0.0,
+        31.148
+      ],
+      "name": "wall",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wall.fbx",
+      "rigged": false,
+      "size": [
+        10.0,
+        12.895,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "wall"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wall.png",
+      "tris": 12
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wallCorner",
+      "min": [
+        20.68,
+        0.0,
+        31.148
+      ],
+      "name": "wallCorner",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wallCorner.fbx",
+      "rigged": false,
+      "size": [
+        5.5,
+        12.895,
+        5.5
+      ],
+      "tags": [
+        "prop",
+        "wallcorner"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wallCorner.png",
+      "tris": 28
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wallCornerRond",
+      "min": [
+        9.68,
+        0.0,
+        31.148
+      ],
+      "name": "wallCornerRond",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wallCornerRond.fbx",
+      "rigged": false,
+      "size": [
+        5.5,
+        12.895,
+        5.5
+      ],
+      "tags": [
+        "prop",
+        "wallcornerrond"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wallCornerRond.png",
+      "tris": 116
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wallDoorway",
+      "min": [
+        41.18,
+        0.0,
+        30.952
+      ],
+      "name": "wallDoorway",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wallDoorway.fbx",
+      "rigged": false,
+      "size": [
+        10.0,
+        12.895,
+        0.891
+      ],
+      "tags": [
+        "prop",
+        "walldoorway"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wallDoorway.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wallDoorwayWide",
+      "min": [
+        26.18,
+        0.0,
+        39.952
+      ],
+      "name": "wallDoorwayWide",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wallDoorwayWide.fbx",
+      "rigged": false,
+      "size": [
+        10.0,
+        12.895,
+        0.891
+      ],
+      "tags": [
+        "prop",
+        "walldoorwaywide"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wallDoorwayWide.png",
+      "tris": 60
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wallHalf",
+      "min": [
+        31.18,
+        0.0,
+        31.148
+      ],
+      "name": "wallHalf",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wallHalf.fbx",
+      "rigged": false,
+      "size": [
+        5.0,
+        12.895,
+        0.5
+      ],
+      "tags": [
+        "prop",
+        "wallhalf"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wallHalf.png",
+      "tris": 12
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wallWindow",
+      "min": [
+        41.18,
+        0.0,
+        39.952
+      ],
+      "name": "wallWindow",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wallWindow.fbx",
+      "rigged": false,
+      "size": [
+        10.0,
+        12.895,
+        0.891
+      ],
+      "tags": [
+        "prop",
+        "wallwindow"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wallWindow.png",
+      "tris": 108
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/wallWindowSlide",
+      "min": [
+        56.18,
+        0.0,
+        39.952
+      ],
+      "name": "wallWindowSlide",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/wallWindowSlide.fbx",
+      "rigged": false,
+      "size": [
+        10.0,
+        12.895,
+        0.891
+      ],
+      "tags": [
+        "prop",
+        "wallwindowslide"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/wallWindowSlide.png",
+      "tris": 152
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/washer",
+      "min": [
+        13.96,
+        0.0,
+        1.47
+      ],
+      "name": "washer",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/washer.fbx",
+      "rigged": false,
+      "size": [
+        3.9,
+        4.7,
+        3.9
+      ],
+      "tags": [
+        "prop",
+        "washer"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/washer.png",
+      "tris": 720
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "kenney_furniture/washerDryerStacked",
+      "min": [
+        19.81,
+        0.0,
+        1.47
+      ],
+      "name": "washerDryerStacked",
+      "node": "",
+      "pack": "kenney_furniture",
+      "path": "res://assets/kenney_furniture/washerDryerStacked.fbx",
+      "rigged": false,
+      "size": [
+        3.9,
+        9.4,
+        3.9
+      ],
+      "tags": [
+        "prop",
+        "washerdryerstacked"
+      ],
+      "thumb": "library/thumbs/kenney_furniture/washerDryerStacked.png",
+      "tris": 992
+    },
+    {
+      "animations": [],
       "category": "house",
       "id": "kenney_suburban/building-type-a",
       "min": [
@@ -14194,6 +18464,1590 @@
       ],
       "thumb": "library/thumbs/majadroid_construction/Trucks__Small Truck.png",
       "tris": 1484
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/big_tank",
+      "min": [
+        -7.479,
+        -0.137,
+        -2.77
+      ],
+      "name": "big_tank",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/big_tank.gltf",
+      "rigged": false,
+      "size": [
+        16.923,
+        17.663,
+        4.492
+      ],
+      "tags": [
+        "prop",
+        "big",
+        "tank"
+      ],
+      "thumb": "library/thumbs/oga_industrial/big_tank.png",
+      "tris": 7410
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/chimney",
+      "min": [
+        -0.242,
+        -0.031,
+        -0.248
+      ],
+      "name": "chimney",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/chimney.gltf",
+      "rigged": false,
+      "size": [
+        0.483,
+        1.1,
+        0.496
+      ],
+      "tags": [
+        "prop",
+        "chimney"
+      ],
+      "thumb": "library/thumbs/oga_industrial/chimney.png",
+      "tris": 1222
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/chimney2",
+      "min": [
+        -0.623,
+        -0.017,
+        -0.626
+      ],
+      "name": "chimney2",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/chimney2.gltf",
+      "rigged": false,
+      "size": [
+        1.252,
+        1.221,
+        1.25
+      ],
+      "tags": [
+        "prop",
+        "chimney2"
+      ],
+      "thumb": "library/thumbs/oga_industrial/chimney2.png",
+      "tris": 1573
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_1",
+      "min": [
+        -4.0,
+        -2.075,
+        -1.0
+      ],
+      "name": "concrete_path_1",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_1.gltf",
+      "rigged": false,
+      "size": [
+        4.4,
+        2.075,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_1.png",
+      "tris": 124
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_2",
+      "min": [
+        -2.0,
+        -1.075,
+        -1.0
+      ],
+      "name": "concrete_path_2",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_2.gltf",
+      "rigged": false,
+      "size": [
+        2.4,
+        1.075,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_2.png",
+      "tris": 64
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_3",
+      "min": [
+        -0.5,
+        -0.244,
+        -1.0
+      ],
+      "name": "concrete_path_3",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_3.gltf",
+      "rigged": false,
+      "size": [
+        1.0,
+        0.275,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_3.png",
+      "tris": 12
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_4",
+      "min": [
+        -2.0,
+        -1.244,
+        -1.0
+      ],
+      "name": "concrete_path_4",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_4.gltf",
+      "rigged": false,
+      "size": [
+        3.3,
+        2.075,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_4.png",
+      "tris": 124
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_5",
+      "min": [
+        -1.0,
+        -0.244,
+        -1.0
+      ],
+      "name": "concrete_path_5",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_5.gltf",
+      "rigged": false,
+      "size": [
+        2.0,
+        0.275,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_5.png",
+      "tris": 12
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_6",
+      "min": [
+        -2.0,
+        -0.244,
+        -1.0
+      ],
+      "name": "concrete_path_6",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_6.gltf",
+      "rigged": false,
+      "size": [
+        4.0,
+        0.275,
+        2.0
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_6.png",
+      "tris": 12
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_01",
+      "min": [
+        -2.0,
+        -0.637,
+        -0.933
+      ],
+      "name": "concrete_path_railing_01",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_01.gltf",
+      "rigged": false,
+      "size": [
+        2.0,
+        1.658,
+        1.865
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_01.png",
+      "tris": 48
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_02",
+      "min": [
+        -4.0,
+        -1.637,
+        -0.933
+      ],
+      "name": "concrete_path_railing_02",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_02.gltf",
+      "rigged": false,
+      "size": [
+        4.0,
+        2.658,
+        1.865
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_02.png",
+      "tris": 80
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_03",
+      "min": [
+        -1.0,
+        -0.006,
+        -1.833
+      ],
+      "name": "concrete_path_railing_03",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_03.gltf",
+      "rigged": false,
+      "size": [
+        1.0,
+        0.858,
+        1.865
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_03.png",
+      "tris": 32
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_04",
+      "min": [
+        -3.0,
+        -1.806,
+        -1.833
+      ],
+      "name": "concrete_path_railing_04",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_04.gltf",
+      "rigged": false,
+      "size": [
+        3.0,
+        2.658,
+        1.865
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_04.png",
+      "tris": 64
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_05",
+      "min": [
+        -2.0,
+        -0.006,
+        -1.833
+      ],
+      "name": "concrete_path_railing_05",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_05.gltf",
+      "rigged": false,
+      "size": [
+        2.0,
+        0.858,
+        1.865
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_05.png",
+      "tris": 48
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_06",
+      "min": [
+        -2.0,
+        -0.006,
+        -1.833
+      ],
+      "name": "concrete_path_railing_06",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_06.gltf",
+      "rigged": false,
+      "size": [
+        4.0,
+        0.858,
+        1.865
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_06.png",
+      "tris": 80
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_07",
+      "min": [
+        -2.0,
+        -0.637,
+        0.867
+      ],
+      "name": "concrete_path_railing_07",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_07.gltf",
+      "rigged": false,
+      "size": [
+        2.0,
+        1.658,
+        0.065
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_07.png",
+      "tris": 24
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_08",
+      "min": [
+        -4.0,
+        -1.637,
+        0.867
+      ],
+      "name": "concrete_path_railing_08",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_08.gltf",
+      "rigged": false,
+      "size": [
+        4.0,
+        2.658,
+        0.065
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_08.png",
+      "tris": 40
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_09",
+      "min": [
+        -3.0,
+        -1.806,
+        -0.033
+      ],
+      "name": "concrete_path_railing_09",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_09.gltf",
+      "rigged": false,
+      "size": [
+        3.0,
+        2.658,
+        0.065
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_09.png",
+      "tris": 32
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_10",
+      "min": [
+        -2.0,
+        -0.006,
+        -0.033
+      ],
+      "name": "concrete_path_railing_10",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_10.gltf",
+      "rigged": false,
+      "size": [
+        4.0,
+        0.858,
+        0.065
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_10.png",
+      "tris": 40
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_11",
+      "min": [
+        -2.0,
+        -0.006,
+        -0.033
+      ],
+      "name": "concrete_path_railing_11",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_11.gltf",
+      "rigged": false,
+      "size": [
+        2.0,
+        0.858,
+        0.065
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_11.png",
+      "tris": 24
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_12",
+      "min": [
+        0.0,
+        0.81,
+        -0.033
+      ],
+      "name": "concrete_path_railing_12",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_12.gltf",
+      "rigged": false,
+      "size": [
+        0.133,
+        0.041,
+        0.133
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_12.png",
+      "tris": 6
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_13",
+      "min": [
+        -1.9,
+        -0.006,
+        0.067
+      ],
+      "name": "concrete_path_railing_13",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_13.gltf",
+      "rigged": false,
+      "size": [
+        1.933,
+        0.858,
+        1.933
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_13.png",
+      "tris": 64
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_14",
+      "min": [
+        -1.9,
+        -0.006,
+        0.067
+      ],
+      "name": "concrete_path_railing_14",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_14.gltf",
+      "rigged": false,
+      "size": [
+        1.933,
+        0.858,
+        1.933
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_14.png",
+      "tris": 56
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/concrete_path_railing_15",
+      "min": [
+        -0.1,
+        -0.006,
+        0.0
+      ],
+      "name": "concrete_path_railing_15",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/concrete_path_railing_15.gltf",
+      "rigged": false,
+      "size": [
+        2.0,
+        0.858,
+        1.933
+      ],
+      "tags": [
+        "prop",
+        "concrete",
+        "path",
+        "railing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/concrete_path_railing_15.png",
+      "tris": 40
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/container",
+      "min": [
+        -7.032,
+        -0.088,
+        -2.561
+      ],
+      "name": "container",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/container.gltf",
+      "rigged": false,
+      "size": [
+        13.994,
+        5.876,
+        5.146
+      ],
+      "tags": [
+        "prop",
+        "container"
+      ],
+      "thumb": "library/thumbs/oga_industrial/container.png",
+      "tris": 10176
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/control_terminal",
+      "min": [
+        -1.502,
+        -0.153,
+        -0.91
+      ],
+      "name": "control_terminal",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/control_terminal.gltf",
+      "rigged": false,
+      "size": [
+        3.003,
+        6.295,
+        3.259
+      ],
+      "tags": [
+        "prop",
+        "control",
+        "terminal"
+      ],
+      "thumb": "library/thumbs/oga_industrial/control_terminal.png",
+      "tris": 2172
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/garage",
+      "min": [
+        -8.275,
+        -0.287,
+        -14.096
+      ],
+      "name": "garage",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/garage.gltf",
+      "rigged": false,
+      "size": [
+        15.851,
+        6.86,
+        28.611
+      ],
+      "tags": [
+        "prop",
+        "garage"
+      ],
+      "thumb": "library/thumbs/oga_industrial/garage.png",
+      "tris": 2596
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/garage_2",
+      "min": [
+        -7.97,
+        -0.287,
+        -14.022
+      ],
+      "name": "garage_2",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/garage_2.gltf",
+      "rigged": false,
+      "size": [
+        15.851,
+        6.86,
+        28.611
+      ],
+      "tags": [
+        "prop",
+        "garage"
+      ],
+      "thumb": "library/thumbs/oga_industrial/garage_2.png",
+      "tris": 2564
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/garage_2_door",
+      "min": [
+        0.005,
+        0.0,
+        -0.055
+      ],
+      "name": "garage_2_door",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/garage_2_door.gltf",
+      "rigged": false,
+      "size": [
+        5.182,
+        4.18,
+        0.11
+      ],
+      "tags": [
+        "prop",
+        "garage",
+        "door"
+      ],
+      "thumb": "library/thumbs/oga_industrial/garage_2_door.png",
+      "tris": 156
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/garage_door",
+      "min": [
+        0.005,
+        0.0,
+        -0.055
+      ],
+      "name": "garage_door",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/garage_door.gltf",
+      "rigged": false,
+      "size": [
+        5.182,
+        5.313,
+        0.11
+      ],
+      "tags": [
+        "prop",
+        "garage",
+        "door"
+      ],
+      "thumb": "library/thumbs/oga_industrial/garage_door.png",
+      "tris": 188
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/ladder",
+      "min": [
+        -0.261,
+        0.0,
+        -0.264
+      ],
+      "name": "ladder",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/ladder.gltf",
+      "rigged": false,
+      "size": [
+        0.521,
+        0.8,
+        0.513
+      ],
+      "tags": [
+        "prop",
+        "ladder"
+      ],
+      "thumb": "library/thumbs/oga_industrial/ladder.png",
+      "tris": 4900
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/ladder_base",
+      "min": [
+        -0.261,
+        0.0,
+        -0.264
+      ],
+      "name": "ladder_base",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/ladder_base.gltf",
+      "rigged": false,
+      "size": [
+        0.521,
+        0.8,
+        0.513
+      ],
+      "tags": [
+        "prop",
+        "ladder",
+        "base"
+      ],
+      "thumb": "library/thumbs/oga_industrial/ladder_base.png",
+      "tris": 3940
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_01",
+      "min": [
+        -0.209,
+        -5.196,
+        -11.852
+      ],
+      "name": "pipe_01",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_01.gltf",
+      "rigged": false,
+      "size": [
+        3.12,
+        5.967,
+        13.053
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_01.png",
+      "tris": 272
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_02",
+      "min": [
+        -1.942,
+        -0.156,
+        -0.092
+      ],
+      "name": "pipe_02",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_02.gltf",
+      "rigged": false,
+      "size": [
+        2.068,
+        0.311,
+        7.394
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_02.png",
+      "tris": 196
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_03",
+      "min": [
+        -0.222,
+        -0.222,
+        -3.677
+      ],
+      "name": "pipe_03",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_03.gltf",
+      "rigged": false,
+      "size": [
+        2.322,
+        0.443,
+        8.578
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_03.png",
+      "tris": 316
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_04",
+      "min": [
+        -0.41,
+        -2.15,
+        -8.195
+      ],
+      "name": "pipe_04",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_04.gltf",
+      "rigged": false,
+      "size": [
+        3.088,
+        2.406,
+        8.892
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_04.png",
+      "tris": 627
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_05",
+      "min": [
+        -0.357,
+        -0.095,
+        0.0
+      ],
+      "name": "pipe_05",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_05.gltf",
+      "rigged": false,
+      "size": [
+        3.605,
+        0.644,
+        3.774
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_05.png",
+      "tris": 1272
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_06",
+      "min": [
+        -0.335,
+        -0.084,
+        -2.2
+      ],
+      "name": "pipe_06",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_06.gltf",
+      "rigged": false,
+      "size": [
+        0.668,
+        0.168,
+        2.2
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_06.png",
+      "tris": 48
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_07",
+      "min": [
+        -3.184,
+        -0.097,
+        -1.471
+      ],
+      "name": "pipe_07",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_07.gltf",
+      "rigged": false,
+      "size": [
+        3.532,
+        0.2,
+        1.471
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_07.png",
+      "tris": 540
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_08",
+      "min": [
+        3.215,
+        0.35,
+        3.074
+      ],
+      "name": "pipe_08",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_08.gltf",
+      "rigged": false,
+      "size": [
+        0.04,
+        0.2,
+        0.7
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_08.png",
+      "tris": 84
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_09",
+      "min": [
+        -4.257,
+        -0.826,
+        -1.603
+      ],
+      "name": "pipe_09",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_09.gltf",
+      "rigged": false,
+      "size": [
+        4.412,
+        0.973,
+        2.939
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_09.png",
+      "tris": 160
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_10",
+      "min": [
+        -6.645,
+        -0.206,
+        -6.954
+      ],
+      "name": "pipe_10",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_10.gltf",
+      "rigged": false,
+      "size": [
+        6.852,
+        8.021,
+        6.954
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_10.png",
+      "tris": 208
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/pipe_11",
+      "min": [
+        -3.282,
+        -0.09,
+        -4.944
+      ],
+      "name": "pipe_11",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/pipe_11.gltf",
+      "rigged": false,
+      "size": [
+        3.372,
+        3.255,
+        4.964
+      ],
+      "tags": [
+        "prop",
+        "pipe"
+      ],
+      "thumb": "library/thumbs/oga_industrial/pipe_11.png",
+      "tris": 508
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/roof_thing",
+      "min": [
+        -0.51,
+        -0.003,
+        -0.507
+      ],
+      "name": "roof_thing",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/roof_thing.gltf",
+      "rigged": false,
+      "size": [
+        1.019,
+        0.255,
+        1.019
+      ],
+      "tags": [
+        "prop",
+        "roof",
+        "thing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/roof_thing.png",
+      "tris": 416
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/smokestack",
+      "min": [
+        -2.444,
+        -0.155,
+        -2.411
+      ],
+      "name": "smokestack",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/smokestack.gltf",
+      "rigged": false,
+      "size": [
+        4.821,
+        31.131,
+        5.123
+      ],
+      "tags": [
+        "prop",
+        "smokestack"
+      ],
+      "thumb": "library/thumbs/oga_industrial/smokestack.png",
+      "tris": 2940
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/station",
+      "min": [
+        -2.349,
+        -0.233,
+        -1.086
+      ],
+      "name": "station",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/station.gltf",
+      "rigged": false,
+      "size": [
+        4.892,
+        5.157,
+        1.817
+      ],
+      "tags": [
+        "prop",
+        "station"
+      ],
+      "thumb": "library/thumbs/oga_industrial/station.png",
+      "tris": 1333
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tank",
+      "min": [
+        -4.141,
+        -0.079,
+        -1.687
+      ],
+      "name": "tank",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tank.gltf",
+      "rigged": false,
+      "size": [
+        8.317,
+        4.157,
+        3.581
+      ],
+      "tags": [
+        "prop",
+        "tank"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tank.png",
+      "tris": 1358
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tank_2",
+      "min": [
+        -2.048,
+        -0.002,
+        -1.065
+      ],
+      "name": "tank_2",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tank_2.gltf",
+      "rigged": false,
+      "size": [
+        3.113,
+        7.122,
+        2.278
+      ],
+      "tags": [
+        "prop",
+        "tank"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tank_2.png",
+      "tris": 4292
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tank_capsule",
+      "min": [
+        -2.422,
+        3.518,
+        -2.3
+      ],
+      "name": "tank_capsule",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tank_capsule.gltf",
+      "rigged": false,
+      "size": [
+        4.722,
+        8.775,
+        4.601
+      ],
+      "tags": [
+        "prop",
+        "tank",
+        "capsule"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tank_capsule.png",
+      "tris": 916
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tank_control_panel",
+      "min": [
+        -1.923,
+        -0.073,
+        -1.998
+      ],
+      "name": "tank_control_panel",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tank_control_panel.gltf",
+      "rigged": false,
+      "size": [
+        2.756,
+        3.48,
+        1.111
+      ],
+      "tags": [
+        "prop",
+        "tank",
+        "control",
+        "panel"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tank_control_panel.png",
+      "tris": 2246
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tank_sphere",
+      "min": [
+        -2.3,
+        3.518,
+        -2.3
+      ],
+      "name": "tank_sphere",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tank_sphere.gltf",
+      "rigged": false,
+      "size": [
+        4.601,
+        4.775,
+        4.601
+      ],
+      "tags": [
+        "prop",
+        "tank",
+        "sphere"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tank_sphere.png",
+      "tris": 598
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tank_sphere_holder",
+      "min": [
+        -1.64,
+        -0.147,
+        -1.64
+      ],
+      "name": "tank_sphere_holder",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tank_sphere_holder.gltf",
+      "rigged": false,
+      "size": [
+        3.28,
+        4.348,
+        3.28
+      ],
+      "tags": [
+        "prop",
+        "tank",
+        "sphere",
+        "holder"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tank_sphere_holder.png",
+      "tris": 432
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tower",
+      "min": [
+        -8.965,
+        -0.338,
+        -8.959
+      ],
+      "name": "tower",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tower.gltf",
+      "rigged": false,
+      "size": [
+        17.925,
+        39.867,
+        17.925
+      ],
+      "tags": [
+        "prop",
+        "tower"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tower.png",
+      "tris": 5100
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tower_2",
+      "min": [
+        -6.103,
+        -0.343,
+        -6.274
+      ],
+      "name": "tower_2",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tower_2.gltf",
+      "rigged": false,
+      "size": [
+        12.493,
+        25.682,
+        12.493
+      ],
+      "tags": [
+        "prop",
+        "tower"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tower_2.png",
+      "tris": 7520
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/tower_part",
+      "min": [
+        -0.899,
+        -0.073,
+        -0.039
+      ],
+      "name": "tower_part",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/tower_part.gltf",
+      "rigged": false,
+      "size": [
+        1.224,
+        1.177,
+        1.775
+      ],
+      "tags": [
+        "prop",
+        "tower",
+        "part"
+      ],
+      "thumb": "library/thumbs/oga_industrial/tower_part.png",
+      "tris": 323
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/vent",
+      "min": [
+        -0.655,
+        -0.006,
+        -0.043
+      ],
+      "name": "vent",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/vent.gltf",
+      "rigged": false,
+      "size": [
+        1.23,
+        1.011,
+        0.497
+      ],
+      "tags": [
+        "prop",
+        "vent"
+      ],
+      "thumb": "library/thumbs/oga_industrial/vent.png",
+      "tris": 2374
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/vent_2",
+      "min": [
+        -0.235,
+        -0.015,
+        -0.457
+      ],
+      "name": "vent_2",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/vent_2.gltf",
+      "rigged": false,
+      "size": [
+        0.954,
+        1.457,
+        0.913
+      ],
+      "tags": [
+        "prop",
+        "vent"
+      ],
+      "thumb": "library/thumbs/oga_industrial/vent_2.png",
+      "tris": 648
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/vent_3",
+      "min": [
+        -0.603,
+        -0.035,
+        -0.619
+      ],
+      "name": "vent_3",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/vent_3.gltf",
+      "rigged": false,
+      "size": [
+        1.205,
+        1.034,
+        1.222
+      ],
+      "tags": [
+        "prop",
+        "vent"
+      ],
+      "thumb": "library/thumbs/oga_industrial/vent_3.png",
+      "tris": 1208
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "oga_industrial/wall_thing",
+      "min": [
+        -0.162,
+        -0.016,
+        -0.193
+      ],
+      "name": "wall_thing",
+      "node": "",
+      "pack": "oga_industrial",
+      "path": "res://assets/oga_industrial/wall_thing.gltf",
+      "rigged": false,
+      "size": [
+        0.324,
+        3.078,
+        0.268
+      ],
+      "tags": [
+        "prop",
+        "wall",
+        "thing"
+      ],
+      "thumb": "library/thumbs/oga_industrial/wall_thing.png",
+      "tris": 388
     },
     {
       "animations": [],
@@ -27457,6 +33311,32 @@
       ],
       "thumb": "library/thumbs/quaternius_ual/UAL2_Standard.png",
       "tris": 13744
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "sketchfab_lambretta/lambretta",
+      "min": [
+        -0.884,
+        0.0,
+        -0.24
+      ],
+      "name": "lambretta",
+      "node": "",
+      "pack": "sketchfab_lambretta",
+      "path": "res://assets/sketchfab_lambretta/lambretta.glb",
+      "rigged": false,
+      "size": [
+        1.768,
+        1.06,
+        0.481
+      ],
+      "tags": [
+        "prop",
+        "lambretta"
+      ],
+      "thumb": "library/thumbs/sketchfab_lambretta/lambretta.png",
+      "tris": 15850
     },
     {
       "animations": [],

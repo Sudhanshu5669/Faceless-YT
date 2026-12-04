@@ -119,7 +119,7 @@ All 114 shots are built and have review clips. The user is reviewing in the shot
 - **The user downloads Sketchfab files themselves** (needs their login): open the exact page + target folder for them
   (`Start-Process <url>; Start-Process explorer.exe <folder>`), then they say "downloaded".
 - Check licences AND provenance: "Dr Doom V2" (VisiionLovesYou) was rejected - skeleton `sv_doctordoom01_S01` points
-  to a game extraction; parked in `incoming/doom_v2_rejected/`, never used. Game rips (Fortnite, MUA, Marvel Chaos)
+  to a game extraction; parked in `incoming/doom_v2_rejected/`, never used (deleted 2026-12-04). Game rips (Fortnite, MUA, Marvel Chaos)
   are out even if tagged CC BY.
 
 ## Verdict fixes made 2026-11-24/25 (what changed, so you don't redo it)

@@ -459,6 +459,88 @@
      ""
     ]
    ]
+  },
+  {
+   "id": "kenney_commercial",
+   "author": "Kenney",
+   "license": "CC0",
+   "url": "https://kenney.nl/assets/city-kit-commercial",
+   "zip": "kenney_city-kit-commercial*.zip",
+   "files": [
+    [
+     "Models/GLB format/",
+     "*.glb",
+     ""
+    ],
+    [
+     "Models/GLB format/Textures/",
+     "*.png",
+     "Textures/"
+    ]
+   ]
+  },
+  {
+   "id": "kenney_furniture",
+   "author": "Kenney",
+   "license": "CC0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "zip": "kenney_furniturePack*.zip",
+   "files": [
+    [
+     "Models/",
+     "*.fbx",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "oga_industrial",
+   "author": "rubberduck (OpenGameArt)",
+   "license": "CC0",
+   "url": "https://opengameart.org/content/pbr-industrial-asset-pack",
+   "zip": "oga_industrial_rubberduck.zip",
+   "files": [
+    [
+     "",
+     "*.gltf",
+     ""
+    ],
+    [
+     "",
+     "*.bin",
+     ""
+    ],
+    [
+     "textures/",
+     "*",
+     "textures/"
+    ],
+    [
+     "",
+     "LICENSE.txt",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "sketchfab_lambretta",
+   "author": "Antonio_Adams (AAdams3112)",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/lambretta-6804cbb838c54f43b193aafb0069ea77",
+   "credit": "This work is based on \"Lambretta\" (https://sketchfab.com/3d-models/lambretta-6804cbb838c54f43b193aafb0069ea77) by Antonio_Adams (https://sketchfab.com/AAdams3112) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "zip": "sketchfab_lambretta_aadams3112.zip",
+   "files": [
+    [
+     "",
+     "*.glb",
+     ""
+    ],
+    [
+     "",
+     "LICENSE.txt",
+     ""
+    ]
+   ]
   }
  ]
 }

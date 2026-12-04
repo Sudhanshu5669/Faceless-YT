@@ -31,3 +31,17 @@
 - `posters/endgame_logo_black.svg`: [Wikimedia Commons: Avengers Endgame Logo Black.svg](https://commons.wikimedia.org/wiki/File:Avengers_Endgame_Logo_Black.svg) (public domain text logo). `endgame_logo_silver.svg` = the same with the fills swapped (silver logo, black knockouts) for the cinema screen. Requested by the user 2026-11-25 (cinema_2019).
 - `posters/endgame.jpg`: [Wikipedia: Avengers Endgame poster.jpg](https://en.wikipedia.org/wiki/File:Avengers_Endgame_poster.jpg) (non-free poster, commentary). Fetched 2026-11-25, currently unused.
 - `posters/infamous_iron_man_1.jpg` is Alex Maleev's original first-print cover for Marvel's *Infamous Iron Man* #1 (2016). [Midtown Comics listing](https://www.midtowncomics.com/product/1567451) · [Source JPG](https://www.midtowncomics.com/images/PRODUCT/XL/1567451_xl.jpg). Non-free cover used for commentary in Doctor Doom shots 86–87, download approved 2026-11-25.
+
+## Nirma vs Surf (library/logos/nirma_surf/, downloaded 2026-12-02 after the user's "Yes download")
+
+- `nirma_surf/nirma.svg`: the Nirma wordmark. [Wikimedia Commons: Nirma svg logo.svg](https://commons.wikimedia.org/wiki/File:Nirma_svg_logo.svg) (marked public domain, "trademarked"). Shown on the yellow packets and signs in `nirma_surf` (news/business commentary).
+- `nirma_surf/surf_excel.svg`: the **Surf Excel** logo (today's), [English Wikipedia: File:Surf Excel.svg](https://en.wikipedia.org/wiki/File:Surf_Excel.svg) (non-free, fair use, commentary). **Anachronism warning:** the video is set in 1969-1988, when the product was plain "Surf"; use this only for the blue/red colours and the modern-day beat, and letter "Surf" in period style on 1969-1988 packets.
+- **No file found** for the Wheel wordmark or for Hindustan Lever's pre-2007 logo (searched Commons and English Wikipedia on 2026-12-02): both are drawn as period lettering in the set. Lafarge is lettering on the plant sign.
+- Asset packs added the same day (CC0, no credit required): Kenney Furniture Kit (`kenney_furniture`, from [OpenGameArt](https://opengameart.org/content/furniture-kit)) and Kenney City Kit (Commercial) 2.1 (`kenney_commercial`, [OpenGameArt](https://opengameart.org/content/city-kit-commercial)).
+
+## Bhopal (library/logos/bhopal/, downloaded 2026-12-04 after the user's "yes for all")
+
+- `bhopal/union_carbide.svg`: the Union Carbide hexagon wordmark (white UNION CARBIDE on a blue hexagon).
+  [Wikimedia Commons: File:Union Carbide.svg](https://commons.wikimedia.org/wiki/File:Union_Carbide.svg) (marked public
+  domain; credit on the page: unioncarbide.com). For the gate sign of Union Carbide India Ltd's Bhopal plant in `bhopal`
+  (news/history commentary). Check plant photos for how the 1984 gate sign was actually lettered before using it.

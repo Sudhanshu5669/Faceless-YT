@@ -70,7 +70,7 @@ Existing packs reused: `kenney_castle` (later, Castle Doom), `quaternius_nature`
   (https://sketchfab.com/3d-models/doctor-doom-avengers-doomsday-low-poly-9ef8eff88bb24c0da0fecb10e9654609) by VLTXD
   (https://sketchfab.com/VLTXD) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 - Rejected: "Dr Doom V2" by VisiionLovesYou (skeleton named `sv_doctordoom01_S01`, a likely game extraction); parked in
-  `incoming/doom_v2_rejected/`, never used.
+  `incoming/doom_v2_rejected/`, never used (folder deleted 2026-12-04 at the user's request).
 
 ## Latverian witches (VLTXD, CC BY 4.0), added 2026-11-25
 
