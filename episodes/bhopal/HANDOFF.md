@@ -1,6 +1,6 @@
 # bhopal: handoff
 
-*Updated 2026-12-04.*
+*Updated 2026-12-04 (Blender hook look-test).*
 
 ## Brief (user, 2026-12-03)
 
@@ -28,6 +28,21 @@ made on tragedies like these have written their scripts, so we can write ours in
   (CC0, 59 pieces) and `sketchfab_lambretta` (CC BY: credit line), the Union Carbide logo, Freesound siren (Prague) and
   scooter recordings. The same day the user had old files deleted: duplicate/rejected downloads in `incoming/` and the
   review/preview clips of finished episodes (2.5 GB; decisions JSON kept).
+- **Voice (2026-12-04):** `tf voice bhopal` recorded the whole script in one take (Charon, speed 1.05): **97.0 s**. The
+  aligner was unsure of "610" in lines 3 and 8 (read fast); the user should listen to it.
+- **Rendered in Blender (user, 2026-12-04: "lets try this one in blender").** This episode's pictures are made in
+  Blender 5.1 EEVEE, not Godot. `blender/`:
+  - `timing.py` (system Python): narration word times -> `build/timing.json` + `build/narration.wav`.
+  - `lib.py`: helpers inside Blender (`W(line, word)` word times, frames, materials with Poly Haven textures, primitives,
+    cameras with cuts, sky, sun, lights, `haze_box`).
+  - `plant.py`: the 1984 Union Carbide plant (MIC unit, VGS scrubber and stack, flare tower, storage deck with
+    E610/E611/E619, control building, pipe racks, process blocks, sheds, gate and sign, basti, trees, grass, hills).
+  - `control_room.py`: the control room and the safety panel (four tiles, gauges, mimic strip, desk, tube lights).
+  - `shot_hook.py`: the hook. `render.py <shot>` renders the frames, encodes the clip with captions and narration into
+    `review/shot_loop/` (so `tf shot bhopal --serve` shows it) and records it.
+  - Blender gotcha: a **world volume renders the whole frame black** in EEVEE 5.1; use `lib.haze_box` (a volume cube).
+- **Hook look-test (2026-12-04):** environment only (no toon actors yet; Keswani and the operators need a toon port to
+  Blender, or Godot-rendered actors composited in, still to decide).
 
 ## Next
 
@@ -37,6 +52,7 @@ made on tragedies like these have written their scripts, so we can write ours in
    1982 old Bhopal, dark from line 8).
 3. ~~Download and import~~ done. Next: look at photos of the plant and E610 (check "half-buried"), then
    build the plant in Blender and the cast (`toon_keswani` from his photos).
-4. Voice (`tf voice bhopal`), then a look-test shot of the hook, shown before anything else.
+4. ~~Voice~~ done (97 s). Hook look-test rendered in Blender: wait for the user's verdict, then shot `tank`.
+5. Decide how the toon actors get into Blender (port the toon rig, or render actors in Godot and composite).
 
 Tone: restraint. Real deaths; no jokes or puns, no gags except observed life in the places.

@@ -1,0 +1,620 @@
+{
+ "schema_version": "0.1",
+ "id": "bhopal",
+ "title": "Every Safeguard Was Off: the Night of Bhopal",
+ "description": "On the night of 2-3 December 1984, methyl isocyanate leaked from Union Carbide's pesticide plant in Bhopal. Four safety systems failed; a local reporter had warned the city two years earlier.",
+ "set": "specs/sets/blackwood.json",
+ "look": "toon_bright",
+ "format": {
+  "resolution": [
+   1080,
+   1920
+  ],
+  "fps": 60,
+  "motion_blur": 2
+ },
+ "narration": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Charon",
+  "single_take": true,
+  "inline_tags": true,
+  "max_pause": 0.35,
+  "speed": 1.05,
+  "style": "",
+  "script": [
+   "The Bhopal pesticide plant had four safety systems to stop a poison gas leak.",
+   "The night it leaked, not one of them worked.",
+   "Inside tank 610 sit forty-two tonnes of methyl isocyanate, a gas twice as heavy as air.",
+   "If it ever leaks, it won't rise. It will roll through the streets.",
+   "In 1982, a local reporter, Rajkumar Keswani, warns the city in print. Three times.",
+   "\"Bhopal is sitting at the mouth of a volcano.\"",
+   "Nobody listens. His own friends call him crazy.",
+   "The second of December, 1984: water gets into tank 610.",
+   "The gas starts to heat up.",
+   "Safety system one was meant to keep it cold. To save money, it's been switched off.",
+   "At eleven, the pressure gauge reads five times normal.",
+   "The operators decide the gauge is broken.",
+   "Just after half past twelve, a safety valve bursts. The gas pours out.",
+   "Safety system two, the scrubber that should neutralise it, is on standby.",
+   "Safety system three, the flare tower that should burn it, is waiting for a new pipe.",
+   "Safety system four, the water sprays, can't reach the top of the stack.",
+   "At ten to one, the siren sounds. Then someone switches it off.",
+   "The cloud slides over the sleeping city, low, just as Keswani wrote it would.",
+   "He ties wet handkerchiefs over his family's faces and gets them out on two scooters.",
+   "More than half a million people breathe it.",
+   "Officially, 3,787 die. Other counts pass sixteen thousand.",
+   "The next year, Keswani becomes the youngest person ever to win a national journalism award.",
+   "He says he might be the first to win it for such a spectacular failure.",
+   "Twenty-five years later, seven of the company's Indian officials are convicted.",
+   "Two years each. Out on bail the same day."
+  ],
+  "script_styles": [
+   "",
+   "tense",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "tense",
+   "",
+   "",
+   "tense",
+   "",
+   "tense",
+   "",
+   "",
+   "",
+   "tense",
+   "whispers",
+   "",
+   "",
+   "",
+   "",
+   "sighs",
+   "",
+   ""
+  ]
+ },
+ "captions": {
+  "enabled": true,
+  "max_words": 2,
+  "style": "toon"
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "shot": "hook",
+   "at": 0.0,
+   "text": "The Bhopal pesticide plant had four safety systems to stop a poison gas leak.",
+   "style": ""
+  },
+  {
+   "id": "l2",
+   "shot": "hook",
+   "at": 0.0,
+   "text": "The night it leaked, not one of them worked.",
+   "style": "tense"
+  },
+  {
+   "id": "l3",
+   "shot": "tank",
+   "at": 0.0,
+   "text": "Inside tank 610 sit forty-two tonnes of methyl isocyanate, a gas twice as heavy as air.",
+   "style": ""
+  },
+  {
+   "id": "l4",
+   "shot": "sketch",
+   "at": 0.0,
+   "text": "If it ever leaks, it won't rise. It will roll through the streets.",
+   "style": ""
+  },
+  {
+   "id": "l5",
+   "shot": "sketch",
+   "at": 0.0,
+   "text": "In 1982, a local reporter, Rajkumar Keswani, warns the city in print. Three times.",
+   "style": ""
+  },
+  {
+   "id": "l6",
+   "shot": "volcano",
+   "at": 0.0,
+   "text": "\"Bhopal is sitting at the mouth of a volcano.\"",
+   "style": ""
+  },
+  {
+   "id": "l7",
+   "shot": "volcano",
+   "at": 0.0,
+   "text": "Nobody listens. His own friends call him crazy.",
+   "style": ""
+  },
+  {
+   "id": "l8",
+   "shot": "water",
+   "at": 0.0,
+   "text": "The second of December, 1984: water gets into tank 610.",
+   "style": "tense"
+  },
+  {
+   "id": "l9",
+   "shot": "water",
+   "at": 0.0,
+   "text": "The gas starts to heat up.",
+   "style": ""
+  },
+  {
+   "id": "l10",
+   "shot": "cooling",
+   "at": 0.0,
+   "text": "Safety system one was meant to keep it cold. To save money, it's been switched off.",
+   "style": ""
+  },
+  {
+   "id": "l11",
+   "shot": "gauge",
+   "at": 0.0,
+   "text": "At eleven, the pressure gauge reads five times normal.",
+   "style": "tense"
+  },
+  {
+   "id": "l12",
+   "shot": "gauge",
+   "at": 0.0,
+   "text": "The operators decide the gauge is broken.",
+   "style": ""
+  },
+  {
+   "id": "l13",
+   "shot": "burst",
+   "at": 0.0,
+   "text": "Just after half past twelve, a safety valve bursts. The gas pours out.",
+   "style": "tense"
+  },
+  {
+   "id": "l14",
+   "shot": "scrubber",
+   "at": 0.0,
+   "text": "Safety system two, the scrubber that should neutralise it, is on standby.",
+   "style": ""
+  },
+  {
+   "id": "l15",
+   "shot": "flare",
+   "at": 0.0,
+   "text": "Safety system three, the flare tower that should burn it, is waiting for a new pipe.",
+   "style": ""
+  },
+  {
+   "id": "l16",
+   "shot": "sprays",
+   "at": 0.0,
+   "text": "Safety system four, the water sprays, can't reach the top of the stack.",
+   "style": ""
+  },
+  {
+   "id": "l17",
+   "shot": "siren",
+   "at": 0.0,
+   "text": "At ten to one, the siren sounds. Then someone switches it off.",
+   "style": "tense"
+  },
+  {
+   "id": "l18",
+   "shot": "cloud",
+   "at": 0.0,
+   "text": "The cloud slides over the sleeping city, low, just as Keswani wrote it would.",
+   "style": "whispers"
+  },
+  {
+   "id": "l19",
+   "shot": "escape",
+   "at": 0.0,
+   "text": "He ties wet handkerchiefs over his family's faces and gets them out on two scooters.",
+   "style": ""
+  },
+  {
+   "id": "l20",
+   "shot": "dawn",
+   "at": 0.0,
+   "text": "More than half a million people breathe it.",
+   "style": ""
+  },
+  {
+   "id": "l21",
+   "shot": "dawn",
+   "at": 0.0,
+   "text": "Officially, 3,787 die. Other counts pass sixteen thousand.",
+   "style": ""
+  },
+  {
+   "id": "l22",
+   "shot": "award",
+   "at": 0.0,
+   "text": "The next year, Keswani becomes the youngest person ever to win a national journalism award.",
+   "style": ""
+  },
+  {
+   "id": "l23",
+   "shot": "award",
+   "at": 0.0,
+   "text": "He says he might be the first to win it for such a spectacular failure.",
+   "style": "sighs"
+  },
+  {
+   "id": "l24",
+   "shot": "verdict",
+   "at": 0.0,
+   "text": "Twenty-five years later, seven of the company's Indian officials are convicted.",
+   "style": ""
+  },
+  {
+   "id": "l25",
+   "shot": "verdict",
+   "at": 0.0,
+   "text": "Two years each. Out on bail the same day.",
+   "style": ""
+  }
+ ],
+ "shots": [
+  {
+   "name": "hook",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "tank",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "sketch",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "volcano",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "water",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "cooling",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "gauge",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "burst",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "scrubber",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "flare",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "sprays",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "siren",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "cloud",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "escape",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "dawn",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "award",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  },
+  {
+   "name": "verdict",
+   "duration": "fit",
+   "camera": {
+    "at": {
+     "world": [
+      0,
+      1.6,
+      6
+     ]
+    },
+    "look_at": {
+     "world": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    "lens_mm": 30
+   }
+  }
+ ]
+}
