@@ -62,6 +62,7 @@ def materials():
     M["hill"] = mat("hill", (0.42, 0.45, 0.3), 0.95, grime=0.4)
     M["sign_blue"] = mat("sign_blue", (0.13, 0.36, 0.55), 0.5)
     M["white"] = mat("white", (0.92, 0.92, 0.9), 0.6)
+    M["steel_tank"] = mat("steel_tank", (0.78, 0.78, 0.76), 0.3, metal=1.0, grime=0.25)
     M["black"] = mat("black", (0.02, 0.02, 0.02), 0.6)
     for i, c in enumerate([(0.2, 0.62, 0.66), (0.92, 0.55, 0.62), (0.95, 0.78, 0.3), (0.42, 0.62, 0.86),
                            (0.98, 0.93, 0.82), (0.55, 0.78, 0.45), (0.9, 0.48, 0.26), (0.85, 0.85, 0.85)]):
@@ -429,27 +430,52 @@ def flare_tower(M, col, cx=-30, cy=22):
 
 
 def storage_deck(M, col, cx=14, cy=-26):
-    """MIC storage: tanks E610, E611, E619 embedded under a raised concrete deck; manways, valves and the vent header
-    on top, a light shade roof. (Sources: 'underground' / 'embedded in concrete'; exact housing unconfirmed.)"""
-    box("mic_store_deck", (28, 12, 1.6), (cx, cy, 0), M["concrete"], col)
+    """MIC storage: tanks E610, E611, E619 (stainless, about 2.4 m across and 12 m long) lying north-south, embedded in
+    a concrete mound 2.8 m high; manways, valves and the vent header on top, a light shade roof. (Sources: 'partially
+    buried' / 'embedded in concrete'; the exact housing is unconfirmed.)
+
+    For the cutaway in shot `tank`, the mound around E610 is split at y = cy: the south block `E610_cut` can be hidden
+    to show the tank in section (the north block has a bored hole, the tank shell and the liquid MIC inside it)."""
+    H, D, R, ZC = 2.8, 13.6, 1.2, 1.32
+    y0, y1 = cy - D / 2, cy + D / 2
+    x610 = cx - 9
+    box("mic_store_deck_w", (x610 - 2.6 - (cx - 14), D, H), ((cx - 14 + x610 - 2.6) / 2, cy, 0), M["concrete"], col)
+    box("mic_store_deck_e", (cx + 14 - (x610 + 2.6), D, H), ((x610 + 2.6 + cx + 14) / 2, cy, 0), M["concrete"], col)
+    box("E610_cut", (5.2, D / 2, H), (x610, (y0 + cy) / 2, 0), M["concrete"], col)
+    nb = box("E610_mound_n", (5.2, D / 2, H), (x610, (cy + y1) / 2, 0), M["concrete"], col)
+    bore = cyl("E610_bore", R + 0.03, D, (x610, y0 - 0.5, ZC), M["concrete"], col, seg=64, rot=(-math.pi / 2, 0, 0))
+    bore.hide_render = bore.hide_viewport = True
+    mod = nb.modifiers.new("bore", "BOOLEAN")
+    mod.operation, mod.object, mod.solver = "DIFFERENCE", bore, "EXACT"
+    # E610's shell from the cut to its north head (the south half never shows: it is inside E610_cut)
+    shell = cyl("E610_shell", R, 5.0, (x610, cy - 0.001, ZC), M["steel_tank"], col, seg=64, rot=(-math.pi / 2, 0, 0),
+                cap=False)
+    shell.modifiers.new("t", "SOLIDIFY").thickness = 0.02
+    head = sphere("E610_head", R, (x610, cy + 5.0, ZC), M["steel_tank"], col, seg=48)
+    head.scale = (1, 0.5, 1)
     names = ["E610", "E611", "E619"]
     for k, nm in enumerate(names):
-        x = cx - 9 + k * 9
-        cyl(f"{nm}_manway", 0.45, 0.55, (x - 3, cy, 1.6), M["steel"], col, seg=20)
-        cyl(f"{nm}_manway_lid", 0.55, 0.08, (x - 3, cy, 2.15), M["steel_dark"], col, seg=20)
+        x = x610 + k * 9
+        cyl(f"{nm}_manway", 0.45, 0.55, (x, cy + 2.0, H), M["steel"], col, seg=20)
+        cyl(f"{nm}_manway_lid", 0.55, 0.08, (x, cy + 2.0, H + 0.55), M["steel_dark"], col, seg=20)
         for j in range(3):
-            pipe(f"{nm}_nozzle{j}", [(x + j * 1.2, cy + 1.5, 1.6), (x + j * 1.2, cy + 1.5, 2.6), (x + j * 1.2, cy + 4.0, 2.6)],
-                 0.07, M["pipe"], col)
-        box(f"{nm}_plate", (1.2, 0.04, 0.5), (x - 3, cy - 6.02, 0.5), M["white"], col)
-        text(f"{nm}_plate_t", nm, (x - 3, cy - 6.05, 0.75), 0.32, M["black"], col)
-    pipe("store_header", [(cx - 13, cy + 4.0, 2.6), (cx + 13, cy + 4.0, 2.6), (cx + 13, cy + 4.0, 4.6),
-                          (cx + 13, cy + 15, 4.6)], 0.16, M["pipe"], col)
+            pipe(f"{nm}_nozzle{j}", [(x - 1.2 + j * 1.2, cy + 3.5, H), (x - 1.2 + j * 1.2, cy + 3.5, H + 1.0),
+                                     (x - 1.2 + j * 1.2, cy + 5.0, H + 1.0)], 0.07, M["pipe"], col)
+        box(f"{nm}_plate", (1.2, 0.04, 0.5), (x, y0 - 0.02, 1.6), M["white"], col)
+        text(f"{nm}_plate_t", nm, (x, y0 - 0.05, 1.85), 0.32, M["black"], col)
+    pipe("store_header", [(cx - 13, cy + 5.0, H + 1.0), (cx + 13, cy + 5.0, H + 1.0), (cx + 13, cy + 5.0, H + 3.0),
+                          (cx + 13, cy + 15, H + 3.0)], 0.16, M["pipe"], col)
+    # a sampling line and valve at the south lip above E610 (the wisp in shot `tank`)
+    pipe("E610_sample", [(x610 + 0.9, cy - 2.0, H), (x610 + 0.9, cy - 2.0, H + 0.5), (x610 + 0.9, y0 + 0.35, H + 0.5)],
+         0.03, M["pipe"], col)
+    valve = cyl("E610_sample_valve", 0.07, 0.16, (x610 + 0.9, y0 + 0.45, H + 0.42), M["pipe_red"], col, seg=16)
+    cyl("E610_sample_wheel", 0.09, 0.02, (x610 + 0.9, y0 + 0.45, H + 0.6), M["pipe_red"], col, seg=16)
     for k in range(5):
         x = cx - 12 + k * 6
-        box(f"store_shade_col{k}", (0.2, 0.2, 5.0), (x, cy + 5.5, 1.6), M["steel"], col)
-        box(f"store_shade_col{k}b", (0.2, 0.2, 5.0), (x, cy - 5.5, 1.6), M["steel"], col)
-    gable_roof("store_shade", cx, cy, 25, 11, 6.6, 1.2, M, col, m="roof")
-    return {"E610": (cx - 9, cy, 1.6)}
+        box(f"store_shade_col{k}", (0.2, 0.2, 4.4), (x, cy + 6.3, H), M["steel"], col)
+        box(f"store_shade_col{k}b", (0.2, 0.2, 4.4), (x, cy - 6.3, H), M["steel"], col)
+    gable_roof("store_shade", cx, cy, 25, 12.8, H + 4.4, 1.2, M, col, m="roof")
+    return {"E610": (x610, cy, ZC), "y0": y0, "H": H, "R": R, "valve": (x610 + 0.9, y0 + 0.35, H + 0.5)}
 
 
 def control_building(M, col, cx=-9, cy=-22, w=14, d=9, h=4.6):

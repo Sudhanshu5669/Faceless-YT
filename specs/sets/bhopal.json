@@ -1,0 +1,15 @@
+{
+ "schema_version": "0.1",
+ "look": "toon_bright",
+ "set": {
+  "id": "bhopal",
+  "generator": "stage",
+  "seed": 1984,
+  "params": {
+   "bays": [
+    {"id": "plant", "size": [12, 12], "wall": "none", "floor": "none", "neon": [], "light": "#000000",
+     "neon_colors": ["#000000", "#000000"]}
+   ]
+  }
+ }
+}

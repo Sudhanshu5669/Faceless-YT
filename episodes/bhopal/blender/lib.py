@@ -34,6 +34,7 @@ PH_MODELS = [INC / "polyhaven_pokhran" / "models", INC / "polyhaven_doom" / "mod
 OGA = ROOT / "godot" / "assets" / "oga_industrial"
 
 _T = None
+MAT_PARAMS: dict = {}   # every mat() call's settings, by name (export.py writes them for Godot)
 
 
 def timing() -> dict:
@@ -110,6 +111,7 @@ def render_setup(sc, fps: int, res=(1080, 1920), samples: int = 64, blur: bool =
     e.shadow_ray_count = 2
     e.shadow_step_count = 8
     e.use_volumetric_shadows = True
+    e.clamp_volume_indirect = 0.0     # the factory value (1e-8) clamps all indirect light: volumes render black
     e.volumetric_tile_size = "4"
     e.volumetric_samples = 96
     e.volumetric_end = 600.0
@@ -141,6 +143,15 @@ def mat(name: str, color=(0.6, 0.6, 0.6), rough: float = 0.6, metal: float = 0.0
     corrugated sheet bumps; grating: cell size of a floor grating (bump + dark gaps)."""
     if name in _MATS:
         return _MATS[name]
+    rec = {"color": list(color), "rough": rough, "metal": metal, "scale": scale, "tint_mix": tint_mix, "grime": grime,
+           "emission": list(emission) if emission else None, "emit": emit, "alpha": alpha, "corrugate": corrugate,
+           "grating": grating, "wave_axis": wave_axis}
+    if tex:
+        for suffix, key_ in (("diff", "albedo"), ("rough", "roughness"), ("nor_gl", "normal")):
+            f = next(iter(sorted(PH_TEX[tex].glob(f"{tex}_{suffix}_*k.*"))), None)
+            if f:
+                rec[key_] = f.relative_to(ROOT).as_posix()
+    MAT_PARAMS[name] = rec
     m = bpy.data.materials.new(name)
     m.use_nodes = True
     nt = m.node_tree
@@ -566,6 +577,7 @@ def light(name, kind, loc, energy, color=(1, 1, 1), size=0.2, col=None, target=N
 
 def haze_box(density: float, color=(1.0, 0.93, 0.82), anisotropy: float = 0.55, size=(1500, 1500, 160), name="haze"):
     """Atmosphere as a volume box (EEVEE renders a world volume black here, 5.1): aerial perspective and shafts.
+    Do not use it in a shot with object volumes (smoke, gas): inside the box they turn to speckle (5.1).
     Returns the Principled Volume node so a shot can key its density/colour."""
     bm = bmesh.new()
     bmesh.ops.create_cube(bm, size=1.0)

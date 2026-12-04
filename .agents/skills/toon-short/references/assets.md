@@ -78,3 +78,21 @@ A CC BY label is only as good as the uploader. Open the page (or `api.sketchfab.
 description and tags first: "Not my model", "Credit to <someone else> for the model" or game tags (`freefire`, War
 Thunder) mean the uploader may not hold the rights. Propose only models whose maker uploaded them.
 
+
+## Blender is the asset workshop, Godot is the camera (user, 2026-12-05)
+
+Bhopal was tried fully in Blender 5.1 EEVEE ("lets try this one in blender", 2026-12-04). The hook was approved, but
+the trial was stopped after two shots (user: "is blender offering us any benefit? for the time it takes" → "yes do so
+and save in skill"). Measured: **~5 s per 1080×1920 frame** at 48 samples (7.6 s shot = 13 min; a 97 s video ≈ 4 h
+draft, ≈ 8 h final at 60 fps), **~30 s per test still** (scene rebuild), against a minute or two per shot in Godot.
+The picture gain was modest (texture and light choices, which Godot matches), and Blender has none of the house
+machinery: toon actors and faces, Kimodo motions, reveals and counters on words, `tf framing`, the shot loop.
+
+**So:** model in Blender when it helps (scripted kit-bashing, booleans, cutaways, baked sims), export glTF, and film
+everything in Godot. Keep the material **names** stable on export and assign the real materials in Godot (triplanar
+Poly Haven textures), because the glTF exporter drops procedural node setups. Convert text to meshes and apply
+modifiers before export; leave lights, cameras, grass scatters and gas to Godot (MultiMesh, FogVolume, particles).
+
+EEVEE 5.1 gotchas, if you do render there: a world volume renders the frame black (use a volume box); a large haze
+box suppresses every other volume inside it (gas turns to speckle); `clamp_volume_indirect` must be 0 or volumes
+render unlit black; metaballs with a Principled Volume make good heavy gas.

@@ -44,6 +44,29 @@ made on tragedies like these have written their scripts, so we can write ours in
 - **Hook look-test (2026-12-04):** environment only (no toon actors yet; Keswani and the operators need a toon port to
   Blender, or Godot-rendered actors composited in, still to decide).
 
+- **Hook approved (2026-12-04)** as the Blender look-test ("approved" on the review page).
+- **Pace (user, 2026-12-05):** "make this video have a lot of cuts too. peope dont have this good attention span, we
+  need to keep them stimulated". Every shot gets 2-4 camera setups, one every ~1.2-2 s (Mangalyaan averaged ~3.1 s per
+  shot). `tank` has 4 (plate, level counter, section, the wisp). The hook (3 setups in 7.6 s) gets one or two more cuts
+  in the polish pass.
+- Shot `tank` built (2026-12-05): E610 now lies north-south in a 2.8 m concrete mound with a cutaway block; the level
+  indicator reading "42 TONNES" is a diagrammatic device (the real E610 gauge read level), flag it to the user if asked.
+  Gas = metaball volume (`clamp_volume_indirect = 0` is required, and no haze box in a shot with gas).
+
+- **Back to Godot (user, 2026-12-05):** asked "is blender offering us any benefit? for the time it takes"; told ~5 s per
+  frame (13 min for the 7.6 s hook, ~4-8 h for the video) for a modest gain and no actor pipeline, they said "yes do so
+  and save in skill" (saved: toon-short references/assets.md, "Blender is the asset workshop, Godot is the camera").
+  Now: Blender **models** the plant (`blender/plant.py`, `control_room.py`), `blender/export.py` writes
+  `incoming/bhopal/models/plant.glb` + `plant_materials.json` + `plant_anchors.json` (rerun it after any change to
+  the Blender scripts), and **`gags/plant.gd`** loads it in Godot, rebuilds every material (one world-triplanar
+  shader: Poly Haven textures, grime, corrugation, emission) and animates tiles, night lights, the E610 cutaway, the
+  level counter, the gas and hidden pieces. Set: `specs/sets/bhopal.json` (an empty stage; the plant is at the origin,
+  Godot = Blender (x, z, -y)). The Blender shot scripts (`shot_hook.py`, `shot_tank.py`, `render.py`) are kept for
+  reference only.
+- **Fast cuts:** `make_episode.py` splits lines at words (`LINE_CUTS`, the narration cache is reused). Hook = 5 shots
+  (`h_wide`, `h_tiles`, `h_stop`, `h_night`, `h_dark`), tank = 4 (`t_plate`, `t_counter`, `t_section`, `t_gas`), 1.1-2.1 s
+  each. All 9 render in ~70 s (`tf shot bhopal h_wide,...`). The approved Blender hook is re-filmed in Godot to match.
+
 ## Next
 
 1. ~~Script approval~~ done.
@@ -52,7 +75,9 @@ made on tragedies like these have written their scripts, so we can write ours in
    1982 old Bhopal, dark from line 8).
 3. ~~Download and import~~ done. Next: look at photos of the plant and E610 (check "half-buried"), then
    build the plant in Blender and the cast (`toon_keswani` from his photos).
-4. ~~Voice~~ done (97 s). Hook look-test rendered in Blender: wait for the user's verdict, then shot `tank`.
-5. Decide how the toon actors get into Blender (port the toon rig, or render actors in Godot and composite).
+4. ~~Voice~~ done (97 s). Hook + tank in Godot (9 shots): user's verdict, then `sketch` (l4-l5, Keswani's pen sketch:
+   the first toon actor, `toon_keswani` from his photos).
+5. Life in the plant (rule 13): workers, a truck at the gate, operators in the control room (an operator looks up as
+   the lamps die); the room should drop darker at night so the dead tiles read.
 
 Tone: restraint. Real deaths; no jokes or puns, no gags except observed life in the places.
