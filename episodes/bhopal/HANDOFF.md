@@ -104,6 +104,40 @@ made on tragedies like these have written their scripts, so we can write ours in
   `toon_bhopal_friend_a/b`, `toon_bhopal_chaiwala`. The plant gag is hidden while we are in his room (`shown`).
   Engine fix: the `horseshoe` hair band no longer draws a line across the face.
 
+- **l18-l25 built and storyboarded (2026-12-05), not yet rendered as clips or shown to the user.** 22 shots, all
+  self-reviewed on storyboard stills (start/mid/end) and fixed once:
+  - **cloud (l18, 3 cuts: `cloud`, `cloud_roofs`, `cloud_lane`)**: `gags/cloud.gd` (new): ~420 soft gas blobs, the front
+    keyed in z (`front`), rolling low over the basti from the plant wall; dressing in the stack lane (sodium lamps,
+    charpoys with sleepers under quilts, lit windows, a dog). `cloud_lane` copies the pen sketch's framing (lane, stack
+    at the end). Blender: `plant.py` basti now leaves six north-south lanes open (`LANES`), the one at x -18.5..-11
+    looks up at the vent stack; re-exported `plant.glb`.
+  - **escape (l19: `escape`, `e_faces`, `e_ride`)**: `gags/escape.gd` (new) at EL (500, 0, 300): an old Bhopal lane at
+    night (limewashed houses, jharokhas, shutters, a minaret, haze). He knots a wet handkerchief on his wife from
+    behind (`tie`, hand IK); tracking along the family masked (`cloths`: pale blue/cream/green/rose, outlined);
+    two Lambrettas pull away toward camera (`ride`: riders perched with `perch`/`place_hips`/`aim_foot`, the driver's
+    hands on the bars), runners in the lane. Research K8: parents, brother, sister; his brother takes the parents,
+    he takes his wife and sister. New characters `toon_keswani_wife/sister/brother/father/mother` (generic, no
+    likeness). The Lambretta is CC BY (AAdams3112): credit line in the description.
+  - **dawn (l20-l21: `dawn`, `d_lane`, `d_ledger`, `d_count`, `d_tally`)**: the cloud gag's `dawn` mode (a pale haze
+    in the lanes) + `empty` (cots empty, quilts thrown on the ground: restraint, no bodies); people walk out of the haze.
+    `gags/records.gd` (new) at RR (700, 0, 300): a government office; the register's total (योग) rolls to 3,787 on
+    the word; bundles of hand-written lists pile up on the desk and floor; a ballpoint tally runs past 16,000 on
+    "sixteen thousand" and keeps creeping (F21-F22). `toon_bhopal_clerk` (safari suit).
+  - **award (l22-l23: `a_cal`, `a_hall`, `a_take`, `a_speech`, `a_fail`)**: his room's calendar turns December 1984 →
+    January 1985 (the desk gag is shown again for `a_cal`); `gags/award.gd` (new) at AH (900, 0, 300): hall, stage
+    (actors use `keep_y`), banner "B.D. GOENKA AWARD / FOR EXCELLENCE IN JOURNALISM · 1985" (K9), follow spots in haze,
+    ~33 seated audience; the plaque passes from `toon_bhopal_presenter` to him on "award"; on "for such a spectacular
+    failure" he holds it low and looks down (sad). Look `AWARD` (warm, volumetric haze).
+  - **verdict (l24-l25: `verdict`, `v_court`, `v_seven`, `v_order`, `v_bail`, `v_end`)**: `gags/court.gd` (new) at CT
+    (1100, 0, 300): CJM court (dais, long-rod fans, tube lights, files in red cloth, public on benches); the court
+    calendar riffles 1985 → June 2010; seven accused (`toon_bhopal_accused_a..g`, generic elders, no likeness) hear it;
+    the judge (`toon_bhopal_judge`, hand on the pen) writes "2 years" seven times on the ORDER sheet on "Two years
+    each."; the court steps outside (`STEPS` = +60 x): the seven come out of the door past TV tripods, camera flashes,
+    police and a crowd behind a rope with placards that carry no slogans (we do not invent text). `v_end`: the hook's
+    `h_tiles` camera on the panel today: plant param `abandoned` (tubes off, tiles dull), `gags/dust.gd` (motes in a
+    shaft, a grime film, cobwebs, a fallen ceiling board), hold 1.5 s. Look `TODAY` (desaturated).
+  - Kit materials are **cached and shared**: never mutate one (`Kit.mat(...).duplicate()` first). Fixed in escape/court.
+
 ## Next
 
 1. ~~Script approval~~ done.
@@ -113,7 +147,16 @@ made on tragedies like these have written their scripts, so we can write ours in
 3. ~~Download and import~~ done. Next: look at photos of the plant and E610 (check "half-buried"), then
    build the plant in Blender and the cast (`toon_keswani` from his photos).
 4. ~~Voice~~ done (97 s). ~~Hook + tank~~ approved. ~~Night (l8-l17)~~ approved (g_op fixed). 1982 (l4-l7, 10 shots):
-   user's verdict. Then cloud, escape, dawn, award, verdict (l18-l25).
+   rendered, waiting for the user's verdict. l18-l25 (22 shots): storyboarded and self-reviewed. **Exact next steps:**
+   a. Last open framing notes from the storyboard: `v_bail` still has a foreground head and a white bulb (a flash
+      ball) in the lower third: lift the camera or move `press_4/5`; the seven should be further down the steps
+      (route start offset). `v_court`: a seated head at the lower left. `v_end`: the dead tiles could read darker.
+   b. `tf framing bhopal`; check AC power (BatteryStatus 2); `tf shot bhopal cloud,cloud_roofs,cloud_lane,escape,
+      e_faces,e_ride,dawn,d_lane,d_ledger,d_count,d_tally,a_cal,a_hall,a_take,a_speech,a_fail,verdict,v_court,v_seven,
+      v_order,v_bail,v_end`; watch strips (`ffmpeg -vf fps=4/dur,tile`); then push-notify the user for the batch.
+   c. Remove stale clips in `review/shot_loop/` after renumbering (names stay, indices shift: script in the session
+      log: delete `NN_name.mp4` whose `NN_name` is not in build/episode.resolved.json).
+   d. Sound pass and final render after every shot is approved; description credits (Lambretta CC BY, Poly Haven CC0).
 5. Life in the plant (rule 13): workers, a truck at the gate, operators in the control room (an operator looks up as
    the lamps die); the room should drop darker at night so the dead tiles read.
 

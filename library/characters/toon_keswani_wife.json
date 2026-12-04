@@ -1,0 +1,26 @@
+{
+ "id": "toon_keswani_wife",
+ "description": "Keswani's wife, Bhopal 1984 (no likeness: no photo; a generic young woman in a saree)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.36,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bun",
+   "color": "#1b1716"
+  },
+  "outfit": {
+   "style": "longdress",
+   "color": "#2f7f86",
+   "accent": "#e2b23a"
+  },
+  "shoes": "#3a2a20",
+  "face": "neutral",
+  "girth": 0.95
+ }
+}

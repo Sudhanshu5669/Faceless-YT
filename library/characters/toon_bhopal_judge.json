@@ -1,0 +1,29 @@
+{
+ "id": "toon_bhopal_judge",
+ "description": "The magistrate, Bhopal 2010 (generic: black coat, white shirt and bands; no likeness)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.44,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#8d8a86"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#1d1d22",
+   "tie": "#f4f4f4"
+  },
+  "shoes": "#111111",
+  "accessories": [
+   "glasses"
+  ],
+  "face": "deadpan",
+  "girth": 1.05
+ }
+}

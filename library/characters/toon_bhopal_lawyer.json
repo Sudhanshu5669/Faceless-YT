@@ -1,0 +1,27 @@
+{
+ "id": "toon_bhopal_lawyer",
+ "description": "A Bhopal advocate, 2010 (generic: black coat, white bands)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.42,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#1e1a18"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#16161a",
+   "tie": "#f4f4f4"
+  },
+  "shoes": "#111111",
+  "mustache": "#1e1a18",
+  "face": "neutral",
+  "girth": 1.0
+ }
+}

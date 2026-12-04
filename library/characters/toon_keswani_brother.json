@@ -1,0 +1,26 @@
+{
+ "id": "toon_keswani_brother",
+ "description": "Keswani's brother, Bhopal 1984 (generic)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.44,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#1b1716"
+  },
+  "outfit": {
+   "style": "shirt",
+   "color": "#8fa7c4"
+  },
+  "shoes": "#2b211b",
+  "mustache": "#1b1716",
+  "face": "neutral",
+  "girth": 1.0
+ }
+}

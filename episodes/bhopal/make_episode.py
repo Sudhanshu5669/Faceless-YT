@@ -61,6 +61,14 @@ LINE_CUTS = {
     "l15": ("Safety system three,", "the flare tower that should burn it,", "is waiting for a new pipe."),
     "l16": ("Safety system four, the water sprays,", "can't reach the top of the stack."),
     "l17": ("At ten to one,", "the siren sounds.", "Then someone switches it off."),
+    "l18": ("The cloud slides over", "the sleeping city, low,", "just as Keswani wrote it would."),
+    "l19": ("He ties wet handkerchiefs", "over his family's faces", "and gets them out on two scooters."),
+    "l20": ("More than half a million", "people breathe it."),
+    "l21": ("Officially, 3,787 die.", "Other counts", "pass sixteen thousand."),
+    "l22": ("The next year,", "Keswani becomes the youngest person ever", "to win a national journalism award."),
+    "l23": ("He says he might be the first to win it", "for such a spectacular failure."),
+    "l24": ("Twenty-five years later,", "seven of the company's Indian officials", "are convicted."),
+    "l25": ("Two years each.", "Out on bail", "the same day."),
 }
 
 NARRATION = {
@@ -237,7 +245,7 @@ def night():
     night_on = {"shot": "w_cal"}
     gags = [
         {"id": "night", "script": "gags/night.gd", "t": night_on, "at": P(0, 0, 0),
-         "shown": [[night_on, {"shot": "cloud"}]],
+         "shown": [[night_on, {"shot": "escape"}]],
          "params": {
              "clock": [[night_on, "21:40"], [{"shot": "g_clock"}, "23:00"], [{"shot": "b_clock"}, "00:40"],
                        [{"shot": "x_panel"}, "00:50"]],
@@ -327,7 +335,7 @@ def warn():
     room = [[{"shot": "k_pen1"}, {"shot": "v_head"}]]
     stall = [[{"shot": "v_head"}, {"shot": "w_cal"}]]
     gags = [
-        {"id": "desk", "script": "gags/desk.gd", "t": 0, "at": P(*DR), "shown": room,
+        {"id": "desk", "script": "gags/desk.gd", "t": 0, "at": P(*DR), "shown": room + [[{"shot": "a_cal"}, {"shot": "a_hall"}]],
          "params": {"writer": "keswani",
                     "draw": {"lane": [{"shot": "k_pen1"}, W("l4_1", "leaks,", 0.1)],
                              "plant": [W("l4_1", "it", 0.0), W("l4_1", "won't")],
@@ -374,11 +382,310 @@ def warn():
     return shots, lines, gags, actors
 
 
+LANE_X = -14.75   # the north-south lane in the basti that looks up at the vent stack (gags/cloud.gd)
+
+
+def cloud():
+    """l18: the cloud spills over the wall, rolls low over the roofs, and comes down the lane the way he drew it."""
+    N = NIGHT
+    shots = [
+        {"name": "cloud", "duration": "fit", "look": N,       # from the basti: it spills over the plant wall
+         "camera": move(cam((LANE_X + 2.2, 1.6, 94.0), (LANE_X, 6.5, 62.0), 24), cam((LANE_X + 1.8, 1.9, 91.0), (LANE_X, 7.0, 62.0), 25))},
+        {"name": "cloud_roofs", "duration": "fit", "look": N,  # high wide: low over the sleeping roofs
+         "camera": move(cam((16.0, 17.0, 134.0), (-14.0, 1.0, 92.0), 28), cam((13.0, 15.5, 128.0), (-14.0, 1.0, 94.0), 28))},
+        {"name": "cloud_lane", "duration": "fit", "look": N, "hold": 0.3,   # the sketch's framing: down the lane, stack at the end
+         "camera": move(cam((LANE_X + 0.5, 1.35, 150.0), (LANE_X, 3.2, 80.0), 30), cam((LANE_X + 0.45, 1.3, 146.0), (LANE_X, 3.1, 80.0), 31))},
+    ]
+    lines = {"l18_1": "cloud", "l18_2": "cloud_roofs", "l18_3": "cloud_lane"}
+    gags = [{"id": "cloud", "script": "gags/cloud.gd", "t": {"shot": "cloud"}, "at": P(0, 0, 0),
+             "shown": [[{"shot": "cloud"}, {"shot": "escape"}], [{"shot": "dawn"}, {"shot": "d_ledger"}]],
+             "params": {"front": [[{"shot": "cloud"}, 58.0], [{"shot": "cloud_roofs"}, 80.0],
+                                  [{"shot": "cloud_lane"}, 102.0], [W("l18_3", "would.", 0.4), 128.0],
+                                  [{"shot": "dawn"}, 113.0]],
+                        "top": 6.0, "dawn": [{"shot": "dawn"}, {"shot": "dawn", "offset": 0.01}],
+                        "empty": {"shot": "dawn"}}}]
+    return shots, lines, gags, []
+
+
+EL = (500.0, 0.0, 300.0)   # Keswani's lane in old Bhopal (gags/escape.gd; local = world - EL)
+
+
+def E(x, y, z):
+    return (EL[0] + x, y, EL[2] + z)
+
+
+def escape():
+    """l19 (research K8): wet handkerchiefs at his door, then two scooters out of the lane."""
+    N = NIGHT
+    shots = [
+        {"name": "escape", "duration": "fit", "look": N,       # backlit by the open door: he knots hers from behind
+         "camera": move(cam(E(0.35, 1.25, 1.3), E(2.15, 1.12, 0.35), 30, dof={"strength": 0.2}),
+                        cam(E(0.6, 1.22, 1.1), E(2.15, 1.13, 0.35), 34, dof={"strength": 0.2}))},
+        {"name": "e_faces", "duration": "fit", "look": N,      # a track along the family, eyes over the cloths
+         "camera": move(cam(E(0.55, 1.12, -0.9), E(2.3, 1.04, -1.3), 32), cam(E(0.55, 1.12, -3.4), E(2.3, 1.04, -3.9), 32))},
+        {"name": "e_ride", "duration": "fit", "look": N, "hold": 0.3,   # they come at us out of the haze
+         "camera": move(cam(E(-1.2, 1.0, -13.0), E(-1.3, 1.0, -2.0), 28), cam(E(-1.2, 2.4, -16.5), E(-1.35, 0.9, -7.0), 28))},
+    ]
+    lines = {"l19_1": "escape", "l19_2": "e_faces", "l19_3": "e_ride"}
+    on = [[{"shot": "escape"}, {"shot": "e_ride"}]]
+    ride = [[{"shot": "e_ride"}, {"shot": "dawn"}]]
+    out = P(*E(-50.0, 0.0, 0.0))
+    actors = [
+        {"id": "kes_e", "character": "toon_keswani", "at": P(*E(2.45, 0, 0.5)), "facing": out, "shown": on,
+         "cues": [{"t": {"shot": "escape"}, "expression": "determined"}]},
+        {"id": "wife", "character": "toon_keswani_wife", "at": P(*E(1.95, 0, 0.3)), "facing": out, "shown": on,
+         "cues": [{"t": {"shot": "escape"}, "expression": "shocked"}, {"t": W("l19_1", "handkerchiefs"), "expression": "sad"}]},
+        {"id": "father", "character": "toon_keswani_father", "at": P(*E(2.3, 0, -1.1)), "facing": out, "shown": on,
+         "cues": [{"t": {"shot": "escape"}, "expression": "shocked"}]},
+        {"id": "mother", "character": "toon_keswani_mother", "at": P(*E(2.3, 0, -1.9)), "facing": out, "shown": on,
+         "cues": [{"t": {"shot": "escape"}, "expression": "sad"}]},
+        {"id": "brother", "character": "toon_keswani_brother", "at": P(*E(2.25, 0, -2.8)), "facing": out, "shown": on,
+         "cues": [{"t": {"shot": "escape"}, "expression": "determined"}]},
+        {"id": "sister", "character": "toon_keswani_sister", "at": P(*E(1.95, 0, -3.8)), "facing": out, "shown": on,
+         "cues": [{"t": {"shot": "escape"}, "expression": "shocked"}]},
+        {"id": "kes_t", "character": "toon_keswani", "at": P(*E(2.4, 0, -3.8)), "facing": out,
+         "shown": [[{"shot": "e_faces"}, {"shot": "e_ride"}]], "cues": [{"t": {"shot": "e_faces"}, "expression": "determined"}]},
+    ]
+    riders = [("kes_r", "toon_keswani", 0), ("wife_r", "toon_keswani_wife", 0), ("sister_r", "toon_keswani_sister", 0),
+              ("brother_r", "toon_keswani_brother", 1), ("father_r", "toon_keswani_father", 1),
+              ("mother_r", "toon_keswani_mother", 1)]
+    for rid, ch, sc in riders:
+        x = -0.7 if sc == 0 else -2.0
+        actors.append({"id": rid, "character": ch, "at": P(*E(x, 0, -1.6 if sc == 0 else -3.0)), "facing": P(*E(x, 0, -200.0)),
+                       "action": "sit", "shown": ride,
+                       "cues": [{"t": {"shot": "e_ride"}, "expression": "determined" if rid in ("kes_r", "brother_r") else "sad"}]})
+    for i, (wid, ch, x, z0) in enumerate([("run_a", "toon_market_man", -1.4, 6.0), ("run_b", "toon_market_woman", 0.9, 9.0),
+                                          ("run_c", "toon_market_vendor", -2.0, 13.0), ("run_d", "toon_market_woman_b", 0.2, 16.0)]):
+        actors.append({"id": wid, "character": ch, "at": P(*E(x, 0, z0)), "shown": ride,
+                       "route": {"via": [P(*E(x + 0.3, 0, -30.0))], "gait": "run", "start": {"shot": "e_ride"}}})
+    cl = [{"actor": a, "from": {"shot": "escape"}} for a in ("father", "mother", "brother")]
+    cl += [{"actor": "wife", "from": W("l19_1", "handkerchiefs", -0.15)}, {"actor": "sister", "from": W("l19_2", "faces", -0.1)}]
+    cl += [{"actor": rid, "from": {"shot": "e_ride"}} for rid, _, _ in riders]
+    gags = [{"id": "escape", "script": "gags/escape.gd", "t": {"shot": "escape"}, "at": P(*EL),
+             "shown": [[{"shot": "escape"}, {"shot": "dawn"}]],
+             "params": {"cloths": cl,
+                        "tie": {"actor": "kes_e", "target": "wife", "from": W("l19_1", "ties", -0.2), "to": {"shot": "e_faces"}},
+                        "tie2": {"actor": "kes_t", "target": "sister", "from": {"shot": "e_faces"}, "to": {"shot": "e_ride"}},
+                        "ride": [{"scooter": 0, "from": W("l19_3", "gets", -0.15), "to": W("l19_3", "scooters.", 0.6), "dist": 9.0,
+                                  "riders": ["kes_r", "wife_r", "sister_r"]},
+                                 {"scooter": 1, "from": W("l19_3", "and", -0.1), "to": W("l19_3", "scooters.", 0.5), "dist": 9.5,
+                                  "riders": ["brother_r", "father_r", "mother_r"]}]}}]
+    return shots, lines, gags, actors
+
+
+# The morning of 3 December: a pale pink sun through the haze.
+DAWN = {
+    "base": "toon_bright", "time": "06:55",
+    "sun": {"elevation": 5, "azimuth": 80, "color": "#ffb59a", "energy": 0.9, "shadows": True},
+    "ambient": {"color": "#e6d2d6", "energy": 0.7, "sky": 0.4},
+    "fog": {"begin": 30, "end": 400, "curve": 1.0, "volumetric": 0.005, "color": "#e8c9c4", "anisotropy": 0.6, "length": 64},
+    "glow": {"enabled": True, "intensity": 0.45, "bloom": 0.05, "threshold": 1.2},
+    "grade": {"contrast": 1.04, "saturation": 0.85, "vignette": 0.18, "grain": 0.0},
+}
+RR = (700.0, 0.0, 300.0)   # the records office (gags/records.gd)
+
+
+def Q(x, y, z):
+    return (RR[0] + x, y, RR[2] + z)
+
+
+def dawn():
+    """l20-l21: the haze lying in the lanes at dawn, people walking out of it; then the counts (F21-F22)."""
+    shots = [
+        {"name": "dawn", "duration": "fit", "look": DAWN,    # high over the basti: the haze lies in every lane
+         "camera": move(cam((30.0, 30.0, 176.0), (-12.0, 0.0, 104.0), 26), cam((25.0, 34.0, 168.0), (-12.0, 0.0, 102.0), 26))},
+        {"name": "d_lane", "duration": "fit", "look": DAWN, "hold": 0.2,   # the lane from the sketch, cots empty
+         "camera": move(cam((LANE_X + 0.6, 1.25, 128.0), (LANE_X, 1.35, 108.0), 30), cam((LANE_X + 0.55, 1.27, 126.5), (LANE_X, 1.35, 108.0), 32))},
+        {"name": "d_ledger", "duration": "fit", "look": DAY,   # the register's total rolls to the official figure
+         "camera": move(cam(Q(0.0, 1.2, 0.55), Q(0.02, 0.77, 0.16), 36), cam(Q(0.04, 1.12, 0.47), Q(0.04, 0.77, 0.17), 40))},
+        {"name": "d_count", "duration": "fit", "look": DAY,    # the other counts: lists pile up on the desk and the floor
+         "camera": move(cam(Q(-0.3, 1.6, 2.4), Q(0.9, 0.45, -0.2), 26), cam(Q(-0.5, 2.1, 2.9), Q(0.9, 0.4, -0.3), 26))},
+        {"name": "d_tally", "duration": "fit", "look": DAY, "hold": 0.4,   # the hand tally runs on past 16,000
+         "camera": move(cam(Q(0.42, 1.08, 0.42), Q(0.42, 0.78, 0.1), 40), cam(Q(0.42, 1.02, 0.36), Q(0.42, 0.78, 0.11), 44))},
+    ]
+    lines = {"l20_1": "dawn", "l20_2": "d_lane", "l21_1": "d_ledger", "l21_2": "d_count", "l21_3": "d_tally"}
+    gags = [{"id": "records", "script": "gags/records.gd", "t": {"shot": "d_ledger"}, "at": P(*RR),
+             "shown": [[{"shot": "d_ledger"}, {"shot": "a_cal"}]],
+             "params": {"official": {"from": W("l21_1", "Officially,", -0.1), "to": W("l21_1", "3,787", 0.45), "value": 3787},
+                        "others": {"from": W("l21_2", "Other", -0.1), "to": W("l21_3", "thousand.", -0.05), "value": 16000},
+                        "piles": {"from": {"shot": "d_count"}, "to": {"shot": "d_tally"}},
+                        "writer": "clerk"}}]
+    walk = [[{"shot": "d_lane"}, {"shot": "d_ledger"}]]
+    actors = [{"id": "clerk", "character": "toon_bhopal_clerk", "at": P(*Q(0.0, 0, -0.62)), "facing": P(*Q(0.0, 0, 3.0)),
+               "action": "sit", "shown": [[{"shot": "d_ledger"}, {"shot": "a_cal"}]],
+               "cues": [{"t": {"shot": "d_ledger"}, "expression": "deadpan"}]}]
+    for wid, ch, x, z0, z1 in [("dw_a", "toon_market_elder", LANE_X - 0.5, 113.5, 126.0),
+                               ("dw_b", "toon_market_man", LANE_X - 0.1, 113.0, 126.0),
+                               ("dw_c", "toon_market_woman", LANE_X + 0.7, 116.5, 127.0),
+                               ("dw_d", "toon_market_kid", LANE_X + 1.0, 117.5, 127.0)]:
+        actors.append({"id": wid, "character": ch, "at": P(x, 0, z0), "shown": walk,
+                       "route": {"via": [P(x, 0, z1)], "start": {"shot": "d_lane"}}})
+    return shots, lines, gags, actors
+
+
+AH = (900.0, 0.0, 300.0)   # the award hall (gags/award.gd); the stage floor is 0.75 m up
+STAGE_Y = 0.75
+AWARD = {
+    "base": "night_fog", "time": "20:00", "weather": {"fog": 0.1, "wind": 0.0},
+    "ambient": {"color": "#ffe0bd", "energy": 0.55, "sky": 0.0},
+    "fog": {"begin": 0, "end": 300, "curve": 1.0, "volumetric": 0.035, "color": "#d9b48c", "anisotropy": 0.7, "length": 24},
+    "glow": {"enabled": True, "intensity": 0.55, "bloom": 0.06, "threshold": 1.1},
+    "grade": {"contrast": 1.08, "saturation": 1.1, "vignette": 0.25},
+}
+
+
+def H(x, y, z):
+    return (AH[0] + x, y, AH[2] + z)
+
+
+def award():
+    """l22-l23 (research K9): the calendar turns to 1985 in his room; the award hall; the plaque; 'spectacular failure'."""
+    mark = (0.0, STAGE_Y, -3.0)
+    shots = [
+        {"name": "a_cal", "duration": "fit", "look": DAY82,    # the same wall calendar: December 1984 -> 1985
+         "camera": move(cam(R(0.85, 1.6, -0.75), R(1.45, 1.72, -1.83), 38), cam(R(0.95, 1.65, -0.95), R(1.45, 1.74, -1.83), 42))},
+        {"name": "a_hall", "duration": "fit", "look": AWARD,   # from the back of the hall: the stage in the light
+         "camera": move(cam(H(2.6, 4.6, 9.8), H(0.0, 1.9, -3.5), 24), cam(H(2.0, 3.9, 7.6), H(0.0, 1.9, -3.5), 26))},
+        {"name": "a_take", "duration": "fit", "look": AWARD,   # over the front row: the plaque passes to him
+         "camera": move(cam(H(0.95, 1.75, 1.4), H(-0.35, 1.72, -3.0), 30), cam(H(0.8, 1.78, 0.7), H(-0.3, 1.74, -3.0), 32))},
+        {"name": "a_speech", "duration": "fit", "look": AWARD,
+         "camera": move(cam(H(-0.35, 1.9, -0.9), H(0.1, 1.85, -3.0), 34), cam(H(-0.3, 1.9, -1.15), H(0.1, 1.86, -3.0), 37))},
+        {"name": "a_fail", "duration": "fit", "look": AWARD, "hold": 0.5,   # he looks down at it, not at the room
+         "camera": move(cam(H(-0.6, 1.7, -1.5), H(0.0, 1.72, -3.0), 32, dof={"strength": 0.2}),
+                        cam(H(-0.55, 1.72, -1.7), H(0.0, 1.72, -3.0), 35, dof={"strength": 0.2}))},
+    ]
+    lines = {"l22_1": "a_cal", "l22_2": "a_hall", "l22_3": "a_take", "l23_1": "a_speech", "l23_2": "a_fail"}
+    hall = [[{"shot": "a_hall"}, {"shot": "verdict"}]]   # until the court
+    gags = [
+        {"id": "calendar_1985", "script": "library:display", "t": 0, "at": P(*R(1.45, 1.74, -1.82)),
+         "face": P(*R(1.45, 1.74, 0)), "shown": [[{"shot": "a_cal"}, {"shot": "a_hall"}]],
+         "params": {"kind": "calendar", "size": 0.5,
+                    "pages": [{"top": "DECEMBER", "big": "1984"}, {"top": "JANUARY", "big": "1985"}],
+                    "flips": {"from": W("l22_1", "The", -0.05), "land": W("l22_1", "year,", 0.1)}}},
+        {"id": "award", "script": "gags/award.gd", "t": 0, "at": P(*AH), "shown": hall,
+         "params": {"giver": "presenter", "taker": "kes_a",
+                    "handover": {"from": W("l22_3", "national", -0.1), "to": W("l22_3", "award.", 0.1)},
+                    "low": W("l23_2", "for", -0.1)}},
+    ]
+    actors = [
+        {"id": "kes_a", "character": "toon_keswani", "at": P(*H(*mark)), "keep_y": True, "facing": P(*H(0.0, STAGE_Y, 10.0)),
+         "shown": hall,
+         "cues": [{"t": {"shot": "a_hall"}, "expression": "neutral"},
+                  {"t": {"shot": "a_speech"}, "action": "talk", "expression": "deadpan"},
+                  {"t": W("l23_2", "for", -0.15), "action": "idle", "expression": "sad", "head": [32, 0, 0], "head_turn": 0.5}]},
+        {"id": "presenter", "character": "toon_bhopal_presenter", "at": P(*H(-0.75, STAGE_Y, -3.05)), "keep_y": True,
+         "facing": P(*H(0.6, STAGE_Y, -2.4)), "shown": hall,
+         "cues": [{"t": {"shot": "a_hall"}, "expression": "happy"}]},
+    ]
+    crowd = ["toon_market_man", "toon_market_elder", "toon_market_woman", "toon_bhopal_friend_a", "toon_parsi_gent",
+             "toon_market_woman_b", "toon_bhopal_friend_b", "toon_bhopal_clerk", "toon_market_vendor", "toon_official"]
+    k = 0
+    for row in range(5):
+        for col in range(8):
+            if (row * 8 + col) % 5 == 3 or (row == 4 and col % 2):
+                continue      # an empty chair here and there
+            gap = 1.2 if col >= 4 else 0.0
+            x, z = -4.6 + col * 1.05 + gap, 0.6 + row * 1.15
+            actors.append({"id": f"aud_{row}_{col}", "character": crowd[k % len(crowd)], "at": P(*H(x, 0, z)),
+                           "facing": P(*H(x, 0, z - 10.0)), "action": "sit", "shown": hall})
+            k += 1
+    return shots, lines, gags, actors
+
+
+CT = (1100.0, 0.0, 300.0)   # the CJM court, Bhopal (gags/court.gd); its steps are at +60 x
+DAIS_Y = 0.6
+STEP_TOP = 6 * 0.17
+TODAY = dict(DAY, time="11:00", grade={"contrast": 1.05, "saturation": 0.8, "vignette": 0.22, "grain": 0.0})
+
+
+def T(x, y, z):
+    return (CT[0] + x, y, CT[2] + z)
+
+
+def verdict():
+    """l24-l25 (research A4): 7 June 2010, seven convicted, two years each, bail the same day; the panel today."""
+    room = [[{"shot": "verdict"}, {"shot": "v_bail"}]]
+    out = [[{"shot": "v_bail"}, {"shot": "v_end"}]]
+    shots = [
+        {"name": "verdict", "duration": "fit", "look": DAY,    # the court calendar riffles through 25 years
+         "camera": move(cam(T(1.5, 3.25, -4.4), T(2.2, 3.3, -5.8), 38), cam(T(1.6, 3.3, -4.6), T(2.2, 3.32, -5.8), 42))},
+        {"name": "v_court", "duration": "fit", "look": DAY,    # from the public benches: seven old men before the bench
+         "camera": move(cam(T(0.25, 2.2, 4.2), T(0.0, 1.15, -2.6), 26), cam(T(0.2, 2.05, 3.3), T(0.0, 1.15, -2.6), 27))},
+        {"name": "v_seven", "duration": "fit", "look": DAY,    # along the row: they hear it
+         "camera": move(cam(T(-1.5, 1.3, -3.45), T(0.6, 1.15, -2.0), 28), cam(T(-1.35, 1.3, -3.5), T(0.8, 1.15, -2.0), 30))},
+        {"name": "v_order", "duration": "fit", "look": DAY,    # the order: two years, seven times
+         "camera": move(cam(T(0.12, 1.8, -4.1), T(0.12, 1.39, -4.5), 40), cam(T(0.12, 1.75, -4.15), T(0.12, 1.39, -4.5), 44))},
+        {"name": "v_bail", "duration": "fit", "look": DAY,     # the same afternoon: down the steps through the flashes
+         "camera": move(cam(T(60.9, 2.2, 6.9), T(60.0, 1.2, -1.0), 38), cam(T(60.75, 2.1, 6.5), T(60.0, 1.2, -1.0), 40))},
+        {"name": "v_end", "duration": "fit", "look": TODAY, "hold": 1.5,   # the panel today: four dead lamps under dust
+         "camera": move(cam((FX + 1.95, 1.35, PZ + 0.75), (FX, 1.2, PZ), 28, dof={"strength": 0.15}),
+                        cam((FX + 1.75, 1.37, PZ + 0.68), (FX, 1.2, PZ), 29, dof={"strength": 0.15}))},
+    ]
+    lines = {"l24_1": "verdict", "l24_2": "v_court", "l24_3": "v_seven", "l25_1": "v_order", "l25_2": "v_bail", "l25_3": "v_end"}
+    years = ["1985", "1989", "1992", "1996", "1999", "2003", "2007", "2010"]
+    gags = [
+        {"id": "court", "script": "gags/court.gd", "t": 0, "at": P(*CT), "shown": [[{"shot": "verdict"}, {"shot": "v_end"}]],
+         "params": {"order": {"from": W("l25_1", "Two", -0.15), "to": W("l25_1", "each.", 0.15)}, "writer": "judge",
+                    "flashes": [{"shot": "v_bail"}, {"shot": "v_end"}]}},
+        {"id": "calendar_2010", "script": "library:display", "t": 0, "at": P(*T(2.2, 3.3, -5.82)), "face": P(*T(2.2, 3.3, 0)),
+         "shown": room,
+         "params": {"kind": "calendar", "size": 0.55,
+                    "pages": [{"top": "JANUARY" if y == "1985" else ("JUNE" if y == "2010" else "—"), "big": y} for y in years],
+                    "flips": {"from": W("l24_1", "Twenty-five", -0.05), "land": W("l24_1", "later,", 0.1)}}},
+        {"id": "dust", "script": "gags/dust.gd", "t": 0, "at": P(FX, 0, PZ), "shown": [[{"shot": "v_end"}, 999]]},
+    ]
+    actors = [{"id": "judge", "character": "toon_bhopal_judge", "at": P(*T(0.0, DAIS_Y, -4.95)), "keep_y": True,
+               "facing": P(*T(0.0, DAIS_Y, 5.0)), "action": "sit", "shown": room,
+               "cues": [{"t": {"shot": "verdict"}, "expression": "deadpan"}]}]
+    pub = ["toon_market_man", "toon_market_woman", "toon_market_elder", "toon_market_woman_b", "toon_market_vendor",
+           "toon_bhopal_friend_a", "toon_bhopal_friend_b"]
+    n = 0
+    for row in range(4):
+        for sx in (-1.0, 1.0):
+            for c in range(4):
+                if (row + c) % 3 == 2:
+                    continue
+                x = sx * (1.2 + c * 0.95)
+                actors.append({"id": f"pub_{row}_{n}", "character": pub[n % len(pub)], "at": P(*T(x, 0, 1.45 + row * 1.0)),
+                               "facing": P(*T(x, 0, -8.0)), "action": "sit", "shown": room})
+                n += 1
+    for i, (lx, lz, fx) in enumerate([(-2.6, -0.6, -2.4), (-1.9, -0.7, -1.7), (2.3, -0.6, 2.0)]):
+        actors.append({"id": f"law_{i}", "character": "toon_bhopal_lawyer", "at": P(*T(lx, 0, lz)), "facing": P(*T(fx, 0, -5.0)),
+                       "shown": room})
+    faces = ["deadpan", "sad", "neutral", "deadpan", "sad", "neutral", "deadpan"]
+    for i, k in enumerate("abcdefg"):
+        x = -2.1 + i * 0.7
+        actors.append({"id": f"acc_{k}", "character": f"toon_bhopal_accused_{k}", "at": P(*T(x, 0, -2.0)),
+                       "facing": P(*T(x, 0, -6.0)), "shown": room,
+                       "cues": [{"t": {"shot": "verdict"}, "expression": "neutral"},
+                                {"t": W("l24_3", "convicted.", -0.1 + 0.04 * i), "expression": faces[i],
+                                 "head": [18 if i % 2 else 8, 0, 0], "head_turn": 0.4}]})
+        # the same men on the steps that afternoon, walking down through the press
+        sx, sz = (i % 2) * 0.8 - 0.4 + (i // 2) * 0.1, -2.6 - (i // 2) * 0.7
+        actors.append({"id": f"out_{k}", "character": f"toon_bhopal_accused_{k}", "at": P(*T(60 + sx, STEP_TOP, sz)), "keep_y": True,
+                       "shown": out, "route": {"via": [P(*T(60 + sx, STEP_TOP, -1.2)), P(*T(60 + sx * 1.2, 0.0, 1.4)),
+                                                       P(*T(60 + sx * 1.4, 0.0, 4.0))],
+                                               "start": {"shot": "v_bail", "offset": -3.2}},
+                       "cues": [{"t": {"shot": "v_bail"}, "expression": "deadpan" if i % 3 else "neutral"}]})
+    for i, (px, pz) in enumerate([(57.6, 3.2), (58.6, 2.8), (61.4, 2.9), (62.3, 3.3), (59.4, 5.2), (60.9, 5.4)]):
+        actors.append({"id": f"press_{i}", "character": ["toon_market_man", "toon_bhopal_friend_a", "toon_market_vendor",
+                                                         "toon_bhopal_friend_b", "toon_market_woman", "toon_official"][i],
+                       "at": P(*T(px, 0, pz)), "facing": P(*T(60.0, 0, -1.0)), "action": "phone", "shown": out})
+    for i, px in enumerate([58.3, 61.7]):
+        actors.append({"id": f"cop_{i}", "character": "toon_pur_police", "at": P(*T(px, 0, 1.6)), "facing": P(*T(60.0, 0, 8.0)),
+                       "shown": out})
+    actors.append({"id": "crowd_out", "character": "toon_market_man", "at": P(*T(60.0, 0, 7.6)), "facing": P(*T(60.0, 0, -2.0)),
+                   "shown": out, "crowd": {"count": 14, "area": [12.0, 1.4], "spacing": 0.8,
+                                           "characters": ["toon_market_man", "toon_market_woman", "toon_market_elder",
+                                                          "toon_market_woman_b", "toon_market_vendor", "toon_market_kid"]}})
+    return shots, lines, gags, actors
+
+
 def plant_gag():
     return {"id": "plant", "script": "gags/plant.gd", "t": 0, "at": P(0, 0, 0),
             "shown": [[0, {"shot": "k_pen1"}], [{"shot": "v_head"}, 999]],     # not while we are in Keswani's room
             "params": {
-                "night": [[{"shot": "h_night"}, {"shot": "t_plate"}], [{"shot": "w_cal"}, {"shot": "cloud"}]],
+                "night": [[{"shot": "h_night"}, {"shot": "t_plate"}], [{"shot": "w_cal"}, {"shot": "escape"}]],
                 "tile_spans": [
                     [[W("l1_2", "had"), W("l2_2", "not")], [{"shot": "w_cal"}, W("l10_2", "off.")]],
                     [[W("l1_2", "four"), W("l2_2", "not")], [{"shot": "w_cal"}, W("l14_3", "standby.")]],
@@ -392,7 +699,8 @@ def plant_gag():
                 "fill": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2)},
                 "counter": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2), "value": 42},
                 "gas": {"from": W("l3_4", "a", -0.9), "to": W("l3_4", "air.", -0.1)},
-                "hide": {"store_shade": [[{"shot": "t_plate"}, {"shot": "k_pen1"}], [{"shot": "w_cal"}, {"shot": "cloud"}]]},
+                "abandoned": [[{"shot": "v_end"}, 999]],
+                "hide": {"store_shade": [[{"shot": "t_plate"}, {"shot": "k_pen1"}], [{"shot": "w_cal"}, {"shot": "escape"}]]},
             }}
 
 
@@ -401,8 +709,15 @@ def build() -> dict:
     tank_shots, tank_lines = tank()
     night_shots, night_lines, night_gags, night_actors = night()
     warn_shots, warn_lines, warn_gags, warn_actors = warn()
-    assigned = {**hook_lines, **tank_lines, **warn_lines, **night_lines}
-    built = {x["name"]: x for x in hook_shots + tank_shots + warn_shots + night_shots}
+    cloud_shots, cloud_lines, cloud_gags, cloud_actors = cloud()
+    esc_shots, esc_lines, esc_gags, esc_actors = escape()
+    dawn_shots, dawn_lines, dawn_gags, dawn_actors = dawn()
+    aw_shots, aw_lines, aw_gags, aw_actors = award()
+    v_shots, v_lines, v_gags, v_actors = verdict()
+    assigned = {**hook_lines, **tank_lines, **warn_lines, **night_lines, **cloud_lines, **esc_lines, **dawn_lines, **aw_lines,
+                **v_lines}
+    built = {x["name"]: x for x in hook_shots + tank_shots + warn_shots + night_shots + cloud_shots + esc_shots + dawn_shots
+             + aw_shots + v_shots}
     edit_lines = [
         (f"{lid}_{i}" if lid in LINE_CUTS else lid, piece, style if i == 1 else "", shot)
         for lid, text, style, shot in SCRIPT
@@ -429,8 +744,8 @@ def build() -> dict:
         "format": {"resolution": [1080, 1920], "fps": 60, "motion_blur": 2},
         "narration": narration,
         "captions": {"enabled": True, "max_words": 2, "style": "toon"},
-        "gags": [plant_gag()] + warn_gags + night_gags,
-        "actors": warn_actors + night_actors,
+        "gags": [plant_gag()] + warn_gags + night_gags + cloud_gags + esc_gags + dawn_gags + aw_gags + v_gags,
+        "actors": warn_actors + night_actors + cloud_actors + esc_actors + dawn_actors + aw_actors + v_actors,
         "lines": lines, "shots": shots,
     }
 

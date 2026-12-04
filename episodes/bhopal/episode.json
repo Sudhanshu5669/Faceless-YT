@@ -63,14 +63,28 @@
    "At ten to one,",
    "the siren sounds.",
    "Then someone switches it off.",
-   "The cloud slides over the sleeping city, low, just as Keswani wrote it would.",
-   "He ties wet handkerchiefs over his family's faces and gets them out on two scooters.",
-   "More than half a million people breathe it.",
-   "Officially, 3,787 die. Other counts pass sixteen thousand.",
-   "The next year, Keswani becomes the youngest person ever to win a national journalism award.",
-   "He says he might be the first to win it for such a spectacular failure.",
-   "Twenty-five years later, seven of the company's Indian officials are convicted.",
-   "Two years each. Out on bail the same day."
+   "The cloud slides over",
+   "the sleeping city, low,",
+   "just as Keswani wrote it would.",
+   "He ties wet handkerchiefs",
+   "over his family's faces",
+   "and gets them out on two scooters.",
+   "More than half a million",
+   "people breathe it.",
+   "Officially, 3,787 die.",
+   "Other counts",
+   "pass sixteen thousand.",
+   "The next year,",
+   "Keswani becomes the youngest person ever",
+   "to win a national journalism award.",
+   "He says he might be the first to win it",
+   "for such a spectacular failure.",
+   "Twenty-five years later,",
+   "seven of the company's Indian officials",
+   "are convicted.",
+   "Two years each.",
+   "Out on bail",
+   "the same day."
   ],
   "script_styles": [
    "",
@@ -119,7 +133,21 @@
    "",
    "",
    "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
    "sighs",
+   "",
+   "",
+   "",
+   "",
+   "",
    "",
    ""
   ]
@@ -170,7 +198,7 @@
        "shot": "w_cal"
       },
       {
-       "shot": "cloud"
+       "shot": "escape"
       }
      ]
     ],
@@ -340,6 +368,14 @@
       "offset": -0.1
      }
     },
+    "abandoned": [
+     [
+      {
+       "shot": "v_end"
+      },
+      999
+     ]
+    ],
     "hide": {
      "store_shade": [
       [
@@ -355,7 +391,7 @@
         "shot": "w_cal"
        },
        {
-        "shot": "cloud"
+        "shot": "escape"
        }
       ]
      ]
@@ -380,6 +416,14 @@
      },
      {
       "shot": "v_head"
+     }
+    ],
+    [
+     {
+      "shot": "a_cal"
+     },
+     {
+      "shot": "a_hall"
      }
     ]
    ],
@@ -560,7 +604,7 @@
       "shot": "w_cal"
      },
      {
-      "shot": "cloud"
+      "shot": "escape"
      }
     ]
    ],
@@ -756,6 +800,550 @@
      }
     }
    }
+  },
+  {
+   "id": "cloud",
+   "script": "gags/cloud.gd",
+   "t": {
+    "shot": "cloud"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "cloud"
+     },
+     {
+      "shot": "escape"
+     }
+    ],
+    [
+     {
+      "shot": "dawn"
+     },
+     {
+      "shot": "d_ledger"
+     }
+    ]
+   ],
+   "params": {
+    "front": [
+     [
+      {
+       "shot": "cloud"
+      },
+      58.0
+     ],
+     [
+      {
+       "shot": "cloud_roofs"
+      },
+      80.0
+     ],
+     [
+      {
+       "shot": "cloud_lane"
+      },
+      102.0
+     ],
+     [
+      {
+       "line": "l18_3",
+       "word": "would.",
+       "offset": 0.4
+      },
+      128.0
+     ],
+     [
+      {
+       "shot": "dawn"
+      },
+      113.0
+     ]
+    ],
+    "top": 6.0,
+    "dawn": [
+     {
+      "shot": "dawn"
+     },
+     {
+      "shot": "dawn",
+      "offset": 0.01
+     }
+    ],
+    "empty": {
+     "shot": "dawn"
+    }
+   }
+  },
+  {
+   "id": "escape",
+   "script": "gags/escape.gd",
+   "t": {
+    "shot": "escape"
+   },
+   "at": {
+    "world": [
+     500.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "escape"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "params": {
+    "cloths": [
+     {
+      "actor": "father",
+      "from": {
+       "shot": "escape"
+      }
+     },
+     {
+      "actor": "mother",
+      "from": {
+       "shot": "escape"
+      }
+     },
+     {
+      "actor": "brother",
+      "from": {
+       "shot": "escape"
+      }
+     },
+     {
+      "actor": "wife",
+      "from": {
+       "line": "l19_1",
+       "word": "handkerchiefs",
+       "offset": -0.15
+      }
+     },
+     {
+      "actor": "sister",
+      "from": {
+       "line": "l19_2",
+       "word": "faces",
+       "offset": -0.1
+      }
+     },
+     {
+      "actor": "kes_r",
+      "from": {
+       "shot": "e_ride"
+      }
+     },
+     {
+      "actor": "wife_r",
+      "from": {
+       "shot": "e_ride"
+      }
+     },
+     {
+      "actor": "sister_r",
+      "from": {
+       "shot": "e_ride"
+      }
+     },
+     {
+      "actor": "brother_r",
+      "from": {
+       "shot": "e_ride"
+      }
+     },
+     {
+      "actor": "father_r",
+      "from": {
+       "shot": "e_ride"
+      }
+     },
+     {
+      "actor": "mother_r",
+      "from": {
+       "shot": "e_ride"
+      }
+     }
+    ],
+    "tie": {
+     "actor": "kes_e",
+     "target": "wife",
+     "from": {
+      "line": "l19_1",
+      "word": "ties",
+      "offset": -0.2
+     },
+     "to": {
+      "shot": "e_faces"
+     }
+    },
+    "tie2": {
+     "actor": "kes_t",
+     "target": "sister",
+     "from": {
+      "shot": "e_faces"
+     },
+     "to": {
+      "shot": "e_ride"
+     }
+    },
+    "ride": [
+     {
+      "scooter": 0,
+      "from": {
+       "line": "l19_3",
+       "word": "gets",
+       "offset": -0.15
+      },
+      "to": {
+       "line": "l19_3",
+       "word": "scooters.",
+       "offset": 0.6
+      },
+      "dist": 9.0,
+      "riders": [
+       "kes_r",
+       "wife_r",
+       "sister_r"
+      ]
+     },
+     {
+      "scooter": 1,
+      "from": {
+       "line": "l19_3",
+       "word": "and",
+       "offset": -0.1
+      },
+      "to": {
+       "line": "l19_3",
+       "word": "scooters.",
+       "offset": 0.5
+      },
+      "dist": 9.5,
+      "riders": [
+       "brother_r",
+       "father_r",
+       "mother_r"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "records",
+   "script": "gags/records.gd",
+   "t": {
+    "shot": "d_ledger"
+   },
+   "at": {
+    "world": [
+     700.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "d_ledger"
+     },
+     {
+      "shot": "a_cal"
+     }
+    ]
+   ],
+   "params": {
+    "official": {
+     "from": {
+      "line": "l21_1",
+      "word": "Officially,",
+      "offset": -0.1
+     },
+     "to": {
+      "line": "l21_1",
+      "word": "3,787",
+      "offset": 0.45
+     },
+     "value": 3787
+    },
+    "others": {
+     "from": {
+      "line": "l21_2",
+      "word": "Other",
+      "offset": -0.1
+     },
+     "to": {
+      "line": "l21_3",
+      "word": "thousand.",
+      "offset": -0.05
+     },
+     "value": 16000
+    },
+    "piles": {
+     "from": {
+      "shot": "d_count"
+     },
+     "to": {
+      "shot": "d_tally"
+     }
+    },
+    "writer": "clerk"
+   }
+  },
+  {
+   "id": "calendar_1985",
+   "script": "library:display",
+   "t": 0,
+   "at": {
+    "world": [
+     301.45,
+     1.74,
+     298.18
+    ]
+   },
+   "face": {
+    "world": [
+     301.45,
+     1.74,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "a_cal"
+     },
+     {
+      "shot": "a_hall"
+     }
+    ]
+   ],
+   "params": {
+    "kind": "calendar",
+    "size": 0.5,
+    "pages": [
+     {
+      "top": "DECEMBER",
+      "big": "1984"
+     },
+     {
+      "top": "JANUARY",
+      "big": "1985"
+     }
+    ],
+    "flips": {
+     "from": {
+      "line": "l22_1",
+      "word": "The",
+      "offset": -0.05
+     },
+     "land": {
+      "line": "l22_1",
+      "word": "year,",
+      "offset": 0.1
+     }
+    }
+   }
+  },
+  {
+   "id": "award",
+   "script": "gags/award.gd",
+   "t": 0,
+   "at": {
+    "world": [
+     900.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ],
+   "params": {
+    "giver": "presenter",
+    "taker": "kes_a",
+    "handover": {
+     "from": {
+      "line": "l22_3",
+      "word": "national",
+      "offset": -0.1
+     },
+     "to": {
+      "line": "l22_3",
+      "word": "award.",
+      "offset": 0.1
+     }
+    },
+    "low": {
+     "line": "l23_2",
+     "word": "for",
+     "offset": -0.1
+    }
+   }
+  },
+  {
+   "id": "court",
+   "script": "gags/court.gd",
+   "t": 0,
+   "at": {
+    "world": [
+     1100.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "params": {
+    "order": {
+     "from": {
+      "line": "l25_1",
+      "word": "Two",
+      "offset": -0.15
+     },
+     "to": {
+      "line": "l25_1",
+      "word": "each.",
+      "offset": 0.15
+     }
+    },
+    "writer": "judge",
+    "flashes": [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   }
+  },
+  {
+   "id": "calendar_2010",
+   "script": "library:display",
+   "t": 0,
+   "at": {
+    "world": [
+     1102.2,
+     3.3,
+     294.18
+    ]
+   },
+   "face": {
+    "world": [
+     1102.2,
+     3.3,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "params": {
+    "kind": "calendar",
+    "size": 0.55,
+    "pages": [
+     {
+      "top": "JANUARY",
+      "big": "1985"
+     },
+     {
+      "top": "—",
+      "big": "1989"
+     },
+     {
+      "top": "—",
+      "big": "1992"
+     },
+     {
+      "top": "—",
+      "big": "1996"
+     },
+     {
+      "top": "—",
+      "big": "1999"
+     },
+     {
+      "top": "—",
+      "big": "2003"
+     },
+     {
+      "top": "—",
+      "big": "2007"
+     },
+     {
+      "top": "JUNE",
+      "big": "2010"
+     }
+    ],
+    "flips": {
+     "from": {
+      "line": "l24_1",
+      "word": "Twenty-five",
+      "offset": -0.05
+     },
+     "land": {
+      "line": "l24_1",
+      "word": "later,",
+      "offset": 0.1
+     }
+    }
+   }
+  },
+  {
+   "id": "dust",
+   "script": "gags/dust.gd",
+   "t": 0,
+   "at": {
+    "world": [
+     -15.255,
+     0,
+     22.55
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "v_end"
+     },
+     999
+    ]
+   ]
   }
  ],
  "actors": [
@@ -1397,6 +1985,3542 @@
      }
     ]
    ]
+  },
+  {
+   "id": "kes_e",
+   "character": "toon_keswani",
+   "at": {
+    "world": [
+     502.45,
+     0,
+     300.5
+    ]
+   },
+   "facing": {
+    "world": [
+     450.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "escape"
+     },
+     {
+      "shot": "e_ride"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "escape"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "wife",
+   "character": "toon_keswani_wife",
+   "at": {
+    "world": [
+     501.95,
+     0,
+     300.3
+    ]
+   },
+   "facing": {
+    "world": [
+     450.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "escape"
+     },
+     {
+      "shot": "e_ride"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "escape"
+     },
+     "expression": "shocked"
+    },
+    {
+     "t": {
+      "line": "l19_1",
+      "word": "handkerchiefs"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "father",
+   "character": "toon_keswani_father",
+   "at": {
+    "world": [
+     502.3,
+     0,
+     298.9
+    ]
+   },
+   "facing": {
+    "world": [
+     450.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "escape"
+     },
+     {
+      "shot": "e_ride"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "escape"
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "mother",
+   "character": "toon_keswani_mother",
+   "at": {
+    "world": [
+     502.3,
+     0,
+     298.1
+    ]
+   },
+   "facing": {
+    "world": [
+     450.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "escape"
+     },
+     {
+      "shot": "e_ride"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "escape"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "brother",
+   "character": "toon_keswani_brother",
+   "at": {
+    "world": [
+     502.25,
+     0,
+     297.2
+    ]
+   },
+   "facing": {
+    "world": [
+     450.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "escape"
+     },
+     {
+      "shot": "e_ride"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "escape"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "sister",
+   "character": "toon_keswani_sister",
+   "at": {
+    "world": [
+     501.95,
+     0,
+     296.2
+    ]
+   },
+   "facing": {
+    "world": [
+     450.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "escape"
+     },
+     {
+      "shot": "e_ride"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "escape"
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "kes_t",
+   "character": "toon_keswani",
+   "at": {
+    "world": [
+     502.4,
+     0,
+     296.2
+    ]
+   },
+   "facing": {
+    "world": [
+     450.0,
+     0.0,
+     300.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_faces"
+     },
+     {
+      "shot": "e_ride"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "e_faces"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "kes_r",
+   "character": "toon_keswani",
+   "at": {
+    "world": [
+     499.3,
+     0,
+     298.4
+    ]
+   },
+   "facing": {
+    "world": [
+     499.3,
+     0,
+     100.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "e_ride"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "wife_r",
+   "character": "toon_keswani_wife",
+   "at": {
+    "world": [
+     499.3,
+     0,
+     298.4
+    ]
+   },
+   "facing": {
+    "world": [
+     499.3,
+     0,
+     100.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "e_ride"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "sister_r",
+   "character": "toon_keswani_sister",
+   "at": {
+    "world": [
+     499.3,
+     0,
+     298.4
+    ]
+   },
+   "facing": {
+    "world": [
+     499.3,
+     0,
+     100.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "e_ride"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "brother_r",
+   "character": "toon_keswani_brother",
+   "at": {
+    "world": [
+     498.0,
+     0,
+     297.0
+    ]
+   },
+   "facing": {
+    "world": [
+     498.0,
+     0,
+     100.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "e_ride"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "father_r",
+   "character": "toon_keswani_father",
+   "at": {
+    "world": [
+     498.0,
+     0,
+     297.0
+    ]
+   },
+   "facing": {
+    "world": [
+     498.0,
+     0,
+     100.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "e_ride"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "mother_r",
+   "character": "toon_keswani_mother",
+   "at": {
+    "world": [
+     498.0,
+     0,
+     297.0
+    ]
+   },
+   "facing": {
+    "world": [
+     498.0,
+     0,
+     100.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "e_ride"
+     },
+     "expression": "sad"
+    }
+   ]
+  },
+  {
+   "id": "run_a",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     498.6,
+     0,
+     306.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       498.9,
+       0,
+       270.0
+      ]
+     }
+    ],
+    "gait": "run",
+    "start": {
+     "shot": "e_ride"
+    }
+   }
+  },
+  {
+   "id": "run_b",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     500.9,
+     0,
+     309.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       501.2,
+       0,
+       270.0
+      ]
+     }
+    ],
+    "gait": "run",
+    "start": {
+     "shot": "e_ride"
+    }
+   }
+  },
+  {
+   "id": "run_c",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     498.0,
+     0,
+     313.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       498.3,
+       0,
+       270.0
+      ]
+     }
+    ],
+    "gait": "run",
+    "start": {
+     "shot": "e_ride"
+    }
+   }
+  },
+  {
+   "id": "run_d",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     500.2,
+     0,
+     316.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "e_ride"
+     },
+     {
+      "shot": "dawn"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       500.5,
+       0,
+       270.0
+      ]
+     }
+    ],
+    "gait": "run",
+    "start": {
+     "shot": "e_ride"
+    }
+   }
+  },
+  {
+   "id": "clerk",
+   "character": "toon_bhopal_clerk",
+   "at": {
+    "world": [
+     700.0,
+     0,
+     299.38
+    ]
+   },
+   "facing": {
+    "world": [
+     700.0,
+     0,
+     303.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "d_ledger"
+     },
+     {
+      "shot": "a_cal"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "d_ledger"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "dw_a",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     -15.25,
+     0,
+     113.5
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "d_lane"
+     },
+     {
+      "shot": "d_ledger"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -15.25,
+       0,
+       126.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "d_lane"
+    }
+   }
+  },
+  {
+   "id": "dw_b",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     -14.85,
+     0,
+     113.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "d_lane"
+     },
+     {
+      "shot": "d_ledger"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -14.85,
+       0,
+       126.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "d_lane"
+    }
+   }
+  },
+  {
+   "id": "dw_c",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     -14.05,
+     0,
+     116.5
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "d_lane"
+     },
+     {
+      "shot": "d_ledger"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -14.05,
+       0,
+       127.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "d_lane"
+    }
+   }
+  },
+  {
+   "id": "dw_d",
+   "character": "toon_market_kid",
+   "at": {
+    "world": [
+     -13.75,
+     0,
+     117.5
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "d_lane"
+     },
+     {
+      "shot": "d_ledger"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       -13.75,
+       0,
+       127.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "d_lane"
+    }
+   }
+  },
+  {
+   "id": "kes_a",
+   "character": "toon_keswani",
+   "at": {
+    "world": [
+     900.0,
+     0.75,
+     297.0
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     900.0,
+     0.75,
+     310.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "a_hall"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "shot": "a_speech"
+     },
+     "action": "talk",
+     "expression": "deadpan"
+    },
+    {
+     "t": {
+      "line": "l23_2",
+      "word": "for",
+      "offset": -0.15
+     },
+     "action": "idle",
+     "expression": "sad",
+     "head": [
+      32,
+      0,
+      0
+     ],
+     "head_turn": 0.5
+    }
+   ]
+  },
+  {
+   "id": "presenter",
+   "character": "toon_bhopal_presenter",
+   "at": {
+    "world": [
+     899.25,
+     0.75,
+     296.95
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     900.6,
+     0.75,
+     297.6
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "a_hall"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "aud_0_0",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     895.4,
+     0,
+     300.6
+    ]
+   },
+   "facing": {
+    "world": [
+     895.4,
+     0,
+     290.6
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_0_1",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     896.45,
+     0,
+     300.6
+    ]
+   },
+   "facing": {
+    "world": [
+     896.45,
+     0,
+     290.6
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_0_2",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     897.5,
+     0,
+     300.6
+    ]
+   },
+   "facing": {
+    "world": [
+     897.5,
+     0,
+     290.6
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_0_4",
+   "character": "toon_bhopal_friend_a",
+   "at": {
+    "world": [
+     900.8,
+     0,
+     300.6
+    ]
+   },
+   "facing": {
+    "world": [
+     900.8,
+     0,
+     290.6
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_0_5",
+   "character": "toon_parsi_gent",
+   "at": {
+    "world": [
+     901.85,
+     0,
+     300.6
+    ]
+   },
+   "facing": {
+    "world": [
+     901.85,
+     0,
+     290.6
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_0_6",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     902.9,
+     0,
+     300.6
+    ]
+   },
+   "facing": {
+    "world": [
+     902.9,
+     0,
+     290.6
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_0_7",
+   "character": "toon_bhopal_friend_b",
+   "at": {
+    "world": [
+     903.95,
+     0,
+     300.6
+    ]
+   },
+   "facing": {
+    "world": [
+     903.95,
+     0,
+     290.6
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_1_1",
+   "character": "toon_bhopal_clerk",
+   "at": {
+    "world": [
+     896.45,
+     0,
+     301.75
+    ]
+   },
+   "facing": {
+    "world": [
+     896.45,
+     0,
+     291.75
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_1_2",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     897.5,
+     0,
+     301.75
+    ]
+   },
+   "facing": {
+    "world": [
+     897.5,
+     0,
+     291.75
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_1_3",
+   "character": "toon_official",
+   "at": {
+    "world": [
+     898.55,
+     0,
+     301.75
+    ]
+   },
+   "facing": {
+    "world": [
+     898.55,
+     0,
+     291.75
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_1_4",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     900.8,
+     0,
+     301.75
+    ]
+   },
+   "facing": {
+    "world": [
+     900.8,
+     0,
+     291.75
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_1_6",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     902.9,
+     0,
+     301.75
+    ]
+   },
+   "facing": {
+    "world": [
+     902.9,
+     0,
+     291.75
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_1_7",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     903.95,
+     0,
+     301.75
+    ]
+   },
+   "facing": {
+    "world": [
+     903.95,
+     0,
+     291.75
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_2_0",
+   "character": "toon_bhopal_friend_a",
+   "at": {
+    "world": [
+     895.4,
+     0,
+     302.9
+    ]
+   },
+   "facing": {
+    "world": [
+     895.4,
+     0,
+     292.9
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_2_1",
+   "character": "toon_parsi_gent",
+   "at": {
+    "world": [
+     896.45,
+     0,
+     302.9
+    ]
+   },
+   "facing": {
+    "world": [
+     896.45,
+     0,
+     292.9
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_2_3",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     898.55,
+     0,
+     302.9
+    ]
+   },
+   "facing": {
+    "world": [
+     898.55,
+     0,
+     292.9
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_2_4",
+   "character": "toon_bhopal_friend_b",
+   "at": {
+    "world": [
+     900.8,
+     0,
+     302.9
+    ]
+   },
+   "facing": {
+    "world": [
+     900.8,
+     0,
+     292.9
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_2_5",
+   "character": "toon_bhopal_clerk",
+   "at": {
+    "world": [
+     901.85,
+     0,
+     302.9
+    ]
+   },
+   "facing": {
+    "world": [
+     901.85,
+     0,
+     292.9
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_2_6",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     902.9,
+     0,
+     302.9
+    ]
+   },
+   "facing": {
+    "world": [
+     902.9,
+     0,
+     292.9
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_3_0",
+   "character": "toon_official",
+   "at": {
+    "world": [
+     895.4,
+     0,
+     304.05
+    ]
+   },
+   "facing": {
+    "world": [
+     895.4,
+     0,
+     294.05
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_3_1",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     896.45,
+     0,
+     304.05
+    ]
+   },
+   "facing": {
+    "world": [
+     896.45,
+     0,
+     294.05
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_3_2",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     897.5,
+     0,
+     304.05
+    ]
+   },
+   "facing": {
+    "world": [
+     897.5,
+     0,
+     294.05
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_3_3",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     898.55,
+     0,
+     304.05
+    ]
+   },
+   "facing": {
+    "world": [
+     898.55,
+     0,
+     294.05
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_3_5",
+   "character": "toon_bhopal_friend_a",
+   "at": {
+    "world": [
+     901.85,
+     0,
+     304.05
+    ]
+   },
+   "facing": {
+    "world": [
+     901.85,
+     0,
+     294.05
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_3_6",
+   "character": "toon_parsi_gent",
+   "at": {
+    "world": [
+     902.9,
+     0,
+     304.05
+    ]
+   },
+   "facing": {
+    "world": [
+     902.9,
+     0,
+     294.05
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_3_7",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     903.95,
+     0,
+     304.05
+    ]
+   },
+   "facing": {
+    "world": [
+     903.95,
+     0,
+     294.05
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_4_0",
+   "character": "toon_bhopal_friend_b",
+   "at": {
+    "world": [
+     895.4,
+     0,
+     305.2
+    ]
+   },
+   "facing": {
+    "world": [
+     895.4,
+     0,
+     295.2
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_4_2",
+   "character": "toon_bhopal_clerk",
+   "at": {
+    "world": [
+     897.5,
+     0,
+     305.2
+    ]
+   },
+   "facing": {
+    "world": [
+     897.5,
+     0,
+     295.2
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "aud_4_4",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     900.8,
+     0,
+     305.2
+    ]
+   },
+   "facing": {
+    "world": [
+     900.8,
+     0,
+     295.2
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "a_hall"
+     },
+     {
+      "shot": "verdict"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "judge",
+   "character": "toon_bhopal_judge",
+   "at": {
+    "world": [
+     1100.0,
+     0.6,
+     295.05
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     1100.0,
+     0.6,
+     305.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "pub_0_0",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1098.8,
+     0,
+     301.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1098.8,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_0_1",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     1097.85,
+     0,
+     301.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1097.85,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_0_2",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     1095.95,
+     0,
+     301.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1095.95,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_0_3",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     1101.2,
+     0,
+     301.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1101.2,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_0_4",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     1102.15,
+     0,
+     301.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1102.15,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_0_5",
+   "character": "toon_bhopal_friend_a",
+   "at": {
+    "world": [
+     1104.05,
+     0,
+     301.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1104.05,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_1_6",
+   "character": "toon_bhopal_friend_b",
+   "at": {
+    "world": [
+     1098.8,
+     0,
+     302.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1098.8,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_1_7",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1096.9,
+     0,
+     302.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1096.9,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_1_8",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     1095.95,
+     0,
+     302.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1095.95,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_1_9",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     1101.2,
+     0,
+     302.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1101.2,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_1_10",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     1103.1,
+     0,
+     302.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1103.1,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_1_11",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     1104.05,
+     0,
+     302.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1104.05,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_2_12",
+   "character": "toon_bhopal_friend_a",
+   "at": {
+    "world": [
+     1097.85,
+     0,
+     303.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1097.85,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_2_13",
+   "character": "toon_bhopal_friend_b",
+   "at": {
+    "world": [
+     1096.9,
+     0,
+     303.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1096.9,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_2_14",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1102.15,
+     0,
+     303.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1102.15,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_2_15",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     1103.1,
+     0,
+     303.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1103.1,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_3_16",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     1098.8,
+     0,
+     304.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1098.8,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_3_17",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     1097.85,
+     0,
+     304.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1097.85,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_3_18",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     1095.95,
+     0,
+     304.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1095.95,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_3_19",
+   "character": "toon_bhopal_friend_a",
+   "at": {
+    "world": [
+     1101.2,
+     0,
+     304.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1101.2,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_3_20",
+   "character": "toon_bhopal_friend_b",
+   "at": {
+    "world": [
+     1102.15,
+     0,
+     304.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1102.15,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pub_3_21",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1104.05,
+     0,
+     304.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1104.05,
+     0,
+     292.0
+    ]
+   },
+   "action": "sit",
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "law_0",
+   "character": "toon_bhopal_lawyer",
+   "at": {
+    "world": [
+     1097.4,
+     0,
+     299.4
+    ]
+   },
+   "facing": {
+    "world": [
+     1097.6,
+     0,
+     295.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "law_1",
+   "character": "toon_bhopal_lawyer",
+   "at": {
+    "world": [
+     1098.1,
+     0,
+     299.3
+    ]
+   },
+   "facing": {
+    "world": [
+     1098.3,
+     0,
+     295.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "law_2",
+   "character": "toon_bhopal_lawyer",
+   "at": {
+    "world": [
+     1102.3,
+     0,
+     299.4
+    ]
+   },
+   "facing": {
+    "world": [
+     1102.0,
+     0,
+     295.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "acc_a",
+   "character": "toon_bhopal_accused_a",
+   "at": {
+    "world": [
+     1097.9,
+     0,
+     298.0
+    ]
+   },
+   "facing": {
+    "world": [
+     1097.9,
+     0,
+     294.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24_3",
+      "word": "convicted.",
+      "offset": -0.1
+     },
+     "expression": "deadpan",
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "head_turn": 0.4
+    }
+   ]
+  },
+  {
+   "id": "out_a",
+   "character": "toon_bhopal_accused_a",
+   "at": {
+    "world": [
+     1159.6,
+     1.02,
+     297.4
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1159.6,
+       1.02,
+       298.8
+      ]
+     },
+     {
+      "world": [
+       1159.52,
+       0.0,
+       301.4
+      ]
+     },
+     {
+      "world": [
+       1159.44,
+       0.0,
+       304.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "v_bail",
+     "offset": -3.2
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "v_bail"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "acc_b",
+   "character": "toon_bhopal_accused_b",
+   "at": {
+    "world": [
+     1098.6,
+     0,
+     298.0
+    ]
+   },
+   "facing": {
+    "world": [
+     1098.6,
+     0,
+     294.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24_3",
+      "word": "convicted.",
+      "offset": -0.060000000000000005
+     },
+     "expression": "sad",
+     "head": [
+      18,
+      0,
+      0
+     ],
+     "head_turn": 0.4
+    }
+   ]
+  },
+  {
+   "id": "out_b",
+   "character": "toon_bhopal_accused_b",
+   "at": {
+    "world": [
+     1160.4,
+     1.02,
+     297.4
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1160.4,
+       1.02,
+       298.8
+      ]
+     },
+     {
+      "world": [
+       1160.48,
+       0.0,
+       301.4
+      ]
+     },
+     {
+      "world": [
+       1160.56,
+       0.0,
+       304.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "v_bail",
+     "offset": -3.2
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "v_bail"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "acc_c",
+   "character": "toon_bhopal_accused_c",
+   "at": {
+    "world": [
+     1099.3,
+     0,
+     298.0
+    ]
+   },
+   "facing": {
+    "world": [
+     1099.3,
+     0,
+     294.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24_3",
+      "word": "convicted.",
+      "offset": -0.020000000000000004
+     },
+     "expression": "neutral",
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "head_turn": 0.4
+    }
+   ]
+  },
+  {
+   "id": "out_c",
+   "character": "toon_bhopal_accused_c",
+   "at": {
+    "world": [
+     1159.7,
+     1.02,
+     296.7
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1159.7,
+       1.02,
+       298.8
+      ]
+     },
+     {
+      "world": [
+       1159.64,
+       0.0,
+       301.4
+      ]
+     },
+     {
+      "world": [
+       1159.58,
+       0.0,
+       304.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "v_bail",
+     "offset": -3.2
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "v_bail"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "acc_d",
+   "character": "toon_bhopal_accused_d",
+   "at": {
+    "world": [
+     1100.0,
+     0,
+     298.0
+    ]
+   },
+   "facing": {
+    "world": [
+     1100.0,
+     0,
+     294.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24_3",
+      "word": "convicted.",
+      "offset": 0.01999999999999999
+     },
+     "expression": "deadpan",
+     "head": [
+      18,
+      0,
+      0
+     ],
+     "head_turn": 0.4
+    }
+   ]
+  },
+  {
+   "id": "out_d",
+   "character": "toon_bhopal_accused_d",
+   "at": {
+    "world": [
+     1160.5,
+     1.02,
+     296.7
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1160.5,
+       1.02,
+       298.8
+      ]
+     },
+     {
+      "world": [
+       1160.6,
+       0.0,
+       301.4
+      ]
+     },
+     {
+      "world": [
+       1160.7,
+       0.0,
+       304.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "v_bail",
+     "offset": -3.2
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "v_bail"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "acc_e",
+   "character": "toon_bhopal_accused_e",
+   "at": {
+    "world": [
+     1100.7,
+     0,
+     298.0
+    ]
+   },
+   "facing": {
+    "world": [
+     1100.7,
+     0,
+     294.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24_3",
+      "word": "convicted.",
+      "offset": 0.06
+     },
+     "expression": "sad",
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "head_turn": 0.4
+    }
+   ]
+  },
+  {
+   "id": "out_e",
+   "character": "toon_bhopal_accused_e",
+   "at": {
+    "world": [
+     1159.8,
+     1.02,
+     296.0
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1159.8,
+       1.02,
+       298.8
+      ]
+     },
+     {
+      "world": [
+       1159.76,
+       0.0,
+       301.4
+      ]
+     },
+     {
+      "world": [
+       1159.72,
+       0.0,
+       304.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "v_bail",
+     "offset": -3.2
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "v_bail"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "acc_f",
+   "character": "toon_bhopal_accused_f",
+   "at": {
+    "world": [
+     1101.4,
+     0,
+     298.0
+    ]
+   },
+   "facing": {
+    "world": [
+     1101.4,
+     0,
+     294.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24_3",
+      "word": "convicted.",
+      "offset": 0.1
+     },
+     "expression": "neutral",
+     "head": [
+      18,
+      0,
+      0
+     ],
+     "head_turn": 0.4
+    }
+   ]
+  },
+  {
+   "id": "out_f",
+   "character": "toon_bhopal_accused_f",
+   "at": {
+    "world": [
+     1160.6,
+     1.02,
+     296.0
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1160.6,
+       1.02,
+       298.8
+      ]
+     },
+     {
+      "world": [
+       1160.72,
+       0.0,
+       301.4
+      ]
+     },
+     {
+      "world": [
+       1160.84,
+       0.0,
+       304.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "v_bail",
+     "offset": -3.2
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "v_bail"
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "acc_g",
+   "character": "toon_bhopal_accused_g",
+   "at": {
+    "world": [
+     1102.1,
+     0,
+     298.0
+    ]
+   },
+   "facing": {
+    "world": [
+     1102.1,
+     0,
+     294.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "verdict"
+     },
+     {
+      "shot": "v_bail"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "verdict"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l24_3",
+      "word": "convicted.",
+      "offset": 0.13999999999999999
+     },
+     "expression": "deadpan",
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "head_turn": 0.4
+    }
+   ]
+  },
+  {
+   "id": "out_g",
+   "character": "toon_bhopal_accused_g",
+   "at": {
+    "world": [
+     1159.9,
+     1.02,
+     295.3
+    ]
+   },
+   "keep_y": true,
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       1159.9,
+       1.02,
+       298.8
+      ]
+     },
+     {
+      "world": [
+       1159.88,
+       0.0,
+       301.4
+      ]
+     },
+     {
+      "world": [
+       1159.86,
+       0.0,
+       304.0
+      ]
+     }
+    ],
+    "start": {
+     "shot": "v_bail",
+     "offset": -3.2
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "v_bail"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "press_0",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1157.6,
+     0,
+     303.2
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     299.0
+    ]
+   },
+   "action": "phone",
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_1",
+   "character": "toon_bhopal_friend_a",
+   "at": {
+    "world": [
+     1158.6,
+     0,
+     302.8
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     299.0
+    ]
+   },
+   "action": "phone",
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_2",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     1161.4,
+     0,
+     302.9
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     299.0
+    ]
+   },
+   "action": "phone",
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_3",
+   "character": "toon_bhopal_friend_b",
+   "at": {
+    "world": [
+     1162.3,
+     0,
+     303.3
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     299.0
+    ]
+   },
+   "action": "phone",
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_4",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     1159.4,
+     0,
+     305.2
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     299.0
+    ]
+   },
+   "action": "phone",
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "press_5",
+   "character": "toon_official",
+   "at": {
+    "world": [
+     1160.9,
+     0,
+     305.4
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     299.0
+    ]
+   },
+   "action": "phone",
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "cop_0",
+   "character": "toon_pur_police",
+   "at": {
+    "world": [
+     1158.3,
+     0,
+     301.6
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     308.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "cop_1",
+   "character": "toon_pur_police",
+   "at": {
+    "world": [
+     1161.7,
+     0,
+     301.6
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     308.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crowd_out",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1160.0,
+     0,
+     307.6
+    ]
+   },
+   "facing": {
+    "world": [
+     1160.0,
+     0,
+     298.0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "v_bail"
+     },
+     {
+      "shot": "v_end"
+     }
+    ]
+   ],
+   "crowd": {
+    "count": 14,
+    "area": [
+     12.0,
+     1.4
+    ],
+    "spacing": 0.8,
+    "characters": [
+     "toon_market_man",
+     "toon_market_woman",
+     "toon_market_elder",
+     "toon_market_woman_b",
+     "toon_market_vendor",
+     "toon_market_kid"
+    ]
+   }
   }
  ],
  "lines": [
@@ -1688,59 +5812,157 @@
    "style": ""
   },
   {
-   "id": "l18",
+   "id": "l18_1",
    "shot": "cloud",
    "at": 0.0,
-   "text": "The cloud slides over the sleeping city, low, just as Keswani wrote it would.",
+   "text": "The cloud slides over",
    "style": "whispers"
   },
   {
-   "id": "l19",
+   "id": "l18_2",
+   "shot": "cloud_roofs",
+   "at": 0.0,
+   "text": "the sleeping city, low,",
+   "style": ""
+  },
+  {
+   "id": "l18_3",
+   "shot": "cloud_lane",
+   "at": 0.0,
+   "text": "just as Keswani wrote it would.",
+   "style": ""
+  },
+  {
+   "id": "l19_1",
    "shot": "escape",
    "at": 0.0,
-   "text": "He ties wet handkerchiefs over his family's faces and gets them out on two scooters.",
+   "text": "He ties wet handkerchiefs",
    "style": ""
   },
   {
-   "id": "l20",
+   "id": "l19_2",
+   "shot": "e_faces",
+   "at": 0.0,
+   "text": "over his family's faces",
+   "style": ""
+  },
+  {
+   "id": "l19_3",
+   "shot": "e_ride",
+   "at": 0.0,
+   "text": "and gets them out on two scooters.",
+   "style": ""
+  },
+  {
+   "id": "l20_1",
    "shot": "dawn",
    "at": 0.0,
-   "text": "More than half a million people breathe it.",
+   "text": "More than half a million",
    "style": ""
   },
   {
-   "id": "l21",
-   "shot": "dawn",
+   "id": "l20_2",
+   "shot": "d_lane",
    "at": 0.0,
-   "text": "Officially, 3,787 die. Other counts pass sixteen thousand.",
+   "text": "people breathe it.",
    "style": ""
   },
   {
-   "id": "l22",
-   "shot": "award",
+   "id": "l21_1",
+   "shot": "d_ledger",
    "at": 0.0,
-   "text": "The next year, Keswani becomes the youngest person ever to win a national journalism award.",
+   "text": "Officially, 3,787 die.",
    "style": ""
   },
   {
-   "id": "l23",
-   "shot": "award",
+   "id": "l21_2",
+   "shot": "d_count",
    "at": 0.0,
-   "text": "He says he might be the first to win it for such a spectacular failure.",
+   "text": "Other counts",
+   "style": ""
+  },
+  {
+   "id": "l21_3",
+   "shot": "d_tally",
+   "at": 0.0,
+   "text": "pass sixteen thousand.",
+   "style": ""
+  },
+  {
+   "id": "l22_1",
+   "shot": "a_cal",
+   "at": 0.0,
+   "text": "The next year,",
+   "style": ""
+  },
+  {
+   "id": "l22_2",
+   "shot": "a_hall",
+   "at": 0.0,
+   "text": "Keswani becomes the youngest person ever",
+   "style": ""
+  },
+  {
+   "id": "l22_3",
+   "shot": "a_take",
+   "at": 0.0,
+   "text": "to win a national journalism award.",
+   "style": ""
+  },
+  {
+   "id": "l23_1",
+   "shot": "a_speech",
+   "at": 0.0,
+   "text": "He says he might be the first to win it",
    "style": "sighs"
   },
   {
-   "id": "l24",
-   "shot": "verdict",
+   "id": "l23_2",
+   "shot": "a_fail",
    "at": 0.0,
-   "text": "Twenty-five years later, seven of the company's Indian officials are convicted.",
+   "text": "for such a spectacular failure.",
    "style": ""
   },
   {
-   "id": "l25",
+   "id": "l24_1",
    "shot": "verdict",
    "at": 0.0,
-   "text": "Two years each. Out on bail the same day.",
+   "text": "Twenty-five years later,",
+   "style": ""
+  },
+  {
+   "id": "l24_2",
+   "shot": "v_court",
+   "at": 0.0,
+   "text": "seven of the company's Indian officials",
+   "style": ""
+  },
+  {
+   "id": "l24_3",
+   "shot": "v_seven",
+   "at": 0.0,
+   "text": "are convicted.",
+   "style": ""
+  },
+  {
+   "id": "l25_1",
+   "shot": "v_order",
+   "at": 0.0,
+   "text": "Two years each.",
+   "style": ""
+  },
+  {
+   "id": "l25_2",
+   "shot": "v_bail",
+   "at": 0.0,
+   "text": "Out on bail",
+   "style": ""
+  },
+  {
+   "id": "l25_3",
+   "shot": "v_end",
+   "at": 0.0,
+   "text": "the same day.",
    "style": ""
   }
  ],
@@ -4608,118 +8830,368 @@
    "name": "cloud",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -12.55,
+       1.6,
+       94.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.75,
+       6.5,
+       62.0
+      ]
+     },
+     "lens_mm": 24
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -12.95,
+       1.9,
+       91.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.75,
+       7.0,
+       62.0
+      ]
+     },
+     "lens_mm": 25
     },
-    "lens_mm": 28
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "cloud_roofs",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       16.0,
+       17.0,
+       134.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.0,
+       1.0,
+       92.0
+      ]
+     },
+     "lens_mm": 28
+    },
+    "to": {
+     "at": {
+      "world": [
+       13.0,
+       15.5,
+       128.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.0,
+       1.0,
+       94.0
+      ]
+     },
+     "lens_mm": 28
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "cloud_lane",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "hold": 0.3,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -14.25,
+       1.35,
+       150.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.75,
+       3.2,
+       80.0
+      ]
+     },
+     "lens_mm": 30
+    },
+    "to": {
+     "at": {
+      "world": [
+       -14.3,
+       1.3,
+       146.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.75,
+       3.1,
+       80.0
+      ]
+     },
+     "lens_mm": 31
+    },
+    "ease": "in_out"
    }
   },
   {
    "name": "escape",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       500.35,
+       1.25,
+       301.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       502.15,
+       1.12,
+       300.35
+      ]
+     },
+     "lens_mm": 30,
+     "dof": {
+      "strength": 0.2
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       500.6,
+       1.22,
+       301.1
+      ]
+     },
+     "look_at": {
+      "world": [
+       502.15,
+       1.13,
+       300.35
+      ]
+     },
+     "lens_mm": 34,
+     "dof": {
+      "strength": 0.2
+     }
     },
-    "lens_mm": 28
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "e_faces",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       500.55,
+       1.12,
+       299.1
+      ]
+     },
+     "look_at": {
+      "world": [
+       502.3,
+       1.04,
+       298.7
+      ]
+     },
+     "lens_mm": 32
+    },
+    "to": {
+     "at": {
+      "world": [
+       500.55,
+       1.12,
+       296.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       502.3,
+       1.04,
+       296.1
+      ]
+     },
+     "lens_mm": 32
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "e_ride",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "hold": 0.3,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       498.8,
+       1.0,
+       287.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       498.7,
+       1.0,
+       298.0
+      ]
+     },
+     "lens_mm": 28
+    },
+    "to": {
+     "at": {
+      "world": [
+       498.8,
+       2.4,
+       283.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       498.65,
+       0.9,
+       293.0
+      ]
+     },
+     "lens_mm": 28
+    },
+    "ease": "in_out"
    }
   },
   {
@@ -4727,62 +9199,160 @@
    "duration": "fit",
    "look": {
     "base": "toon_bright",
-    "time": "08:40",
+    "time": "06:55",
     "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
+     "elevation": 5,
+     "azimuth": 80,
+     "color": "#ffb59a",
+     "energy": 0.9,
      "shadows": true
     },
     "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
+     "color": "#e6d2d6",
+     "energy": 0.7,
+     "sky": 0.4
     },
     "fog": {
-     "begin": 60,
-     "end": 900,
+     "begin": 30,
+     "end": 400,
      "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
+     "volumetric": 0.005,
+     "color": "#e8c9c4",
+     "anisotropy": 0.6,
      "length": 64
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
-     "bloom": 0.04,
+     "bloom": 0.05,
      "threshold": 1.2
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
+     "contrast": 1.04,
+     "saturation": 0.85,
+     "vignette": 0.18,
      "grain": 0.0
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       30.0,
+       30.0,
+       176.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -12.0,
+       0.0,
+       104.0
+      ]
+     },
+     "lens_mm": 26
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       25.0,
+       34.0,
+       168.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -12.0,
+       0.0,
+       102.0
+      ]
+     },
+     "lens_mm": 26
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "award",
+   "name": "d_lane",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "06:55",
+    "sun": {
+     "elevation": 5,
+     "azimuth": 80,
+     "color": "#ffb59a",
+     "energy": 0.9,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#e6d2d6",
+     "energy": 0.7,
+     "sky": 0.4
+    },
+    "fog": {
+     "begin": 30,
+     "end": 400,
+     "curve": 1.0,
+     "volumetric": 0.005,
+     "color": "#e8c9c4",
+     "anisotropy": 0.6,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.05,
+     "threshold": 1.2
+    },
+    "grade": {
+     "contrast": 1.04,
+     "saturation": 0.85,
+     "vignette": 0.18,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.2,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -14.15,
+       1.25,
+       128.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.75,
+       1.35,
+       108.0
+      ]
+     },
+     "lens_mm": 30
+    },
+    "to": {
+     "at": {
+      "world": [
+       -14.2,
+       1.27,
+       126.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.75,
+       1.35,
+       108.0
+      ]
+     },
+     "lens_mm": 32
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "d_ledger",
    "duration": "fit",
    "look": {
     "base": "toon_bright",
@@ -4823,21 +9393,582 @@
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       700.0,
+       1.2,
+       300.55
+      ]
+     },
+     "look_at": {
+      "world": [
+       700.02,
+       0.77,
+       300.16
+      ]
+     },
+     "lens_mm": 36
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       700.04,
+       1.12,
+       300.47
+      ]
+     },
+     "look_at": {
+      "world": [
+       700.04,
+       0.77,
+       300.17
+      ]
+     },
+     "lens_mm": 40
     },
-    "lens_mm": 28
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "d_count",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "08:40",
+    "sun": {
+     "elevation": 22,
+     "azimuth": 35,
+     "color": "#ffe2b8",
+     "energy": 1.4,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       699.7,
+       1.6,
+       302.4
+      ]
+     },
+     "look_at": {
+      "world": [
+       700.9,
+       0.45,
+       299.8
+      ]
+     },
+     "lens_mm": 26
+    },
+    "to": {
+     "at": {
+      "world": [
+       699.5,
+       2.1,
+       302.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       700.9,
+       0.4,
+       299.7
+      ]
+     },
+     "lens_mm": 26
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "d_tally",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "08:40",
+    "sun": {
+     "elevation": 22,
+     "azimuth": 35,
+     "color": "#ffe2b8",
+     "energy": 1.4,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "hold": 0.4,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       700.42,
+       1.08,
+       300.42
+      ]
+     },
+     "look_at": {
+      "world": [
+       700.42,
+       0.78,
+       300.1
+      ]
+     },
+     "lens_mm": 40
+    },
+    "to": {
+     "at": {
+      "world": [
+       700.42,
+       1.02,
+       300.36
+      ]
+     },
+     "look_at": {
+      "world": [
+       700.42,
+       0.78,
+       300.11
+      ]
+     },
+     "lens_mm": 44
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "a_cal",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "10:30",
+    "sun": {
+     "elevation": 38,
+     "azimuth": 20,
+     "color": "#fff0d6",
+     "energy": 1.5,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       300.85,
+       1.6,
+       299.25
+      ]
+     },
+     "look_at": {
+      "world": [
+       301.45,
+       1.72,
+       298.17
+      ]
+     },
+     "lens_mm": 38
+    },
+    "to": {
+     "at": {
+      "world": [
+       300.95,
+       1.65,
+       299.05
+      ]
+     },
+     "look_at": {
+      "world": [
+       301.45,
+       1.74,
+       298.17
+      ]
+     },
+     "lens_mm": 42
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "a_hall",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "20:00",
+    "weather": {
+     "fog": 0.1,
+     "wind": 0.0
+    },
+    "ambient": {
+     "color": "#ffe0bd",
+     "energy": 0.55,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 0,
+     "end": 300,
+     "curve": 1.0,
+     "volumetric": 0.035,
+     "color": "#d9b48c",
+     "anisotropy": 0.7,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.55,
+     "bloom": 0.06,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.1,
+     "vignette": 0.25
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       902.6,
+       4.6,
+       309.8
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.0,
+       1.9,
+       296.5
+      ]
+     },
+     "lens_mm": 24
+    },
+    "to": {
+     "at": {
+      "world": [
+       902.0,
+       3.9,
+       307.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.0,
+       1.9,
+       296.5
+      ]
+     },
+     "lens_mm": 26
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "a_take",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "20:00",
+    "weather": {
+     "fog": 0.1,
+     "wind": 0.0
+    },
+    "ambient": {
+     "color": "#ffe0bd",
+     "energy": 0.55,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 0,
+     "end": 300,
+     "curve": 1.0,
+     "volumetric": 0.035,
+     "color": "#d9b48c",
+     "anisotropy": 0.7,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.55,
+     "bloom": 0.06,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.1,
+     "vignette": 0.25
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       900.95,
+       1.75,
+       301.4
+      ]
+     },
+     "look_at": {
+      "world": [
+       899.65,
+       1.72,
+       297.0
+      ]
+     },
+     "lens_mm": 30
+    },
+    "to": {
+     "at": {
+      "world": [
+       900.8,
+       1.78,
+       300.7
+      ]
+     },
+     "look_at": {
+      "world": [
+       899.7,
+       1.74,
+       297.0
+      ]
+     },
+     "lens_mm": 32
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "a_speech",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "20:00",
+    "weather": {
+     "fog": 0.1,
+     "wind": 0.0
+    },
+    "ambient": {
+     "color": "#ffe0bd",
+     "energy": 0.55,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 0,
+     "end": 300,
+     "curve": 1.0,
+     "volumetric": 0.035,
+     "color": "#d9b48c",
+     "anisotropy": 0.7,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.55,
+     "bloom": 0.06,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.1,
+     "vignette": 0.25
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       899.65,
+       1.9,
+       299.1
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.1,
+       1.85,
+       297.0
+      ]
+     },
+     "lens_mm": 34
+    },
+    "to": {
+     "at": {
+      "world": [
+       899.7,
+       1.9,
+       298.85
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.1,
+       1.86,
+       297.0
+      ]
+     },
+     "lens_mm": 37
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "a_fail",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "20:00",
+    "weather": {
+     "fog": 0.1,
+     "wind": 0.0
+    },
+    "ambient": {
+     "color": "#ffe0bd",
+     "energy": 0.55,
+     "sky": 0.0
+    },
+    "fog": {
+     "begin": 0,
+     "end": 300,
+     "curve": 1.0,
+     "volumetric": 0.035,
+     "color": "#d9b48c",
+     "anisotropy": 0.7,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.55,
+     "bloom": 0.06,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.1,
+     "vignette": 0.25
+    }
+   },
+   "hold": 0.5,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       899.4,
+       1.7,
+       298.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.0,
+       1.72,
+       297.0
+      ]
+     },
+     "lens_mm": 32,
+     "dof": {
+      "strength": 0.2
+     }
+    },
+    "to": {
+     "at": {
+      "world": [
+       899.45,
+       1.72,
+       298.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       900.0,
+       1.72,
+       297.0
+      ]
+     },
+     "lens_mm": 35,
+     "dof": {
+      "strength": 0.2
+     }
+    },
+    "ease": "in_out"
    }
   },
   {
@@ -4882,21 +10013,443 @@
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       1101.5,
+       3.25,
+       295.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       1102.2,
+       3.3,
+       294.2
+      ]
+     },
+     "lens_mm": 38
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1101.6,
+       3.3,
+       295.4
+      ]
+     },
+     "look_at": {
+      "world": [
+       1102.2,
+       3.32,
+       294.2
+      ]
+     },
+     "lens_mm": 42
     },
-    "lens_mm": 28
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "v_court",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "08:40",
+    "sun": {
+     "elevation": 22,
+     "azimuth": 35,
+     "color": "#ffe2b8",
+     "energy": 1.4,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       1100.25,
+       2.2,
+       304.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       1100.0,
+       1.15,
+       297.4
+      ]
+     },
+     "lens_mm": 26
+    },
+    "to": {
+     "at": {
+      "world": [
+       1100.2,
+       2.05,
+       303.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       1100.0,
+       1.15,
+       297.4
+      ]
+     },
+     "lens_mm": 27
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "v_seven",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "08:40",
+    "sun": {
+     "elevation": 22,
+     "azimuth": 35,
+     "color": "#ffe2b8",
+     "energy": 1.4,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       1098.5,
+       1.3,
+       296.55
+      ]
+     },
+     "look_at": {
+      "world": [
+       1100.6,
+       1.15,
+       298.0
+      ]
+     },
+     "lens_mm": 28
+    },
+    "to": {
+     "at": {
+      "world": [
+       1098.65,
+       1.3,
+       296.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       1100.8,
+       1.15,
+       298.0
+      ]
+     },
+     "lens_mm": 30
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "v_order",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "08:40",
+    "sun": {
+     "elevation": 22,
+     "azimuth": 35,
+     "color": "#ffe2b8",
+     "energy": 1.4,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       1100.12,
+       1.8,
+       295.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       1100.12,
+       1.39,
+       295.5
+      ]
+     },
+     "lens_mm": 40
+    },
+    "to": {
+     "at": {
+      "world": [
+       1100.12,
+       1.75,
+       295.85
+      ]
+     },
+     "look_at": {
+      "world": [
+       1100.12,
+       1.39,
+       295.5
+      ]
+     },
+     "lens_mm": 44
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "v_bail",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "08:40",
+    "sun": {
+     "elevation": 22,
+     "azimuth": 35,
+     "color": "#ffe2b8",
+     "energy": 1.4,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.12,
+     "grain": 0.0
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       1160.9,
+       2.2,
+       306.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       1160.0,
+       1.2,
+       299.0
+      ]
+     },
+     "lens_mm": 38
+    },
+    "to": {
+     "at": {
+      "world": [
+       1160.75,
+       2.1,
+       306.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       1160.0,
+       1.2,
+       299.0
+      ]
+     },
+     "lens_mm": 40
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "v_end",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "11:00",
+    "sun": {
+     "elevation": 22,
+     "azimuth": 35,
+     "color": "#ffe2b8",
+     "energy": 1.4,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#dfe6f2",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 60,
+     "end": 900,
+     "curve": 1.0,
+     "volumetric": 0.004,
+     "color": "#f2dcc0",
+     "anisotropy": 0.5,
+     "length": 64
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.2
+    },
+    "ssao": true,
+    "grade": {
+     "contrast": 1.05,
+     "saturation": 0.8,
+     "vignette": 0.22,
+     "grain": 0.0
+    }
+   },
+   "hold": 1.5,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -13.305000000000001,
+       1.35,
+       23.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.2,
+       22.55
+      ]
+     },
+     "lens_mm": 28,
+     "dof": {
+      "strength": 0.15
+     }
+    },
+    "to": {
+     "at": {
+      "world": [
+       -13.505,
+       1.37,
+       23.23
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.2,
+       22.55
+      ]
+     },
+     "lens_mm": 29,
+     "dof": {
+      "strength": 0.15
+     }
+    },
+    "ease": "in_out"
    }
   }
  ]

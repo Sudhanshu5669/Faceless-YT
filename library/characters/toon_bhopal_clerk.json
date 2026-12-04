@@ -1,0 +1,29 @@
+{
+ "id": "toon_bhopal_clerk",
+ "description": "A Madhya Pradesh government clerk, 1984 (generic: safari suit, round glasses)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.42,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#2a2420"
+  },
+  "outfit": {
+   "style": "safari",
+   "color": "#b9a886"
+  },
+  "shoes": "#2b211b",
+  "mustache": "#2a2420",
+  "accessories": [
+   "round_glasses"
+  ],
+  "face": "neutral",
+  "girth": 1.06
+ }
+}

@@ -7,6 +7,7 @@
 ##
 ## params (all times are word references, resolved to scene seconds):
 ##   night:      [[from, to], ...]   street lamps, floodlights, stack beacons on; room tube lights brighter
+##   abandoned:  [[from, to], ...]   the plant today: tube lights dead, the safety tiles dusty grey
 ##   tiles_on:   [t1, t2, t3, t4]    each safety tile lights green (REFRIGERATION, SCRUBBER, FLARE, WATER CURTAIN)
 ##   tiles_off:  [t1, t2, t3, t4]    each tile goes dark again (or one time for all four)
 ##   tile_spans: [[[on, off], ...] x4] when given, each tile is lit exactly inside its spans (overrides the two above)
@@ -320,6 +321,7 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	var p: Dictionary = g.get("params", {})
 	var A: Dictionary = node.get_meta("anchors")
 	var night := _in(p.get("night", []), t)
+	var dead := _in(p.get("abandoned", []), t)      # today: power long gone, the tubes and the tiles dead
 	var L := node.get_node("lights")
 	for c in L.get_children():
 		var nm := String(c.name)
@@ -331,7 +333,7 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 			c.light_energy = 0.8 if night else 0.0
 			c.visible = night
 		elif nm.begins_with("tube"):
-			c.light_energy = 0.9
+			c.light_energy = 0.0 if dead else 0.9
 		elif nm == "window_fill":
 			c.light_energy = 0.0 if night else 1.4
 	_mat_emit("lamp_glass", 40.0 if night else 0.0)
@@ -350,10 +352,10 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 		_mat_emit("cr_tile%d" % i, (0.32 if night else 0.85) if lit else 0.0)
 		if _mats.has("cr_tile%d" % i):   # a dead lamp is a dull grey window, so its going out reads at night too
 			(_mats["cr_tile%d" % i] as ShaderMaterial).set_shader_parameter("tint",
-				Vector3(0.78, 0.8, 0.76) if lit or not night else Vector3(0.1, 0.105, 0.1))
+				Vector3(0.78, 0.8, 0.76) if (lit or not night) and not dead else Vector3(0.1, 0.105, 0.1) if night else Vector3(0.2, 0.19, 0.17))
 		(L.get_node("tile_glow_%d" % i) as OmniLight3D).light_energy = (0.12 if night else 0.3) if lit else 0.0
 	for i in 4:
-		_mat_emit("cr_tube%d" % i, 6.0)
+		_mat_emit("cr_tube%d" % i, 0.0 if dead else 6.0)
 	# cutaway: the block sinks (open) or vanishes; the liquid shows, rising (fill) or full
 	var cut := _in(p.get("cutaway", []), t)
 	var model := node.get_node("model")

@@ -1,0 +1,26 @@
+{
+ "id": "toon_keswani_mother",
+ "description": "Keswani's mother, Bhopal 1984 (generic elder, white saree)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.3,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bun",
+   "color": "#bdb8b0"
+  },
+  "outfit": {
+   "style": "longdress",
+   "color": "#ece7dc",
+   "accent": "#8a5a3a"
+  },
+  "shoes": "#3a2a20",
+  "face": "neutral",
+  "girth": 1.02
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "toon_bhopal_accused_g",
+ "description": "One of the seven former Union Carbide India officials convicted in 2010 (generic elder; no likeness)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.4,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "side",
+   "color": "#e8e6e0"
+  },
+  "outfit": {
+   "style": "suit",
+   "color": "#5a4e42"
+  },
+  "shoes": "#2b211b",
+  "face": "neutral",
+  "girth": 1.06,
+  "accessories": [
+   "rimless"
+  ]
+ }
+}

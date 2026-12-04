@@ -1,0 +1,30 @@
+{
+ "id": "toon_keswani_father",
+ "description": "Keswani's father, Bhopal 1984 (generic elder)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.4,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#dcdad4"
+  },
+  "outfit": {
+   "style": "kurta",
+   "color": "#e9e2cf",
+   "vest": "#5a4a3a"
+  },
+  "shoes": "#5a3a22",
+  "mustache": "#dcdad4",
+  "accessories": [
+   "round_glasses"
+  ],
+  "face": "neutral",
+  "girth": 1.05
+ }
+}

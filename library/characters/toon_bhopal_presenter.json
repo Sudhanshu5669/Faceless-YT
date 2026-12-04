@@ -1,0 +1,29 @@
+{
+ "id": "toon_bhopal_presenter",
+ "description": "The presenter at the 1985 B.D. Goenka award (generic elder: kurta and Nehru jacket; no likeness)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.42,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#cfcac2"
+  },
+  "outfit": {
+   "style": "kurta",
+   "color": "#f1ede2",
+   "vest": "#2f3a4a"
+  },
+  "shoes": "#2b211b",
+  "accessories": [
+   "glasses"
+  ],
+  "face": "neutral",
+  "girth": 1.08
+ }
+}

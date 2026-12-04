@@ -1,0 +1,25 @@
+{
+ "id": "toon_keswani_sister",
+ "description": "Keswani's sister, Bhopal 1984 (generic: salwar kameez)",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.32,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "bob",
+   "color": "#1b1716"
+  },
+  "outfit": {
+   "style": "kurta",
+   "color": "#c4486a"
+  },
+  "shoes": "#3a2a20",
+  "face": "neutral",
+  "girth": 0.92
+ }
+}

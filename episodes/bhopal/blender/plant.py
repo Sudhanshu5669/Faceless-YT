@@ -570,6 +570,9 @@ def boundary(M, col, y=-72, gate_x=6, night=False):
     return {"gate": (gate_x, y, 0), "sign": (gate_x, y - 0.55, 5.9)}
 
 
+LANES = [(-108.0, -102.5), (-62.0, -56.5), (-18.5, -11.0), (24.0, 29.5), (68.0, 73.5), (112.0, 117.5)]   # x ranges
+
+
 def basti(M, col, y0=-78, y1=-150, x0=-150, x1=160):
     """Jayaprakash Nagar outside the wall: small flat-roofed houses in bright limewash, water drums, tin sheds."""
     r = rng(SEED, "basti")
@@ -579,6 +582,10 @@ def basti(M, col, y0=-78, y1=-150, x0=-150, x1=160):
         x = x0 + r.uniform(0, 3)
         while x < x1:
             w, d = r.uniform(3.5, 6.0), r.uniform(4.0, 6.0)
+            lane = next((b for a_, b in LANES if x < b and x + w > a_), None)
+            if lane is not None:          # a north-south lane: no house here (the one at x -18.5..-11 looks up at the stack)
+                x = lane + r.uniform(0.0, 0.4)
+                continue
             h = r.choice([3.0, 3.2, 3.4, 6.2, 6.4])
             m = M[f"house{r.randrange(8)}"]
             nm = f"house_{row}_{x:.0f}"
