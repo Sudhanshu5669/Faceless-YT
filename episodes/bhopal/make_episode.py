@@ -130,12 +130,14 @@ def hook():
 
 def tank():
     shots = [
+        # start on E610 (the plate), then the block over its south half sinks away: the empty tank in section
         {"name": "t_plate", "duration": "fit", "look": DAY,
-         "camera": move(cam((X610 + 6.5, 0.9, LIP + 3.6), (X610 + 3, 2.2, LIP), 26),
-                        cam((X610 + 0.5, 1.2, LIP + 2.85), (X610, 2.25, LIP), 31))},
+         "camera": move(cam((X610 + 5.0, 1.0, LIP + 4.2), (X610 + 1.2, 2.0, LIP), 27),
+                        cam((X610 + 0.3, 2.3, LIP + 2.4), (X610, 1.6, CZ), 30))},
+        # the section fills with MIC as the level indicator above it rolls to 42 (both in frame, stacked)
         {"name": "t_counter", "duration": "fit", "look": DAY,
-         "camera": move(cam((X610 + 0.45, 3.85, CZ + 0.85), (X610, 4.1, CZ - 0.9), 34, dof={"strength": 0.2}),
-                        cam((X610 + 0.3, 3.9, CZ + 0.55), (X610, 4.1, CZ - 0.9), 36, dof={"strength": 0.2}))},
+         "camera": move(cam((X610 + 1.3, 3.1, CZ + 5.0), (X610, 2.6, CZ), 30),
+                        cam((X610 + 1.0, 3.0, CZ + 4.6), (X610, 2.55, CZ), 31))},
         {"name": "t_section", "duration": "fit", "look": DAY,
          "camera": move(cam((X610 + 0.1, 2.1, CZ + 4.0), (X610, 2.1, CZ), 29),
                         cam((X610 + 0.15, 2.05, CZ + 4.8), (X610, 2.05, CZ), 28))},
@@ -153,8 +155,10 @@ def plant_gag():
                 "night": [[{"shot": "h_night"}, {"shot": "t_plate"}]],
                 "tiles_on": [W("l1_2", "had"), W("l1_2", "four"), W("l1_2", "safety"), W("l1_2", "systems")],
                 "tiles_off": W("l2_2", "not"),
-                "cutaway": [[{"shot": "t_counter"}, {"shot": "t_gas"}]],
-                "counter": {"from": W("l3_2", "forty-two", -0.2), "to": W("l3_2", "tonnes"), "value": 42},
+                "cutaway": [[W("l3_1", "610", -0.1), {"shot": "t_gas"}]],
+                "open": {"from": W("l3_1", "610", -0.1), "to": W("l3_1", "610", 0.55)},
+                "fill": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2)},
+                "counter": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2), "value": 42},
                 "gas": {"from": W("l3_4", "a", -0.9), "to": W("l3_4", "air.", -0.1)},
                 "hide": {"store_shade": [[{"shot": "t_plate"}, {"shot": "sketch"}]]},
             }}

@@ -141,22 +141,45 @@
     "cutaway": [
      [
       {
-       "shot": "t_counter"
+       "line": "l3_1",
+       "word": "610",
+       "offset": -0.1
       },
       {
        "shot": "t_gas"
       }
      ]
     ],
-    "counter": {
+    "open": {
      "from": {
-      "line": "l3_2",
-      "word": "forty-two",
-      "offset": -0.2
+      "line": "l3_1",
+      "word": "610",
+      "offset": -0.1
+     },
+     "to": {
+      "line": "l3_1",
+      "word": "610",
+      "offset": 0.55
+     }
+    },
+    "fill": {
+     "from": {
+      "shot": "t_counter"
      },
      "to": {
       "line": "l3_2",
-      "word": "tonnes"
+      "word": "tonnes",
+      "offset": 0.2
+     }
+    },
+    "counter": {
+     "from": {
+      "shot": "t_counter"
+     },
+     "to": {
+      "line": "l3_2",
+      "word": "tonnes",
+      "offset": 0.2
      },
      "value": 42
     },
@@ -828,36 +851,36 @@
     "from": {
      "at": {
       "world": [
-       11.5,
-       0.9,
-       36.4
+       10.0,
+       1.0,
+       37.0
       ]
      },
      "look_at": {
       "world": [
-       8.0,
-       2.2,
+       6.2,
+       2.0,
        32.8
       ]
      },
-     "lens_mm": 26
+     "lens_mm": 27
     },
     "to": {
      "at": {
       "world": [
-       5.5,
-       1.2,
-       35.65
+       5.3,
+       2.3,
+       35.199999999999996
       ]
      },
      "look_at": {
       "world": [
        5.0,
-       2.25,
-       32.8
+       1.6,
+       26.0
       ]
      },
-     "lens_mm": 31
+     "lens_mm": 30
     },
     "ease": "in_out"
    }
@@ -907,42 +930,36 @@
     "from": {
      "at": {
       "world": [
-       5.45,
-       3.85,
-       26.85
+       6.3,
+       3.1,
+       31.0
       ]
      },
      "look_at": {
       "world": [
        5.0,
-       4.1,
-       25.1
+       2.6,
+       26.0
       ]
      },
-     "lens_mm": 34,
-     "dof": {
-      "strength": 0.2
-     }
+     "lens_mm": 30
     },
     "to": {
      "at": {
       "world": [
-       5.3,
-       3.9,
-       26.55
+       6.0,
+       3.0,
+       30.6
       ]
      },
      "look_at": {
       "world": [
        5.0,
-       4.1,
-       25.1
+       2.55,
+       26.0
       ]
      },
-     "lens_mm": 36,
-     "dof": {
-      "strength": 0.2
-     }
+     "lens_mm": 31
     },
     "ease": "in_out"
    }

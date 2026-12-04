@@ -10,6 +10,9 @@
 ##   tiles_on:   [t1, t2, t3, t4]    each safety tile lights green (REFRIGERATION, SCRUBBER, FLARE, WATER CURTAIN)
 ##   tiles_off:  [t1, t2, t3, t4]    each tile goes dark again (or one time for all four)
 ##   cutaway:    [[from, to], ...]   the concrete block over E610's south half is removed (tank in section)
+##   open:       {"from", "to"}      instead of vanishing, the block (with its plate and sampling line) sinks into the
+##                                   ground over this time, revealing the section (user, 2026-12-05)
+##   fill:       {"from", "to"}      the liquid MIC rises in the section from empty to its level (else it is full)
 ##   counter:    {"from", "to", "value"}   the E610 level indicator rolls 00 -> value
 ##   gas:        {"from", "to"}      heavy vapour from E610's sampling valve: over the lip, down the face, pooling
 ## Anchors returned: room.panel (the safety tiles), e610.plate, e610.valve, e610.section, gate, mic.top, flare.tip,
@@ -42,6 +45,7 @@ uniform vec3 corr_dir = vec3(1.0, 0.0, 0.0);
 uniform vec3 emission = vec3(0.0);
 uniform float emit = 0.0;
 uniform float alpha = 1.0;
+uniform float clip_y = 100000.0;
 varying vec3 wpos;
 varying vec3 wnrm;
 void vertex() {
@@ -98,7 +102,7 @@ const DOUBLE_SIDED := ["steel_tank"]   # seen from inside in the cutaway
 
 
 func _shader(alpha: bool, double: bool = false) -> Shader:
-	var code := SHADER.replace("ALPHA_PLACEHOLDER", "ALPHA = alpha;" if alpha else "")
+	var code := SHADER.replace("ALPHA_PLACEHOLDER", "ALPHA = alpha; if (wpos.y > clip_y) { discard; }" if alpha else "")
 	if alpha:
 		code = code.replace("render_mode depth_draw_opaque;", "render_mode depth_draw_always, cull_disabled;")
 	elif double:
@@ -176,6 +180,19 @@ func build(g: Dictionary) -> Node3D:
 	_lights(root, A)
 	_level_indicator(root, A)
 	_gas(root, g)
+	var surf := MeshInstance3D.new()
+	surf.name = "e610_surface"
+	var pm := PlaneMesh.new()
+	pm.size = Vector2(1, 1)
+	surf.mesh = pm
+	var sm := StandardMaterial3D.new()
+	sm.albedo_color = Color(0.72, 0.68, 0.42, 0.85)
+	sm.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	sm.roughness = 0.04
+	sm.cull_mode = BaseMaterial3D.CULL_DISABLED
+	surf.material_override = sm
+	surf.visible = false
+	root.add_child(surf)
 	return root
 
 
@@ -331,18 +348,46 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	_mat_emit("cr_tube0", 12.0 if night else 6.0)
 	for i in range(1, 4):
 		_mat_emit("cr_tube%d" % i, 12.0 if night else 6.0)
-	# cutaway
+	# cutaway: the block sinks (open) or vanishes; the liquid shows, rising (fill) or full
 	var cut := _in(p.get("cutaway", []), t)
 	var model := node.get_node("model")
-	for nm in ["E610_cut"]:
-		var c := model.find_child(nm, true, false)
-		if c:
-			c.visible = not cut
-	for c in model.find_children("E610_sample*", "", true, false):
-		c.visible = not cut
+	var sink := 0.0
+	if cut and p.has("open"):
+		var op: Dictionary = p["open"]
+		sink = Motion.smooth(clampf((t - float(op["from"])) / maxf(0.01, float(op["to"]) - float(op["from"])), 0.0, 1.0))
+	elif cut:
+		sink = 1.0
+	var block: Array = [model.find_child("E610_cut", true, false)]
+	block.append_array(model.find_children("E610_sample*", "", true, false))
+	block.append_array(model.find_children("E610_plate*", "", true, false))
+	for c in block:
+		if c == null:
+			continue
+		if not c.has_meta("y0"):
+			c.set_meta("y0", c.position.y)
+		c.position.y = float(c.get_meta("y0")) - 3.2 * sink
+		c.visible = sink < 1.0
 	var liq := model.find_child("E610_liquid", true, false)
+	var e6: Array = A["store.E610"]
+	var R := float(A["store.R"]) - 0.03
+	var zc := float(e6[1])
+	var full := zc - R + 0.72 * 2.0 * R
+	var level := full
+	if p.has("fill"):
+		var fp: Dictionary = p["fill"]
+		var k := Motion.smooth(clampf((t - float(fp["from"])) / maxf(0.01, float(fp["to"]) - float(fp["from"])), 0.0, 1.0))
+		level = lerpf(zc - R - 0.01, full, k)
+	if _mats.has("mic_liquid"):
+		(_mats["mic_liquid"] as ShaderMaterial).set_shader_parameter("clip_y", level)
 	if liq:
 		liq.visible = cut
+	var surf := node.get_node("e610_surface") as MeshInstance3D
+	var dy := level - zc
+	surf.visible = cut and level > zc - R + 0.02 and level < full - 0.001
+	if surf.visible:
+		var w := 2.0 * sqrt(maxf(0.0, R * R - dy * dy))
+		surf.position = Vector3(float(e6[0]), level, float(e6[2]) - 2.48)
+		surf.scale = Vector3(w, 1.0, 4.95)
 	# hidden pieces: {"store_shade": [[from, to]], ...} (node name prefixes)
 	var hide: Dictionary = p.get("hide", {})
 	for prefix in hide:
