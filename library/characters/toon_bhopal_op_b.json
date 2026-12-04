@@ -1,0 +1,28 @@
+{
+ "id": "toon_bhopal_op_b",
+ "description": "MIC unit control-room operator, 1984: pale blue shirt, combed-back hair, glasses.",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.45,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "slick",
+   "color": "#242226"
+  },
+  "outfit": {
+   "style": "shirt",
+   "color": "#a9bccb"
+  },
+  "shoes": "#2a2420",
+  "face": "neutral",
+  "girth": 1.0,
+  "accessories": [
+   "glasses"
+  ]
+ }
+}

@@ -49,6 +49,14 @@ LINE_CUTS = {
     "l1": ("The Bhopal pesticide plant", "had four safety systems", "to stop a poison gas leak."),
     "l2": ("The night it leaked,", "not one of them worked."),
     "l3": ("Inside tank 610", "sit forty-two tonnes", "of methyl isocyanate,", "a gas twice as heavy as air."),
+    "l8": ("The second of December, 1984:", "water gets into tank 610."),
+    "l10": ("Safety system one was meant to keep it cold.", "To save money, it's been switched off."),
+    "l11": ("At eleven,", "the pressure gauge reads five times normal."),
+    "l13": ("Just after half past twelve,", "a safety valve bursts.", "The gas pours out."),
+    "l14": ("Safety system two, the scrubber", "that should neutralise it,", "is on standby."),
+    "l15": ("Safety system three,", "the flare tower that should burn it,", "is waiting for a new pipe."),
+    "l16": ("Safety system four, the water sprays,", "can't reach the top of the stack."),
+    "l17": ("At ten to one,", "the siren sounds.", "Then someone switches it off."),
 }
 
 NARRATION = {
@@ -100,7 +108,7 @@ DAY = {
 }
 NIGHT = {
     "base": "night_fog", "time": "00:45", "weather": {"fog": 0.25, "wind": 0.1},
-    "glow": {"enabled": True, "intensity": 0.7, "bloom": 0.08, "threshold": 1.0},
+    "glow": {"enabled": True, "intensity": 0.45, "bloom": 0.04, "threshold": 1.5},
     "grade": {"contrast": 1.12, "saturation": 1.1, "vignette": 0.3},
 }
 FX, PZ = -15.255, 22.55          # the panel face (x) and the safety tiles (z), from plant_anchors.json
@@ -149,10 +157,134 @@ def tank():
     return shots, lines
 
 
+# --- the night: lines 8-17 (each safeguard fails on its own line; its lamp dies on the panel) --------------------
+CLK = (-15.725, 2.6, PZ)               # the wall clock above the safety column (night.gd)
+GAUGE = (FX + 0.09, 1.92, PZ - 0.68)   # E610's pressure gauge on the board
+TEMP = (X610 - 0.9, 3.55, CZ - 1.6)    # E610's temperature gauge on the mound
+STACK = (-14.8, 33.0, -9.6)
+SCRUB = (-17.0, 0.0, -9.0)
+FLARE = (-30.0, 0.0, -22.0)
+SWITCH = (-2.16, 0.78, 23.3)
+
+
+def panel_cam(x=1.45, y=1.42, z=0.55, look_y=1.15, mm=31):
+    return cam((FX + x, y, PZ + z), (FX, look_y, PZ), mm, dof={"strength": 0.15})
+
+
+def night():
+    N = NIGHT
+    shots = [
+        {"name": "w_cal", "duration": "fit", "look": N,
+         "camera": move(cam((-12.6, 1.45, 24.6), (-12.9, 1.72, 26.3), 34), cam((-12.75, 1.55, 25.0), (-12.9, 1.74, 26.3), 38))},
+        {"name": "w_hose", "duration": "fit", "look": N,
+         "camera": move(cam((3.6, 0.6, 11.8), (-1.5, 1.05, 9.4), 26), cam((1.0, 0.85, 10.7), (-1.5, 1.15, 9.45), 30))},
+        {"name": "w_heat", "duration": "fit", "look": N,
+         "camera": move(cam((TEMP[0] + 0.25, TEMP[1] + 0.02, TEMP[2] + 0.75), (TEMP[0], TEMP[1] - 0.12, TEMP[2]), 40),
+                        cam((TEMP[0] + 0.15, TEMP[1] + 0.02, TEMP[2] + 0.6), (TEMP[0], TEMP[1] - 0.1, TEMP[2]), 42))},
+        {"name": "c_fridge", "duration": "fit", "look": N,
+         "camera": move(cam((-4.0, 1.35, 34.2), (-1.0, 0.95, 29.4), 26), cam((-3.3, 1.15, 32.6), (-0.9, 0.95, 29.2), 28))},
+        {"name": "c_lamp1", "duration": "fit", "look": N,   # lamp 1 (top) dies on "off"; tiles kept above the captions
+         "camera": move(panel_cam(1.5, 1.4, 0.45, 1.22), panel_cam(1.3, 1.42, 0.4, 1.26))},
+        {"name": "g_clock", "duration": "fit", "look": N,
+         "camera": move(cam((CLK[0] + 0.95, 2.45, PZ + 0.3), CLK, 40), cam((CLK[0] + 0.8, 2.48, PZ + 0.25), CLK, 42))},
+        {"name": "g_gauge", "duration": "fit", "look": N,
+         "camera": move(cam((GAUGE[0] + 0.8, 1.9, GAUGE[2] + 0.3), (GAUGE[0], 1.76, GAUGE[2]), 40),
+                        cam((GAUGE[0] + 0.66, 1.91, GAUGE[2] + 0.24), (GAUGE[0], 1.78, GAUGE[2]), 42))},
+        {"name": "g_op", "duration": "fit", "look": N, "hold": 0.3,
+         # he faces the camera (-z), the board on his left: taps the gauge with his left hand, deadpan
+         "camera": move(cam((FX + 1.0, 1.5, PZ - 2.5), (FX + 0.3, 1.32, PZ - 0.5), 28),
+                        cam((FX + 0.95, 1.5, PZ - 2.3), (FX + 0.3, 1.32, PZ - 0.5), 30))},
+        {"name": "b_clock", "duration": "fit", "look": N,
+         "camera": move(cam((CLK[0] + 0.8, 2.48, PZ - 0.3), CLK, 42), cam((CLK[0] + 0.7, 2.5, PZ - 0.25), CLK, 44))},
+        {"name": "b_valve", "duration": "fit", "look": N, "shake": [{"t": W("l13_2", "bursts."), "amount": 0.8}],
+         # side-on at the mound top, long lens: the red relief valve jolts and the jet goes up against the night
+         "camera": move(cam((X610 + 1.4, 3.6, CZ - 1.2), (X610 - 1.2, 4.6, CZ - 3.5), 38),
+                        cam((X610 + 1.6, 3.55, CZ - 1.0), (X610 - 1.2, 5.0, CZ - 3.5), 34))},
+        {"name": "b_plume", "duration": "fit", "look": N,
+         "camera": move(cam((4, 37, 10), (-14, 31, -8), 26, far=3000), cam((3, 35, 9), (-12, 29, -6), 25, far=3000))},
+        {"name": "s_crane", "duration": "fit", "look": N,   # the scrubber column and its stack, the gas above
+         "camera": move(cam((-27, 1.6, -17), (-16.5, 10, -9), 22, far=3000), cam((-27, 2.2, -17.5), (-15.5, 24, -9.3), 22, far=3000))},
+        {"name": "s_through", "duration": "fit", "look": N,   # its caustic pump stands idle, the flow gauge at zero
+         "camera": move(cam((-13.6, 1.0, -4.6), (-15.5, 0.9, -6.6), 30), cam((-14.0, 1.05, -4.9), (-15.45, 1.0, -6.5), 34))},
+        {"name": "s_lamp2", "duration": "fit", "look": N, "camera": move(panel_cam(1.45, 1.4, 0.35, 1.2), panel_cam(1.28, 1.4, 0.3, 1.22))},
+        {"name": "f_tower", "duration": "fit", "look": N,
+         "camera": move(cam((-23.5, 1.5, -12.5), (-30, 6, -22), 22, far=3000), cam((-23.5, 1.6, -12.5), (-30, 26, -22), 22, far=3000))},
+        {"name": "f_tip", "duration": "fit", "look": N,   # past the dead flare tip: the gas pours out of the stack beyond
+         "camera": move(cam((-35.5, 36.2, -24.0), (-14.8, 31.0, -9.6), 28, far=3000),
+                        cam((-35.0, 36.4, -23.6), (-14.8, 30.5, -9.6), 30, far=3000))},
+        {"name": "f_lamp3", "duration": "fit", "look": N, "camera": move(panel_cam(1.42, 1.38, 0.25, 1.18), panel_cam(1.25, 1.38, 0.2, 1.2))},
+        {"name": "p_sprays", "duration": "fit", "look": N,   # behind the hose crews: the arcs go up toward the stack
+         "camera": move(cam((-28.5, 1.4, -15.5), (-16, 7, -9.6), 22, far=3000), cam((-28.0, 1.7, -15.0), (-15.5, 12, -9.6), 22, far=3000))},
+        {"name": "p_short", "duration": "fit", "look": N,     # the whole height: water tops out a third of the way up
+         "camera": move(cam((-38, 4, -2), (-15.5, 15, -9.6), 24, far=3000), cam((-37, 5, -3), (-15.5, 20, -9.6), 24, far=3000))},
+        {"name": "x_panel", "duration": "fit", "look": N,     # the clock at 12:50 above the board, lamp 4 dies
+         "camera": move(cam((FX + 2.2, 2.3, PZ + 0.45), (FX, 2.0, PZ), 26), cam((FX + 2.0, 2.32, PZ + 0.4), (FX, 2.05, PZ), 27))},
+        {"name": "x_siren", "duration": "fit", "look": N,   # up the pole to the horn, trembling as it wails
+         "camera": move(cam((-9.5, 6.5, 73.5), (-6, 11.4, 69), 26, far=3000), cam((-9.0, 8.0, 73.0), (-6, 12.4, 69), 30, far=3000))},
+        {"name": "x_switch", "duration": "fit", "look": N, "hold": 0.3,   # side-on: his right hand finds the lever, pulls it down
+         "camera": move(cam((SWITCH[0] - 0.5, 1.35, SWITCH[2] + 2.3), (SWITCH[0] - 0.2, 1.05, SWITCH[2]), 28),
+                        cam((SWITCH[0] - 0.45, 1.33, SWITCH[2] + 2.05), (SWITCH[0] - 0.18, 1.05, SWITCH[2]), 30))},
+    ]
+    lines = {"l8_1": "w_cal", "l8_2": "w_hose", "l9": "w_heat", "l10_1": "c_fridge", "l10_2": "c_lamp1",
+             "l11_1": "g_clock", "l11_2": "g_gauge", "l12": "g_op", "l13_1": "b_clock", "l13_2": "b_valve",
+             "l13_3": "b_plume", "l14_1": "s_crane", "l14_2": "s_through", "l14_3": "s_lamp2", "l15_1": "f_tower",
+             "l15_2": "f_tip", "l15_3": "f_lamp3", "l16_1": "p_sprays", "l16_2": "p_short", "l17_1": "x_panel",
+             "l17_2": "x_siren", "l17_3": "x_switch"}
+    night_on = {"shot": "w_cal"}
+    gags = [
+        {"id": "night", "script": "gags/night.gd", "t": night_on, "at": P(0, 0, 0),
+         "shown": [[night_on, {"shot": "cloud"}]],
+         "params": {
+             "clock": [[night_on, "21:40"], [{"shot": "g_clock"}, "23:00"], [{"shot": "b_clock"}, "00:40"],
+                       [{"shot": "x_panel"}, "00:50"]],
+             "pressure": [[{"shot": "g_gauge"}, 2], [W("l11_2", "five"), 2], [W("l11_2", "normal."), 10],
+                          [{"shot": "b_clock"}, 40], [W("l13_2", "bursts."), 55]],
+             "temperature": [[{"shot": "w_heat"}, 15], [W("l9", "up.", 0.3), 32]],
+             "burst": W("l13_2", "bursts."),
+             "plume": {"from": W("l13_2", "bursts.", 0.2)},
+             "flush": [{"shot": "w_hose"}, {"shot": "w_heat"}],
+             "sprays": [{"shot": "p_sprays"}, {"shot": "x_panel"}],
+             "siren": [W("l17_2", "siren"), W("l17_3", "off.", 0.15)],
+             "switch_off": W("l17_3", "switches", 0.12),
+             "hands": [{"actor": "op_b", "target": "gauge", "side": "l", "from": W("l12", "decide"), "to": W("l12", "broken.", 0.5),
+                        "taps": 2},
+                       {"actor": "op_a", "target": "lever", "side": "r", "from": {"shot": "x_switch"}, "to": W("l17_3", "off.", 0.3)}],
+         }},
+        {"id": "calendar_1984", "script": "library:display", "t": night_on, "at": P(-12.9, 1.72, 26.3),
+         "face": P(-12.9, 1.72, 20), "shown": [[night_on, {"shot": "w_hose"}]],
+         "params": {"kind": "calendar", "size": 0.55,
+                    "pages": [{"top": "DECEMBER 1984", "big": "1"}, {"top": "DECEMBER 1984", "big": "2"}],
+                    "flips": {"from": W("l8_1", "second"), "land": W("l8_1", "December,")}}},
+    ]
+    actors = [
+        {"id": "op_b", "character": "toon_bhopal_op_b", "at": P(FX + 0.5, 0, PZ - 0.42), "facing": P(FX + 0.6, 0, PZ - 3.0),
+         "action": "idle", "shown": [[{"shot": "g_gauge"}, {"shot": "b_clock"}]],
+         "cues": [{"t": {"shot": "g_op"}, "expression": "neutral"}, {"t": W("l12", "broken."), "expression": "deadpan"}]},
+        {"id": "op_a", "character": "toon_bhopal_op_a", "at": P(SWITCH[0] - 0.45, 0, SWITCH[2] - 0.1),
+         "facing": P(SWITCH[0], 0, SWITCH[2] + 0.05), "action": "idle",
+         "shown": [[{"shot": "x_switch"}, {"shot": "cloud"}]], "cues": [{"t": {"shot": "x_switch"}, "expression": "neutral"}]},
+        {"id": "hose_man", "character": "toon_bhopal_worker_a", "at": P(-3.4, 0, 10.7), "facing": P(-1.5, 0, 9.4),
+         "action": "idle", "shown": [[{"shot": "w_hose"}, {"shot": "w_heat"}]]},
+        {"id": "looker", "character": "toon_bhopal_worker_b", "at": P(-11.2, 0, -2.4), "facing": P(-14.8, 30, -9.6),
+         "action": "look_up_shock", "shown": [[{"shot": "s_through"}, {"shot": "s_lamp2"}]]},
+    ]
+    crews = [(-21.0, -12.5, "toon_bhopal_worker_a"), (-23.2, -10.0, "toon_bhopal_worker_c"), (-20.4, -15.2, "toon_bhopal_worker_b")]
+    for i, (x, z, ch) in enumerate(crews):
+        actors.append({"id": f"crew_{i}", "character": ch, "at": P(x, 0, z), "facing": P(STACK[0], 0, STACK[2]),
+                       "action": "idle", "shown": [[{"shot": "p_sprays"}, {"shot": "x_panel"}]]})
+    return shots, lines, gags, actors
+
+
 def plant_gag():
     return {"id": "plant", "script": "gags/plant.gd", "t": 0, "at": P(0, 0, 0),
             "params": {
-                "night": [[{"shot": "h_night"}, {"shot": "t_plate"}]],
+                "night": [[{"shot": "h_night"}, {"shot": "t_plate"}], [{"shot": "w_cal"}, {"shot": "cloud"}]],
+                "tile_spans": [
+                    [[W("l1_2", "had"), W("l2_2", "not")], [{"shot": "w_cal"}, W("l10_2", "off.")]],
+                    [[W("l1_2", "four"), W("l2_2", "not")], [{"shot": "w_cal"}, W("l14_3", "standby.")]],
+                    [[W("l1_2", "safety"), W("l2_2", "not")], [{"shot": "w_cal"}, W("l15_3", "pipe.")]],
+                    [[W("l1_2", "systems"), W("l2_2", "not")], [{"shot": "w_cal"}, W("l17_1", "one,", -0.25)]],
+                ],
                 "tiles_on": [W("l1_2", "had"), W("l1_2", "four"), W("l1_2", "safety"), W("l1_2", "systems")],
                 "tiles_off": W("l2_2", "not"),
                 "cutaway": [[W("l3_1", "610", -0.1), {"shot": "t_gas"}]],
@@ -160,15 +292,16 @@ def plant_gag():
                 "fill": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2)},
                 "counter": {"from": {"shot": "t_counter"}, "to": W("l3_2", "tonnes", 0.2), "value": 42},
                 "gas": {"from": W("l3_4", "a", -0.9), "to": W("l3_4", "air.", -0.1)},
-                "hide": {"store_shade": [[{"shot": "t_plate"}, {"shot": "sketch"}]]},
+                "hide": {"store_shade": [[{"shot": "t_plate"}, {"shot": "sketch"}], [{"shot": "w_cal"}, {"shot": "cloud"}]]},
             }}
 
 
 def build() -> dict:
     hook_shots, hook_lines = hook()
     tank_shots, tank_lines = tank()
-    assigned = {**hook_lines, **tank_lines}
-    shots = hook_shots + tank_shots
+    night_shots, night_lines, night_gags, night_actors = night()
+    assigned = {**hook_lines, **tank_lines, **night_lines}
+    built = {x["name"]: x for x in hook_shots + tank_shots + night_shots}
     edit_lines = [
         (f"{lid}_{i}" if lid in LINE_CUTS else lid, piece, style if i == 1 else "", shot)
         for lid, text, style, shot in SCRIPT
@@ -177,12 +310,13 @@ def build() -> dict:
     for lid, pieces in LINE_CUTS.items():
         full = next(t for i, t, _, _ in SCRIPT if i == lid)
         assert " ".join(pieces) == full, f"LINE_CUTS[{lid}] does not join back to the line"
-    lines, seen = [], set(assigned.values())
-    for lid, text, style, shot in edit_lines:
+    shots, lines, seen = [], [], set()
+    for lid, text, style, shot in edit_lines:      # shots in script order; unbuilt beats get a placeholder
         name = assigned.get(lid, shot)
         if name not in seen:
             seen.add(name)
-            shots.append({"name": name, "duration": "fit", "look": DAY, "camera": cam((0, 30, 90), (0, 8, 0), 28)})
+            shots.append(built.get(name) or {"name": name, "duration": "fit", "look": DAY,
+                                             "camera": cam((0, 30, 90), (0, 8, 0), 28)})
         lines.append({"id": lid, "shot": name, "at": 0.0, "text": text, "style": style})
     narration = dict(NARRATION, script=[t for _, t, _, _ in edit_lines], script_styles=[s for _, _, s, _ in edit_lines])
     return {
@@ -194,7 +328,8 @@ def build() -> dict:
         "format": {"resolution": [1080, 1920], "fps": 60, "motion_blur": 2},
         "narration": narration,
         "captions": {"enabled": True, "max_words": 2, "style": "toon"},
-        "gags": [plant_gag()],
+        "gags": [plant_gag()] + night_gags,
+        "actors": night_actors,
         "lines": lines, "shots": shots,
     }
 

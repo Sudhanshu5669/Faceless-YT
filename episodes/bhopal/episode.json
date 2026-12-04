@@ -35,16 +35,28 @@
    "In 1982, a local reporter, Rajkumar Keswani, warns the city in print. Three times.",
    "\"Bhopal is sitting at the mouth of a volcano.\"",
    "Nobody listens. His own friends call him crazy.",
-   "The second of December, 1984: water gets into tank 610.",
+   "The second of December, 1984:",
+   "water gets into tank 610.",
    "The gas starts to heat up.",
-   "Safety system one was meant to keep it cold. To save money, it's been switched off.",
-   "At eleven, the pressure gauge reads five times normal.",
+   "Safety system one was meant to keep it cold.",
+   "To save money, it's been switched off.",
+   "At eleven,",
+   "the pressure gauge reads five times normal.",
    "The operators decide the gauge is broken.",
-   "Just after half past twelve, a safety valve bursts. The gas pours out.",
-   "Safety system two, the scrubber that should neutralise it, is on standby.",
-   "Safety system three, the flare tower that should burn it, is waiting for a new pipe.",
-   "Safety system four, the water sprays, can't reach the top of the stack.",
-   "At ten to one, the siren sounds. Then someone switches it off.",
+   "Just after half past twelve,",
+   "a safety valve bursts.",
+   "The gas pours out.",
+   "Safety system two, the scrubber",
+   "that should neutralise it,",
+   "is on standby.",
+   "Safety system three,",
+   "the flare tower that should burn it,",
+   "is waiting for a new pipe.",
+   "Safety system four, the water sprays,",
+   "can't reach the top of the stack.",
+   "At ten to one,",
+   "the siren sounds.",
+   "Then someone switches it off.",
    "The cloud slides over the sleeping city, low, just as Keswani wrote it would.",
    "He ties wet handkerchiefs over his family's faces and gets them out on two scooters.",
    "More than half a million people breathe it.",
@@ -71,13 +83,25 @@
    "tense",
    "",
    "",
-   "tense",
-   "",
-   "tense",
-   "",
    "",
    "",
    "tense",
+   "",
+   "",
+   "tense",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "tense",
+   "",
+   "",
    "whispers",
    "",
    "",
@@ -114,6 +138,101 @@
       {
        "shot": "t_plate"
       }
+     ],
+     [
+      {
+       "shot": "w_cal"
+      },
+      {
+       "shot": "cloud"
+      }
+     ]
+    ],
+    "tile_spans": [
+     [
+      [
+       {
+        "line": "l1_2",
+        "word": "had"
+       },
+       {
+        "line": "l2_2",
+        "word": "not"
+       }
+      ],
+      [
+       {
+        "shot": "w_cal"
+       },
+       {
+        "line": "l10_2",
+        "word": "off."
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "line": "l1_2",
+        "word": "four"
+       },
+       {
+        "line": "l2_2",
+        "word": "not"
+       }
+      ],
+      [
+       {
+        "shot": "w_cal"
+       },
+       {
+        "line": "l14_3",
+        "word": "standby."
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "line": "l1_2",
+        "word": "safety"
+       },
+       {
+        "line": "l2_2",
+        "word": "not"
+       }
+      ],
+      [
+       {
+        "shot": "w_cal"
+       },
+       {
+        "line": "l15_3",
+        "word": "pipe."
+       }
+      ]
+     ],
+     [
+      [
+       {
+        "line": "l1_2",
+        "word": "systems"
+       },
+       {
+        "line": "l2_2",
+        "word": "not"
+       }
+      ],
+      [
+       {
+        "shot": "w_cal"
+       },
+       {
+        "line": "l17_1",
+        "word": "one,",
+        "offset": -0.25
+       }
+      ]
      ]
     ],
     "tiles_on": [
@@ -204,10 +323,477 @@
        {
         "shot": "sketch"
        }
+      ],
+      [
+       {
+        "shot": "w_cal"
+       },
+       {
+        "shot": "cloud"
+       }
       ]
      ]
     }
    }
+  },
+  {
+   "id": "night",
+   "script": "gags/night.gd",
+   "t": {
+    "shot": "w_cal"
+   },
+   "at": {
+    "world": [
+     0,
+     0,
+     0
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "w_cal"
+     },
+     {
+      "shot": "cloud"
+     }
+    ]
+   ],
+   "params": {
+    "clock": [
+     [
+      {
+       "shot": "w_cal"
+      },
+      "21:40"
+     ],
+     [
+      {
+       "shot": "g_clock"
+      },
+      "23:00"
+     ],
+     [
+      {
+       "shot": "b_clock"
+      },
+      "00:40"
+     ],
+     [
+      {
+       "shot": "x_panel"
+      },
+      "00:50"
+     ]
+    ],
+    "pressure": [
+     [
+      {
+       "shot": "g_gauge"
+      },
+      2
+     ],
+     [
+      {
+       "line": "l11_2",
+       "word": "five"
+      },
+      2
+     ],
+     [
+      {
+       "line": "l11_2",
+       "word": "normal."
+      },
+      10
+     ],
+     [
+      {
+       "shot": "b_clock"
+      },
+      40
+     ],
+     [
+      {
+       "line": "l13_2",
+       "word": "bursts."
+      },
+      55
+     ]
+    ],
+    "temperature": [
+     [
+      {
+       "shot": "w_heat"
+      },
+      15
+     ],
+     [
+      {
+       "line": "l9",
+       "word": "up.",
+       "offset": 0.3
+      },
+      32
+     ]
+    ],
+    "burst": {
+     "line": "l13_2",
+     "word": "bursts."
+    },
+    "plume": {
+     "from": {
+      "line": "l13_2",
+      "word": "bursts.",
+      "offset": 0.2
+     }
+    },
+    "flush": [
+     {
+      "shot": "w_hose"
+     },
+     {
+      "shot": "w_heat"
+     }
+    ],
+    "sprays": [
+     {
+      "shot": "p_sprays"
+     },
+     {
+      "shot": "x_panel"
+     }
+    ],
+    "siren": [
+     {
+      "line": "l17_2",
+      "word": "siren"
+     },
+     {
+      "line": "l17_3",
+      "word": "off.",
+      "offset": 0.15
+     }
+    ],
+    "switch_off": {
+     "line": "l17_3",
+     "word": "switches",
+     "offset": 0.12
+    },
+    "hands": [
+     {
+      "actor": "op_b",
+      "target": "gauge",
+      "side": "l",
+      "from": {
+       "line": "l12",
+       "word": "decide"
+      },
+      "to": {
+       "line": "l12",
+       "word": "broken.",
+       "offset": 0.5
+      },
+      "taps": 2
+     },
+     {
+      "actor": "op_a",
+      "target": "lever",
+      "side": "r",
+      "from": {
+       "shot": "x_switch"
+      },
+      "to": {
+       "line": "l17_3",
+       "word": "off.",
+       "offset": 0.3
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "calendar_1984",
+   "script": "library:display",
+   "t": {
+    "shot": "w_cal"
+   },
+   "at": {
+    "world": [
+     -12.9,
+     1.72,
+     26.3
+    ]
+   },
+   "face": {
+    "world": [
+     -12.9,
+     1.72,
+     20
+    ]
+   },
+   "shown": [
+    [
+     {
+      "shot": "w_cal"
+     },
+     {
+      "shot": "w_hose"
+     }
+    ]
+   ],
+   "params": {
+    "kind": "calendar",
+    "size": 0.55,
+    "pages": [
+     {
+      "top": "DECEMBER 1984",
+      "big": "1"
+     },
+     {
+      "top": "DECEMBER 1984",
+      "big": "2"
+     }
+    ],
+    "flips": {
+     "from": {
+      "line": "l8_1",
+      "word": "second"
+     },
+     "land": {
+      "line": "l8_1",
+      "word": "December,"
+     }
+    }
+   }
+  }
+ ],
+ "actors": [
+  {
+   "id": "op_b",
+   "character": "toon_bhopal_op_b",
+   "at": {
+    "world": [
+     -14.755,
+     0,
+     22.13
+    ]
+   },
+   "facing": {
+    "world": [
+     -14.655000000000001,
+     0,
+     19.55
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "g_gauge"
+     },
+     {
+      "shot": "b_clock"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "g_op"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l12",
+      "word": "broken."
+     },
+     "expression": "deadpan"
+    }
+   ]
+  },
+  {
+   "id": "op_a",
+   "character": "toon_bhopal_op_a",
+   "at": {
+    "world": [
+     -2.6100000000000003,
+     0,
+     23.2
+    ]
+   },
+   "facing": {
+    "world": [
+     -2.16,
+     0,
+     23.35
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "x_switch"
+     },
+     {
+      "shot": "cloud"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "x_switch"
+     },
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "hose_man",
+   "character": "toon_bhopal_worker_a",
+   "at": {
+    "world": [
+     -3.4,
+     0,
+     10.7
+    ]
+   },
+   "facing": {
+    "world": [
+     -1.5,
+     0,
+     9.4
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "w_hose"
+     },
+     {
+      "shot": "w_heat"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "looker",
+   "character": "toon_bhopal_worker_b",
+   "at": {
+    "world": [
+     -11.2,
+     0,
+     -2.4
+    ]
+   },
+   "facing": {
+    "world": [
+     -14.8,
+     30,
+     -9.6
+    ]
+   },
+   "action": "look_up_shock",
+   "shown": [
+    [
+     {
+      "shot": "s_through"
+     },
+     {
+      "shot": "s_lamp2"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crew_0",
+   "character": "toon_bhopal_worker_a",
+   "at": {
+    "world": [
+     -21.0,
+     0,
+     -12.5
+    ]
+   },
+   "facing": {
+    "world": [
+     -14.8,
+     0,
+     -9.6
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "p_sprays"
+     },
+     {
+      "shot": "x_panel"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crew_1",
+   "character": "toon_bhopal_worker_c",
+   "at": {
+    "world": [
+     -23.2,
+     0,
+     -10.0
+    ]
+   },
+   "facing": {
+    "world": [
+     -14.8,
+     0,
+     -9.6
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "p_sprays"
+     },
+     {
+      "shot": "x_panel"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "crew_2",
+   "character": "toon_bhopal_worker_b",
+   "at": {
+    "world": [
+     -20.4,
+     0,
+     -15.2
+    ]
+   },
+   "facing": {
+    "world": [
+     -14.8,
+     0,
+     -9.6
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "p_sprays"
+     },
+     {
+      "shot": "x_panel"
+     }
+    ]
+   ]
   }
  ],
  "lines": [
@@ -303,74 +889,158 @@
    "style": ""
   },
   {
-   "id": "l8",
-   "shot": "water",
+   "id": "l8_1",
+   "shot": "w_cal",
    "at": 0.0,
-   "text": "The second of December, 1984: water gets into tank 610.",
+   "text": "The second of December, 1984:",
    "style": "tense"
   },
   {
+   "id": "l8_2",
+   "shot": "w_hose",
+   "at": 0.0,
+   "text": "water gets into tank 610.",
+   "style": ""
+  },
+  {
    "id": "l9",
-   "shot": "water",
+   "shot": "w_heat",
    "at": 0.0,
    "text": "The gas starts to heat up.",
    "style": ""
   },
   {
-   "id": "l10",
-   "shot": "cooling",
+   "id": "l10_1",
+   "shot": "c_fridge",
    "at": 0.0,
-   "text": "Safety system one was meant to keep it cold. To save money, it's been switched off.",
+   "text": "Safety system one was meant to keep it cold.",
    "style": ""
   },
   {
-   "id": "l11",
-   "shot": "gauge",
+   "id": "l10_2",
+   "shot": "c_lamp1",
    "at": 0.0,
-   "text": "At eleven, the pressure gauge reads five times normal.",
+   "text": "To save money, it's been switched off.",
+   "style": ""
+  },
+  {
+   "id": "l11_1",
+   "shot": "g_clock",
+   "at": 0.0,
+   "text": "At eleven,",
    "style": "tense"
   },
   {
+   "id": "l11_2",
+   "shot": "g_gauge",
+   "at": 0.0,
+   "text": "the pressure gauge reads five times normal.",
+   "style": ""
+  },
+  {
    "id": "l12",
-   "shot": "gauge",
+   "shot": "g_op",
    "at": 0.0,
    "text": "The operators decide the gauge is broken.",
    "style": ""
   },
   {
-   "id": "l13",
-   "shot": "burst",
+   "id": "l13_1",
+   "shot": "b_clock",
    "at": 0.0,
-   "text": "Just after half past twelve, a safety valve bursts. The gas pours out.",
+   "text": "Just after half past twelve,",
    "style": "tense"
   },
   {
-   "id": "l14",
-   "shot": "scrubber",
+   "id": "l13_2",
+   "shot": "b_valve",
    "at": 0.0,
-   "text": "Safety system two, the scrubber that should neutralise it, is on standby.",
+   "text": "a safety valve bursts.",
    "style": ""
   },
   {
-   "id": "l15",
-   "shot": "flare",
+   "id": "l13_3",
+   "shot": "b_plume",
    "at": 0.0,
-   "text": "Safety system three, the flare tower that should burn it, is waiting for a new pipe.",
+   "text": "The gas pours out.",
    "style": ""
   },
   {
-   "id": "l16",
-   "shot": "sprays",
+   "id": "l14_1",
+   "shot": "s_crane",
    "at": 0.0,
-   "text": "Safety system four, the water sprays, can't reach the top of the stack.",
+   "text": "Safety system two, the scrubber",
    "style": ""
   },
   {
-   "id": "l17",
-   "shot": "siren",
+   "id": "l14_2",
+   "shot": "s_through",
    "at": 0.0,
-   "text": "At ten to one, the siren sounds. Then someone switches it off.",
+   "text": "that should neutralise it,",
+   "style": ""
+  },
+  {
+   "id": "l14_3",
+   "shot": "s_lamp2",
+   "at": 0.0,
+   "text": "is on standby.",
+   "style": ""
+  },
+  {
+   "id": "l15_1",
+   "shot": "f_tower",
+   "at": 0.0,
+   "text": "Safety system three,",
+   "style": ""
+  },
+  {
+   "id": "l15_2",
+   "shot": "f_tip",
+   "at": 0.0,
+   "text": "the flare tower that should burn it,",
+   "style": ""
+  },
+  {
+   "id": "l15_3",
+   "shot": "f_lamp3",
+   "at": 0.0,
+   "text": "is waiting for a new pipe.",
+   "style": ""
+  },
+  {
+   "id": "l16_1",
+   "shot": "p_sprays",
+   "at": 0.0,
+   "text": "Safety system four, the water sprays,",
+   "style": ""
+  },
+  {
+   "id": "l16_2",
+   "shot": "p_short",
+   "at": 0.0,
+   "text": "can't reach the top of the stack.",
+   "style": ""
+  },
+  {
+   "id": "l17_1",
+   "shot": "x_panel",
+   "at": 0.0,
+   "text": "At ten to one,",
    "style": "tense"
+  },
+  {
+   "id": "l17_2",
+   "shot": "x_siren",
+   "at": 0.0,
+   "text": "the siren sounds.",
+   "style": ""
+  },
+  {
+   "id": "l17_3",
+   "shot": "x_switch",
+   "at": 0.0,
+   "text": "Then someone switches it off.",
+   "style": ""
   },
   {
    "id": "l18",
@@ -689,9 +1359,9 @@
     },
     "glow": {
      "enabled": true,
-     "intensity": 0.7,
-     "bloom": 0.08,
-     "threshold": 1.0
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
     },
     "grade": {
      "contrast": 1.12,
@@ -751,9 +1421,9 @@
     },
     "glow": {
      "enabled": true,
-     "intensity": 0.7,
-     "bloom": 0.08,
-     "threshold": 1.0
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
     },
     "grade": {
      "contrast": 1.12,
@@ -1242,475 +1912,1366 @@
    }
   },
   {
-   "name": "water",
+   "name": "w_cal",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -12.6,
+       1.45,
+       24.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       -12.9,
+       1.72,
+       26.3
+      ]
+     },
+     "lens_mm": 34
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -12.75,
+       1.55,
+       25.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -12.9,
+       1.74,
+       26.3
+      ]
+     },
+     "lens_mm": 38
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "cooling",
+   "name": "w_hose",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       3.6,
+       0.6,
+       11.8
+      ]
+     },
+     "look_at": {
+      "world": [
+       -1.5,
+       1.05,
+       9.4
+      ]
+     },
+     "lens_mm": 26
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       1.0,
+       0.85,
+       10.7
+      ]
+     },
+     "look_at": {
+      "world": [
+       -1.5,
+       1.15,
+       9.45
+      ]
+     },
+     "lens_mm": 30
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "gauge",
+   "name": "w_heat",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       4.35,
+       3.57,
+       25.15
+      ]
+     },
+     "look_at": {
+      "world": [
+       4.1,
+       3.4299999999999997,
+       24.4
+      ]
+     },
+     "lens_mm": 40
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       4.25,
+       3.57,
+       25.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       4.1,
+       3.4499999999999997,
+       24.4
+      ]
+     },
+     "lens_mm": 42
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "burst",
+   "name": "c_fridge",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -4.0,
+       1.35,
+       34.2
+      ]
+     },
+     "look_at": {
+      "world": [
+       -1.0,
+       0.95,
+       29.4
+      ]
+     },
+     "lens_mm": 26
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -3.3,
+       1.15,
+       32.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       -0.9,
+       0.95,
+       29.2
+      ]
+     },
+     "lens_mm": 28
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "scrubber",
+   "name": "c_lamp1",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -13.755,
+       1.4,
+       23.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.22,
+       22.55
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.15
+     }
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -13.955,
+       1.42,
+       22.95
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.26,
+       22.55
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.15
+     }
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "flare",
+   "name": "g_clock",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -14.775,
+       2.45,
+       22.85
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.725,
+       2.6,
+       22.55
+      ]
+     },
+     "lens_mm": 40
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -14.924999999999999,
+       2.48,
+       22.8
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.725,
+       2.6,
+       22.55
+      ]
+     },
+     "lens_mm": 42
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "sprays",
+   "name": "g_gauge",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -14.365,
+       1.9,
+       22.17
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.165000000000001,
+       1.76,
+       21.87
+      ]
+     },
+     "lens_mm": 40
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -14.505,
+       1.91,
+       22.11
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.165000000000001,
+       1.78,
+       21.87
+      ]
+     },
+     "lens_mm": 42
     },
-    "lens_mm": 28
+    "ease": "in_out"
    }
   },
   {
-   "name": "siren",
+   "name": "g_op",
    "duration": "fit",
    "look": {
-    "base": "toon_bright",
-    "time": "08:40",
-    "sun": {
-     "elevation": 22,
-     "azimuth": 35,
-     "color": "#ffe2b8",
-     "energy": 1.4,
-     "shadows": true
-    },
-    "ambient": {
-     "color": "#dfe6f2",
-     "energy": 0.85,
-     "sky": 0.35
-    },
-    "fog": {
-     "begin": 60,
-     "end": 900,
-     "curve": 1.0,
-     "volumetric": 0.004,
-     "color": "#f2dcc0",
-     "anisotropy": 0.5,
-     "length": 64
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
     },
     "glow": {
      "enabled": true,
      "intensity": 0.45,
      "bloom": 0.04,
-     "threshold": 1.2
+     "threshold": 1.5
     },
-    "ssao": true,
     "grade": {
-     "contrast": 1.08,
-     "saturation": 1.2,
-     "vignette": 0.12,
-     "grain": 0.0
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "hold": 0.3,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -14.255,
+       1.5,
+       20.05
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.955,
+       1.32,
+       22.05
+      ]
+     },
+     "lens_mm": 28
+    },
+    "to": {
+     "at": {
+      "world": [
+       -14.305000000000001,
+       1.5,
+       20.25
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.955,
+       1.32,
+       22.05
+      ]
+     },
+     "lens_mm": 30
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "b_clock",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
     }
    },
    "camera": {
-    "at": {
-     "world": [
-      0,
-      30,
-      90
-     ]
+    "from": {
+     "at": {
+      "world": [
+       -14.924999999999999,
+       2.48,
+       22.25
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.725,
+       2.6,
+       22.55
+      ]
+     },
+     "lens_mm": 42
     },
-    "look_at": {
-     "world": [
-      0,
-      8,
-      0
-     ]
+    "to": {
+     "at": {
+      "world": [
+       -15.025,
+       2.5,
+       22.3
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.725,
+       2.6,
+       22.55
+      ]
+     },
+     "lens_mm": 44
     },
-    "lens_mm": 28
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "b_valve",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "shake": [
+    {
+     "t": {
+      "line": "l13_2",
+      "word": "bursts."
+     },
+     "amount": 0.8
+    }
+   ],
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       6.4,
+       3.6,
+       24.8
+      ]
+     },
+     "look_at": {
+      "world": [
+       3.8,
+       4.6,
+       22.5
+      ]
+     },
+     "lens_mm": 38
+    },
+    "to": {
+     "at": {
+      "world": [
+       6.6,
+       3.55,
+       25.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       3.8,
+       5.0,
+       22.5
+      ]
+     },
+     "lens_mm": 34
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "b_plume",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       4,
+       37,
+       10
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14,
+       31,
+       -8
+      ]
+     },
+     "lens_mm": 26,
+     "far": 3000
+    },
+    "to": {
+     "at": {
+      "world": [
+       3,
+       35,
+       9
+      ]
+     },
+     "look_at": {
+      "world": [
+       -12,
+       29,
+       -6
+      ]
+     },
+     "lens_mm": 25,
+     "far": 3000
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "s_crane",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -27,
+       1.6,
+       -17
+      ]
+     },
+     "look_at": {
+      "world": [
+       -16.5,
+       10,
+       -9
+      ]
+     },
+     "lens_mm": 22,
+     "far": 3000
+    },
+    "to": {
+     "at": {
+      "world": [
+       -27,
+       2.2,
+       -17.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.5,
+       24,
+       -9.3
+      ]
+     },
+     "lens_mm": 22,
+     "far": 3000
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "s_through",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -13.6,
+       1.0,
+       -4.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.5,
+       0.9,
+       -6.6
+      ]
+     },
+     "lens_mm": 30
+    },
+    "to": {
+     "at": {
+      "world": [
+       -14.0,
+       1.05,
+       -4.9
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.45,
+       1.0,
+       -6.5
+      ]
+     },
+     "lens_mm": 34
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "s_lamp2",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -13.805000000000001,
+       1.4,
+       22.900000000000002
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.2,
+       22.55
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.15
+     }
+    },
+    "to": {
+     "at": {
+      "world": [
+       -13.975000000000001,
+       1.4,
+       22.85
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.22,
+       22.55
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.15
+     }
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "f_tower",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -23.5,
+       1.5,
+       -12.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       -30,
+       6,
+       -22
+      ]
+     },
+     "lens_mm": 22,
+     "far": 3000
+    },
+    "to": {
+     "at": {
+      "world": [
+       -23.5,
+       1.6,
+       -12.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       -30,
+       26,
+       -22
+      ]
+     },
+     "lens_mm": 22,
+     "far": 3000
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "f_tip",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -35.5,
+       36.2,
+       -24.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.8,
+       31.0,
+       -9.6
+      ]
+     },
+     "lens_mm": 28,
+     "far": 3000
+    },
+    "to": {
+     "at": {
+      "world": [
+       -35.0,
+       36.4,
+       -23.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       -14.8,
+       30.5,
+       -9.6
+      ]
+     },
+     "lens_mm": 30,
+     "far": 3000
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "f_lamp3",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -13.835,
+       1.38,
+       22.8
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.18,
+       22.55
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.15
+     }
+    },
+    "to": {
+     "at": {
+      "world": [
+       -14.005,
+       1.38,
+       22.75
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       1.2,
+       22.55
+      ]
+     },
+     "lens_mm": 31,
+     "dof": {
+      "strength": 0.15
+     }
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "p_sprays",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -28.5,
+       1.4,
+       -15.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       -16,
+       7,
+       -9.6
+      ]
+     },
+     "lens_mm": 22,
+     "far": 3000
+    },
+    "to": {
+     "at": {
+      "world": [
+       -28.0,
+       1.7,
+       -15.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.5,
+       12,
+       -9.6
+      ]
+     },
+     "lens_mm": 22,
+     "far": 3000
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "p_short",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -38,
+       4,
+       -2
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.5,
+       15,
+       -9.6
+      ]
+     },
+     "lens_mm": 24,
+     "far": 3000
+    },
+    "to": {
+     "at": {
+      "world": [
+       -37,
+       5,
+       -3
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.5,
+       20,
+       -9.6
+      ]
+     },
+     "lens_mm": 24,
+     "far": 3000
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "x_panel",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -13.055,
+       2.3,
+       23.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       2.0,
+       22.55
+      ]
+     },
+     "lens_mm": 26
+    },
+    "to": {
+     "at": {
+      "world": [
+       -13.255,
+       2.32,
+       22.95
+      ]
+     },
+     "look_at": {
+      "world": [
+       -15.255,
+       2.05,
+       22.55
+      ]
+     },
+     "lens_mm": 27
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "x_siren",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -9.5,
+       6.5,
+       73.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       -6,
+       11.4,
+       69
+      ]
+     },
+     "lens_mm": 26,
+     "far": 3000
+    },
+    "to": {
+     "at": {
+      "world": [
+       -9.0,
+       8.0,
+       73.0
+      ]
+     },
+     "look_at": {
+      "world": [
+       -6,
+       12.4,
+       69
+      ]
+     },
+     "lens_mm": 30,
+     "far": 3000
+    },
+    "ease": "in_out"
+   }
+  },
+  {
+   "name": "x_switch",
+   "duration": "fit",
+   "look": {
+    "base": "night_fog",
+    "time": "00:45",
+    "weather": {
+     "fog": 0.25,
+     "wind": 0.1
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.5
+    },
+    "grade": {
+     "contrast": 1.12,
+     "saturation": 1.1,
+     "vignette": 0.3
+    }
+   },
+   "hold": 0.3,
+   "camera": {
+    "from": {
+     "at": {
+      "world": [
+       -2.66,
+       1.35,
+       25.6
+      ]
+     },
+     "look_at": {
+      "world": [
+       -2.3600000000000003,
+       1.05,
+       23.3
+      ]
+     },
+     "lens_mm": 28
+    },
+    "to": {
+     "at": {
+      "world": [
+       -2.6100000000000003,
+       1.33,
+       25.35
+      ]
+     },
+     "look_at": {
+      "world": [
+       -2.3400000000000003,
+       1.05,
+       23.3
+      ]
+     },
+     "lens_mm": 30
+    },
+    "ease": "in_out"
    }
   },
   {

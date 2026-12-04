@@ -1,0 +1,25 @@
+{
+ "id": "toon_bhopal_worker_b",
+ "description": "Plant worker, 1984: white hard hat, navy coverall.",
+ "tags": [
+  "toon",
+  "human",
+  "bhopal"
+ ],
+ "height": 1.38,
+ "idle": "idle",
+ "gait": "walk",
+ "toon": {
+  "hair": {
+   "style": "hardhat",
+   "color": "#ecebe4"
+  },
+  "outfit": {
+   "style": "coverall",
+   "color": "#34465e"
+  },
+  "shoes": "#231a14",
+  "face": "neutral",
+  "girth": 0.95
+ }
+}

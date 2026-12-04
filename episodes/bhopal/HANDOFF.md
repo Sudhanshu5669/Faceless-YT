@@ -71,7 +71,24 @@ made on tragedies like these have written their scripts, so we can write ours in
   word for word: `t_plate` "in start of shot show tank E610 and then show cross section of it" (now: the plate, then the
   block over E610 sinks into the ground, gag param `open`); `t_counter` "Fill the cross section of previous shot in this
   with number 42 showing" (now: section and counter in one frame, the MIC rises as the counter rolls to 42, `fill`).
-  Both re-rendered, waiting for the user.
+  Both re-rendered; user: "good. go on" (both approved), so the rest is built autonomously and shown as a batch.
+
+- **The night, lines 8-17, built (2026-12-05): 22 shots, ~1-2.4 s each**, `gags/night.gd` (new) around `plant.gd`:
+  wall clock (Poly Haven `wall_clock`, hands keyed by `clock` [[t, "HH:MM"]]: 21:40, 23:00, 00:40, 00:50), E610
+  pressure gauge on the board (`pressure` keys 2 → 10 psig on "five times normal", 40 → 55 at the burst; research F14,
+  F16), E610 temperature gauge on the mound, the dead refrigeration unit (Poly Haven compressor + chiller shell,
+  cobwebs), the idle caustic pump with its flow gauge at 0 (the scrubber on standby), the relief valve (`burst`: jolt +
+  vapour jet + camera shake), the plume from the vent stack (`plume`: rises, bends toward the city, sinks), the
+  flushing hose (`flush`), the cut-out corroded flare pipe on the ground, hose crews whose arcs peak ~11 m below a
+  33 m stack (`sprays`, research F8), the siren pole and horn by the gate (`siren`), the SIREN power box whose lever
+  drops (`switch_off`) under operator A's hand (`hands`: IK contacts; the toon's arm is short, so the box sits low).
+  The four lamps: `plant.gd` param `tile_spans` (per-tile on/off spans); each dies on its line ("off." l10, "standby."
+  l14, "pipe." l15, start of l17); a dead lamp turns dull grey at night. Calendar Dec 1 → 2 (`library:display`).
+  Characters: `toon_bhopal_op_a/op_b` (operators), `toon_bhopal_worker_a/b/c` (hard hats). The flare has no beacon (a
+  red light there read as a flame); the storage shade roof is hidden all night (it cluttered every tank angle).
+  Clips: `review/shot_loop/11_w_cal` … `32_x_switch`. Waiting for the user's verdict.
+  Known weak spots: `w_hose` water reads as beads; `x_siren` horn is small against the sky; the operators stand rather
+  than act (g_op taps the gauge with the far hand, barely visible).
 
 ## Next
 
@@ -81,8 +98,9 @@ made on tragedies like these have written their scripts, so we can write ours in
    1982 old Bhopal, dark from line 8).
 3. ~~Download and import~~ done. Next: look at photos of the plant and E610 (check "half-buried"), then
    build the plant in Blender and the cast (`toon_keswani` from his photos).
-4. ~~Voice~~ done (97 s). Hook + tank in Godot (9 shots): user's verdict, then `sketch` (l4-l5, Keswani's pen sketch:
-   the first toon actor, `toon_keswani` from his photos).
+4. ~~Voice~~ done (97 s). ~~Hook + tank~~ approved. Night (l8-l17, 22 shots): user's verdict. Then `sketch`/`volcano`
+   (l4-l7, Keswani 1982: the first toon actor, `toon_keswani` from his photos), then cloud, escape, dawn, award,
+   verdict (l18-l25).
 5. Life in the plant (rule 13): workers, a truck at the gate, operators in the control room (an operator looks up as
    the lamps die); the room should drop darker at night so the dead tiles read.
 
