@@ -20,16 +20,20 @@ made on tragedies like these have written their scripts, so we can write ours in
 - `script.md`: **v2, angle B** "Every safeguard was off", 25 lines, 292 words, ~100 s. Keswani kept as the human thread
   (B had none). Device: four safety lamps on the control-room panel go dark one per line. Ending: his award, then the
   2010 convictions, "two years each, out on bail the same day" (bail checked 2026-12-04).
-- **Waiting for:** the user's approval of script v2.
+- **Script v2 approved (2026-12-04):** "script approved, go ahead with beats".
+- `beats.md` written (2026-12-04): header (spine, the four-lamp device, light curve), 17 shots, places, cast, Kimodo
+  candidates, and a **batched asset request** (PBR Industrial Asset Pack CC0, a CC BY Lambretta, the Union Carbide logo,
+  two Freesound CC0 sounds: siren and two-stroke scooter).
+- **Waiting for:** the user's yes per asset.
 
 ## Next
 
-1. Script approval (and the four open questions at the end of `script.md`).
-2. `beats.md` with the header (the plant's night is the spine, Keswani the human thread; running device: the four
+1. ~~Script approval~~ done.
+2. ~~`beats.md`~~ done, with the header (the plant's night is the spine, Keswani the human thread; running device: the four
    safety lamps; also his weekly and pen sketch (line 4 → line 18), the gauge and wall clock; light curve: bright
    1982 old Bhopal, dark from line 8).
-3. Places: old Bhopal chai stall and lanes, the Union Carbide plant (tank farm, control room, flare tower, scrubber,
-   stack), Keswani's desk, a small press, Hamidia Hospital, the award stage. Asset request (batched) before building.
+3. After the asset answers: download and import, look at photos of the plant and E610 (check "half-buried"), then
+   build the plant in Blender and the cast (`toon_keswani` from his photos).
 4. Voice (`tf voice bhopal`), then a look-test shot of the hook, shown before anything else.
 
 Tone: restraint. Real deaths; no jokes or puns, no gags except observed life in the places.
