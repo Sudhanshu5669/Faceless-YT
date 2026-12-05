@@ -59,3 +59,6 @@ desktop.ini
 episodes/*/audio/lib/
 episodes/*/overlays/out/
 episodes/*/overlays/*/.hyperframes/
+
+# three.js mode: Poly Haven downloads (rebuilt by pipeline/three/fetch_assets.py)
+library/three/polyhaven/

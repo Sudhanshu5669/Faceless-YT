@@ -49,6 +49,19 @@ Read from the frames of the 25 s clip (the posts themselves weren't readable; th
 - [ ] Ambient motion everywhere (grass, leaves, motes, blinking lamps); the event (train, boom, door) on its word.
 - [ ] Look at a contact sheet (`tf three still SCENE --times ...`) and one full-size still before the clip.
 
+## Filmic hero checklist (reference: `library/three/scenes/lambretta_rain.js`)
+
+- [ ] Photographic surfaces: Poly Haven CC0 scans via `tf.pbr` (listed in `library/three/assets.json`, fetched by
+      `pipeline/three/fetch_assets.py`; ask the user before adding downloads), one tinted plaster per house.
+- [ ] Real geometry, not blocks: `tf.wall` with openings (arched windows, shop fronts), sills, chajjas, grilles,
+      shutters, drain pipes, meters, cables, clothes on balconies; a lit room behind some windows.
+- [ ] Light like a cinematographer: one motivated key (a sodium lamp), a cool fill (HDRI / sky), a practical in the
+      background (an open shop) that backlights the hero; nothing blown to white (shops ~5-10 intensity).
+- [ ] Wet = dark glossy ground + `tf.puddles` where they reflect the hero and the lit shop; rain lit by the lights.
+- [ ] Lens: depth of field focused on the hero each frame, light bloom, `aberration` ~0.0025, grain, vignette.
+- [ ] Before judging the shot, look at the whole set from a debug camera (`--params '{"cam":"wide","rain":0}'`):
+      black blocks, floating slabs, buried rooms and dry-looking ground show up there first.
+
 ## Modelling with forma
 
 Order of preference stays: catalog (`tf props`) → download (rule 8, ask first) → **forma** → Blender → code

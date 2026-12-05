@@ -86,6 +86,12 @@ Rules (the engine's rules 1-2 applied to JS):
 | `lamp({at, color, radius, intensity, range, power(t)})` | glowing bulb + point light; `power(t)` blinks / fades it |
 | `screen({w, h, px, at, rot, draw(g, t, w, h), glow, scanlines, light})` | emissive canvas screen (CRT, phone, sign) |
 | `clip([x0, z0, x1, z1])` | diorama edges: everything outside is cut (a train enters through the tile edge) |
+| `pbr(dir, {tile, tint, rough, normal, metal, ao, maps, env})` | async: a scanned PBR material from a texture-set folder (`diff/nor/rough/ao.jpg`, e.g. `../polyhaven/brick_4`); `tile` = metres one repeat covers |
+| `texture(rel, {srgb})` | async: a cached, repeat-wrapped texture |
+| `hdri(rel, {intensity, rotation, background, blur})` | async: light and reflections from an equirectangular `.hdr` |
+| `tbox([w,h,d], mat, {at, rot, shadow, parent})` | a box whose UVs are in metres on every face, so a `pbr()` texture keeps its real size |
+| `wall({len, h, t, holes:[{x, y, w, h, arch}], mat, at, ry})` | a wall slab with real openings (arched or square): windows you can see into, shop fronts |
+| `puddles({size, at, tint, res, rain, density})` | a planar mirror with raindrop ripples disturbing the reflection; lay a wet ground texture with an `alphaMap` over it to cut puddles |
 | `onFrame(fn(t))`, `add(obj)`, `url(rel)` | hooks |
 
 ### Looks
@@ -98,9 +104,30 @@ Rules (the engine's rules 1-2 applied to JS):
 
 Override any part: `{"base": "filmic", "dof": {"focus": 12, "aperture": 0.002, "maxblur": 0.01}, "grade": {"saturation": 1.2}}`.
 Keys: `pixel, edges{normal, depth}, ao{radius, intensity}, bloom{strength, radius, threshold}, dof{focus, aperture,
-maxblur}, tone (aces|agx|neutral|none), exposure, grade{saturation, contrast, lift, gain, vignette, grain, posterize}`.
+maxblur}, tone (aces|agx|neutral|none), exposure, grade{saturation, contrast, lift, gain, vignette, grain, posterize, aberration}`
+(`aberration` ≈ 0.002-0.003: lateral colour fringing toward the frame edge, like a real lens).
 Unknown keys are errors. A scene can drive a pass per frame through `tf.passes` (e.g. rack focus on `tf.passes.dof`).
-See-through helpers (shafts, dust) are kept out of the edge pass: set `obj.userData.noEdges = true` on your own.
+See-through things (sprites, points, additive or non-depth-writing transparents, `userData.noEdges`) are kept out of the
+pixel edge pass, the GTAO normal pass and the Bokeh depth pass; otherwise a glow halo or light shaft renders as a
+solid black block in AO and pulls focus. Shafts and dust are flagged already; for your own see-through objects use
+additive blending / `depthWrite: false`, or set `obj.userData.noEdges = true`.
+
+## Photographic assets (Poly Haven)
+
+Scanned CC0 textures and HDRIs from Poly Haven make a filmic set read as real: plaster, brick, asphalt, corrugated
+iron, planks; a night-street HDRI for reflections. They are listed in `library/three/assets.json` (id, type, maps, res)
+and fetched by `python pipeline/three/fetch_assets.py` (`--dry` lists files and sizes; ask the user before a new
+download) into `library/three/polyhaven/<id>/` (git-ignored). Record every asset in `library/three/SOURCES.md`.
+In a scene: `const brick = await tf.pbr("../polyhaven/brick_4", {tile: 1.2})`, then `tf.tbox([...], brick)` or
+`tf.wall({..., mat: brick})`. Tint one plaster scan per house (`m.clone(); m.color.set(...)`) for a colourful street.
+
+Lessons from `lambretta_rain.js` (the reference filmic scene):
+- Hollow facades: a `wall()` with openings plus a dark mass *behind* the window rooms (not touching them), or the
+  rooms and the shop vanish inside it.
+- Rolling shutters: the corrugation runs across (rotate the texture 90°), or it moirés at a grazing angle.
+- Practical lights inside a small room blow out fast: a shop needs ~5-10 intensity, not 40.
+- Wet ground = dark, glossy asphalt plus puddles placed where they reflect something (under the hero, along a lit shopfront).
+- Debug views: give the scene params like `{"rain": 0, "cam": "wide"}` and look at the whole set before judging the shot.
 
 ## forma (modelling)
 
@@ -129,6 +156,8 @@ pipeline/three/render.mjs        the driver: static server, headless Chrome (pup
 pipeline/three/runtime/tf.js     the runtime: looks, post stack, rng, helpers (everything a scene calls)
 pipeline/three/runtime/page.html the page (import map: three, three/addons/, tf)
 pipeline/three_mode.py           tf three / tf forma, episode hooks (render, shot, storyboard)
-library/three/scenes/            reusable scenes (level_crossing.js: the demo)
+library/three/scenes/            reusable scenes (level_crossing.js pixel demo, diwali_rooftop.js, lambretta_rain.js filmic reference)
+library/three/assets.json        Poly Haven textures / HDRIs a scene needs (fetch: pipeline/three/fetch_assets.py)
+library/three/SOURCES.md         every three.js asset: source, licence, credit
 library/forma/                   .forma model scripts + their GLBs
 ```

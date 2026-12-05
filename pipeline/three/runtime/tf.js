@@ -21,6 +21,8 @@ import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import { ShaderPass } from "three/addons/postprocessing/ShaderPass.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
+import { Reflector } from "three/addons/objects/Reflector.js";
 
 export { THREE };
 
@@ -50,7 +52,7 @@ export const LOOKS = {
     dof: null,
     tone: "aces", exposure: 1.0,
     grade: { saturation: 1.05, contrast: 1.05, lift: [0.0, 0.0, 0.01], gain: [1.0, 0.99, 0.97],
-             vignette: 0.28, grain: 0.035, posterize: 0 },
+             vignette: 0.28, grain: 0.035, posterize: 0, aberration: 0 },
   },
   // House bright look (AGENTS.md rule 5): high key, saturated, gentle bloom, no heavy vignette.
   toon_bright: {
@@ -142,16 +144,20 @@ const GradeShader = {
     tDiffuse: { value: null },
     saturation: { value: 1 }, contrast: { value: 1 },
     lift: { value: new THREE.Vector3() }, gain: { value: new THREE.Vector3(1, 1, 1) },
-    vignette: { value: 0 }, grain: { value: 0 }, posterize: { value: 0 },
+    vignette: { value: 0 }, grain: { value: 0 }, posterize: { value: 0 }, aberration: { value: 0 },
     frame: { value: 0 }, resolution: { value: new THREE.Vector2(1, 1) },
   },
   vertexShader: `varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
   fragmentShader: `
-    uniform sampler2D tDiffuse; uniform float saturation, contrast, vignette, grain, posterize, frame;
+    uniform sampler2D tDiffuse; uniform float saturation, contrast, vignette, grain, posterize, frame, aberration;
     uniform vec3 lift, gain; uniform vec2 resolution; varying vec2 vUv;
     float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
     void main() {
       vec3 c = texture2D(tDiffuse, vUv).rgb;
+      if (aberration > 0.0) {   // lateral chromatic aberration: red out, blue in, growing to the frame's edge
+        vec2 o = (vUv - 0.5) * aberration;
+        c.r = texture2D(tDiffuse, vUv + o).r; c.b = texture2D(tDiffuse, vUv - o).b;
+      }
       c = c * gain + lift * (1.0 - c);
       float l = dot(c, vec3(0.2126, 0.7152, 0.0722));
       c = mix(vec3(l), c, saturation);
@@ -180,6 +186,29 @@ function addWind(material, { sway = 0.12, speed = 1.6, heightRef = 1 } = {}) {
   };
   material.customProgramCacheKey = () => "tf_wind";
   return uniforms;
+}
+
+// Screen-space passes (GTAO normals, Bokeh depth) render the scene with an override material, which turns glows
+// (halo sprites, light shafts, rain, dust, decals) into solid surfaces: dark AO halos and wrong focus around them.
+function seeThrough(o) {
+  if (!o.visible) return false;
+  if (o.isSprite || o.isPoints || o.isLine || o.isLine2 || o.userData.noEdges) return true;
+  const m = o.material;
+  return !!(m && !Array.isArray(m) && m.transparent && (m.depthWrite === false || m.blending === THREE.AdditiveBlending));
+}
+function withoutSeeThrough(scene, fn) {
+  const hidden = [];
+  scene.traverse((o) => { if (seeThrough(o)) { o.visible = false; hidden.push(o); } });
+  try { return fn(); } finally { for (const o of hidden) o.visible = true; }
+}
+class TFGTAOPass extends GTAOPass {
+  _overrideVisibility() {
+    super._overrideVisibility();
+    this.scene.traverse((o) => { if (seeThrough(o)) { o.visible = false; this._visibilityCache.push(o); } });
+  }
+}
+class TFBokehPass extends BokehPass {
+  render(...args) { return withoutSeeThrough(this.scene, () => super.render(...args)); }
 }
 
 // RenderPixelatedPass finds edges in a second render with a normal material. The sky backdrop and see-through
@@ -278,6 +307,12 @@ class Stage {
       screen: (o) => s.screen(o),
       lamp: (o) => s.lamp(o),
       clip: (rect) => s.clip(rect),
+      texture: (rel, o) => s.texture(rel, o),
+      pbr: (dir, o) => s.pbr(dir, o),
+      hdri: (rel, o) => s.hdri(rel, o),
+      tbox: (size, mat, o) => s.tbox(size, mat, o),
+      wall: (o) => s.wall(o),
+      puddles: (o) => s.puddles(o),
     };
   }
 
@@ -597,6 +632,126 @@ class Stage {
     return bulb;
   }
 
+  // -------- photographic materials (PBR texture sets tiled in metres, HDRI light)
+  async texture(rel, { srgb = true } = {}) {
+    const href = new URL(rel, this.base).href;
+    const key = "tex:" + href + srgb;
+    if (!this._cache.has(key)) {
+      this._cache.set(key, new THREE.TextureLoader().loadAsync(href).then((t) => {
+        t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;
+        t.wrapS = t.wrapT = THREE.RepeatWrapping;
+        t.anisotropy = this.renderer.capabilities.getMaxAnisotropy();
+        return t;
+      }));
+    }
+    return this._cache.get(key);
+  }
+
+  /** A PBR material from a texture-set folder (diff.jpg, nor.jpg, rough.jpg, ao.jpg; missing maps are skipped).
+   *  tile = metres one texture repeat covers (pair with tbox / wall, whose UVs are in metres). */
+  async pbr(dir, { tile = 2, tint = "#ffffff", rough = 1, normal = 1, metal = 0, ao = 1, maps = ["diff", "nor", "rough", "ao"], env = 1 } = {}) {
+    const d = dir.endsWith("/") ? dir : dir + "/";
+    const get = async (m, srgb) => (maps.includes(m) ? (await this.texture(d + m + ".jpg", { srgb })).clone() : null);
+    const [map, nor, rgh, occ] = await Promise.all([get("diff", true), get("nor", false), get("rough", false), get("ao", false)]);
+    for (const t of [map, nor, rgh, occ]) if (t) { t.repeat.set(1 / tile, 1 / tile); t.needsUpdate = true; }
+    const m = new THREE.MeshStandardMaterial({ color: new THREE.Color(tint), map, normalMap: nor, roughnessMap: rgh, aoMap: occ,
+      roughness: rough, metalness: metal, aoMapIntensity: ao, envMapIntensity: env });
+    if (nor) m.normalScale.set(normal, normal);
+    return m;
+  }
+
+  /** Light (and optionally background) from an equirectangular .hdr. */
+  async hdri(rel, { intensity = 1, rotation = 0, background = false, blur = 0 } = {}) {
+    const href = new URL(rel, this.base).href;
+    const tex = await new HDRLoader().loadAsync(href);
+    tex.mapping = THREE.EquirectangularReflectionMapping;
+    this.scene.environment = tex;
+    this.scene.environmentIntensity = intensity;
+    this.scene.environmentRotation.y = THREE.MathUtils.degToRad(rotation);
+    if (background) { this.scene.background = tex; this.scene.backgroundBlurriness = blur; this.scene.backgroundRotation.y = THREE.MathUtils.degToRad(rotation); }
+    return tex;
+  }
+
+  /** A box whose UVs are in metres on every face, so a pbr() texture keeps its real size on any box. */
+  tbox(size, mat, { at = [0, 0, 0], rot = [0, 0, 0], shadow = true, parent = null } = {}) {
+    const [w, h, d] = size;
+    const g = new THREE.BoxGeometry(w, h, d);
+    const uv = g.attributes.uv, dims = [[d, h], [d, h], [w, d], [w, d], [w, h], [w, h]];  // px nx py ny pz nz
+    for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) { const i = f * 4 + k; uv.setXY(i, uv.getX(i) * dims[f][0], uv.getY(i) * dims[f][1]); }
+    const mesh = new THREE.Mesh(g, mat);
+    mesh.position.set(...at); mesh.rotation.set(...rot.map(THREE.MathUtils.degToRad));
+    mesh.castShadow = shadow; mesh.receiveShadow = true;
+    (parent || this.scene).add(mesh);
+    return mesh;
+  }
+
+  /** A wall slab (len x h, thickness t) with real openings: holes = [{x, y, w, h, arch}] in wall coordinates
+   *  (x along the wall from its left end, y up from its foot); arch = true gives a semicircular head.
+   *  UVs in metres. at = foot of the wall's left end; ry = rotation about Y (degrees). */
+  wall({ len, h, t = 0.3, holes = [], mat, at = [0, 0, 0], ry = 0, parent = null }) {
+    const shape = new THREE.Shape();
+    shape.moveTo(0, 0); shape.lineTo(len, 0); shape.lineTo(len, h); shape.lineTo(0, h); shape.lineTo(0, 0);
+    for (const o of holes) {
+      const p = new THREE.Path();
+      if (o.arch) {
+        const r = o.w / 2, yb = o.y + o.h - r;
+        p.moveTo(o.x, o.y); p.lineTo(o.x + o.w, o.y); p.lineTo(o.x + o.w, yb);
+        p.absarc(o.x + r, yb, r, 0, Math.PI, false); p.lineTo(o.x, o.y);
+      } else {
+        p.moveTo(o.x, o.y); p.lineTo(o.x + o.w, o.y); p.lineTo(o.x + o.w, o.y + o.h); p.lineTo(o.x, o.y + o.h); p.lineTo(o.x, o.y);
+      }
+      shape.holes.push(p);
+    }
+    const g = new THREE.ExtrudeGeometry(shape, { depth: t, bevelEnabled: false, curveSegments: 12 });
+    const mesh = new THREE.Mesh(g, mat);
+    mesh.position.set(...at); mesh.rotation.y = THREE.MathUtils.degToRad(ry);
+    mesh.castShadow = true; mesh.receiveShadow = true;
+    (parent || this.scene).add(mesh);
+    return mesh;
+  }
+
+  /** A planar mirror for wet ground / puddles with rain ripples disturbing the reflection (pure function of t). */
+  puddles({ size = [6, 40], at = [0, 0, 0], tint = "#7a7f88", res = 0.6, rain = 1.0, density = 2.5 } = {}) {
+    const shader = {
+      name: "TFRippleReflector",
+      uniforms: { color: { value: null }, tDiffuse: { value: null }, textureMatrix: { value: null },
+                  uTime: { value: 0 }, uRain: { value: rain }, uDensity: { value: density } },
+      vertexShader: `uniform mat4 textureMatrix; varying vec4 vUv; varying vec3 vW;
+        #include <common>
+        #include <logdepthbuf_pars_vertex>
+        void main() { vUv = textureMatrix * vec4(position, 1.0); vW = (modelMatrix * vec4(position, 1.0)).xyz;
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+          #include <logdepthbuf_vertex>
+        }`,
+      fragmentShader: `uniform vec3 color; uniform sampler2D tDiffuse; uniform float uTime, uRain, uDensity;
+        varying vec4 vUv; varying vec3 vW;
+        #include <logdepthbuf_pars_fragment>
+        vec2 h2(vec2 p) { p = vec2(dot(p, vec2(127.1, 311.7)), dot(p, vec2(269.5, 183.3))); return fract(sin(p) * 43758.5453); }
+        void main() {
+          #include <logdepthbuf_fragment>
+          vec2 p = vW.xz * uDensity, c = floor(p), off = vec2(0.0);
+          for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) {        // one raindrop ring per cell
+            vec2 cell = c + vec2(float(i), float(j)), hp = h2(cell);
+            float ph = fract(uTime * (0.9 + hp.x * 0.6) + hp.y);
+            vec2 d = p - (cell + hp); float r = length(d);
+            float ring = sin((r - ph * 0.9) * 38.0) * smoothstep(0.0, 0.05, ph * 0.9 - r + 0.05) * smoothstep(0.35, 0.0, r - ph * 0.9) * (1.0 - ph);
+            off += (r > 1e-4 ? d / r : vec2(0.0)) * ring;
+          }
+          vec4 uv = vUv; uv.xy += off * 0.012 * uRain * uv.w;
+          vec4 base = texture2DProj(tDiffuse, uv);
+          gl_FragColor = vec4(base.rgb * color, 1.0);   // tint = how much the wet ground reflects
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+        }`,
+    };
+    const m = new Reflector(new THREE.PlaneGeometry(size[0], size[1]), {
+      textureWidth: Math.round(this.size[0] * res), textureHeight: Math.round(this.size[1] * res), color: new THREE.Color(tint), clipBias: 0.002, shader });
+    m.rotation.x = -Math.PI / 2; m.position.set(...at);
+    this.scene.add(m);
+    this._frameFns.push((t) => { m.material.uniforms.uTime.value = t; });
+    return m;
+  }
+
   // -------- post
   build() {
     const L = this.look, [w, h] = this.size, r = this.renderer;
@@ -613,13 +768,13 @@ class Stage {
       comp.addPass(this.passes.render = new RenderPass(this.scene, this.camera));
     }
     if (L.ao) {
-      const ao = new GTAOPass(this.scene, this.camera, w, h);
+      const ao = new TFGTAOPass(this.scene, this.camera, w, h);
       ao.updateGtaoMaterial({ radius: L.ao.radius });
       ao.blendIntensity = L.ao.intensity;
       comp.addPass(this.passes.ao = ao);
     }
     if (L.dof) {
-      comp.addPass(this.passes.dof = new BokehPass(this.scene, this.camera, { focus: L.dof.focus ?? 10, aperture: L.dof.aperture ?? 0.002, maxblur: L.dof.maxblur ?? 0.008 }));
+      comp.addPass(this.passes.dof = new TFBokehPass(this.scene, this.camera, { focus: L.dof.focus ?? 10, aperture: L.dof.aperture ?? 0.002, maxblur: L.dof.maxblur ?? 0.008 }));
     }
     if (L.bloom) comp.addPass(this.passes.bloom = new UnrealBloomPass(new THREE.Vector2(w, h), L.bloom.strength, L.bloom.radius, L.bloom.threshold));
     comp.addPass(new OutputPass());
@@ -628,6 +783,7 @@ class Stage {
     u.saturation.value = G.saturation; u.contrast.value = G.contrast;
     u.lift.value.set(...G.lift); u.gain.value.set(...G.gain);
     u.vignette.value = G.vignette; u.grain.value = G.grain; u.posterize.value = G.posterize;
+    u.aberration.value = G.aberration ?? 0;
     u.resolution.value.set(w, h);
     comp.addPass(this.passes.grade = grade);
     this.composer = comp;

@@ -1,0 +1,13 @@
+{
+  "source": "Poly Haven (https://polyhaven.com), CC0. Fetch with: python pipeline/three/fetch_assets.py",
+  "assets": [
+    {"id": "cobblestone_street_night", "type": "hdri", "res": "2k", "use": "lambretta_rain: night street light + reflections"},
+    {"id": "painted_plaster_wall", "type": "texture", "maps": ["diff", "nor", "rough", "ao"], "use": "facades (tinted)"},
+    {"id": "white_plaster_02", "type": "texture", "maps": ["diff", "nor", "rough"], "use": "facades (tinted), shop interior"},
+    {"id": "brick_4", "type": "texture", "maps": ["diff", "nor", "rough", "ao"], "use": "exposed lakhori-style brick"},
+    {"id": "asphalt_02", "type": "texture", "maps": ["diff", "nor", "rough", "ao"], "use": "wet lane surface"},
+    {"id": "corrugated_iron_02", "type": "texture", "maps": ["diff", "nor", "rough"], "use": "rolling shop shutters"},
+    {"id": "weathered_brown_planks", "type": "texture", "maps": ["diff", "nor", "rough"], "use": "doors, window shutters, frames"},
+    {"id": "cracked_concrete_wall", "type": "texture", "maps": ["diff", "nor", "rough"], "use": "balcony slabs, kerbs, chajjas"}
+  ]
+}
