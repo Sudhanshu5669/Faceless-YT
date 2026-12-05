@@ -267,9 +267,19 @@ def cmd_render(cfg: dict, args) -> int:
     if code != 0:
         return code
     timeline = _read_json(frames_root / "timeline.json")
+    import three_mode
+    three_specs = three_mode.shot_specs(ep)
     parts = []
     for shot in timeline["shots"]:
         part = root / "shots" / f"{shot['dir']}.mp4"
+        if shot["name"] in three_specs:  # filmed by three.js in place of the Godot picture (docs/THREE_SPEC.md)
+            if not only or shot["name"] in only or not part.exists():
+                code = three_mode.film_shots(cfg, ep, path.parent, [(shot["name"], shot["dir"], shot["frames"] / rfps)],
+                                             root / "shots", fps, timeline["resolution"], video_codec(cfg))
+                if code != 0:
+                    return code
+            parts.append(part)
+            continue
         if stream:
             if not part.exists() or part.stat().st_size < 1000:
                 if only and shot["name"] not in only:
@@ -451,6 +461,11 @@ def cmd_shot(cfg: dict, args) -> int:
                      timeout=600 + frames * 2)
     if code != 0:
         return code
+    import three_mode
+    code = three_mode.film_shots(cfg, ep, path.parent, [(n, f"{by_name[n][0]:02d}_{n}", float(by_name[n][1]["duration"])) for n in want],
+                                 raw, fps, fmt.get("resolution", [1080, 1920]), video_codec(cfg))
+    if code != 0:
+        return code
     # Sound and captions for the whole episode once, then each clip takes its slice.
     audio = episode_audio.mix(res, out / "mix.wav", cfg["ffmpeg"])
     res["resolution"] = fmt.get("resolution", [1080, 1920])
@@ -524,6 +539,10 @@ def cmd_storyboard(cfg: dict, args) -> int:
     code = run_godot(cfg, ["--episode", str(resolved), "--storyboard", str(out)] + extra,
                      pre_args=["--fixed-fps", "30", "--quit-after", str(1000 + 100 * n_shots)],
                      timeout=300 + 20 * n_shots)
+    if code != 0:
+        return code
+    import three_mode
+    code = three_mode.storyboard_stills(cfg, ep, path.parent, out, only)
     if code != 0:
         return code
     # Shot numbers grow past 99 in long-form episodes: match any digits, sort by number then still.
@@ -842,12 +861,18 @@ def main(argv: list[str] | None = None) -> int:
     asp_sub.add_parser("import", help="extract incoming/*.zip, run Godot import, rebuild catalog")
     cat = asp_sub.add_parser("catalog", help="rebuild library/catalog.json and thumbnails")
     cat.add_argument("--pack", help="only this pack")
+    import three_mode
+    three_mode.add_parsers(sub)
     args = ap.parse_args(argv)
     cfg = load_config()
     if args.command == "assets":
         return cmd_assets(cfg, args)
     if args.command == "look":
         return cmd_look_save(cfg, args)
+    if args.command == "three":
+        return three_mode.cmd_three(cfg, args, video_codec)
+    if args.command == "forma":
+        return three_mode.cmd_forma(cfg, args)
     handlers = {"test": cmd_test, "validate": cmd_validate, "library": cmd_library,
                 "preview-set": cmd_preview_set, "explore": cmd_explore,
                 "render": cmd_render, "storyboard": cmd_storyboard, "voice": cmd_voice, "review": cmd_review,

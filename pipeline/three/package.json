@@ -1,0 +1,10 @@
+{
+  "name": "townforge-three",
+  "private": true,
+  "type": "module",
+  "description": "TownForge three.js mode: films three.js scenes frame by frame in headless Chrome",
+  "dependencies": {
+    "puppeteer-core": "^26.0.0",
+    "three": "^0.187.0"
+  }
+}

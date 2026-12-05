@@ -1,0 +1,11 @@
+# Gatekeeper's hut at a rural Indian level crossing: whitewashed brick, red base band,
+# corrugated tin roof, a door and a barred window. Z-up, metres.
+walls = box(2.4, 2.0, 2.3) | align_z0(0) | cut(box(0.9, 0.5, 1.9), at=(0.55, -1.0, 0.95)) | cut(box(0.7, 0.5, 0.6), at=(-0.5, -1.0, 1.45)) | mat("whitewash", color=(0.93, 0.89, 0.80), roughness=0.95)
+plinth = box(2.6, 2.2, 0.35) | align_z0(0) | mat("red_oxide", color=(0.55, 0.16, 0.10), roughness=0.9)
+door = box(0.82, 0.05, 1.85) | move(0.55, -0.98, 0.95) | mat("door_green", color=(0.10, 0.36, 0.24), roughness=0.7)
+glow = box(0.66, 0.04, 0.56) | move(-0.5, -0.92, 1.45) | mat("lamp_glow", color=(1.0, 0.72, 0.35), emissive=(4.0, 2.4, 0.9))
+_bar = box(0.03, 0.03, 0.6) | mat("iron", color=(0.12, 0.11, 0.10), metallic=0.6, roughness=0.6)
+bars = inst(_bar, at=[(-0.78 + i * 0.14, -1.02, 1.45) for i in range(5)])
+roof = box(3.0, 2.8, 0.06) | rot(8, 0, 0) | move(0, 0.05, 2.45) | mat("tin", color=(0.48, 0.42, 0.38), metallic=0.7, roughness=0.55)
+_rib = box(0.04, 2.8, 0.05) | rot(8, 0, 0) | mat("tin_rib", color=(0.36, 0.30, 0.27), metallic=0.7, roughness=0.6)
+ribs = inst(_rib, at=[(-1.4 + i * 0.2, 0.05, 2.53) for i in range(15)])

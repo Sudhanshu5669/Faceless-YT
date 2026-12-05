@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1",
+  "id": "three_demo",
+  "title": "three.js mode demo: a Godot shot cutting to a three.js shot",
+  "description": "Example for docs/THREE_SPEC.md: shot 1 is filmed by Godot, shot 2 by three.js (the level crossing diorama).",
+  "set": "specs/sets/dream_town_opening.json",
+  "look": "night_fog",
+  "format": {"resolution": [1080, 1920], "fps": 30},
+  "lines": [],
+  "shots": [
+    {"name": "town", "duration": 2.0,
+      "camera": {"at": {"anchor": "lane", "offset": [0, 3.1, 12]}, "look_at": {"anchor": "lane", "offset": [0, 3.4, -1]}, "lens_mm": 26}},
+    {"name": "crossing", "duration": 5.0,
+      "camera": {"at": {"anchor": "lane", "offset": [0, 3.1, 12]}, "look_at": {"anchor": "lane", "offset": [0, 3.4, -1]}, "lens_mm": 26},
+      "three": {"scene": "library/three/scenes/level_crossing.js", "t0": 1.0}}
+  ]
+}

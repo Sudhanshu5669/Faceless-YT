@@ -27,7 +27,7 @@ const KEYS := ["schema_version", "id", "title", "description", "set", "look", "a
 ## also turns "fit" durations and time references into numbers before Godot runs.
 const AUDIO_KEYS := ["narration", "lines", "sfx", "music", "ambience", "captions", "end_black", "review", "overlays"]
 const FORMAT_KEYS := ["resolution", "fps", "motion_blur"]
-const SHOT_KEYS := ["name", "duration", "scene_t", "camera", "look", "note", "whip_in", "whip_out", "iris_in", "iris_out", "dissolve_in", "flash_in", "hud", "shake", "slowmo", "impacts"]
+const SHOT_KEYS := ["name", "duration", "scene_t", "camera", "look", "note", "whip_in", "whip_out", "iris_in", "iris_out", "dissolve_in", "flash_in", "hud", "shake", "slowmo", "impacts", "three"]
 ## A screen overlay that changes the medium of a shot (afterhour: "they check the cameras" is shot as CCTV):
 ## "hud": {"style": "cctv", "camera": "CAM 07", "clock": "06/14/2014 21:37:14"} draws REC, the camera id and a
 ## timestamp that ticks with the shot, plus scanlines, grain and a desaturated, slightly green image.
@@ -152,6 +152,8 @@ static func validate(ep: Dictionary) -> Array:
 			e.append(where + ": dissolve_in replaces whip_in / iris_in (pick one transition into the shot)")
 		if s.has("impacts"):
 			_validate_impacts(s["impacts"], where, e)
+		if s.has("three") and (typeof(s["three"]) != TYPE_DICTIONARY or typeof(s["three"].get("scene")) != TYPE_STRING):
+			e.append(where + ": three must be {\"scene\": \"three/NAME.js\", ...} (filmed by tf with three.js, docs/THREE_SPEC.md)")
 		if s.has("shake"):
 			if typeof(s["shake"]) != TYPE_ARRAY:
 				e.append(where + ": shake must be a list of {\"t\", \"amount\"}")

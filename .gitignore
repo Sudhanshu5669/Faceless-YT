@@ -39,6 +39,10 @@ library/thumbs/
 # Episode thumbnails are rendered by thumbnail/*.gd scripts (keep the scripts)
 episodes/*/thumbnail/*.png
 
+# three.js mode packages (npm install in pipeline/three) and forma's preview renders
+pipeline/three/node_modules/
+library/forma/*.png
+
 # Claude Code per-machine settings
 .claude/settings.local.json
 

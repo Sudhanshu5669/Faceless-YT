@@ -30,8 +30,9 @@ below exist to prevent them.
 | animating anything (gags, props, procedural poses) | [references/motion.md](references/motion.md) |
 | needing a model, texture, HDRI, sound, font, logo or Godot add-on you don't have | [references/assets.md](references/assets.md) |
 | looking up shapes, expressions, set options, sounds, transitions | [references/vocabulary.md](references/vocabulary.md) |
+| filming a shot with three.js (pixel diorama, stylised insert) or modelling with forma | [references/threejs.md](references/threejs.md) |
 
-Engine specs live in `docs/` (CAMERA_SPEC, TIMELINE_SPEC, REVEALS_SPEC, GAGS_SPEC, MOTION_SPEC,
+Engine specs live in `docs/` (THREE_SPEC, CAMERA_SPEC, TIMELINE_SPEC, REVEALS_SPEC, GAGS_SPEC, MOTION_SPEC,
 TOON_SPEC, ACTOR_SPEC, AUDIO_SPEC, LOOK_SPEC, SET_SPEC, ASSET_PIPELINE). The skill tells you what
 to make; the docs tell you how to write it.
 
@@ -58,7 +59,8 @@ to make; the docs tell you how to write it.
 8. **India-first sets** (no plain blue grid or tile), bright and colourful light (user, 2026-11-29: the `toon_bright`
    look; darkness only for the story's turn), soft continuous motion, held
    props really held.
-9. **No generative image or video services.** Everything is rendered by Godot.
+9. **No generative image or video services.** Everything is rendered by our own engines: Godot, or a three.js
+   scene we write (`tf three`, docs/THREE_SPEC.md; user, 2026-12-05).
 10. Commit directly on `main`.
 11. **Make it grand** (user, 2026-11-24, on the Doctor Doom demo: "this is the level of grand I am looking for"):
     every place feels like a film set at full scale: a crowd that fills the hall, light you can see (beams and

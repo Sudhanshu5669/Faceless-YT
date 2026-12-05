@@ -21,6 +21,8 @@ Read `docs/ARCHITECTURE.md` before changing structure. The director's vocabulary
 - `docs/REVEALS_SPEC.md`: reveals and counters: things that appear on a word
 - `docs/GAGS_SPEC.md`: **gags**: custom GDScript set pieces the director writes per video (cash cannon,
   a cord hauling a power plant...) + the reusable `library/gags/`
+- `docs/THREE_SPEC.md`: **three.js mode**: a second camera (headless Chrome, GPU) for shots with a deliberate
+  other look (3D pixel-art dioramas, stylised inserts), the `"three"` shot key, and **forma** (text-to-GLB modelling)
 - `docs/MOTION_SPEC.md`: **motion rules** (anticipation, easing, squash & stretch, arcs, follow-through,
   impact tiers + camera shake, timing, stagger) and `godot/scripts/timeline/motion.gd`, the helpers every
   gag uses. Distilled from the installed skills `disney-animation-rule-skill`, `game-feel`, `animation-principles`
@@ -127,6 +129,8 @@ python pipeline/tf.py shot EPISODE --serve           # the shot loop in the brow
 python pipeline/tf.py review prepare|serve|notes EPISODE   # approval board; final renders need every item approved
 python pipeline/tf.py explore [SPEC]                # interactive fly-through (T/Y time, F/C/R/X weather)
 python pipeline/tf.py assets import                 # incoming/*.zip -> Godot assets -> library/catalog.json + thumbnails
+python pipeline/tf.py three still|render SCENE [--times 0,2,4]   # three.js mode: stills / clips -> output/three/
+python pipeline/tf.py forma NAME                    # library/forma/NAME.forma -> NAME.glb (+ NAME.png preview)
 ```
 
 ## The library grows
@@ -160,7 +164,8 @@ The Gemini key is `GEMINI_API_KEY` in `.env` (git-ignored). The sound pipeline u
    of times. Shadow-casting only where it reads on screen.
 8. **Never overwrite user assets** in `library/` without asking.
    Only import packs whose license allows commercial video use (CC0 so far); keep each pack's LICENSE.txt.
-9. **No generative image/video services.** Everything is rendered by Godot. (Exception the user made, 2026-11-24: the three pokhran device stickers were generated with Codex image generation at their request; ask before any other use.)
+9. **No generative image/video services.** Everything is rendered by our own engines: Godot, or three.js scenes we
+   write (`tf three`, docs/THREE_SPEC.md; user, 2026-12-05). (Exception the user made, 2026-11-24: the three pokhran device stickers were generated with Codex image generation at their request; ask before any other use.)
 
 ## Code conventions
 
