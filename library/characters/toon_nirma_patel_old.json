@@ -1,0 +1,16 @@
+{
+  "id": "toon_nirma_patel_old",
+  "description": "Karsanbhai Patel (caricature), later life: silver slicked hair, a silver moustache, a white kurta jacket.",
+  "tags": ["toon", "human", "nirma_surf"],
+  "height": 1.45,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "slick", "color": "#cfcfd4"},
+    "outfit": {"style": "kurta", "color": "#f2efe4", "vest": "#d9d4c4"},
+    "shoes": "#3a2a20",
+    "mustache": "#cfcfd4",
+    "girth": 1.08,
+    "face": "smug"
+  }
+}

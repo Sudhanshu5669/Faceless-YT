@@ -1,0 +1,15 @@
+{
+  "id": "toon_nirma_girl",
+  "description": "A little girl in a white frock with a bob and a hair ribbon, the twirling girl of a 1980s TV washing-powder advert (an original character, not the real ad's actress).",
+  "tags": ["toon", "human", "nirma_surf", "child"],
+  "height": 0.55,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "bob", "color": "#17141a"},
+    "outfit": {"style": "dress", "color": "#fbfaf6"},
+    "shoes": "#f2f2f2",
+    "face": "happy",
+    "girth": 0.9
+  }
+}

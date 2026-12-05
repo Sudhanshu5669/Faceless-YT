@@ -1,0 +1,16 @@
+{
+  "id": "toon_nirma_patel",
+  "description": "Karsanbhai Patel (caricature), young, 1969: black slick hair, thin moustache, plain half-sleeve shirt in pale green (so the yellow Nirma packet reads against it).",
+  "tags": ["toon", "human", "nirma_surf"],
+  "height": 1.45,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "slick", "color": "#1a1714"},
+    "outfit": {"style": "shirt", "color": "#a9cba0"},
+    "shoes": "#2a2018",
+    "mustache": "#1a1714",
+    "girth": 1.0,
+    "face": "neutral"
+  }
+}

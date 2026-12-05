@@ -1,0 +1,16 @@
+{
+  "id": "toon_nirma_patel_80s",
+  "description": "Karsanbhai Patel (caricature), 1980s: black hair going grey at the edges, a fuller moustache, a pale safari suit.",
+  "tags": ["toon", "human", "nirma_surf"],
+  "height": 1.45,
+  "idle": "idle",
+  "gait": "walk",
+  "toon": {
+    "hair": {"style": "slick", "color": "#3a3a40"},
+    "outfit": {"style": "safari", "color": "#d8cfae"},
+    "shoes": "#2a2018",
+    "mustache": "#2a2a30",
+    "girth": 1.05,
+    "face": "smug"
+  }
+}

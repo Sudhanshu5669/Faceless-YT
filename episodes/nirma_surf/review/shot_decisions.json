@@ -1,0 +1,128 @@
+{
+  "scale": {
+    "status": "approved",
+    "note": "approved (shot 1: the kirana counter)",
+    "updated": "2026-12-02 01:14:05",
+    "fingerprint": "95cd3302a6b8",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-12-02 01:12:56",
+        "fingerprint": "95cd3302a6b8"
+      }
+    ]
+  },
+  "lab": {
+    "status": "approved",
+    "note": "approved (shot 2: the government lab)",
+    "updated": "2026-12-02 02:04:24",
+    "fingerprint": "32e96186d7b6",
+    "history": [
+      {
+        "status": "approved",
+        "note": "",
+        "updated": "2026-12-02 02:02:12",
+        "fingerprint": "32e96186d7b6"
+      }
+    ]
+  },
+  "backyard": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:15",
+    "fingerprint": "21890f6cec8f",
+    "history": []
+  },
+  "lane": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:19",
+    "fingerprint": "39bba0d3abf2",
+    "history": []
+  },
+  "guarantee": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:22",
+    "fingerprint": "4a7b4c8f3dd4",
+    "history": []
+  },
+  "quit": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:25",
+    "fingerprint": "244ecc382db9",
+    "history": []
+  },
+  "giant": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:30",
+    "fingerprint": "6cd125c5ab3c",
+    "history": []
+  },
+  "tv_ad": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:37",
+    "fingerprint": "404285ca9d68",
+    "history": []
+  },
+  "hum": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:39",
+    "fingerprint": "ba3b5a693765",
+    "history": []
+  },
+  "stock": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:45",
+    "fingerprint": "b24071d8807a",
+    "history": []
+  },
+  "queue": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:49",
+    "fingerprint": "17ef236b878d",
+    "history": []
+  },
+  "chart": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:02:52",
+    "fingerprint": "e04afdcc75ca",
+    "history": []
+  },
+  "sting": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:03:02",
+    "fingerprint": "a87a02a5d6b0",
+    "history": []
+  },
+  "empire": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:03:10",
+    "fingerprint": "f4d07360c372",
+    "history": []
+  },
+  "tower": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:03:14",
+    "fingerprint": "770b2c71ad93",
+    "history": []
+  },
+  "name": {
+    "status": "approved",
+    "note": "",
+    "updated": "2026-12-02 02:03:20",
+    "fingerprint": "f61e0d09177c",
+    "history": []
+  }
+}

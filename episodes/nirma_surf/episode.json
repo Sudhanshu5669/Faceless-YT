@@ -1,0 +1,4603 @@
+{
+ "schema_version": "0.1",
+ "id": "nirma_surf",
+ "title": "Imagine you're the man behind Nirma",
+ "set": "specs/sets/nirma_surf.json",
+ "look": {
+  "base": "toon_bright",
+  "time": "13:00"
+ },
+ "format": {
+  "resolution": [
+   1080,
+   1920
+  ],
+  "fps": 60,
+  "motion_blur": 2
+ },
+ "narration": {
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Charon",
+  "single_take": true,
+  "inline_tags": true,
+  "max_pause": 0.25,
+  "speed": 1.1,
+  "style": "",
+  "script": [
+   "Imagine you're the man behind Nirma.",
+   "Surf costs about thirteen rupees a kilo.",
+   "Yours costs three.",
+   "It's 1969. You're Karsanbhai Patel, a government lab technician in Gujarat.",
+   "After office, you mix a yellow powder in your backyard.",
+   "Then you load the packets on a bicycle, and knock on doors.",
+   "And if it doesn't clean? Your money back.",
+   "Three years later, you quit your job.",
+   "Your price is about a quarter of Surf's.",
+   "Surf belongs to a giant: Hindustan Lever.",
+   "Then, in the early 1980s, a little girl in a white frock twirls on TV, and a jingle plays.",
+   "The whole country hums it.",
+   "But shops start paying late.",
+   "So you pull ninety percent of your stock, while the ads keep running.",
+   "Demand builds. When the stock returns, it outsells Surf.",
+   "Through most of the 1980s, you stay ahead of Hindustan Lever.",
+   "The giant fights back.",
+   "Its plan has a name: Operation STING.",
+   "Strategy To Inhibit Nirma's Growth.",
+   "In 1988, it launches its own cheap powder, Wheel.",
+   "So you move on.",
+   "Soda ash from America in 2007.",
+   "Then in 2016, Lafarge's cement business in India, for 1.4 billion dollars.",
+   "The man who sold detergent from a bicycle is now a billionaire.",
+   "And Nirma?",
+   "It's your daughter's name. Nirupama. She died in an accident.",
+   "Now the whole country says it."
+  ],
+  "script_styles": [
+   "",
+   "",
+   "mischievously",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "tense",
+   "excited",
+   "",
+   "tense",
+   "",
+   "excited",
+   "",
+   "tense",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "excited",
+   "",
+   "tense",
+   "whispers",
+   ""
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Imagine you're the man behind Nirma.",
+   "style": "",
+   "shot": "scale"
+  },
+  {
+   "id": "l2a",
+   "text": "Surf costs about thirteen rupees a kilo.",
+   "style": "",
+   "shot": "scale"
+  },
+  {
+   "id": "l2b",
+   "text": "Yours costs three.",
+   "style": "mischievously",
+   "shot": "scale"
+  },
+  {
+   "id": "l3",
+   "text": "It's 1969. You're Karsanbhai Patel, a government lab technician in Gujarat.",
+   "style": "",
+   "shot": "lab"
+  },
+  {
+   "id": "l4",
+   "text": "After office, you mix a yellow powder in your backyard.",
+   "style": "",
+   "shot": "backyard"
+  },
+  {
+   "id": "l5",
+   "text": "Then you load the packets on a bicycle, and knock on doors.",
+   "style": "",
+   "shot": "lane"
+  },
+  {
+   "id": "l6",
+   "text": "And if it doesn't clean? Your money back.",
+   "style": "",
+   "shot": "guarantee"
+  },
+  {
+   "id": "l7",
+   "text": "Three years later, you quit your job.",
+   "style": "",
+   "shot": "quit"
+  },
+  {
+   "id": "l8a",
+   "text": "Your price is about a quarter of Surf's.",
+   "style": "",
+   "shot": "giant"
+  },
+  {
+   "id": "l8b",
+   "text": "Surf belongs to a giant: Hindustan Lever.",
+   "style": "tense",
+   "shot": "giant"
+  },
+  {
+   "id": "l9",
+   "text": "Then, in the early 1980s, a little girl in a white frock twirls on TV, and a jingle plays.",
+   "style": "excited",
+   "shot": "tv_ad"
+  },
+  {
+   "id": "l10",
+   "text": "The whole country hums it.",
+   "style": "",
+   "shot": "hum"
+  },
+  {
+   "id": "l11a",
+   "text": "But shops start paying late.",
+   "style": "tense",
+   "shot": "stock"
+  },
+  {
+   "id": "l11b",
+   "text": "So you pull ninety percent of your stock, while the ads keep running.",
+   "style": "",
+   "shot": "stock"
+  },
+  {
+   "id": "l12",
+   "text": "Demand builds. When the stock returns, it outsells Surf.",
+   "style": "excited",
+   "shot": "queue"
+  },
+  {
+   "id": "l13",
+   "text": "Through most of the 1980s, you stay ahead of Hindustan Lever.",
+   "style": "",
+   "shot": "chart"
+  },
+  {
+   "id": "l14a",
+   "text": "The giant fights back.",
+   "style": "tense",
+   "shot": "sting"
+  },
+  {
+   "id": "l14b",
+   "text": "Its plan has a name: Operation STING.",
+   "style": "",
+   "shot": "sting"
+  },
+  {
+   "id": "l14c",
+   "text": "Strategy To Inhibit Nirma's Growth.",
+   "style": "",
+   "shot": "sting"
+  },
+  {
+   "id": "l14d",
+   "text": "In 1988, it launches its own cheap powder, Wheel.",
+   "style": "",
+   "shot": "sting"
+  },
+  {
+   "id": "l15a",
+   "text": "So you move on.",
+   "style": "",
+   "shot": "empire"
+  },
+  {
+   "id": "l15b",
+   "text": "Soda ash from America in 2007.",
+   "style": "",
+   "shot": "empire"
+  },
+  {
+   "id": "l15c",
+   "text": "Then in 2016, Lafarge's cement business in India, for 1.4 billion dollars.",
+   "style": "excited",
+   "shot": "empire"
+  },
+  {
+   "id": "l16",
+   "text": "The man who sold detergent from a bicycle is now a billionaire.",
+   "style": "",
+   "shot": "tower"
+  },
+  {
+   "id": "l17a",
+   "text": "And Nirma?",
+   "style": "tense",
+   "shot": "name"
+  },
+  {
+   "id": "l17b",
+   "text": "It's your daughter's name. Nirupama. She died in an accident.",
+   "style": "whispers",
+   "shot": "name"
+  },
+  {
+   "id": "l17c",
+   "text": "Now the whole country says it.",
+   "style": "",
+   "shot": "name"
+  }
+ ],
+ "captions": {
+  "style": "toon",
+  "max_words": 2,
+  "position": 0.78
+ },
+ "sfx": [
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l2a",
+    "word": "Surf"
+   },
+   "gain": -10
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l2a",
+    "word": "thirteen"
+   },
+   "repeat": 13,
+   "every": 0.04,
+   "gain": -15
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l2a",
+    "word": "thirteen",
+    "offset": 0.5
+   },
+   "gain": -14
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l2b",
+    "word": "Yours"
+   },
+   "gain": -10
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l2b",
+    "word": "three"
+   },
+   "repeat": 3,
+   "every": 0.07,
+   "gain": -15
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l2b",
+    "word": "three",
+    "offset": 0.2
+   },
+   "gain": -12
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l3"
+   },
+   "repeat": 4,
+   "every": 0.2,
+   "gain": -16
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l3",
+    "word": "technician"
+   },
+   "gain": -17
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l4",
+    "word": "yellow"
+   },
+   "gain": -17
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l4",
+    "word": "mix"
+   },
+   "repeat": 3,
+   "every": 0.22,
+   "gain": -18
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l5",
+    "word": "load"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l5",
+    "word": "bicycle"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l5",
+    "word": "knock"
+   },
+   "repeat": 3,
+   "every": 0.14,
+   "gain": -11
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "line": "l5",
+    "word": "doors"
+   },
+   "gain": -15
+  },
+  {
+   "sound": "cash",
+   "at": {
+    "line": "l6",
+    "word": "money"
+   },
+   "gain": -16
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l7"
+   },
+   "repeat": 5,
+   "every": 0.17,
+   "gain": -16
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l7",
+    "word": "quit"
+   },
+   "gain": -13
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l8a",
+    "word": "quarter"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l8b",
+    "word": "giant",
+    "offset": -0.4
+   },
+   "gain": -12
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l8b",
+    "word": "giant"
+   },
+   "gain": -8
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l9",
+    "word": "girl"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 0.15
+   },
+   "gain": -17,
+   "salt": 3
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 0.55
+   },
+   "gain": -17,
+   "salt": 7
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 0.9500000000000001
+   },
+   "gain": -17,
+   "salt": 5
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 1.35
+   },
+   "gain": -17,
+   "salt": 9
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 1.75
+   },
+   "gain": -17,
+   "salt": 3
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 2.15
+   },
+   "gain": -17,
+   "salt": 8
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 2.5500000000000003
+   },
+   "gain": -17,
+   "salt": 6
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 2.95
+   },
+   "gain": -17,
+   "salt": 2
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 3.35
+   },
+   "gain": -17,
+   "salt": 4
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l9",
+    "word": "girl",
+    "offset": 3.75
+   },
+   "gain": -17,
+   "salt": 7
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l10",
+    "word": "The"
+   },
+   "gain": -17,
+   "salt": 3
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l10",
+    "word": "whole"
+   },
+   "gain": -17,
+   "salt": 7
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l10",
+    "word": "country"
+   },
+   "gain": -17,
+   "salt": 5
+  },
+  {
+   "sound": "whistle",
+   "at": {
+    "line": "l10",
+    "word": "hums"
+   },
+   "gain": -17,
+   "salt": 9
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l11b",
+    "word": "pull",
+    "offset": -0.1
+   },
+   "gain": -14
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l11b",
+    "word": "pull",
+    "offset": 0.2
+   },
+   "repeat": 10,
+   "every": 0.2,
+   "gain": -13
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l11b",
+    "word": "percent"
+   },
+   "gain": -12
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l12",
+    "word": "builds",
+    "offset": 0.3
+   },
+   "gain": -16
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l12",
+    "word": "builds",
+    "offset": 0.56
+   },
+   "gain": -16
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l12",
+    "word": "builds",
+    "offset": 0.8200000000000001
+   },
+   "gain": -16
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l12",
+    "word": "builds",
+    "offset": 1.08
+   },
+   "gain": -16
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l12",
+    "word": "builds",
+    "offset": 1.34
+   },
+   "gain": -16
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l12",
+    "word": "builds",
+    "offset": 1.6
+   },
+   "gain": -16
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l12",
+    "word": "outsells"
+   },
+   "gain": -12
+  },
+  {
+   "sound": "cheer",
+   "at": {
+    "line": "l12",
+    "word": "outsells"
+   },
+   "gain": -22
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "shot": "chart"
+   },
+   "repeat": 6,
+   "every": 0.18,
+   "gain": -18
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l13",
+    "word": "ahead"
+   },
+   "gain": -10
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l14b",
+    "word": "STING"
+   },
+   "gain": -12
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l14c",
+    "word": "Strategy"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l14c",
+    "word": "To"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l14c",
+    "word": "Inhibit"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l14c",
+    "word": "Nirma's"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l14c",
+    "word": "Growth"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l14d",
+    "word": "Wheel",
+    "offset": 0.7
+   },
+   "gain": -11
+  },
+  {
+   "sound": "sting",
+   "at": {
+    "line": "l14a",
+    "word": "giant"
+   },
+   "gain": -16
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l15b",
+    "word": "America"
+   },
+   "gain": -12
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l15c",
+    "word": "India"
+   },
+   "gain": -12
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "shot": "empire"
+   },
+   "repeat": 4,
+   "every": 0.2,
+   "gain": -18
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l15c",
+    "word": "Lafarge's"
+   },
+   "gain": -13
+  },
+  {
+   "sound": "cash",
+   "at": {
+    "line": "l15c",
+    "word": "dollars"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l15c",
+    "word": "billion"
+   },
+   "gain": -12
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "shot": "tower"
+   },
+   "gain": -16
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l16",
+    "word": "billionaire"
+   },
+   "gain": -9
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l16",
+    "word": "billionaire"
+   },
+   "gain": -14
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l17a",
+    "word": "Nirma"
+   },
+   "gain": -18
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l17b",
+    "word": "Nirupama"
+   },
+   "repeat": 8,
+   "every": 0.07,
+   "gain": -18
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l17c",
+    "word": "Now"
+   },
+   "gain": -18
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "line": "l17c",
+    "word": "says"
+   },
+   "repeat": 6,
+   "every": 0.16,
+   "gain": -16
+  },
+  {
+   "sound": "cheer",
+   "at": {
+    "line": "l17c",
+    "word": "says"
+   },
+   "gain": -18
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "room_tone",
+   "gain": -26,
+   "duck": 0.45
+  }
+ ],
+ "actors": [
+  {
+   "id": "shopkeeper",
+   "character": "toon_shopkeeper",
+   "at": {
+    "world": [
+     -0.56,
+     0.29,
+     -0.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0.2,
+     0.29,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "scale"
+     },
+     {
+      "shot": "lab"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l2a",
+      "word": "Surf"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "patel",
+   "character": "toon_nirma_patel",
+   "at": {
+    "world": [
+     0.56,
+     0.29,
+     -0.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.2,
+     0.29,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "scale"
+     },
+     {
+      "shot": "lab"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l2b",
+      "word": "Yours"
+     },
+     "expression": "determined"
+    },
+    {
+     "t": {
+      "line": "l2b",
+      "word": "three"
+     },
+     "expression": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "patel_lab",
+   "character": "toon_nirma_patel_lab",
+   "at": {
+    "world": [
+     200.0,
+     0.0,
+     -0.55
+    ]
+   },
+   "facing": {
+    "world": [
+     200.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "lab"
+     },
+     {
+      "shot": "backyard"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "lab"
+     },
+     "expression": "sleepy"
+    },
+    {
+     "t": {
+      "line": "l3",
+      "word": "Patel"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l3",
+      "word": "technician"
+     },
+     "expression": "thinking"
+    }
+   ]
+  },
+  {
+   "id": "patel_yard",
+   "character": "toon_nirma_patel",
+   "at": {
+    "world": [
+     399.45,
+     0.0,
+     0.1
+    ]
+   },
+   "facing": {
+    "world": [
+     401.0,
+     0.0,
+     0.1
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "backyard"
+     },
+     {
+      "shot": "lane"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "backyard"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "patel_lane",
+   "character": "toon_nirma_patel",
+   "at": {
+    "world": [
+     600.45,
+     0.0,
+     0.0
+    ]
+   },
+   "facing": {
+    "world": [
+     606.0,
+     0.0,
+     0.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "lane"
+     },
+     {
+      "shot": "quit"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       601.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "world": [
+       600.95,
+       0.0,
+       -0.85
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "line": "l5",
+     "word": "bicycle"
+    },
+    "arrive": {
+     "shot": "guarantee"
+    },
+    "then_facing": {
+     "world": [
+      601.6,
+      0.0,
+      -1.3
+     ]
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "lane"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l5",
+      "word": "knock"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "woman",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     601.6,
+     0.0,
+     -1.3
+    ]
+   },
+   "facing": {
+    "world": [
+     601.6,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l5",
+      "word": "doors"
+     },
+     {
+      "shot": "quit"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l5",
+      "word": "doors"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l6",
+      "word": "money",
+      "offset": 0.5
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "patel_giant",
+   "character": "toon_nirma_patel",
+   "at": {
+    "world": [
+     800.0,
+     0.0,
+     3.6
+    ]
+   },
+   "facing": {
+    "world": [
+     800.5,
+     0.0,
+     9.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "giant"
+     },
+     {
+      "shot": "tv_ad"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "giant"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l8b",
+      "word": "giant"
+     },
+     "expression": "shocked"
+    }
+   ]
+  },
+  {
+   "id": "dad",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     999.45,
+     0.0,
+     0.55
+    ]
+   },
+   "facing": {
+    "world": [
+     999.8,
+     0.0,
+     -1.75
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "tv_ad"
+     },
+     {
+      "shot": "hum"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "tv_ad"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "girl",
+      "offset": 0.3
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "twirls"
+     },
+     "expression": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "mum",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     1000.6,
+     0.0,
+     0.6
+    ]
+   },
+   "facing": {
+    "world": [
+     999.8,
+     0.0,
+     -1.75
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "tv_ad"
+     },
+     {
+      "shot": "hum"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "tv_ad"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "girl",
+      "offset": 0.3
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "twirls"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "kid_a",
+   "character": "toon_market_kid",
+   "at": {
+    "world": [
+     999.85,
+     0.0,
+     -0.15
+    ]
+   },
+   "facing": {
+    "world": [
+     999.8,
+     0.0,
+     -1.75
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "tv_ad"
+     },
+     {
+      "shot": "hum"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "tv_ad"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "girl",
+      "offset": 0.3
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "twirls"
+     },
+     "expression": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "kid_b",
+   "character": "toon_school_kid_c",
+   "at": {
+    "world": [
+     1000.3,
+     0.0,
+     -0.1
+    ]
+   },
+   "facing": {
+    "world": [
+     999.8,
+     0.0,
+     -1.75
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "tv_ad"
+     },
+     {
+      "shot": "hum"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "tv_ad"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "girl",
+      "offset": 0.3
+     },
+     "expression": "happy"
+    },
+    {
+     "t": {
+      "line": "l9",
+      "word": "twirls"
+     },
+     "expression": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "tv_girl",
+   "character": "toon_nirma_girl",
+   "at": {
+    "world": [
+     999.83,
+     1.14,
+     -1.75
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     999.83,
+     1.14,
+     3.0
+    ]
+   },
+   "action": "dance",
+   "shown": [
+    [
+     {
+      "line": "l9",
+      "word": "girl"
+     },
+     {
+      "shot": "hum"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l9",
+      "word": "girl"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "tea",
+   "character": "toon_market_vendor",
+   "at": {
+    "world": [
+     1197.3,
+     0.0,
+     -1.45
+    ]
+   },
+   "facing": {
+    "world": [
+     1197.3,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hum"
+     },
+     {
+      "shot": "stock"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hum"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "kid_x",
+   "character": "toon_school_kid_a",
+   "at": {
+    "world": [
+     1199.6,
+     0.0,
+     0.2
+    ]
+   },
+   "facing": {
+    "world": [
+     1200.3,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hum"
+     },
+     {
+      "shot": "stock"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hum"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "kid_y",
+   "character": "toon_school_kid_b",
+   "at": {
+    "world": [
+     1200.35,
+     0.0,
+     0.1
+    ]
+   },
+   "facing": {
+    "world": [
+     1199.7,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hum"
+     },
+     {
+      "shot": "stock"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hum"
+     },
+     "expression": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "driver",
+   "character": "toon_auto_driver",
+   "at": {
+    "world": [
+     1202.0,
+     0.0,
+     0.3
+    ]
+   },
+   "facing": {
+    "world": [
+     1201.2,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "hum"
+     },
+     {
+      "shot": "stock"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "hum"
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l10",
+      "word": "hums"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "patel_godown",
+   "character": "toon_nirma_patel",
+   "at": {
+    "world": [
+     1399.8,
+     0.0,
+     -0.6
+    ]
+   },
+   "facing": {
+    "world": [
+     1397.0,
+     0.0,
+     -1.7
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "stock"
+     },
+     {
+      "shot": "queue"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "stock"
+     },
+     "expression": "nervous"
+    },
+    {
+     "t": {
+      "line": "l11b",
+      "word": "pull"
+     },
+     "expression": "determined"
+    }
+   ]
+  },
+  {
+   "id": "owner_a",
+   "character": "toon_shopkeeper",
+   "at": {
+    "world": [
+     1401.0,
+     0.0,
+     0.7
+    ]
+   },
+   "facing": {
+    "world": [
+     1400.2,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "stock"
+     },
+     {
+      "shot": "queue"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "stock"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l11a",
+      "word": "paying"
+     },
+     "expression": "nervous"
+    }
+   ]
+  },
+  {
+   "id": "owner_b",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     1401.9,
+     0.0,
+     0.5
+    ]
+   },
+   "facing": {
+    "world": [
+     1400.6,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "stock"
+     },
+     {
+      "shot": "queue"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "stock"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l11a",
+      "word": "paying"
+     },
+     "expression": "nervous"
+    }
+   ]
+  },
+  {
+   "id": "patel_q",
+   "character": "toon_nirma_patel",
+   "at": {
+    "world": [
+     0.62,
+     0.29,
+     -0.55
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0.1,
+     0.29,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "queue"
+     },
+     {
+      "shot": "chart"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "queue"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "q0",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     0.1,
+     0.0,
+     1.55
+    ]
+   },
+   "facing": {
+    "world": [
+     0.05,
+     0.0,
+     -3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "queue"
+     },
+     {
+      "shot": "chart"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "queue"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l12",
+      "word": "builds",
+      "offset": 0.2
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     -0.4,
+     0.0,
+     2.45
+    ]
+   },
+   "facing": {
+    "world": [
+     0.05,
+     0.0,
+     -3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "queue"
+     },
+     {
+      "shot": "chart"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "queue"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l12",
+      "word": "builds",
+      "offset": 0.2
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "character": "toon_school_kid_c",
+   "at": {
+    "world": [
+     0.34,
+     0.0,
+     3.35
+    ]
+   },
+   "facing": {
+    "world": [
+     0.05,
+     0.0,
+     -3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "queue"
+     },
+     {
+      "shot": "chart"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "queue"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l12",
+      "word": "builds",
+      "offset": 0.2
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     -0.24,
+     0.0,
+     4.25
+    ]
+   },
+   "facing": {
+    "world": [
+     0.05,
+     0.0,
+     -3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "queue"
+     },
+     {
+      "shot": "chart"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "queue"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l12",
+      "word": "builds",
+      "offset": 0.2
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     0.3,
+     0.0,
+     5.15
+    ]
+   },
+   "facing": {
+    "world": [
+     0.05,
+     0.0,
+     -3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "queue"
+     },
+     {
+      "shot": "chart"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "queue"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l12",
+      "word": "builds",
+      "offset": 0.2
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "patel_80s",
+   "character": "toon_nirma_patel_80s",
+   "at": {
+    "world": [
+     1600.75,
+     0.0,
+     -0.55
+    ]
+   },
+   "facing": {
+    "world": [
+     1600.1,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "chart"
+     },
+     {
+      "shot": "sting"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "chart"
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l13",
+      "word": "ahead"
+     },
+     "expression": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "exec_a",
+   "character": "toon_official",
+   "at": {
+    "world": [
+     1798.5,
+     0.0,
+     -1.25
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "sting"
+     },
+     {
+      "shot": "empire"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "sting"
+     },
+     "expression": "angry"
+    },
+    {
+     "t": {
+      "line": "l14b",
+      "word": "plan"
+     },
+     "expression": "scheming"
+    },
+    {
+     "t": {
+      "line": "l14d",
+      "word": "Wheel"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "exec_b",
+   "character": "toon_analyst",
+   "at": {
+    "world": [
+     1798.9,
+     0.0,
+     -0.9
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "sting"
+     },
+     {
+      "shot": "empire"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "sting"
+     },
+     "expression": "angry"
+    },
+    {
+     "t": {
+      "line": "l14b",
+      "word": "plan"
+     },
+     "expression": "scheming"
+    },
+    {
+     "t": {
+      "line": "l14d",
+      "word": "Wheel"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "exec_c",
+   "character": "toon_official",
+   "at": {
+    "world": [
+     1801.1,
+     0.0,
+     -0.9
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "sting"
+     },
+     {
+      "shot": "empire"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "sting"
+     },
+     "expression": "angry"
+    },
+    {
+     "t": {
+      "line": "l14b",
+      "word": "plan"
+     },
+     "expression": "scheming"
+    },
+    {
+     "t": {
+      "line": "l14d",
+      "word": "Wheel"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "exec_d",
+   "character": "toon_boss",
+   "at": {
+    "world": [
+     1801.5,
+     0.0,
+     -1.25
+    ]
+   },
+   "facing": {
+    "world": [
+     1800.0,
+     0.0,
+     4.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "sting"
+     },
+     {
+      "shot": "empire"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "sting"
+     },
+     "expression": "angry"
+    },
+    {
+     "t": {
+      "line": "l14b",
+      "word": "plan"
+     },
+     "expression": "scheming"
+    },
+    {
+     "t": {
+      "line": "l14d",
+      "word": "Wheel"
+     },
+     "expression": "smug"
+    }
+   ]
+  },
+  {
+   "id": "patel_map",
+   "character": "toon_nirma_patel_old",
+   "at": {
+    "world": [
+     1999.4,
+     0.0,
+     -0.1
+    ]
+   },
+   "facing": {
+    "world": [
+     2000.0,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "empire"
+     },
+     {
+      "line": "l15c"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "empire"
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l15b",
+      "word": "America"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "patel_gate",
+   "character": "toon_nirma_patel_old",
+   "at": {
+    "world": [
+     2061.4,
+     0.0,
+     5.2
+    ]
+   },
+   "facing": {
+    "world": [
+     2060.0,
+     0.0,
+     12.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l15c"
+     },
+     {
+      "shot": "tower"
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "line": "l15c"
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l15c",
+      "word": "billion"
+     },
+     "expression": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "patel_tower",
+   "character": "toon_nirma_patel_old",
+   "at": {
+    "world": [
+     2401.5,
+     0.0,
+     -0.3
+    ]
+   },
+   "facing": {
+    "world": [
+     2400.6,
+     0.0,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "tower"
+     },
+     {
+      "shot": "name"
+     }
+    ]
+   ],
+   "route": {
+    "via": [
+     {
+      "world": [
+       2400.6,
+       0.0,
+       2.0
+      ]
+     }
+    ],
+    "gait": "walk",
+    "start": {
+     "shot": "tower"
+    },
+    "arrive": {
+     "line": "l16",
+     "word": "billionaire",
+     "offset": 0.1
+    },
+    "then_facing": {
+     "world": [
+      2400.5,
+      0.0,
+      9.0
+     ]
+    }
+   },
+   "cues": [
+    {
+     "t": {
+      "shot": "tower"
+     },
+     "expression": "smug"
+    },
+    {
+     "t": {
+      "line": "l16",
+      "word": "billionaire"
+     },
+     "expression": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "patel_end",
+   "character": "toon_nirma_patel_old",
+   "at": {
+    "world": [
+     0.56,
+     0.29,
+     -0.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     -0.2,
+     0.29,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "name"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "sad"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "keeper_end",
+   "character": "toon_shopkeeper",
+   "at": {
+    "world": [
+     -0.56,
+     0.29,
+     -0.62
+    ]
+   },
+   "keep_y": true,
+   "facing": {
+    "world": [
+     0.2,
+     0.29,
+     3.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "shot": "name"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "happy"
+    }
+   ]
+  },
+  {
+   "id": "n0",
+   "character": "toon_market_man",
+   "at": {
+    "world": [
+     -2.1,
+     0.0,
+     3.63
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     -2.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l17c",
+      "word": "Now"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "character": "toon_market_woman",
+   "at": {
+    "world": [
+     -1.5,
+     0.0,
+     3.45
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     -2.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l17c",
+      "word": "Now"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "character": "toon_school_kid_c",
+   "at": {
+    "world": [
+     -0.95,
+     0.0,
+     3.285
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     -2.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l17c",
+      "word": "Now"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "character": "toon_market_elder",
+   "at": {
+    "world": [
+     0.95,
+     0.0,
+     3.285
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     -2.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l17c",
+      "word": "Now"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "character": "toon_market_woman_b",
+   "at": {
+    "world": [
+     1.5,
+     0.0,
+     3.45
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     -2.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l17c",
+      "word": "Now"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "character": "toon_school_kid_a",
+   "at": {
+    "world": [
+     2.1,
+     0.0,
+     3.63
+    ]
+   },
+   "facing": {
+    "world": [
+     0.0,
+     0.0,
+     -2.0
+    ]
+   },
+   "action": "idle",
+   "shown": [
+    [
+     {
+      "line": "l17c",
+      "word": "Now"
+     },
+     {
+      "line": "l17c",
+      "edge": "end",
+      "offset": 2.0
+     }
+    ]
+   ],
+   "cues": [
+    {
+     "t": {
+      "shot": "name"
+     },
+     "expression": "neutral"
+    },
+    {
+     "t": {
+      "line": "l17c",
+      "word": "says"
+     },
+     "expression": "cheer"
+    }
+   ]
+  }
+ ],
+ "gags": [
+  {
+   "id": "counter",
+   "script": "gags/counter.gd",
+   "t": {
+    "shot": "scale"
+   },
+   "until": {
+    "shot": "lab"
+   },
+   "at": {
+    "world": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "surf": {
+     "line": "l2a",
+     "word": "Surf"
+    },
+    "thirteen": {
+     "line": "l2a",
+     "word": "thirteen"
+    },
+    "yours": {
+     "line": "l2b",
+     "word": "Yours"
+    },
+    "three": {
+     "line": "l2b",
+     "word": "three"
+    },
+    "move_end": {
+     "line": "l2b",
+     "word": "three",
+     "offset": 0.8
+    },
+    "shopkeeper": "shopkeeper",
+    "patel": "patel"
+   }
+  },
+  {
+   "id": "lab_set",
+   "script": "gags/lab.gd",
+   "t": {
+    "shot": "lab"
+   },
+   "until": {
+    "shot": "backyard"
+   },
+   "at": {
+    "world": [
+     200.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "name": {
+     "line": "l3",
+     "word": "Patel"
+    },
+    "lift": {
+     "line": "l3",
+     "word": "government"
+    },
+    "swirl": {
+     "line": "l3",
+     "word": "technician"
+    },
+    "end": {
+     "line": "l3",
+     "word": "Gujarat",
+     "offset": 0.3
+    },
+    "patel": "patel_lab"
+   }
+  },
+  {
+   "id": "lab_calendar",
+   "script": "library:display",
+   "t": {
+    "shot": "lab"
+   },
+   "until": {
+    "shot": "backyard"
+   },
+   "at": {
+    "world": [
+     199.7,
+     1.78,
+     -1.72
+    ]
+   },
+   "face": {
+    "world": [
+     199.7,
+     1.78,
+     0.0
+    ]
+   },
+   "params": {
+    "kind": "calendar",
+    "size": 0.72,
+    "header": "DEC",
+    "header_color": "#7a2a22",
+    "pages": [
+     "1968",
+     "1969"
+    ],
+    "flips": {
+     "from": {
+      "shot": "lab"
+     },
+     "land": {
+      "line": "l3",
+      "word": "1969"
+     }
+    }
+   }
+  },
+  {
+   "id": "backyard_set",
+   "script": "gags/backyard.gd",
+   "t": {
+    "shot": "backyard"
+   },
+   "until": {
+    "shot": "lane"
+   },
+   "at": {
+    "world": [
+     400.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "word": {
+     "line": "l4",
+     "word": "yellow"
+    },
+    "patel": "patel_yard"
+   }
+  },
+  {
+   "id": "lane_set",
+   "script": "gags/lane.gd",
+   "t": {
+    "shot": "lane"
+   },
+   "until": {
+    "shot": "quit"
+   },
+   "at": {
+    "world": [
+     600.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "load": {
+     "line": "l5",
+     "word": "load"
+    },
+    "packets": {
+     "line": "l5",
+     "word": "packets"
+    },
+    "push": {
+     "line": "l5",
+     "word": "bicycle"
+    },
+    "knock": {
+     "line": "l5",
+     "word": "knock"
+    },
+    "doors": {
+     "line": "l5",
+     "word": "doors"
+    },
+    "cut": {
+     "shot": "guarantee"
+    },
+    "money": {
+     "line": "l6",
+     "word": "money"
+    },
+    "end": {
+     "line": "l6",
+     "word": "back",
+     "offset": 0.3
+    },
+    "patel": "patel_lane",
+    "woman": "woman"
+   }
+  },
+  {
+   "id": "lab_quit",
+   "script": "gags/lab.gd",
+   "t": {
+    "shot": "quit"
+   },
+   "until": {
+    "shot": "giant"
+   },
+   "at": {
+    "world": [
+     200.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "quit",
+    "end": {
+     "line": "l7",
+     "word": "job",
+     "offset": 0.2
+    }
+   }
+  },
+  {
+   "id": "lab_quit_calendar",
+   "script": "library:display",
+   "t": {
+    "shot": "quit"
+   },
+   "until": {
+    "shot": "giant"
+   },
+   "at": {
+    "world": [
+     199.7,
+     1.78,
+     -1.72
+    ]
+   },
+   "face": {
+    "world": [
+     199.7,
+     1.78,
+     0.0
+    ]
+   },
+   "params": {
+    "kind": "calendar",
+    "size": 0.72,
+    "header": "DEC",
+    "header_color": "#7a2a22",
+    "pages": [
+     "1969",
+     "1970",
+     "1971",
+     "1972"
+    ],
+    "flips": {
+     "from": {
+      "shot": "quit"
+     },
+     "land": {
+      "line": "l7",
+      "word": "later"
+     }
+    }
+   }
+  },
+  {
+   "id": "giant_set",
+   "script": "gags/giant.gd",
+   "t": {
+    "shot": "giant"
+   },
+   "until": {
+    "shot": "tv_ad"
+   },
+   "at": {
+    "world": [
+     800.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "quarter": {
+     "line": "l8a",
+     "word": "quarter"
+    },
+    "giant": {
+     "line": "l8b",
+     "word": "giant"
+    }
+   }
+  },
+  {
+   "id": "tv_set",
+   "script": "gags/tv_ad.gd",
+   "t": {
+    "shot": "tv_ad"
+   },
+   "until": {
+    "shot": "hum"
+   },
+   "at": {
+    "world": [
+     1000.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "on": {
+     "line": "l9",
+     "word": "girl"
+    },
+    "twirl": {
+     "line": "l9",
+     "word": "twirls"
+    },
+    "family": [
+     "dad",
+     "mum",
+     "kid_a",
+     "kid_b"
+    ],
+    "girl": "tv_girl"
+   }
+  },
+  {
+   "id": "street_set",
+   "script": "gags/hum.gd",
+   "t": {
+    "shot": "hum"
+   },
+   "until": {
+    "shot": "stock"
+   },
+   "at": {
+    "world": [
+     1200.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "start": {
+     "shot": "hum"
+    },
+    "end": {
+     "line": "l10",
+     "word": "it",
+     "offset": 0.1
+    }
+   }
+  },
+  {
+   "id": "note_tea",
+   "script": "library:emote",
+   "t": {
+    "shot": "hum"
+   },
+   "until": {
+    "shot": "stock"
+   },
+   "at": "tea.head",
+   "face": {
+    "world": [
+     1200.0,
+     1.5,
+     6.0
+    ]
+   },
+   "params": {
+    "kind": "notes",
+    "size": 1.0,
+    "side": 0
+   }
+  },
+  {
+   "id": "note_kids",
+   "script": "library:emote",
+   "t": {
+    "line": "l10",
+    "word": "whole",
+    "offset": 0.05
+   },
+   "until": {
+    "shot": "stock"
+   },
+   "at": "kid_x.head",
+   "face": {
+    "world": [
+     1200.0,
+     1.5,
+     6.0
+    ]
+   },
+   "params": {
+    "kind": "notes",
+    "size": 1.0,
+    "side": 0
+   }
+  },
+  {
+   "id": "note_driver",
+   "script": "library:emote",
+   "t": {
+    "line": "l10",
+    "word": "country",
+    "offset": 0.1
+   },
+   "until": {
+    "shot": "stock"
+   },
+   "at": "driver.head",
+   "face": {
+    "world": [
+     1200.0,
+     1.5,
+     6.0
+    ]
+   },
+   "params": {
+    "kind": "notes",
+    "size": 1.0,
+    "side": 0
+   }
+  },
+  {
+   "id": "godown_set",
+   "script": "gags/stock.gd",
+   "t": {
+    "shot": "stock"
+   },
+   "until": {
+    "shot": "queue"
+   },
+   "at": {
+    "world": [
+     1400.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "late": {
+     "line": "l11a",
+     "word": "paying"
+    },
+    "pull": {
+     "line": "l11b",
+     "word": "pull"
+    },
+    "percent": {
+     "line": "l11b",
+     "word": "percent"
+    },
+    "patel": "patel_godown",
+    "keepers": [
+     "owner_a",
+     "owner_b"
+    ]
+   }
+  },
+  {
+   "id": "stock_board",
+   "script": "library:display",
+   "t": {
+    "shot": "stock"
+   },
+   "until": {
+    "shot": "queue"
+   },
+   "at": {
+    "world": [
+     1398.1,
+     2.75,
+     -2.25
+    ]
+   },
+   "face": {
+    "world": [
+     1398.1,
+     2.75,
+     3.0
+    ]
+   },
+   "params": {
+    "kind": "led_board",
+    "size": 1.45,
+    "title": "STOCK LEFT",
+    "suffix": "%",
+    "color": "#ffd24a",
+    "land_color": "#ff5a3c",
+    "count": {
+     "keys": [
+      [
+       {
+        "shot": "stock"
+       },
+       100
+      ],
+      [
+       {
+        "line": "l11b",
+        "word": "pull"
+       },
+       100
+      ],
+      [
+       {
+        "line": "l11b",
+        "word": "percent"
+       },
+       10
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "queue_set",
+   "script": "gags/counter.gd",
+   "t": {
+    "shot": "queue"
+   },
+   "until": {
+    "shot": "chart"
+   },
+   "at": {
+    "world": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "queue",
+    "first": {
+     "line": "l12",
+     "word": "builds"
+    },
+    "gap": 0.26,
+    "slump": {
+     "line": "l12",
+     "word": "outsells"
+    },
+    "patel": "patel_q",
+    "customers": [
+     "q0",
+     "q1",
+     "q2",
+     "q3",
+     "q4"
+    ]
+   }
+  },
+  {
+   "id": "office_set",
+   "script": "gags/chart.gd",
+   "t": {
+    "shot": "chart"
+   },
+   "until": {
+    "shot": "sting"
+   },
+   "at": {
+    "world": [
+     1600.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "ahead": {
+     "line": "l13",
+     "word": "ahead"
+    },
+    "end": {
+     "line": "l13",
+     "word": "Lever",
+     "offset": 0.2
+    }
+   }
+  },
+  {
+   "id": "office_calendar",
+   "script": "library:display",
+   "t": {
+    "shot": "chart"
+   },
+   "until": {
+    "shot": "sting"
+   },
+   "at": {
+    "world": [
+     1599.0,
+     2.75,
+     -1.72
+    ]
+   },
+   "face": {
+    "world": [
+     1599.0,
+     2.75,
+     0.0
+    ]
+   },
+   "params": {
+    "kind": "calendar",
+    "size": 0.7,
+    "header": "DEC",
+    "header_color": "#7a2a22",
+    "pages": [
+     "1981",
+     "1985"
+    ],
+    "flips": {
+     "from": {
+      "shot": "chart"
+     },
+     "land": {
+      "line": "l13",
+      "word": "1980s"
+     }
+    }
+   }
+  },
+  {
+   "id": "board_set",
+   "script": "gags/sting.gd",
+   "t": {
+    "shot": "sting"
+   },
+   "until": {
+    "shot": "empire"
+   },
+   "at": {
+    "world": [
+     1800.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "sting": {
+     "line": "l14b",
+     "word": "STING"
+    },
+    "s": {
+     "line": "l14c",
+     "word": "Strategy"
+    },
+    "t": {
+     "line": "l14c",
+     "word": "To"
+    },
+    "i": {
+     "line": "l14c",
+     "word": "Inhibit"
+    },
+    "n": {
+     "line": "l14c",
+     "word": "Nirma's"
+    },
+    "g": {
+     "line": "l14c",
+     "word": "Growth"
+    },
+    "wheel": {
+     "line": "l14d",
+     "word": "Wheel"
+    },
+    "end": {
+     "line": "l14d",
+     "word": "Wheel",
+     "offset": 1.0
+    }
+   }
+  },
+  {
+   "id": "board_calendar",
+   "script": "library:display",
+   "t": {
+    "shot": "sting"
+   },
+   "until": {
+    "shot": "empire"
+   },
+   "at": {
+    "world": [
+     1803.0,
+     2.1,
+     -2.3
+    ]
+   },
+   "face": {
+    "world": [
+     1803.0,
+     2.1,
+     0.0
+    ]
+   },
+   "params": {
+    "kind": "calendar",
+    "size": 0.7,
+    "header": "DEC",
+    "header_color": "#7a2a22",
+    "pages": [
+     "1985",
+     "1988"
+    ],
+    "flips": {
+     "from": {
+      "line": "l14d",
+      "word": "In"
+     },
+     "land": {
+      "line": "l14d",
+      "word": "1988"
+     }
+    }
+   }
+  },
+  {
+   "id": "empire_set",
+   "script": "gags/empire.gd",
+   "t": {
+    "shot": "empire"
+   },
+   "until": {
+    "shot": "tower"
+   },
+   "at": {
+    "world": [
+     2000.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "america": {
+     "line": "l15b",
+     "word": "America"
+    },
+    "india": {
+     "line": "l15c",
+     "word": "India"
+    },
+    "swap": {
+     "line": "l15c",
+     "word": "Lafarge's"
+    },
+    "trolley": {
+     "line": "l15c",
+     "word": "dollars"
+    },
+    "cut": {
+     "line": "l15c"
+    },
+    "end": {
+     "line": "l15c",
+     "word": "dollars",
+     "offset": 1.0
+    },
+    "patel_map": "patel_map",
+    "patel_gate": "patel_gate"
+   }
+  },
+  {
+   "id": "map_calendar",
+   "script": "library:display",
+   "t": {
+    "shot": "empire"
+   },
+   "until": {
+    "line": "l15c"
+   },
+   "at": {
+    "world": [
+     2002.55,
+     2.4,
+     -1.84
+    ]
+   },
+   "face": {
+    "world": [
+     2002.55,
+     2.4,
+     0.0
+    ]
+   },
+   "params": {
+    "kind": "calendar",
+    "size": 0.7,
+    "header": "JUN",
+    "header_color": "#7a2a22",
+    "pages": [
+     "2006",
+     "2007"
+    ],
+    "flips": {
+     "from": {
+      "shot": "empire"
+     },
+     "land": {
+      "line": "l15b",
+      "word": "2007"
+     }
+    }
+   }
+  },
+  {
+   "id": "plant_calendar",
+   "script": "library:display",
+   "t": {
+    "line": "l15c"
+   },
+   "until": {
+    "shot": "tower"
+   },
+   "at": {
+    "world": [
+     2055.2,
+     2.4,
+     2.4
+    ]
+   },
+   "face": {
+    "world": [
+     2055.2,
+     2.4,
+     9.0
+    ]
+   },
+   "params": {
+    "kind": "calendar",
+    "size": 0.9,
+    "header": "MAR",
+    "header_color": "#7a2a22",
+    "pages": [
+     "2007",
+     "2016"
+    ],
+    "flips": {
+     "from": {
+      "line": "l15c"
+     },
+     "land": {
+      "line": "l15c",
+      "word": "2016"
+     }
+    }
+   }
+  },
+  {
+   "id": "plant_board",
+   "script": "library:display",
+   "t": {
+    "line": "l15c"
+   },
+   "until": {
+    "shot": "tower"
+   },
+   "at": {
+    "world": [
+     2060.0,
+     5.6,
+     2.6
+    ]
+   },
+   "face": {
+    "world": [
+     2060.0,
+     5.6,
+     9.0
+    ]
+   },
+   "params": {
+    "kind": "led_board",
+    "size": 1.9,
+    "prefix": "$",
+    "suffix": " BILLION",
+    "decimals": 1,
+    "color": "#ffd24a",
+    "land_color": "#7dff7a",
+    "title": "LAFARGE INDIA",
+    "count": {
+     "from": 0.0,
+     "to": 1.4,
+     "land": {
+      "line": "l15c",
+      "word": "billion"
+     }
+    }
+   }
+  },
+  {
+   "id": "tower_set",
+   "script": "gags/tower.gd",
+   "t": {
+    "shot": "tower"
+   },
+   "until": {
+    "shot": "name"
+   },
+   "at": {
+    "world": [
+     2400.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "word": {
+     "line": "l16",
+     "word": "billionaire"
+    },
+    "end": {
+     "line": "l16",
+     "word": "billionaire",
+     "offset": 0.8
+    }
+   }
+  },
+  {
+   "id": "sparkle",
+   "script": "library:emote",
+   "t": {
+    "line": "l16",
+    "word": "billionaire"
+   },
+   "until": {
+    "shot": "name"
+   },
+   "at": "patel_tower.head",
+   "face": {
+    "world": [
+     2400.5,
+     1.5,
+     9.0
+    ]
+   },
+   "params": {
+    "kind": "sparkle",
+    "size": 1.1,
+    "side": 0
+   }
+  },
+  {
+   "id": "name_set",
+   "script": "gags/counter.gd",
+   "t": {
+    "shot": "name"
+   },
+   "at": {
+    "world": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "params": {
+    "mode": "name",
+    "settle": {
+     "line": "l17a",
+     "word": "Nirma"
+    },
+    "written": {
+     "line": "l17b",
+     "word": "Nirupama"
+    },
+    "fade": {
+     "line": "l17c",
+     "word": "Now"
+    },
+    "says": {
+     "line": "l17c",
+     "word": "says"
+    },
+    "customers": [
+     "n0",
+     "n1",
+     "n2",
+     "n3",
+     "n4",
+     "n5"
+    ]
+   }
+  }
+ ],
+ "shots": [
+  {
+   "name": "scale",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "16:20",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe5bd",
+     "energy": 1.05,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 6,
+     "end": 42,
+     "curve": 1.2,
+     "volumetric": 0.02,
+     "color": "#f6dba6",
+     "anisotropy": 0.6,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.22,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.12
+   },
+   "camera": {
+    "at": "counter.camera",
+    "look_at": "counter.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.12
+    }
+   }
+  },
+  {
+   "name": "lab",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "11:00",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#eaf4ff",
+     "energy": 1.0,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 6,
+     "end": 40,
+     "curve": 1.2,
+     "volumetric": 0.014,
+     "color": "#e4f0ea",
+     "anisotropy": 0.5,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.2,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
+   "whip_in": "left",
+   "camera": {
+    "at": "lab_set.camera",
+    "look_at": "lab_set.focus",
+    "lens_mm": 28,
+    "dof": {
+     "strength": 0.12
+    }
+   }
+  },
+  {
+   "name": "backyard",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "18:10",
+    "sun": {
+     "elevation": 7,
+     "azimuth": 210,
+     "color": "#ffb868",
+     "energy": 1.0,
+     "visible": true,
+     "shadows": false
+    },
+    "sky": {
+     "top": "#1d4fb8",
+     "horizon": "#ffa24a",
+     "clouds": 0.35
+    },
+    "ambient": {
+     "color": "#ffd8a8",
+     "energy": 0.85,
+     "sky": 0.25
+    },
+    "fog": {
+     "begin": 10,
+     "end": 90,
+     "curve": 1.2,
+     "volumetric": 0.01,
+     "color": "#f6c88c",
+     "anisotropy": 0.7,
+     "length": 30
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.55,
+     "bloom": 0.05,
+     "threshold": 1.05
+    },
+    "grade": {
+     "contrast": 1.1,
+     "saturation": 1.3,
+     "vignette": 0.2,
+     "grain": 0.0
+    },
+    "exposure": 1.05
+   },
+   "dissolve_in": 0.3,
+   "camera": {
+    "at": "backyard_set.camera",
+    "look_at": "backyard_set.focus",
+    "lens_mm": 28,
+    "dof": {
+     "strength": 0.12
+    }
+   }
+  },
+  {
+   "name": "lane",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "15:30",
+    "sun": {
+     "elevation": 42,
+     "azimuth": 160,
+     "color": "#fff0d2",
+     "energy": 1.5,
+     "visible": false,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#ffe9c8",
+     "energy": 0.8,
+     "sky": 0.3
+    },
+    "fog": {
+     "begin": 14,
+     "end": 120,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#f6e0b8",
+     "anisotropy": 0.6,
+     "length": 30
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.28,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.05
+   },
+   "whip_in": "left",
+   "camera": {
+    "at": "lane_set.camera",
+    "look_at": "lane_set.focus",
+    "dof": {
+     "strength": 0.1
+    },
+    "lens_mm": 28
+   }
+  },
+  {
+   "name": "guarantee",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "15:30",
+    "sun": {
+     "elevation": 42,
+     "azimuth": 160,
+     "color": "#fff0d2",
+     "energy": 1.5,
+     "visible": false,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#ffe9c8",
+     "energy": 0.8,
+     "sky": 0.3
+    },
+    "fog": {
+     "begin": 14,
+     "end": 120,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#f6e0b8",
+     "anisotropy": 0.6,
+     "length": 30
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.28,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.05
+   },
+   "camera": {
+    "at": "lane_set.camera",
+    "look_at": "lane_set.focus",
+    "dof": {
+     "strength": 0.1
+    },
+    "lens_mm": 32
+   }
+  },
+  {
+   "name": "quit",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "11:00",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#eaf4ff",
+     "energy": 1.0,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 6,
+     "end": 40,
+     "curve": 1.2,
+     "volumetric": 0.014,
+     "color": "#e4f0ea",
+     "anisotropy": 0.5,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.45,
+     "bloom": 0.04,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.07,
+     "saturation": 1.2,
+     "vignette": 0.14,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
+   "dissolve_in": 0.3,
+   "camera": {
+    "at": "lab_quit.camera",
+    "look_at": "lab_quit.focus",
+    "lens_mm": 28,
+    "dof": {
+     "strength": 0.12
+    }
+   }
+  },
+  {
+   "name": "giant",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "13:00",
+    "sun": {
+     "elevation": 58,
+     "azimuth": 200,
+     "color": "#fff3dc",
+     "energy": 1.6,
+     "visible": false,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#e8f2ff",
+     "energy": 0.85,
+     "sky": 0.35
+    },
+    "fog": {
+     "begin": 22,
+     "end": 160,
+     "curve": 1.2,
+     "volumetric": 0.002,
+     "color": "#dbe8f6",
+     "anisotropy": 0.6,
+     "length": 40
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.25,
+     "vignette": 0.15,
+     "grain": 0.0
+    },
+    "exposure": 1.05
+   },
+   "whip_in": "left",
+   "camera": {
+    "at": "giant_set.camera",
+    "look_at": "giant_set.focus",
+    "lens_mm": 24,
+    "dof": {
+     "strength": 0.08
+    }
+   }
+  },
+  {
+   "name": "tv_ad",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "20:10",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe3bd",
+     "energy": 0.95,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 6,
+     "end": 40,
+     "curve": 1.2,
+     "volumetric": 0.012,
+     "color": "#f2dcb4",
+     "anisotropy": 0.5,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.22,
+     "vignette": 0.18,
+     "grain": 0.0
+    },
+    "exposure": 1.1
+   },
+   "dissolve_in": 0.35,
+   "camera": {
+    "at": "tv_set.camera",
+    "look_at": "tv_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.1
+    }
+   }
+  },
+  {
+   "name": "hum",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "15:30",
+    "sun": {
+     "elevation": 42,
+     "azimuth": 160,
+     "color": "#fff0d2",
+     "energy": 1.5,
+     "visible": false,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#ffe9c8",
+     "energy": 0.8,
+     "sky": 0.3
+    },
+    "fog": {
+     "begin": 14,
+     "end": 120,
+     "curve": 1.2,
+     "volumetric": 0.004,
+     "color": "#f6e0b8",
+     "anisotropy": 0.6,
+     "length": 30
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.28,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.05
+   },
+   "whip_in": "right",
+   "camera": {
+    "at": "street_set.camera",
+    "look_at": "street_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.08
+    }
+   }
+  },
+  {
+   "name": "stock",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "14:00",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f4f2ea",
+     "energy": 1.0,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 8,
+     "end": 50,
+     "curve": 1.2,
+     "volumetric": 0.01,
+     "color": "#ece8dc",
+     "anisotropy": 0.5,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.08
+   },
+   "whip_in": "left",
+   "camera": {
+    "at": "godown_set.camera",
+    "look_at": "godown_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.1
+    }
+   }
+  },
+  {
+   "name": "queue",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "16:20",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe5bd",
+     "energy": 1.05,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 6,
+     "end": 42,
+     "curve": 1.2,
+     "volumetric": 0.02,
+     "color": "#f6dba6",
+     "anisotropy": 0.6,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.22,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.12
+   },
+   "whip_in": "left",
+   "camera": {
+    "at": "queue_set.camera",
+    "look_at": "queue_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.1
+    }
+   }
+  },
+  {
+   "name": "chart",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "16:20",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffe5bd",
+     "energy": 1.05,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 6,
+     "end": 42,
+     "curve": 1.2,
+     "volumetric": 0.02,
+     "color": "#f6dba6",
+     "anisotropy": 0.6,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.22,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 1.12
+   },
+   "dissolve_in": 0.3,
+   "camera": {
+    "at": "office_set.camera",
+    "look_at": "office_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.1
+    }
+   }
+  },
+  {
+   "name": "sting",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "14:00",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#f0e4cc",
+     "energy": 0.62,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 8,
+     "end": 50,
+     "curve": 1.2,
+     "volumetric": 0.006,
+     "color": "#e6d8bc",
+     "anisotropy": 0.5,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.2,
+     "vignette": 0.16,
+     "grain": 0.0
+    },
+    "exposure": 0.98
+   },
+   "whip_in": "left",
+   "camera": {
+    "at": "board_set.camera",
+    "look_at": "board_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.1
+    }
+   }
+  },
+  {
+   "name": "empire",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "13:00",
+    "sun": {
+     "elevation": 58,
+     "azimuth": 200,
+     "color": "#fff3dc",
+     "energy": 1.6,
+     "visible": false,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#e8f0ff",
+     "energy": 0.55,
+     "sky": 0.3
+    },
+    "fog": {
+     "begin": 40,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.0,
+     "color": "#dbe8f6",
+     "anisotropy": 0.6,
+     "length": 40
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.25,
+     "vignette": 0.15,
+     "grain": 0.0
+    },
+    "exposure": 0.9
+   },
+   "whip_in": "left",
+   "camera": {
+    "at": "empire_set.camera",
+    "look_at": "empire_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.08
+    }
+   }
+  },
+  {
+   "name": "tower",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "13:00",
+    "sun": {
+     "elevation": 58,
+     "azimuth": 200,
+     "color": "#fff3dc",
+     "energy": 1.6,
+     "visible": false,
+     "shadows": true
+    },
+    "ambient": {
+     "color": "#e8f0ff",
+     "energy": 0.55,
+     "sky": 0.3
+    },
+    "fog": {
+     "begin": 40,
+     "end": 200,
+     "curve": 1.2,
+     "volumetric": 0.0,
+     "color": "#dbe8f6",
+     "anisotropy": 0.6,
+     "length": 40
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.4,
+     "bloom": 0.03,
+     "threshold": 1.15
+    },
+    "grade": {
+     "contrast": 1.08,
+     "saturation": 1.25,
+     "vignette": 0.15,
+     "grain": 0.0
+    },
+    "exposure": 0.9
+   },
+   "dissolve_in": 0.3,
+   "camera": {
+    "at": "tower_set.camera",
+    "look_at": "tower_set.focus",
+    "lens_mm": 24,
+    "dof": {
+     "strength": 0.08
+    }
+   }
+  },
+  {
+   "name": "name",
+   "duration": "fit",
+   "look": {
+    "base": "toon_bright",
+    "time": "17:40",
+    "sun": {
+     "energy": 0.0,
+     "visible": false
+    },
+    "ambient": {
+     "color": "#ffd49a",
+     "energy": 1.0,
+     "sky": 0.1
+    },
+    "fog": {
+     "begin": 6,
+     "end": 42,
+     "curve": 1.2,
+     "volumetric": 0.03,
+     "color": "#f6c47e",
+     "anisotropy": 0.7,
+     "length": 24
+    },
+    "glow": {
+     "enabled": true,
+     "intensity": 0.5,
+     "bloom": 0.04,
+     "threshold": 1.1
+    },
+    "grade": {
+     "contrast": 1.1,
+     "saturation": 1.28,
+     "vignette": 0.22,
+     "grain": 0.0
+    },
+    "exposure": 1.12
+   },
+   "dissolve_in": 0.4,
+   "camera": {
+    "at": "name_set.camera",
+    "look_at": "name_set.focus",
+    "lens_mm": 26,
+    "dof": {
+     "strength": 0.1
+    }
+   }
+  }
+ ]
+}
