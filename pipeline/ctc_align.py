@@ -328,7 +328,26 @@ def align(wav_path: Path, words: list[str]) -> list[dict]:
 
 def transcribe_words(wav_path: Path) -> list[dict]:
     """Greedy CTC transcript with times: [{"w": "WORD", "s": sec, "e": sec}] (upper case). Used to check that a
-    take says its script, and to find delivery tags that were read aloud so they can be cut out."""
+    take says its script, and to find delivery tags that were read aloud so they can be cut out.
+    Cached next to the take (<stem>.heard.json, keyed on the file's size and mtime): resolving an episode checks
+    its take several times, and a long take costs minutes on the CPU each time."""
+    src = Path(wav_path)
+    st = src.stat()
+    key = [st.st_size, st.st_mtime_ns]
+    cache = src.with_name(f"{src.stem}.heard.json")
+    if cache.exists():
+        try:
+            data = json.loads(cache.read_text(encoding="utf-8"))
+            if data.get("key") == key:
+                return data["words"]
+        except (ValueError, KeyError):
+            pass
+    words = _transcribe_words(src)
+    cache.write_text(json.dumps({"key": key, "words": words}), encoding="utf-8")
+    return words
+
+
+def _transcribe_words(wav_path: Path) -> list[dict]:
     _, vocab = _load()
     inv = {v: k for k, v in vocab.items()}
     blank, sep = vocab.get("<pad>", 0), vocab.get("|", 4)
