@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survival Channel Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=Inter:wght@400;600&display=swap">
+<style>
+/* VOICE work: a launch decision for a second YouTube channel, backed by a census of the niche
+   IDEA a bunker's wall chart: concrete field, emergency-orange marks, tally of what is out there
+   PICTURE month-by-month supply (uploads) against demand (views per upload), survival beside a control niche
+   COLOUR concrete #22262a band, white ground, blue = supply, orange = demand, orange ramp for outcomes
+   TYPE Archivo condensed 800 for titles and figures + Inter for text
+   LAYOUT band with finding + four figures; full-width two-panel chart; then evidence and plan sections; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#16181b,#ecebe8);--mute:light-dark(#59616a,#a4aab0);--rule:light-dark(#e2e5e9,#2b2f34);--panel:light-dark(#f4f5f7,#1a1d20);--sup:light-dark(#257de0,#338ced);--dem:light-dark(#f47230,#e76624);--u0:light-dark(#e3e6ea,#2c3136);--u1:light-dark(#fbc7a6,#6b3a22);--u2:light-dark(#f47230,#e76624);--u3:light-dark(#a8400f,#ffb07f);--band:#22262a;--bandink:#f3f1ec}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,.big{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:78%;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:800;margin:0 0 16px;max-width:22ch}
+h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin:0 0 10px;max-width:30ch}
+h3{font-size:17px;margin:22px 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+.top{background:var(--band);color:var(--bandink)}
+.top p{color:#d6d3cc;font-size:17px}
+.top b{color:#fff}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px 28px;margin-top:26px;border-top:1px solid #444a50;padding-top:20px}
+.big{font-size:clamp(34px,4vw,48px);font-weight:800;color:#ff9a5c;white-space:nowrap}
+.figs div p{font-size:14px;margin:4px 0 0;color:#c9c5bd}
+.lede{color:var(--mute);font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:8px 0 14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.pan{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 16px 10px}
+.pan h3{margin:0 0 2px}
+.pan .sub{font-size:14px;color:var(--mute);margin:0 0 10px}
+.hd,.row{display:grid;grid-template-columns:3.2em minmax(0,1fr) 4.2em minmax(0,1fr) 4.2em;gap:6px;align-items:center}
+.hd{font-size:13px;color:var(--mute);padding-bottom:4px;border-bottom:1px solid var(--rule)}
+.hd span:nth-child(2){grid-column:2/4}.hd span:nth-child(3){grid-column:4/6}
+.row{padding:5px 0;font-size:14px;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.tr{height:14px;background:color-mix(in srgb,var(--rule) 60%,transparent);border-radius:0 4px 4px 0}
+.bar{height:100%;border-radius:0 4px 4px 0;min-width:2px}
+.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row.young{opacity:.55}
+.row.young .bar{background-image:repeating-linear-gradient(135deg,transparent 0 3px,rgba(255,255,255,.55) 3px 5px)}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.units{display:flex;flex-wrap:wrap;gap:3px;margin:8px 0 6px}
+.units i{width:14px;height:14px;border-radius:3px;display:block}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{font-weight:600;text-align:left;color:var(--mute);font-size:13px;border-bottom:1px solid var(--rule);padding:6px 8px}
+td{border-bottom:1px solid var(--rule);padding:8px;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hi td{background:color-mix(in srgb,var(--dem) 12%,transparent)}
+.mini{display:flex;align-items:center;gap:8px}.mini .tr{flex:1;height:10px;min-width:40px}
+.scroll{overflow-x:auto}
+.plan td:first-child{font-weight:600;width:9em}
+.k{display:inline-block;background:var(--dem);color:#1b0d05;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+ol.cal{list-style:none;padding:0;margin:0;border-left:3px solid var(--dem)}
+ol.cal li{padding:0 0 14px 16px;position:relative}
+ol.cal li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--dem)}
+ol.cal b{display:block;white-space:nowrap}
+.alt{background:var(--panel)}
+footer{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.panels,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:400}.plan td:first-child{width:auto}.hd,.row{grid-template-columns:2.8em minmax(0,1fr) 3.8em minmax(0,1fr) 3.8em}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+<h1>Survival stories absorbed a fourfold flood of new videos in October, and every leading story channel is 2D</h1>
+<p><b>Recommendation:</b> run your second channel as a 3D survival series. Open with a bunker season, publish the pilot around 22 December, then one episode a week. Check the numbers after episodes 3 and 6 and stop or switch if they miss.</p>
+<div class="figs">
+<div><div class="big">2.6×</div><p>views on October's survival uploads compared with September's (57.2M vs 22.2M)</p></div>
+<div><div class="big">5.3k</div><p>median views per upload in October, though uploads rose 3.7× (September: 6.1k)</p></div>
+<div><div class="big">51 of 152</div><p>survival channels started since August have a 100k-view video. Control niche: 3 of 32</p></div>
+<div><div class="big">11 of 11</div><p>leading survival-story channels use stick figures, doodles or AI-generated pictures. None looks like animated 3D</p></div>
+</div>
+</div></header>
+
+<section class="band"><div class="in">
+<h2>Supply quadrupled and views per video held. In the control niche they collapsed</h2>
+<p class="lede">Every matching upload from 202 survival-story channels and 52 "your life as" history channels, by month uploaded. Each column has its own scale.</p>
+<div class="legend"><span><i style="background:var(--sup)"></i>Uploads that month (supply)</span><span><i style="background:var(--dem)"></i>Median views per upload (demand)</span></div>
+<div class="panels">
+<div class="pan"><h3>Survival stories</h3><p class="sub">zombie, bunker, apocalypse, "Day 1 to Day 100"</p><div id="pS"></div></div>
+<div class="pan"><h3>"Your life as" history (control)</h3><p class="sub">"Your life as a medieval peasant" and its copies</p><div id="pC"></div></div>
+</div>
+<p class="note">November (hatched) covers uploads from the last four weeks; those videos are still collecting views. Months are YouTube's "x months ago", so each is accurate to about a week.</p>
+</div></section>
+
+<section class="band alt"><div class="in grid2">
+<div>
+<h2>A third of new survival channels found an audience</h2>
+<p>Each square is a channel whose first upload came after 1 August, coloured by its best video so far.</p>
+<div class="legend"><span><i style="background:var(--u3)"></i>1M+</span><span><i style="background:var(--u2)"></i>100k to 1M</span><span><i style="background:var(--u1)"></i>10k to 100k</span><span><i style="background:var(--u0)"></i>under 10k</span></div>
+<h3>Survival: 152 new channels</h3><div class="units" id="uS"></div>
+<h3>"Your life as" history: 32 new channels</h3><div class="units" id="uC"></div>
+<p class="note">7 of the 152 passed 1M, among them Beanie Survives (S1E1: 3.0M) and DoodleSurvivals (2.3M). Channels were found by searching, so a random newcomer's odds are lower than these.</p>
+</div>
+<div>
+<h2>The gap is quality and the bunker, not more zombies</h2>
+<p>Zombies carry the most views, but 1,946 uploads in the last four months compete for them. Bunker stories have a sixth of that supply and the best hit rate.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Sub-theme</th><th>Uploads, last 4 months</th><th>Median views</th><th>Reached 100k</th></tr></thead><tbody id="tSub"></tbody></table></div>
+<p class="note">Sub-themes matched by title words; one video can count in two.</p>
+<h3>What the leaders look like</h3>
+<p>I checked thumbnails from 11 leading survival-story channels: stick figures, doodles and AI-generated pictures, and none looks like animated 3D. The only 3D in the niche is Minecraft "100 days" gameplay, a different format. The hits that set the format: Beanie Survives' "30 Days Trapped On The 30th Floor | S1E1", 3.0M (channel started in October); Galactic Highway's "Bunker Survival 1 Year", 2.2M, then 1.1M for Part 2; Headlamp Guy's "Absolute Zero", 2.3M; Your Other Life's "You Spent 10 Years in a Bunker. You Only Needed 5.", 981k.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>The plan: one season, one place, one survivor, eight-minute episodes</h2>
+<p>The channel's identity is <b>the survival series you can actually watch happen</b>: real 3D places, a survivor who moves, hordes that fill the street, the camera following the action. Everything else in the niche is a still picture with narration over it.</p>
+<div class="scroll"><table class="stack plan"><thead><tr><th>Part</th><th>What we do</th></tr></thead><tbody>
+<tr><td data-l="Part">Episode</td><td data-l="What">8 to 10 minutes, 16:9. Eight minutes allows mid-roll ads. The Beanie Survives hit runs 7 to 8 minutes, so a short episode doesn't hold a video back.</td></tr>
+<tr><td data-l="Part">Structure</td><td data-l="What">One place per season, a day counter on the wall, a cliffhanger at the end of each episode, "S1E1" in the title.</td></tr>
+<tr><td data-l="Part">Narration</td><td data-l="What">The survivor's first-person log, one Gemini take per episode. Doctor Doom's 7.6-minute single take already works in our pipeline.</td></tr>
+<tr><td data-l="Part">Look</td><td data-l="What">Warm lamplight inside, cold outside, dark only at the turn. The toon survivor (Kimodo motion for hauling, climbing, pushing), zombie crowds from the crowd system.</td></tr>
+<tr><td data-l="Part">Thumbnail</td><td data-l="What">A real 3D frame, the survivor's face large, a "DAY 1 / DAY 365" split, at most three words.</td></tr>
+<tr><td data-l="Part">Shorts</td><td data-l="What">Two vertical cuts per episode, as a test only: most new survival channels' Shorts have a median under 2k views. The exception is Otherside Narrations' "Choose a Planet to Survive" series, up to 2.2M.</td></tr>
+</tbody></table></div>
+
+<h3>Season 1: pick one</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Season</th><th>Why</th><th>What we build</th></tr></thead><tbody>
+<tr class="hi"><td data-l="Season"><b>A year in a backyard bunker during a zombie outbreak</b><span class="k">recommended</span></td><td data-l="Why">Bunker supply is a sixth of zombie's and has the best hit rate; zombie titles bring the bigger search pool.</td><td data-l="Build">One bunker interior and the street above (our dead-season town generator).</td></tr>
+<tr><td data-l="Season">30 days in a hospital outbreak</td><td data-l="Why">67 uploads in four months, including a 4.9M hit.</td><td data-l="Build">A new hospital set: the most work.</td></tr>
+<tr><td data-l="Season">100 hours in a frozen city</td><td data-l="Why">Headlamp Guy's "Absolute Zero" reached 2.3M; 177 disaster uploads in four months.</td><td data-l="Build">A city under ice and snow.</td></tr>
+</tbody></table></div>
+<p class="note">Draft episode run for A: Day 1, the hatch closes. Day 7, something knocks. Day 30, the generator. Day 90, the supply run. Day 180, a stranger at the hatch. Day 365, opening it.</p>
+
+<div class="grid2" style="margin-top:26px">
+<div>
+<h3>Calendar</h3>
+<ol class="cal">
+<li><b>By 9 December</b>You pick the season. I write the pilot script and make one look-test shot of the bunker for your approval.</li>
+<li><b>9 to 15 December</b>Doctor Doom ships on the main channel, which keeps priority. The bunker set and survivor are built alongside it.</li>
+<li><b>15 to 22 December</b>Pilot built, reviewed shot by shot, published around 22 December.</li>
+<li><b>29 December to 26 January</b>Episodes 2 to 6, one a week.</li>
+</ol>
+</div>
+<div>
+<h3>Checkpoints (my thresholds, set against October's niche numbers)</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>When</th><th>Keep going if</th><th>Otherwise</th></tr></thead><tbody>
+<tr><td data-l="When">Pilot + 7 days</td><td data-l="Keep if">10k+ views and 40%+ average viewed</td><td data-l="Else">Under 2k: test new thumbnails and titles (YouTube's Test & compare), then the premise</td></tr>
+<tr><td data-l="When">After episode 3</td><td data-l="Keep if">One episode at 100k+ (the top 10% of October uploads)</td><td data-l="Else">Switch to the hospital or frozen-city season; same channel</td></tr>
+<tr><td data-l="When">After episode 6</td><td data-l="Keep if">Median episode 20k+</td><td data-l="Else">Under 5k (the niche median): stop and reassess</td></tr>
+</tbody></table></div>
+<p class="note">One 100k-view episode watched for about 4 minutes each is roughly 6,700 watch hours. The Partner Programme needs 4,000 hours plus 1,000 subscribers.</p>
+</div>
+</div>
+
+<h3>Risks</h3>
+<p><b>The flood continues.</b> 155 channels posted survival stories in November. The generic version is filling up, so the pilot has to look clearly better than an AI still, and it has to ship in weeks.</p>
+<p><b>Two channels, one pipeline.</b> One set per season and Shorts only after an episode is done keep the main channel on schedule.</p>
+<p><b>YouTube's inauthentic-content rules</b> (renamed July 2025, reworked July 2026) target mass-produced, templated videos. Every episode needs its own story. Channels built on AI stills are the ones exposed, not original animation.</p>
+<p><b>November is unfinished data.</b> Its videos are 0 to 4 weeks old, so it can't show yet whether the November flood lowered views per video.</p>
+</div></section>
+
+<footer class="band alt"><div class="in">
+<p><b>Method.</b> 24 survival searches (plus 10 for the two control niches) found 806 channels. Channels where at least half of the uploads matched the niche were kept: 202 survival, 52 "your life as", 45 true-survival. The latest 300 long-form uploads of each kept channel were read (views, length, YouTube's approximate date): 5,404 survival uploads. "Last four months" means since early August. The 3D check is by title words (none of 2,788 recent titles) and by thumbnails, not by watching every video. Public data read with yt-dlp on 2 December 2026. Views are not revenue. The true-survival control (40 new channels, 6 reached 100k) overlaps with survival channels, so the chart leaves it out.</p>
+</div></footer>
+
+<script>
+{
+const S=[["May",144,8600],["Jun",176,4550],["Jul",200,5050],["Aug",208,4200],["Sep",274,6050],["Oct",1017,5300],["Nov",1278,1200]];
+const C=[["May",52,24500],["Jun",57,8800],["Jul",50,10500],["Aug",92,1900],["Sep",124,602],["Oct",116,220],["Nov",105,24]];
+const SUB=[["Zombie",1946,3700,6.3],["Bunker / shelter",315,5100,9.8],["Frozen city / disaster",177,3100,6.2],["Nuclear",66,1600,9.1],["Space / alien",82,600,2.4],["Pandemic / virus",25,5300,4.0]];
+const US=[7,44,32,69],UC=[0,3,1,28];
+const f=n=>n>=1e6?(n/1e6).toFixed(1)+"M":n>=1e4?Math.round(n/1e3)+"k":n>=1e3?(n/1e3).toFixed(1)+"k":String(n);
+const panel=(el,D)=>{
+  const mu=Math.max(...D.map(d=>d[1])),mv=Math.max(...D.map(d=>d[2]));
+  el.innerHTML='<div class="hd"><span></span><span>Uploads</span><span>Median views</span></div>'+D.map(d=>{
+    const y=d[0]==="Nov";
+    return `<div class="row${y?" young":""}"><span>${d[0]}</span><div class="tr" title="${d[1].toLocaleString()} uploads"><div class="bar" style="width:${(d[1]/mu*100).toFixed(1)}%;background:var(--sup)"></div></div><span class="v">${d[1].toLocaleString()}</span><div class="tr" title="median ${d[2].toLocaleString()} views"><div class="bar" style="width:${(d[2]/mv*100).toFixed(1)}%;background:var(--dem)"></div></div><span class="v">${f(d[2])}</span></div>`}).join('');
+};
+panel(document.getElementById("pS"),S);panel(document.getElementById("pC"),C);
+const units=(el,U)=>{el.innerHTML=[3,2,1,0].map(k=>Array(U[3-k]).fill(`<i style="background:var(--u${k})"></i>`).join('')).join('')};
+units(document.getElementById("uS"),US);units(document.getElementById("uC"),UC);
+const mu=Math.max(...SUB.map(s=>s[1])),mp=Math.max(...SUB.map(s=>s[3]));
+document.getElementById("tSub").innerHTML=SUB.map(s=>`<tr${s[0].startsWith("Bunker")?' class="hi"':''}><td data-l="Sub-theme">${s[0]}</td><td data-l="Uploads"><div class="mini"><div class="tr"><div class="bar" style="width:${(s[1]/mu*100).toFixed(1)}%;background:var(--sup)"></div></div><span class="v">${s[1].toLocaleString()}</span></div></td><td class="n" data-l="Median views">${f(s[2])}</td><td data-l="Reached 100k"><div class="mini"><div class="tr"><div class="bar" style="width:${(s[3]/mp*100).toFixed(1)}%;background:var(--dem)"></div></div><span class="v">${s[3].toFixed(1)}%</span></div></td></tr>`).join('');
+}
+</script>
+</body>
+</html>
