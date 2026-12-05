@@ -83,7 +83,7 @@ def cmd_three(cfg: dict, args, video_codec) -> int:
         out = Path(args.out) if args.out else OUT / f"{scene.stem}_{args.t:g}.png"
         return render(cfg, scene, out, still=args.t, width=w, height=h, seed=args.seed, params=params, look=args.look)
     out = Path(args.out) if args.out else OUT / f"{scene.stem}.mp4"
-    return render(cfg, scene, out, seconds=args.seconds, width=w, height=h, fps=args.fps, seed=args.seed,
+    return render(cfg, scene, out, seconds=args.seconds, width=w, height=h, fps=args.fps, seed=args.seed, t0=args.t0,
                   params=params, look=args.look, vcodec=video_codec(cfg))
 
 
@@ -103,6 +103,7 @@ def add_parsers(sub) -> None:
             p.add_argument("--times", help="comma-separated times -> one contact sheet")
         else:
             p.add_argument("--seconds", type=float, help="length (default: the scene's meta.seconds)")
+            p.add_argument("--t0", type=float, default=0.0, help="scene time of the first frame")
             p.add_argument("--fps", type=int, default=30)
     fp = sub.add_parser("forma", help="build forma models: library/forma/NAME.forma -> NAME.glb + NAME.png")
     fp.add_argument("names", nargs="*", help="model names (default with --all: every .forma file)")
