@@ -541,6 +541,81 @@
      ""
     ]
    ]
+  },
+  {
+   "id": "sketchfab_spartan",
+   "author": "Andy woodhead",
+   "license": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/rigged-for-ue4-spartan-free-666f485199db43488b14035f2a3840bf",
+   "credit": "This work is based on \"Rigged for UE4 - Spartan - free\" (https://sketchfab.com/3d-models/rigged-for-ue4-spartan-free-666f485199db43488b14035f2a3840bf) by Andy woodhead (https://sketchfab.com/Andywoodhead) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "zip": "rigged_for_ue4_-_spartan_-_free.zip",
+   "files": [
+    [
+     "",
+     "scene.gltf",
+     ""
+    ],
+    [
+     "",
+     "scene.bin",
+     ""
+    ],
+    [
+     "textures/",
+     "*",
+     "textures"
+    ]
+   ]
+  },
+  {
+   "id": "sketchfab_viking",
+   "author": "Andy Woodhead",
+   "license": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/viking-rigged-for-animation-79321179bafb4d558f0cd6a4a014ba9a",
+   "credit": "This work is based on \"Viking - rigged for animation\" (https://sketchfab.com/3d-models/viking-rigged-for-animation-79321179bafb4d558f0cd6a4a014ba9a) by Andy Woodhead (https://sketchfab.com/Andywoodhead) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "zip": "viking_-_rigged_for_animation.zip",
+   "files": [
+    [
+     "",
+     "scene.gltf",
+     ""
+    ],
+    [
+     "",
+     "scene.bin",
+     ""
+    ],
+    [
+     "textures/",
+     "*",
+     "textures"
+    ]
+   ]
+  },
+  {
+   "id": "sketchfab_samurai",
+   "author": "MR.Sirapop",
+   "license": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/samurai-0ac619b7b276445cb69c1887dd21ede9",
+   "credit": "This work is based on \"Samurai\" (https://sketchfab.com/3d-models/samurai-0ac619b7b276445cb69c1887dd21ede9) by MR.Sirapop (https://sketchfab.com/Sirapop.Satemrn) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "zip": "samurai.zip",
+   "files": [
+    [
+     "",
+     "scene.gltf",
+     ""
+    ],
+    [
+     "",
+     "scene.bin",
+     ""
+    ],
+    [
+     "textures/",
+     "*",
+     "textures"
+    ]
+   ]
   }
  ]
 }

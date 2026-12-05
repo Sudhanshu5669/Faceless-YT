@@ -15,7 +15,8 @@ const Kit = preload("res://scripts/world/gag_kit.gd")
 const Motion = preload("res://scripts/timeline/motion.gd")
 
 const HOLD := Vector3(1.18, 0.86, 0.36)      # the paper's centre while held (on his lap, toward his left, tipped up to him)
-const REST := Vector3(2.15, 0.455, 0.6)     # where it lands on the bench, beside him
+const SEAT := Vector3(1.9, 0.32, 0.82)
+const REST := SEAT + Vector3(0.09, 0.032, 0.0)    # empty seat between the readers
 const HEADLINE := "ज्वालामुखी के मुहाने बैठा भोपाल"
 
 var steam: Array = []
@@ -101,9 +102,9 @@ func _stall(root: Node3D) -> void:
 
 func _bench(root: Node3D) -> void:
 	var wood := Kit.mat(Color("#8a6038"), 0.75)
-	Kit.box(root, Vector3(1.8, 0.05, 0.32), Vector3(1.9, 0.42, 0.62), wood)
+	Kit.box(root, Vector3(1.8, 0.05, 0.42), SEAT, wood)
 	for x in [1.1, 2.7]:
-		Kit.box(root, Vector3(0.05, 0.4, 0.28), Vector3(x, 0.2, 0.62), wood)
+		Kit.box(root, Vector3(0.05, 0.305, 0.32), Vector3(x, 0.1525, SEAT.z), wood)
 
 
 func _paper(root: Node3D) -> void:
@@ -161,7 +162,9 @@ func _pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary
 		paper.rotation = Vector3(-0.75, -0.35, 0)                 # front page toward the reader (+z), tipped up, turned out
 	else:
 		var e := Motion.smooth(k)
-		var arc := Vector3(0, 0.22 * sin(PI * k), 0)
+		# The page sweeps forward, clear of the reader's lap, before settling on the seat.
+		var lift := sin(PI * k)
+		var arc := Vector3(0, 0.03 * lift, -0.46 * lift)
 		paper.position = HOLD.lerp(REST, e) + arc
 		paper.rotation = Vector3(lerpf(-0.75, -PI / 2, e), -0.35 + 0.7 * e, 0.4 * sin(PI * k))
 	# his hands on the paper's lower corners until he lets go (40 % into the toss)
@@ -175,5 +178,5 @@ func _pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary
 				a.aim_hand("l", o + b * Vector3(-0.13, -0.12, 0.0), w)
 				a.aim_hand("r", o + b * Vector3(0.13, -0.12, 0.0), w)
 	var hl := paper.get_node("headline") as Node3D
-	return {"paper": paper.position, "headline": paper.position + paper.basis * hl.position, "bench": Vector3(1.9, 0.45, 0.62),
+	return {"paper": paper.position, "headline": paper.position + paper.basis * hl.position, "bench": SEAT + Vector3(0, 0.025, 0),
 			"counter": Vector3(0, 0.9, 0.5), "kettle": Vector3(-0.45, 1.15, 0.6)}

@@ -62,3 +62,6 @@ episodes/*/overlays/*/.hyperframes/
 
 # three.js mode: Poly Haven downloads (rebuilt by pipeline/three/fetch_assets.py)
 library/three/polyhaven/
+
+# render output from thumbnail scripts (rebuilt by make_thumbnail.py)
+episodes/*/thumbnail/renders/

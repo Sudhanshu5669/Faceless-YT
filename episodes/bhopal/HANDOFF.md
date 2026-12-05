@@ -1,6 +1,6 @@
 # bhopal: handoff
 
-*Updated 2026-12-04 (Blender hook look-test).*
+*Updated 2026-12-05 (final render and thumbnails).*
 
 ## Brief (user, 2026-12-03)
 
@@ -138,6 +138,21 @@ made on tragedies like these have written their scripts, so we can write ours in
     shaft, a grime film, cobwebs, a fallen ceiling board), hold 1.5 s. Look `TODAY` (desaturated).
   - Kit materials are **cached and shared**: never mutate one (`Kit.mat(...).duplicate()` first). Fixed in escape/court.
 
+- **Review batch (2026-12-05):** seven of the ten 1982 shots were approved. The reviews flagged clipping in `v_toss`
+  and `v_laugh` and the camera angle in `v_hurt`. The bench and paper path were adjusted, and Keswani has a
+  clear reverse close-up. `g_op` was re-rendered with the operator standing clear of the console. The final 22
+  shots were rendered and visually reviewed, including the new court framing, the group walking down the steps,
+  and the darker safety lamps in the closing shot. The original Blender hook clip is preserved under
+  `review/shot_loop/blender_look_test/`.
+
+- **Final export (2026-12-05):** the user approved all 63 shots in chat. The finished Short is
+  `renders/bhopal.mp4` (1080×1920, 60 fps, 101.392 s, −14.0 LUFS, burned-in captions). The sound pass
+  adds 50 timed effects and three ducked beds, including the recorded siren and scooter engine. See
+  `audio/SOURCES.md` for the recording sources and edits.
+- **Thumbnail:** `thumbnail/bhopal_shorts_cover.png` (1080×1920) and
+  `thumbnail/bhopal_youtube_thumbnail.png` (1280×720). Both use “BHOPAL / ALL FOUR FAILED” over
+  Godot-rendered frames. `POST.md` carries the upload copy and credits.
+
 ## Next
 
 1. ~~Script approval~~ done.
@@ -146,18 +161,7 @@ made on tragedies like these have written their scripts, so we can write ours in
    1982 old Bhopal, dark from line 8).
 3. ~~Download and import~~ done. Next: look at photos of the plant and E610 (check "half-buried"), then
    build the plant in Blender and the cast (`toon_keswani` from his photos).
-4. ~~Voice~~ done (97 s). ~~Hook + tank~~ approved. ~~Night (l8-l17)~~ approved (g_op fixed). 1982 (l4-l7, 10 shots):
-   rendered, waiting for the user's verdict. l18-l25 (22 shots): storyboarded and self-reviewed. **Exact next steps:**
-   a. Last open framing notes from the storyboard: `v_bail` still has a foreground head and a white bulb (a flash
-      ball) in the lower third: lift the camera or move `press_4/5`; the seven should be further down the steps
-      (route start offset). `v_court`: a seated head at the lower left. `v_end`: the dead tiles could read darker.
-   b. `tf framing bhopal`; check AC power (BatteryStatus 2); `tf shot bhopal cloud,cloud_roofs,cloud_lane,escape,
-      e_faces,e_ride,dawn,d_lane,d_ledger,d_count,d_tally,a_cal,a_hall,a_take,a_speech,a_fail,verdict,v_court,v_seven,
-      v_order,v_bail,v_end`; watch strips (`ffmpeg -vf fps=4/dur,tile`); then push-notify the user for the batch.
-   c. Remove stale clips in `review/shot_loop/` after renumbering (names stay, indices shift: script in the session
-      log: delete `NN_name.mp4` whose `NN_name` is not in build/episode.resolved.json).
-   d. Sound pass and final render after every shot is approved; description credits (Lambretta CC BY, Poly Haven CC0).
-5. Life in the plant (rule 13): workers, a truck at the gate, operators in the control room (an operator looks up as
-   the lamps die); the room should drop darker at night so the dead tiles read.
+4. ~~Shot approvals, sound pass, final render and thumbnail~~ done.
+5. User reviews the final export and thumbnail before uploading. Copy the asset credits from `POST.md`.
 
 Tone: restraint. Real deaths; no jokes or puns, no gags except observed life in the places.

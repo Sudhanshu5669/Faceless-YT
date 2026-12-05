@@ -152,6 +152,580 @@
    ""
   ]
  },
+ "sfx": [
+  {
+   "sound": "thud",
+   "at": {
+    "shot": "h_wide"
+   },
+   "gain": -20,
+   "salt": 0
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l1_2",
+    "word": "had"
+   },
+   "gain": -17,
+   "salt": 1
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l1_2",
+    "word": "four"
+   },
+   "gain": -17,
+   "salt": 2
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l1_2",
+    "word": "safety"
+   },
+   "gain": -17,
+   "salt": 3
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "line": "l1_2",
+    "word": "systems"
+   },
+   "gain": -17,
+   "salt": 4
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l2_2",
+    "word": "not"
+   },
+   "gain": -12,
+   "salt": 5
+  },
+  {
+   "sound": "creak",
+   "at": {
+    "shot": "t_plate",
+    "offset": 0.55
+   },
+   "gain": -20,
+   "salt": 6
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l3_2",
+    "word": "forty-two"
+   },
+   "gain": -23,
+   "salt": 7
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "k_pen1",
+    "offset": 0.35
+   },
+   "gain": -27,
+   "salt": 8
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "k_pen2",
+    "offset": 0.3
+   },
+   "gain": -28,
+   "salt": 9
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "k_cal",
+    "offset": 0.5
+   },
+   "gain": -23,
+   "salt": 10
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l5_3",
+    "word": "print."
+   },
+   "gain": -21,
+   "salt": 11
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l5_3",
+    "word": "Three"
+   },
+   "gain": -20,
+   "salt": 12
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "line": "l5_3",
+    "word": "times."
+   },
+   "gain": -20,
+   "salt": 13
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "v_toss",
+    "offset": 0.18
+   },
+   "gain": -19,
+   "salt": 14
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "shot": "v_toss",
+    "offset": 0.63
+   },
+   "gain": -25,
+   "salt": 15
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "w_cal",
+    "offset": 0.5
+   },
+   "gain": -23,
+   "salt": 16
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "shot": "w_hose",
+    "offset": 0.25
+   },
+   "gain": -23,
+   "salt": 17
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "shot": "w_hose",
+    "offset": 0.6
+   },
+   "gain": -26,
+   "salt": 18
+  },
+  {
+   "sound": "pop",
+   "at": {
+    "shot": "w_hose",
+    "offset": 0.9
+   },
+   "gain": -25,
+   "salt": 19
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l10_2",
+    "word": "off."
+   },
+   "gain": -15,
+   "salt": 20
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "shot": "g_clock",
+    "offset": 0.2
+   },
+   "gain": -20,
+   "salt": 21
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "shot": "g_gauge",
+    "offset": 0.25
+   },
+   "gain": -23,
+   "salt": 22
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "shot": "g_gauge",
+    "offset": 0.56
+   },
+   "gain": -23,
+   "salt": 23
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "shot": "b_clock",
+    "offset": 0.25
+   },
+   "gain": -19,
+   "salt": 24
+  },
+  {
+   "sound": "tick",
+   "at": {
+    "shot": "b_clock",
+    "offset": 1.25
+   },
+   "gain": -20,
+   "salt": 25
+  },
+  {
+   "sound": "glass_bang",
+   "at": {
+    "line": "l13_2",
+    "word": "bursts."
+   },
+   "gain": -13,
+   "salt": 26
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "line": "l13_2",
+    "word": "bursts.",
+    "offset": 0.12
+   },
+   "gain": -19,
+   "salt": 27
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "shot": "b_plume",
+    "offset": 0.2
+   },
+   "gain": -22,
+   "salt": 28
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l14_3",
+    "word": "standby."
+   },
+   "gain": -17,
+   "salt": 29
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l15_3",
+    "word": "pipe."
+   },
+   "gain": -18,
+   "salt": 30
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "shot": "p_sprays",
+    "offset": 0.35
+   },
+   "gain": -24,
+   "salt": 31
+  },
+  {
+   "sound": "click",
+   "at": {
+    "line": "l17_3",
+    "word": "switches",
+    "offset": 0.12
+   },
+   "gain": -11,
+   "salt": 32
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "shot": "cloud",
+    "offset": 0.45
+   },
+   "gain": -25,
+   "salt": 33
+  },
+  {
+   "sound": "whoosh",
+   "at": {
+    "shot": "cloud_lane",
+    "offset": 0.4
+   },
+   "gain": -24,
+   "salt": 34
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "line": "l19_1",
+    "word": "ties"
+   },
+   "gain": -26,
+   "salt": 35
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "line": "l21_1",
+    "word": "Officially,"
+   },
+   "gain": -23,
+   "salt": 36
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l21_1",
+    "word": "3,787",
+    "offset": 0.45
+   },
+   "gain": -29,
+   "salt": 37
+  },
+  {
+   "sound": "thud",
+   "at": {
+    "shot": "d_count",
+    "offset": 0.4
+   },
+   "gain": -22,
+   "salt": 38
+  },
+  {
+   "sound": "ding",
+   "at": {
+    "line": "l21_3",
+    "word": "thousand.",
+    "offset": -0.05
+   },
+   "gain": -29,
+   "salt": 39
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "line": "l22_1",
+    "word": "year,"
+   },
+   "gain": -23,
+   "salt": 40
+  },
+  {
+   "sound": "cheer",
+   "at": {
+    "line": "l22_3",
+    "word": "award.",
+    "offset": 0.11
+   },
+   "gain": -27,
+   "salt": 41
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "verdict",
+    "offset": 0.1
+   },
+   "gain": -21,
+   "salt": 42
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "verdict",
+    "offset": 0.5
+   },
+   "gain": -24,
+   "salt": 43
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "shot": "verdict",
+    "offset": 0.82
+   },
+   "gain": -24,
+   "salt": 44
+  },
+  {
+   "sound": "rip",
+   "at": {
+    "line": "l25_1",
+    "word": "Two"
+   },
+   "gain": -27,
+   "salt": 45
+  },
+  {
+   "sound": "click",
+   "at": {
+    "shot": "v_bail",
+    "offset": 0.1
+   },
+   "gain": -25,
+   "salt": 46
+  },
+  {
+   "sound": "click",
+   "at": {
+    "shot": "v_bail",
+    "offset": 0.35
+   },
+   "gain": -24,
+   "salt": 47
+  },
+  {
+   "file": "audio/siren.wav",
+   "at": {
+    "line": "l17_2",
+    "word": "siren"
+   },
+   "gain": -15
+  },
+  {
+   "file": "audio/scooters.wav",
+   "at": {
+    "shot": "e_ride",
+    "offset": -0.3
+   },
+   "gain": -15
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "room_tone",
+   "gain": -27,
+   "duck": 0.45
+  },
+  {
+   "sound": "drone",
+   "gain": -25,
+   "duck": 0.55,
+   "curve": [
+    [
+     0.0,
+     0.55
+    ],
+    [
+     {
+      "shot": "h_night"
+     },
+     0.78
+    ],
+    [
+     {
+      "shot": "k_pen1"
+     },
+     0.13
+    ],
+    [
+     {
+      "shot": "w_cal"
+     },
+     0.52
+    ],
+    [
+     {
+      "shot": "b_valve"
+     },
+     0.8
+    ],
+    [
+     {
+      "shot": "x_siren"
+     },
+     0.88
+    ],
+    [
+     {
+      "shot": "cloud"
+     },
+     1.0
+    ],
+    [
+     {
+      "shot": "e_ride"
+     },
+     0.64
+    ],
+    [
+     {
+      "shot": "dawn"
+     },
+     0.4
+    ],
+    [
+     {
+      "shot": "a_cal"
+     },
+     0.19
+    ],
+    [
+     {
+      "shot": "v_end"
+     },
+     0.48
+    ],
+    [
+     {
+      "shot": "v_end",
+      "offset": 2.16
+     },
+     0.0
+    ]
+   ]
+  },
+  {
+   "sound": "heartbeat",
+   "gain": -26,
+   "duck": 0.55,
+   "curve": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     {
+      "shot": "w_cal"
+     },
+     0.0
+    ],
+    [
+     {
+      "shot": "g_gauge"
+     },
+     0.45
+    ],
+    [
+     {
+      "shot": "x_siren"
+     },
+     0.6
+    ],
+    [
+     {
+      "shot": "x_switch"
+     },
+     0.0
+    ]
+   ]
+  }
+ ],
  "captions": {
   "enabled": true,
   "max_words": 2,
@@ -1428,6 +2002,14 @@
       "shot": "v_head"
      },
      {
+      "shot": "v_toss"
+     }
+    ],
+    [
+     {
+      "shot": "v_hurt"
+     },
+     {
       "shot": "w_cal"
      }
     ]
@@ -1532,14 +2114,14 @@
    "character": "toon_bhopal_friend_b",
    "at": {
     "world": [
-     -3.8,
+     -3.57,
      0.0,
      76.62
     ]
    },
    "facing": {
     "world": [
-     -3.8,
+     -3.57,
      0.0,
      73.0
     ]
@@ -4540,9 +5122,9 @@
    "character": "toon_bhopal_accused_a",
    "at": {
     "world": [
-     1159.6,
+     1159.25,
      1.02,
-     297.4
+     297.65
     ]
    },
    "keep_y": true,
@@ -4560,21 +5142,21 @@
     "via": [
      {
       "world": [
-       1159.6,
+       1159.25,
        1.02,
        298.8
       ]
      },
      {
       "world": [
-       1159.52,
+       1159.1,
        0.0,
        301.4
       ]
      },
      {
       "world": [
-       1159.44,
+       1158.95,
        0.0,
        304.0
       ]
@@ -4582,7 +5164,7 @@
     ],
     "start": {
      "shot": "v_bail",
-     "offset": -3.2
+     "offset": -5.55
     }
    },
    "cues": [
@@ -4649,9 +5231,9 @@
    "character": "toon_bhopal_accused_b",
    "at": {
     "world": [
-     1160.4,
+     1160.0,
      1.02,
-     297.4
+     297.65
     ]
    },
    "keep_y": true,
@@ -4669,21 +5251,21 @@
     "via": [
      {
       "world": [
-       1160.4,
+       1160.0,
        1.02,
        298.8
       ]
      },
      {
       "world": [
-       1160.48,
+       1160.0,
        0.0,
        301.4
       ]
      },
      {
       "world": [
-       1160.56,
+       1160.0,
        0.0,
        304.0
       ]
@@ -4691,7 +5273,7 @@
     ],
     "start": {
      "shot": "v_bail",
-     "offset": -3.2
+     "offset": -5.55
     }
    },
    "cues": [
@@ -4758,9 +5340,9 @@
    "character": "toon_bhopal_accused_c",
    "at": {
     "world": [
-     1159.7,
+     1160.75,
      1.02,
-     296.7
+     297.65
     ]
    },
    "keep_y": true,
@@ -4778,21 +5360,21 @@
     "via": [
      {
       "world": [
-       1159.7,
+       1160.75,
        1.02,
        298.8
       ]
      },
      {
       "world": [
-       1159.64,
+       1160.9,
        0.0,
        301.4
       ]
      },
      {
       "world": [
-       1159.58,
+       1161.05,
        0.0,
        304.0
       ]
@@ -4800,7 +5382,7 @@
     ],
     "start": {
      "shot": "v_bail",
-     "offset": -3.2
+     "offset": -5.55
     }
    },
    "cues": [
@@ -4867,9 +5449,9 @@
    "character": "toon_bhopal_accused_d",
    "at": {
     "world": [
-     1160.5,
+     1159.39,
      1.02,
-     296.7
+     296.95
     ]
    },
    "keep_y": true,
@@ -4887,21 +5469,21 @@
     "via": [
      {
       "world": [
-       1160.5,
+       1159.39,
        1.02,
        298.8
       ]
      },
      {
       "world": [
-       1160.6,
+       1159.268,
        0.0,
        301.4
       ]
      },
      {
       "world": [
-       1160.7,
+       1159.146,
        0.0,
        304.0
       ]
@@ -4909,7 +5491,7 @@
     ],
     "start": {
      "shot": "v_bail",
-     "offset": -3.2
+     "offset": -5.55
     }
    },
    "cues": [
@@ -4976,9 +5558,9 @@
    "character": "toon_bhopal_accused_e",
    "at": {
     "world": [
-     1159.8,
+     1160.14,
      1.02,
-     296.0
+     296.95
     ]
    },
    "keep_y": true,
@@ -4996,21 +5578,21 @@
     "via": [
      {
       "world": [
-       1159.8,
+       1160.14,
        1.02,
        298.8
       ]
      },
      {
       "world": [
-       1159.76,
+       1160.168,
        0.0,
        301.4
       ]
      },
      {
       "world": [
-       1159.72,
+       1160.196,
        0.0,
        304.0
       ]
@@ -5018,7 +5600,7 @@
     ],
     "start": {
      "shot": "v_bail",
-     "offset": -3.2
+     "offset": -5.55
     }
    },
    "cues": [
@@ -5085,9 +5667,9 @@
    "character": "toon_bhopal_accused_f",
    "at": {
     "world": [
-     1160.6,
+     1160.89,
      1.02,
-     296.0
+     296.95
     ]
    },
    "keep_y": true,
@@ -5105,21 +5687,21 @@
     "via": [
      {
       "world": [
-       1160.6,
+       1160.89,
        1.02,
        298.8
       ]
      },
      {
       "world": [
-       1160.72,
+       1161.068,
        0.0,
        301.4
       ]
      },
      {
       "world": [
-       1160.84,
+       1161.246,
        0.0,
        304.0
       ]
@@ -5127,7 +5709,7 @@
     ],
     "start": {
      "shot": "v_bail",
-     "offset": -3.2
+     "offset": -5.55
     }
    },
    "cues": [
@@ -5194,9 +5776,9 @@
    "character": "toon_bhopal_accused_g",
    "at": {
     "world": [
-     1159.9,
+     1159.53,
      1.02,
-     295.3
+     296.25
     ]
    },
    "keep_y": true,
@@ -5214,21 +5796,21 @@
     "via": [
      {
       "world": [
-       1159.9,
+       1159.53,
        1.02,
        298.8
       ]
      },
      {
       "world": [
-       1159.88,
+       1159.436,
        0.0,
        301.4
       ]
      },
      {
       "world": [
-       1159.86,
+       1159.342,
        0.0,
        304.0
       ]
@@ -5236,7 +5818,7 @@
     ],
     "start": {
      "shot": "v_bail",
-     "offset": -3.2
+     "offset": -5.55
     }
    },
    "cues": [
@@ -5369,7 +5951,7 @@
    "character": "toon_market_woman",
    "at": {
     "world": [
-     1159.4,
+     1157.9,
      0,
      305.2
     ]
@@ -5398,7 +5980,7 @@
    "character": "toon_official",
    "at": {
     "world": [
-     1160.9,
+     1162.1,
      0,
      305.4
     ]
@@ -7265,36 +7847,36 @@
     "from": {
      "at": {
       "world": [
-       -4.3,
-       1.0,
-       74.45
+       -4.1,
+       1.25,
+       73.65
       ]
      },
      "look_at": {
       "world": [
-       -4.05,
+       -4.04,
        0.78,
        76.55
       ]
      },
-     "lens_mm": 30
+     "lens_mm": 29
     },
     "to": {
      "at": {
       "world": [
-       -4.25,
-       1.0,
-       74.6
+       -4.1,
+       1.2,
+       73.75
       ]
      },
      "look_at": {
       "world": [
-       -4.05,
+       -4.04,
        0.78,
        76.55
       ]
      },
-     "lens_mm": 31
+     "lens_mm": 29
     },
     "ease": "in_out"
    }
@@ -7344,36 +7926,36 @@
     "from": {
      "at": {
       "world": [
-       -3.4,
-       1.35,
-       73.8
+       -4.45,
+       1.38,
+       73.4
       ]
      },
      "look_at": {
       "world": [
-       -4.45,
+       -4.02,
        0.95,
-       76.15
+       76.62
       ]
      },
-     "lens_mm": 22
+     "lens_mm": 30
     },
     "to": {
      "at": {
       "world": [
-       -3.45,
-       1.32,
-       74.0
+       -4.38,
+       1.34,
+       73.55
       ]
      },
      "look_at": {
       "world": [
-       -4.45,
+       -4.02,
        0.95,
-       76.15
+       76.62
       ]
      },
-     "lens_mm": 23
+     "lens_mm": 30
     },
     "ease": "in_out"
    }
@@ -7423,41 +8005,41 @@
     "from": {
      "at": {
       "world": [
-       -4.0,
-       1.15,
-       76.2
+       -3.15,
+       1.36,
+       75.82
       ]
      },
      "look_at": {
       "world": [
        -5.0,
-       0.92,
+       1.17,
        75.8
       ]
      },
-     "lens_mm": 30,
+     "lens_mm": 34,
      "dof": {
-      "strength": 0.2
+      "strength": 0.25
      }
     },
     "to": {
      "at": {
       "world": [
-       -4.08,
-       1.14,
-       76.15
+       -3.31,
+       1.34,
+       75.85
       ]
      },
      "look_at": {
       "world": [
        -5.0,
-       0.93,
+       1.17,
        75.8
       ]
      },
-     "lens_mm": 32,
+     "lens_mm": 35,
      "dof": {
-      "strength": 0.2
+      "strength": 0.25
      }
     },
     "ease": "in_out"
@@ -10095,36 +10677,36 @@
     "from": {
      "at": {
       "world": [
-       1100.25,
-       2.2,
+       1100.0,
+       2.65,
+       304.5
+      ]
+     },
+     "look_at": {
+      "world": [
+       1100.0,
+       1.45,
+       297.4
+      ]
+     },
+     "lens_mm": 24
+    },
+    "to": {
+     "at": {
+      "world": [
+       1100.0,
+       2.55,
        304.2
       ]
      },
      "look_at": {
       "world": [
        1100.0,
-       1.15,
+       1.45,
        297.4
       ]
      },
-     "lens_mm": 26
-    },
-    "to": {
-     "at": {
-      "world": [
-       1100.2,
-       2.05,
-       303.3
-      ]
-     },
-     "look_at": {
-      "world": [
-       1100.0,
-       1.15,
-       297.4
-      ]
-     },
-     "lens_mm": 27
+     "lens_mm": 25
     },
     "ease": "in_out"
    }
@@ -10332,36 +10914,36 @@
     "from": {
      "at": {
       "world": [
-       1160.9,
-       2.2,
-       306.9
-      ]
-     },
-     "look_at": {
-      "world": [
-       1160.0,
-       1.2,
-       299.0
-      ]
-     },
-     "lens_mm": 38
-    },
-    "to": {
-     "at": {
-      "world": [
-       1160.75,
-       2.1,
+       1160.1,
+       2.7,
        306.5
       ]
      },
      "look_at": {
       "world": [
        1160.0,
-       1.2,
-       299.0
+       1.05,
+       300.0
       ]
      },
-     "lens_mm": 40
+     "lens_mm": 34
+    },
+    "to": {
+     "at": {
+      "world": [
+       1160.1,
+       2.55,
+       306.1
+      ]
+     },
+     "look_at": {
+      "world": [
+       1160.0,
+       1.05,
+       300.35
+      ]
+     },
+     "lens_mm": 35
     },
     "ease": "in_out"
    }

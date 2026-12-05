@@ -322,13 +322,13 @@ def warn():
                         cam(C(0.76, 1.08, 0.74), C(1.12, 0.9, 0.38), 42, dof={"strength": 0.2}))},
         {"name": "v_plant", "duration": "fit", "look": D,    # crane up off the paper, over the wall: the plant beyond
          "camera": move(cam(C(0.8, 1.1, 0.76), C(1.18, 0.92, 0.3), 36), cam(C(0.9, 4.6, 1.6), (-8.0, 14.0, 18.0), 28, far=3000))},
-        {"name": "v_toss", "duration": "fit", "look": D,     # he tosses it onto the bench and reaches for his tea
-         "camera": move(cam(C(1.7, 1.0, -1.55), C(1.95, 0.78, 0.55), 30), cam(C(1.75, 1.0, -1.4), C(1.95, 0.78, 0.55), 31))},
-        {"name": "v_laugh", "duration": "fit", "look": D,    # his friends laugh at him; Keswani in three-quarter, left
-         "camera": move(cam(C(2.6, 1.35, -2.2), C(1.55, 0.95, 0.15), 22), cam(C(2.55, 1.32, -2.0), C(1.55, 0.95, 0.15), 23))},
+        {"name": "v_toss", "duration": "fit", "look": D,     # the reader tosses the paper onto the seat between them
+         "camera": move(cam(C(1.9, 1.25, -2.35), C(1.96, 0.78, 0.55), 29), cam(C(1.9, 1.2, -2.25), C(1.96, 0.78, 0.55), 29))},
+        {"name": "v_laugh", "duration": "fit", "look": D,    # both friends laugh, looking toward Keswani off camera
+         "camera": move(cam(C(1.55, 1.38, -2.6), C(1.98, 0.95, 0.62), 30), cam(C(1.62, 1.34, -2.45), C(1.98, 0.95, 0.62), 30))},
         {"name": "v_hurt", "duration": "fit", "look": D,     # the reverse: Keswani takes it, then sets his jaw
-         "camera": move(cam(C(2.0, 1.15, 0.2), C(1.0, 0.92, -0.2), 30, dof={"strength": 0.2}),
-                        cam(C(1.92, 1.14, 0.15), C(1.0, 0.93, -0.2), 32, dof={"strength": 0.2}))},
+         "camera": move(cam(C(2.85, 1.36, -0.18), C(1.0, 1.17, -0.2), 34, dof={"strength": 0.25}),
+                        cam(C(2.69, 1.34, -0.15), C(1.0, 1.17, -0.2), 35, dof={"strength": 0.25}))},
     ]
     lines = {"l4_1": "k_pen1", "l4_2": "k_pen2", "l5_1": "k_cal", "l5_2": "k_man", "l5_3": "k_issues",
              "l6_1": "v_head", "l6_2": "v_plant", "l7_1": "v_toss", "l7_2": "v_laugh", "l7_3": "v_hurt"}
@@ -357,7 +357,7 @@ def warn():
          "cues": [{"t": {"shot": "k_pen1"}, "expression": "thinking", "head": [22, 0, 0], "head_turn": 0.2},
                   {"t": W("l5_2", "Keswani,", -0.2), "expression": "determined", "head": [-6, 8, 0], "head_turn": 0.35}]},
         {"id": "keswani_82", "character": "toon_keswani", "at": P(*C(1.0, 0, -0.2)), "facing": P(*C(1.9, 0, 0.6)),
-         "action": "idle", "shown": stall,
+         "action": "idle", "shown": [[{"shot": "v_head"}, {"shot": "v_toss"}], [{"shot": "v_hurt"}, {"shot": "w_cal"}]],
          "cues": [{"t": {"shot": "v_head"}, "expression": "determined"},
                   {"t": W("l7_3", "call", -0.1), "expression": "sad"},
                   {"t": W("l7_3", "crazy.", 0.2), "expression": "determined"}]},
@@ -366,7 +366,7 @@ def warn():
          "cues": [{"t": {"shot": "v_head"}, "expression": "neutral", "head": [18, 0, 0], "head_turn": 0.2},
                   {"t": W("l7_1", "Nobody", -0.1), "expression": "deadpan", "head": [0, 0, 0], "head_turn": 0.3},
                   {"t": W("l7_2", "friends"), "expression": "laugh", "head": [-8, -30, 0], "head_turn": 0.25}]},
-        {"id": "friend_b", "character": "toon_bhopal_friend_b", "at": P(*C(2.2, 0, 0.62)), "facing": P(*C(2.2, 0, -3)),
+        {"id": "friend_b", "character": "toon_bhopal_friend_b", "at": P(*C(2.43, 0, 0.62)), "facing": P(*C(2.43, 0, -3)),
          "action": "sit", "shown": stall,
          "cues": [{"t": {"shot": "v_head"}, "expression": "smug"},
                   {"t": W("l7_2", "His"), "expression": "laugh", "head": [-10, -35, 0], "head_turn": 0.25}]},
@@ -610,13 +610,13 @@ def verdict():
         {"name": "verdict", "duration": "fit", "look": DAY,    # the court calendar riffles through 25 years
          "camera": move(cam(T(1.5, 3.25, -4.4), T(2.2, 3.3, -5.8), 38), cam(T(1.6, 3.3, -4.6), T(2.2, 3.32, -5.8), 42))},
         {"name": "v_court", "duration": "fit", "look": DAY,    # from the public benches: seven old men before the bench
-         "camera": move(cam(T(0.25, 2.2, 4.2), T(0.0, 1.15, -2.6), 26), cam(T(0.2, 2.05, 3.3), T(0.0, 1.15, -2.6), 27))},
+         "camera": move(cam(T(0.0, 2.65, 4.5), T(0.0, 1.45, -2.6), 24), cam(T(0.0, 2.55, 4.2), T(0.0, 1.45, -2.6), 25))},
         {"name": "v_seven", "duration": "fit", "look": DAY,    # along the row: they hear it
          "camera": move(cam(T(-1.5, 1.3, -3.45), T(0.6, 1.15, -2.0), 28), cam(T(-1.35, 1.3, -3.5), T(0.8, 1.15, -2.0), 30))},
         {"name": "v_order", "duration": "fit", "look": DAY,    # the order: two years, seven times
          "camera": move(cam(T(0.12, 1.8, -4.1), T(0.12, 1.39, -4.5), 40), cam(T(0.12, 1.75, -4.15), T(0.12, 1.39, -4.5), 44))},
         {"name": "v_bail", "duration": "fit", "look": DAY,     # the same afternoon: down the steps through the flashes
-         "camera": move(cam(T(60.9, 2.2, 6.9), T(60.0, 1.2, -1.0), 38), cam(T(60.75, 2.1, 6.5), T(60.0, 1.2, -1.0), 40))},
+         "camera": move(cam(T(60.1, 2.7, 6.5), T(60.0, 1.05, 0.0), 34), cam(T(60.1, 2.55, 6.1), T(60.0, 1.05, 0.35), 35))},
         {"name": "v_end", "duration": "fit", "look": TODAY, "hold": 1.5,   # the panel today: four dead lamps under dust
          "camera": move(cam((FX + 1.95, 1.35, PZ + 0.75), (FX, 1.2, PZ), 28, dof={"strength": 0.15}),
                         cam((FX + 1.75, 1.37, PZ + 0.68), (FX, 1.2, PZ), 29, dof={"strength": 0.15}))},
@@ -661,13 +661,13 @@ def verdict():
                                 {"t": W("l24_3", "convicted.", -0.1 + 0.04 * i), "expression": faces[i],
                                  "head": [18 if i % 2 else 8, 0, 0], "head_turn": 0.4}]})
         # the same men on the steps that afternoon, walking down through the press
-        sx, sz = (i % 2) * 0.8 - 0.4 + (i // 2) * 0.1, -2.6 - (i // 2) * 0.7
+        sx, sz = (i % 3 - 1) * 0.75 + (i // 3) * 0.14, -2.35 - (i // 3) * 0.7
         actors.append({"id": f"out_{k}", "character": f"toon_bhopal_accused_{k}", "at": P(*T(60 + sx, STEP_TOP, sz)), "keep_y": True,
                        "shown": out, "route": {"via": [P(*T(60 + sx, STEP_TOP, -1.2)), P(*T(60 + sx * 1.2, 0.0, 1.4)),
                                                        P(*T(60 + sx * 1.4, 0.0, 4.0))],
-                                               "start": {"shot": "v_bail", "offset": -3.2}},
+                                               "start": {"shot": "v_bail", "offset": -5.55}},
                        "cues": [{"t": {"shot": "v_bail"}, "expression": "deadpan" if i % 3 else "neutral"}]})
-    for i, (px, pz) in enumerate([(57.6, 3.2), (58.6, 2.8), (61.4, 2.9), (62.3, 3.3), (59.4, 5.2), (60.9, 5.4)]):
+    for i, (px, pz) in enumerate([(57.6, 3.2), (58.6, 2.8), (61.4, 2.9), (62.3, 3.3), (57.9, 5.2), (62.1, 5.4)]):
         actors.append({"id": f"press_{i}", "character": ["toon_market_man", "toon_bhopal_friend_a", "toon_market_vendor",
                                                          "toon_bhopal_friend_b", "toon_market_woman", "toon_official"][i],
                        "at": P(*T(px, 0, pz)), "facing": P(*T(60.0, 0, -1.0)), "action": "phone", "shown": out})
@@ -704,6 +704,81 @@ def plant_gag():
             }}
 
 
+def sound_mix() -> tuple[list, list]:
+    """Quiet room and plant beds, with audible changes at the physical actions."""
+    effects = [
+        ("thud", {"shot": "h_wide"}, -20),
+        ("tick", W("l1_2", "had"), -17),
+        ("tick", W("l1_2", "four"), -17),
+        ("tick", W("l1_2", "safety"), -17),
+        ("tick", W("l1_2", "systems"), -17),
+        ("click", W("l2_2", "not"), -12),
+        ("creak", {"shot": "t_plate", "offset": 0.55}, -20),
+        ("ding", W("l3_2", "forty-two"), -23),
+        ("rip", {"shot": "k_pen1", "offset": 0.35}, -27),
+        ("rip", {"shot": "k_pen2", "offset": 0.3}, -28),
+        ("rip", {"shot": "k_cal", "offset": 0.5}, -23),
+        ("thud", W("l5_3", "print."), -21),
+        ("thud", W("l5_3", "Three"), -20),
+        ("thud", W("l5_3", "times."), -20),
+        ("rip", {"shot": "v_toss", "offset": 0.18}, -19),
+        ("thud", {"shot": "v_toss", "offset": 0.63}, -25),
+        ("rip", {"shot": "w_cal", "offset": 0.5}, -23),
+        ("pop", {"shot": "w_hose", "offset": 0.25}, -23),
+        ("pop", {"shot": "w_hose", "offset": 0.6}, -26),
+        ("pop", {"shot": "w_hose", "offset": 0.9}, -25),
+        ("click", W("l10_2", "off."), -15),
+        ("tick", {"shot": "g_clock", "offset": 0.2}, -20),
+        ("tick", {"shot": "g_gauge", "offset": 0.25}, -23),
+        ("tick", {"shot": "g_gauge", "offset": 0.56}, -23),
+        ("tick", {"shot": "b_clock", "offset": 0.25}, -19),
+        ("tick", {"shot": "b_clock", "offset": 1.25}, -20),
+        ("glass_bang", W("l13_2", "bursts."), -13),
+        ("whoosh", W("l13_2", "bursts.", 0.12), -19),
+        ("whoosh", {"shot": "b_plume", "offset": 0.2}, -22),
+        ("click", W("l14_3", "standby."), -17),
+        ("click", W("l15_3", "pipe."), -18),
+        ("whoosh", {"shot": "p_sprays", "offset": 0.35}, -24),
+        ("click", W("l17_3", "switches", 0.12), -11),
+        ("whoosh", {"shot": "cloud", "offset": 0.45}, -25),
+        ("whoosh", {"shot": "cloud_lane", "offset": 0.4}, -24),
+        ("rip", W("l19_1", "ties"), -26),
+        ("rip", W("l21_1", "Officially,"), -23),
+        ("ding", W("l21_1", "3,787", 0.45), -29),
+        ("thud", {"shot": "d_count", "offset": 0.40}, -22),
+        ("ding", W("l21_3", "thousand.", -0.05), -29),
+        ("rip", W("l22_1", "year,"), -23),
+        ("cheer", W("l22_3", "award.", 0.11), -27),
+        ("rip", {"shot": "verdict", "offset": 0.1}, -21),
+        ("rip", {"shot": "verdict", "offset": 0.5}, -24),
+        ("rip", {"shot": "verdict", "offset": 0.82}, -24),
+        ("rip", W("l25_1", "Two"), -27),
+        ("click", {"shot": "v_bail", "offset": 0.1}, -25),
+        ("click", {"shot": "v_bail", "offset": 0.35}, -24),
+    ]
+    sfx = [{"sound": sound, "at": at, "gain": gain, "salt": i}
+           for i, (sound, at, gain) in enumerate(effects)]
+    sfx.extend([
+        {"file": "audio/siren.wav", "at": W("l17_2", "siren"), "gain": -15},
+        {"file": "audio/scooters.wav", "at": {"shot": "e_ride", "offset": -0.3}, "gain": -15},
+    ])
+    ambience = [
+        {"sound": "room_tone", "gain": -27, "duck": 0.45},
+        {"sound": "drone", "gain": -25, "duck": 0.55, "curve": [
+            [0.0, 0.55], [{"shot": "h_night"}, 0.78], [{"shot": "k_pen1"}, 0.13],
+            [{"shot": "w_cal"}, 0.52], [{"shot": "b_valve"}, 0.80], [{"shot": "x_siren"}, 0.88],
+            [{"shot": "cloud"}, 1.0], [{"shot": "e_ride"}, 0.64], [{"shot": "dawn"}, 0.40],
+            [{"shot": "a_cal"}, 0.19], [{"shot": "v_end"}, 0.48],
+            [{"shot": "v_end", "offset": 2.16}, 0.0],
+        ]},
+        {"sound": "heartbeat", "gain": -26, "duck": 0.55, "curve": [
+            [0.0, 0.0], [{"shot": "w_cal"}, 0.0], [{"shot": "g_gauge"}, 0.45],
+            [{"shot": "x_siren"}, 0.60], [{"shot": "x_switch"}, 0.0],
+        ]},
+    ]
+    return sfx, ambience
+
+
 def build() -> dict:
     hook_shots, hook_lines = hook()
     tank_shots, tank_lines = tank()
@@ -735,6 +810,7 @@ def build() -> dict:
                                              "camera": cam((0, 30, 90), (0, 8, 0), 28)})
         lines.append({"id": lid, "shot": name, "at": 0.0, "text": text, "style": style})
     narration = dict(NARRATION, script=[t for _, t, _, _ in edit_lines], script_styles=[s for _, _, s, _ in edit_lines])
+    sfx, ambience = sound_mix()
     return {
         "schema_version": "0.1", "id": "bhopal",
         "title": "Every Safeguard Was Off: the Night of Bhopal",
@@ -743,6 +819,8 @@ def build() -> dict:
         "set": "specs/sets/bhopal.json", "look": "toon_bright",
         "format": {"resolution": [1080, 1920], "fps": 60, "motion_blur": 2},
         "narration": narration,
+        "sfx": sfx,
+        "ambience": ambience,
         "captions": {"enabled": True, "max_words": 2, "style": "toon"},
         "gags": [plant_gag()] + warn_gags + night_gags + cloud_gags + esc_gags + dawn_gags + aw_gags + v_gags,
         "actors": warn_actors + night_actors + cloud_actors + esc_actors + dawn_actors + aw_actors + v_actors,

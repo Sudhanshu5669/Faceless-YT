@@ -351,8 +351,11 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 			lit = _in(spans[i], t)
 		_mat_emit("cr_tile%d" % i, (0.32 if night else 0.85) if lit else 0.0)
 		if _mats.has("cr_tile%d" % i):   # a dead lamp is a dull grey window, so its going out reads at night too
+			var tint := Vector3(0.78, 0.8, 0.76) if lit or not night else Vector3(0.1, 0.105, 0.1)
+			if dead:
+				tint = Vector3(0.1, 0.095, 0.085)
 			(_mats["cr_tile%d" % i] as ShaderMaterial).set_shader_parameter("tint",
-				Vector3(0.78, 0.8, 0.76) if (lit or not night) and not dead else Vector3(0.1, 0.105, 0.1) if night else Vector3(0.2, 0.19, 0.17))
+				tint)
 		(L.get_node("tile_glow_%d" % i) as OmniLight3D).light_energy = (0.12 if night else 0.3) if lit else 0.0
 	for i in 4:
 		_mat_emit("cr_tube%d" % i, 0.0 if dead else 6.0)

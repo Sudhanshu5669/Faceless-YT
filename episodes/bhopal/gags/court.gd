@@ -133,8 +133,8 @@ func _steps(root: Node3D) -> void:
 	var top := top_of_steps()
 	Kit.box(s, Vector3(26, 9, 6), Vector3(0, 4.5, -7.0), Kit.mat(Color("#e9dcc0"), 0.9))
 	Kit.box(s, Vector3(26, top, 3.0), Vector3(0, top / 2, -2.6), stone)
-	for k in 9:
-		var ax := -10.0 + k * 2.5
+	for k in 10:
+		var ax := -11.25 + k * 2.5
 		Kit.box(s, Vector3(0.6, 3.4, 0.6), Vector3(ax, top + 1.7, -1.4), red)            # pillars
 		Kit.cyl(s, 0.95, 0.95, 0.5, Vector3(ax + 1.25, top + 3.4, -1.4), red, 16, Vector3(PI / 2, 0, 0))   # arch heads
 	Kit.box(s, Vector3(26, 0.7, 0.7), Vector3(0, top + 3.75, -1.4), red)
@@ -150,7 +150,7 @@ func _steps(root: Node3D) -> void:
 			Kit.rod(s, Vector3(-6.0 + k * 2.0, 0.92, 6.4), Vector3(-4.0 + k * 2.0, 0.92, 6.4), 0.015, Kit.mat(Color("#b8312f"), 0.8))
 	# TV cameras on tripods and their lights
 	for k in 3:
-		var cx := -3.6 + k * 3.4
+		var cx := [-3.6, -1.4, 3.2][k] as float
 		var tp := Vector3(cx, 0, 4.6)
 		for a in 3:
 			var ang := a * TAU / 3
@@ -167,8 +167,7 @@ func _steps(root: Node3D) -> void:
 	# camera flashes
 	for k in 8:
 		var fl := Kit.omni(s, Vector3(-5.0 + k * 1.4, 1.7, 5.6), Color("#f4f8ff"), 0.0, 6.0, false)
-		var bulb := Kit.ball(s, 0.05, Vector3(-5.0 + k * 1.4, 1.7, 5.6), Kit.lit(Color("#ffffff"), 0.0).duplicate(), 8)
-		flashes.append([fl, bulb, r.randf_range(0.0, 1.0)])
+		flashes.append([fl, r.randf_range(0.0, 1.0)])
 
 
 func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
@@ -192,10 +191,9 @@ func pose(node: Node3D, g: Dictionary, t: float, ctx: Dictionary) -> Dictionary:
 	for f in flashes:
 		var on := false
 		if t >= float(fl[0]) and t <= float(fl[1]):
-			var ph := fmod(t * 2.3 + float(f[2]) * 7.0, 1.0)
+			var ph := fmod(t * 2.3 + float(f[1]) * 7.0, 1.0)
 			on = ph < 0.06
 		(f[0] as OmniLight3D).light_energy = 4.0 if on else 0.0
-		((f[1] as MeshInstance3D).material_override as StandardMaterial3D).emission_energy_multiplier = 8.0 if on else 0.0
 	return {"bench": node.to_global(BENCH + Vector3(0, 1.0, 0)), "accused": node.to_global(Vector3(0, 1.2, -2.0)),
 		"order": node.to_global(ORDER), "steps": node.to_global(STEPS + Vector3(0, 1.0, 0)),
 		"door": node.to_global(STEPS + Vector3(0, top_of_steps() + 1.2, -4.0))}

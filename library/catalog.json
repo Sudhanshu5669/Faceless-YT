@@ -1,5 +1,5 @@
 {
-  "count": 1210,
+  "count": 1213,
   "models": [
     {
       "animations": [],
@@ -33445,6 +33445,84 @@
       ],
       "thumb": "library/thumbs/vltxd_witch/Witch_VLTXD_2.png",
       "tris": 8585
+    },
+    {
+      "animations": [],
+      "category": "prop",
+      "id": "sketchfab_samurai/scene",
+      "min": [
+        -14.057,
+        -41.609,
+        -23.717
+      ],
+      "name": "scene",
+      "node": "",
+      "pack": "sketchfab_samurai",
+      "path": "res://assets/sketchfab_samurai/scene.gltf",
+      "rigged": false,
+      "size": [
+        28.141,
+        56.476,
+        34.821
+      ],
+      "tags": [
+        "prop",
+        "scene"
+      ],
+      "thumb": "library/thumbs/sketchfab_samurai/scene.png",
+      "tris": 262320
+    },
+    {
+      "animations": [],
+      "category": "character",
+      "id": "sketchfab_spartan/scene",
+      "min": [
+        -0.808,
+        -0.343,
+        -2.245
+      ],
+      "name": "scene",
+      "node": "",
+      "pack": "sketchfab_spartan",
+      "path": "res://assets/sketchfab_spartan/scene.gltf",
+      "rigged": true,
+      "size": [
+        1.805,
+        1.138,
+        2.23
+      ],
+      "tags": [
+        "character",
+        "scene"
+      ],
+      "thumb": "library/thumbs/sketchfab_spartan/scene.png",
+      "tris": 177559.0
+    },
+    {
+      "animations": [],
+      "category": "character",
+      "id": "sketchfab_viking/scene",
+      "min": [
+        -0.89,
+        -0.32,
+        -2.324
+      ],
+      "name": "scene",
+      "node": "",
+      "pack": "sketchfab_viking",
+      "path": "res://assets/sketchfab_viking/scene.gltf",
+      "rigged": true,
+      "size": [
+        1.771,
+        0.528,
+        2.306
+      ],
+      "tags": [
+        "character",
+        "scene"
+      ],
+      "thumb": "library/thumbs/sketchfab_viking/scene.png",
+      "tris": 120055.0
     }
   ],
   "version": 1
